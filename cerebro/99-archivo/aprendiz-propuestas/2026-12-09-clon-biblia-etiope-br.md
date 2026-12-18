@@ -1,0 +1,9 @@
+﻿# Propuesta de aprendizaje - clon Biblia Etiope RO -> BR (2026-12-09, trabajador en modo gerente)
+Estado: PROPUESTA (no aplicada). La decide auditor-aprendizajes; la escribe el orquestador si hay PASA.
+
+1. Senal: clon cuando duplicar_tienda falla por almacenamiento. Nucleo: crear_tienda + agentes en paralelo por pieza (extractor -> traductor / imagenes / tienda / postcompra / libros extra / videos, cada uno con su archivo de espera) dejo el clon ACTIVO en ~2 h 10 con 2 vueltas por auditor. El orden que funciono: tienda y cobro/tracking en el minuto 1; productos antes que postcompra y libros extra (escriben tienda-br.md y los demas lo esperan con until).
+2. Senal: libros extra por IA del panel. Nucleo: 14 trabajos estuvieron ~60 min en "generating" sin entregar y mientras tanto cargar_entregable esta bloqueado (no hay cancelar). Lanzarlos apenas existan los productos (primera media hora) y tener el respaldo local armado; nunca dejarlos para el final.
+3. Senal: postcompra por conector. Nucleo: crear_funnel "siempre" toma todos los productos solo post-compra; el precio fijo de mercado de los productos de postcompra es el de REFERENCIA (tachado) y el descuento lo aplica la oferta; avisar al agente de tienda para que no lo "corrija".
+4. Senal: subir video por post de pagina. Nucleo: video_status puede quedar en "error" y el bucle de espera no sale; cortar con error, borrar el video y resubir (armar.py del clon BR ya lo hace).
+5. Senal: Drive lleno. Nucleo: el entregable de varios PDF se une en uno (pypdf, con marcadores) y se carga directo con cargar_entregable subir/confirmar (tope 50 MB).
+6. Senal: adaptar oferta religiosa de Rumania a Brasil. Nucleo: "66 sau 77" -> "66 ou 73" (evangelica/catolica), canon = Almeida Recebida (dominio publico verificado), deuterocanonicos y etiopes = traduccion propia; la voz de video se verifica con Gemini audio (pt-BR vs pt-PT), el transcriptor no distingue.

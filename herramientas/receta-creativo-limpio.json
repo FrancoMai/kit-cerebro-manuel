@@ -1,0 +1,176 @@
+{
+ "fuente": "creativo apagado a mano por Franco en el Administrador, CP CEREBRO 2, 2026-12-04",
+ "creative_features_spec": {
+  "adapt_to_placement": {
+   "enroll_status": "OPT_OUT"
+  },
+  "add_text_overlay": {
+   "enroll_status": "OPT_OUT"
+  },
+  "ads_with_benefits": {
+   "enroll_status": "OPT_OUT"
+  },
+  "advantage_plus_creative": {
+   "enroll_status": "OPT_OUT"
+  },
+  "app_highlights": {
+   "enroll_status": "OPT_OUT"
+  },
+  "audio": {
+   "enroll_status": "OPT_OUT"
+  },
+  "biz_ai": {
+   "enroll_status": "OPT_OUT"
+  },
+  "carousel_to_video": {
+   "enroll_status": "OPT_OUT"
+  },
+  "catalog_feed_tag": {
+   "enroll_status": "OPT_OUT"
+  },
+  "creative_stickers": {
+   "enroll_status": "OPT_OUT"
+  },
+  "cv_transformation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "description_automation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "dha_optimization": {
+   "enroll_status": "OPT_OUT"
+  },
+  "dynamic_partner_content": {
+   "enroll_status": "OPT_OUT"
+  },
+  "enable_ncs_testimonials": {
+   "enroll_status": "OPT_OUT"
+  },
+  "feed_caption_optimization": {
+   "enroll_status": "OPT_OUT"
+  },
+  "generate_cta": {
+   "enroll_status": "OPT_OUT"
+  },
+  "hide_price": {
+   "enroll_status": "OPT_OUT"
+  },
+  "ig_glados_feed": {
+   "enroll_status": "OPT_OUT"
+  },
+  "ig_video_native_subtitle": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_animation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_auto_crop": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_background_gen": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_brightness_and_contrast": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_enhancement": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_templates": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_text_translation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_touchups": {
+   "enroll_status": "OPT_OUT"
+  },
+  "image_uncrop": {
+   "enroll_status": "OPT_OUT"
+  },
+  "local_store_extension": {
+   "enroll_status": "OPT_OUT"
+  },
+  "media_liquidity_animated_image": {
+   "enroll_status": "OPT_OUT"
+  },
+  "media_order": {
+   "enroll_status": "OPT_OUT"
+  },
+  "media_type_automation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "multi_photo_to_video": {
+   "enroll_status": "OPT_OUT"
+  },
+  "pac_recomposition": {
+   "enroll_status": "OPT_OUT"
+  },
+  "pac_relaxation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "product_browsing": {
+   "enroll_status": "OPT_OUT"
+  },
+  "product_extensions": {
+   "enroll_status": "OPT_OUT"
+  },
+  "product_metadata_automation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "profile_card": {
+   "enroll_status": "OPT_OUT"
+  },
+  "replace_media_text": {
+   "enroll_status": "OPT_OUT"
+  },
+  "reveal_details_over_time": {
+   "enroll_status": "OPT_OUT"
+  },
+  "show_destination_blurbs": {
+   "enroll_status": "OPT_OUT"
+  },
+  "show_summary": {
+   "enroll_status": "OPT_OUT"
+  },
+  "site_extensions": {
+   "enroll_status": "OPT_OUT"
+  },
+  "standard_enhancements_catalog": {
+   "enroll_status": "OPT_OUT"
+  },
+  "text_optimizations": {
+   "enroll_status": "OPT_OUT"
+  },
+  "text_translation": {
+   "enroll_status": "OPT_OUT"
+  },
+  "translate_voiceover": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_auto_crop": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_filtering": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_highlight": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_highlights": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_to_image": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_uncrop": {
+   "enroll_status": "OPT_OUT"
+  },
+  "video_voiceover": {
+   "enroll_status": "OPT_OUT"
+  },
+  "wa_mm_image_filtering": {
+   "enroll_status": "OPT_OUT"
+  }
+ }
+}

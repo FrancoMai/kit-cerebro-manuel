@@ -1,0 +1,121 @@
+- generic [ref=f5e2]:
+  - generic [ref=f5e3]: Checkout Seguro
+  - generic [ref=f5e9]:
+    - generic [ref=f5e11]:
+      - generic [ref=f5e12]:
+        - heading "Datos personales" [level=3] [ref=f5e13]
+        - generic [ref=f5e16]:
+          - generic [ref=f5e17]:
+            - generic [ref=f5e18]: Correo electrónico *
+            - textbox "Correo electrónico *" [ref=f5e19]
+          - generic [ref=f5e20]:
+            - generic [ref=f5e21]:
+              - generic [ref=f5e22]: Nombre *
+              - textbox "Tu nombre *" [ref=f5e23]
+            - generic [ref=f5e24]:
+              - generic [ref=f5e25]: Apellido *
+              - textbox "Tu apellido *" [ref=f5e26]
+      - generic [ref=f5e28]:
+        - paragraph [ref=f5e29]: ⚡ Sumá a tu compra
+        - generic [ref=f5e30]: La oferta expira en 02:10
+        - generic [ref=f5e34]:
+          - generic [ref=f5e36]:
+            - paragraph [ref=f5e37]: Tabelul Magnetic „Schimbul Exact"
+            - generic [ref=f5e38]: +US$ 11.52
+            - generic [ref=f5e40]: "Tabel de imprimat pentru frigider cu toate echivalențele în grame. Nu mai cauți nimic: te uiți și știi cât pui."
+            - button "+ Agregar a tu compra" [ref=f5e41] [cursor=pointer]
+          - generic [ref=f5e43]:
+            - paragraph [ref=f5e44]: Cozonaci Pufoși fără Zahăr - Ghidul Aluatului
+            - generic [ref=f5e45]: +US$ 10.65
+            - generic [ref=f5e47]: Pas cu pas pentru aluatul care crește fără zahăr. Secretele dospirii pentru un cozonac înalt și moale.
+            - button "+ Agregar a tu compra" [ref=f5e48] [cursor=pointer]
+          - generic [ref=f5e50]:
+            - paragraph [ref=f5e51]: Torturi de Sărbătoare fără Zahăr
+            - generic [ref=f5e52]: +US$ 9.78
+            - generic [ref=f5e54]: 20 de torturi pentru zile de naștere și sărbători. Pentru fiecare aniversare din an, nu doar de Crăciun.
+            - button "+ Agregar a tu compra" [ref=f5e55] [cursor=pointer]
+          - generic [ref=f5e57]:
+            - paragraph [ref=f5e58]: Prăjituri de Post fără Zahăr
+            - generic [ref=f5e59]: +US$ 9.13
+            - generic [ref=f5e61]: Dulciuri de post fără ouă, fără lactate și fără zahăr. Pentru zilele de post dinainte de sărbători.
+            - button "+ Agregar a tu compra" [ref=f5e62] [cursor=pointer]
+          - generic [ref=f5e64]:
+            - paragraph [ref=f5e65]: Lista de Cumpărături de Sărbători
+            - generic [ref=f5e66]: +US$ 7.83
+            - generic [ref=f5e68]: Lista gata făcută pentru fiecare rețetă și unde găsești eritritol, stevia și curmale. Mergi o singură dată la magazin și ai tot.
+            - button "+ Agregar a tu compra" [ref=f5e69] [cursor=pointer]
+        - checkbox "Agregar todas las ofertas a mi compra" [ref=f5e70] [cursor=pointer]
+      - generic [ref=f5e73]:
+        - heading "Método de pago" [level=3] [ref=f5e74]
+        - generic [ref=f5e84]:
+          - iframe [ref=f5e85]:
+            - /baseURI: https://js.stripe.com/v3/elements-inner-accessory-target-67afc51b96af6e4419a3918741f62eec.html#__shared_params__[version]=v3&__shared_params__[light_experiment_assignments]=%7B%22token%22%3A%221b2bf59e-c1ba-4ae9-a105-a29a272e135b%22%2C%22assignments%22%3A%7B%7D%2C%22unqualifiedExperiments%22%3A%7B%7D%7D&wait=false&rtl=false&publicOptions[defaultValues][billingDetails][address][country]=AR&publicOptions[fields][billingDetails][name]=never&publicOptions[fields][billingDetails][phone]=auto&publicOptions[fields][billingDetails][email]=never&publicOptions[fields][billingDetails][address]=if_required&publicOptions[terms][card]=never&publicOptions[wallets][applePay]=never&publicOptions[wallets][googlePay]=never&publicOptions[wallets][link]=never&publicOptions[layout][type]=accordion&publicOptions[layout][radios]=true&publicOptions[layout][spacedAccordionItems]=false&stripeAccount=acct_1RqaNgA1L1yv64DL&locale=es-419&elementsInitSource=stripe.elements&elementId=payment-675f4bfe-e895-4e7a-84d0-36532c74176c&componentName=payment&keyMode=live&apiKey=<CLAVE_STRIPE>&frameMessagingStrategy=direct&cryptoWalletDetected=false&accessoryCssUrl=https%3A%2F%2Fjs.stripe.com%2Fv3%2Ffingerprinted%2Fcss%2Felements-inner-payment-1caccf3f2a76b2debd31284676d71e42.css&referrer=https%3A%2F%2Fdulciuri<tienda>.impultienda.ar%2Fcheckout&controllerId=__privateStripeController6541
+            - generic [ref=f9e9]:
+              - generic [ref=f9e10]: Tarjeta
+              - generic [ref=f9e21]:
+                - generic [ref=f9e24]:
+                  - generic [ref=f9e26]:
+                    - generic [aria-hidden] [ref=f9e27]: Número de tarjeta
+                    - generic [ref=f9e29]:
+                      - textbox "Número de tarjeta" [required] [ref=f9e31]:
+                        - /placeholder: <TELEFONO> 1234
+                      - generic:
+                        - generic:
+                          - list "Entre las tarjetas admitidas se incluyen Visa, Mastercard, American Express y Discover.":
+                            - listitem: Visa
+                            - listitem: Mastercard
+                            - listitem: American Express
+                            - listitem: Discover
+                          - generic [aria-hidden]:
+                            - paragraph [aria-hidden]: Entre las tarjetas admitidas se incluyen Visa, Mastercard, American Express y Discover.
+                  - generic [ref=f9e34]:
+                    - generic [aria-hidden] [ref=f9e35]: Fecha de vencimiento
+                    - textbox "Fecha de vencimiento" [required] [ref=f9e39]:
+                      - /placeholder: MM/AA
+                  - generic [ref=f9e42]:
+                    - generic [aria-hidden] [ref=f9e43]: Código de seguridad
+                    - generic [ref=f9e45]:
+                      - textbox "Código de seguridad" [required] [ref=f9e47]:
+                        - /placeholder: CVC
+                      - generic:
+                        - generic [aria-hidden]: Código de tres dígitos del reverso de la tarjeta
+                - button [aria-hidden]
+          - status
+      - button "Pagar US$ 19.35" [ref=f5e87]
+      - generic [ref=f5e88]:
+        - button "Resumen del pedido US$ 19.35" [ref=f5e89]:
+          - generic [ref=f5e90]: Resumen del pedido
+          - generic [ref=f5e93]: US$ 19.35
+        - generic [ref=f5e94]:
+          - generic [ref=f5e95]:
+            - generic [ref=f5e96]:
+              - img "Dulciuri de Crăciun fără Zahăr" [ref=f5e97]
+              - generic [ref=f5e98]:
+                - paragraph [ref=f5e99]: Dulciuri de Crăciun fără Zahăr
+                - generic [ref=f5e100]: 🎁 +3 bonos gratis
+              - generic [ref=f5e101]: US$ 19.35
+            - generic [ref=f5e102]:
+              - generic [ref=f5e103]:
+                - generic [ref=f5e104]: "Bono #1: Băuturi de Crăciun fără Zahăr"
+                - generic [ref=f5e105]: US$ 10
+                - generic [ref=f5e106]: GRATIS
+              - generic [ref=f5e107]:
+                - generic [ref=f5e108]: "Bono #2: Dulciuri fără Zahăr pentru Copii"
+                - generic [ref=f5e109]: US$ 7
+                - generic [ref=f5e110]: GRATIS
+              - generic [ref=f5e111]:
+                - generic [ref=f5e112]: "Bono #3: Masa de Revelion fără Zahăr"
+                - generic [ref=f5e113]: US$ 5
+                - generic [ref=f5e114]: GRATIS
+          - generic [ref=f5e115]:
+            - generic [ref=f5e116]: Precio total
+            - generic [ref=f5e117]:
+              - generic [ref=f5e118]: US$ 99.40
+              - text: US$ 19.35
+          - paragraph [ref=f5e119]: Ahorrás US$ 80.05
+      - generic [ref=f5e120]: Pago seguro
+    - generic [ref=f5e125]:
+      - link "Política de privacidad" [ref=f5e126] [cursor=pointer]:
+        - /url: https://impultienda.ar/privacidad?lang=es-AR
+      - link "Términos y condiciones" [ref=f5e127] [cursor=pointer]:
+        - /url: https://impultienda.ar/terminos?lang=es-AR

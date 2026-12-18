@@ -1,0 +1,23 @@
+- generic [active] [ref=f5e1]:
+  - navigation [ref=f5e2]:
+    - button "Inicio" [ref=f5e3] [cursor=pointer]
+    - button "Ventas" [ref=f5e6] [cursor=pointer]
+    - button "Paises" [ref=f5e9] [cursor=pointer]
+    - button "Ideas" [ref=f5e12] [cursor=pointer]
+    - button "Campanas" [ref=f5e15] [cursor=pointer]
+    - button "Globo" [ref=f5e18] [cursor=pointer]
+    - button "Chats y tareas" [ref=f5e21] [cursor=pointer]
+  - main [ref=f5e24]:
+    - generic [ref=f5e25]:
+      - heading "Inicio" [level=1] [ref=f5e26]
+      - generic [ref=f5e27]: cargando
+    - generic [ref=f5e28]:
+      - heading "Solo vos podes hacer esto 0" [level=2] [ref=f5e29]:
+        - text: Solo vos podes hacer esto
+        - generic [ref=f5e30]: "0"
+      - generic [ref=f5e31]: Nada necesita de vos. Lo demas lo resuelve Claude solo.
+      - generic [ref=f5e32]: "Aca solo aparece lo que necesita 100% de vos: plata fuera del presupuesto, marca, algo irreversible o un login tuyo. Si el mismo problema frena varios chats u ofertas, va en una sola tarjeta."
+      - heading "Pedile algo a Claude" [level=2] [ref=f5e33]
+      - generic [ref=f5e34]:
+        - textbox "Una orden, una idea o una pregunta. Claude la hace con las reglas del cerebro." [ref=f5e35]
+        - button "Mandar a Claude" [ref=f5e37] [cursor=pointer]

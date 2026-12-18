@@ -1,0 +1,251 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-chats.py\" inicio",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-hechos.py\" inicio",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SessionStart 0",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SessionStart 1",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SessionStart 2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SessionStart 3",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SessionStart 4",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-chats.py\" orden",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-hechos.py\" orden",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptSubmit 0",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptSubmit 1",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptSubmit 2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptSubmit 3",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptSubmit 4",
+            "timeout": 20
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-regla77.py\" prompt"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-guardar-cerebro.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-chats.py\" fin",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-control.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SubagentStart 0",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SubagentStart 1",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SubagentStart 2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SubagentStart 3",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" SubagentStart 4",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" PreToolUse 0",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" PreToolUse 1",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" PreToolUse 2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" PreToolUse 3",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" PreToolUse 4",
+            "timeout": 20
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-candado-reglas.py\""
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-veredicto-gates.py\"",
+            "timeout": 120
+          }
+        ]
+      }
+    ],
+    "UserPromptExpansion": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptExpansion 0",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptExpansion 1",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptExpansion 2",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptExpansion 3",
+            "timeout": 20
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ficha-inyectar.py\" UserPromptExpansion 4",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-regla77.py\" post"
+          }
+        ]
+      }
+    ]
+  }
+}

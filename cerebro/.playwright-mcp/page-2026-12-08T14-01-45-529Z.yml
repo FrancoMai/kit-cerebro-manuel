@@ -1,0 +1,7 @@
+- generic [ref=f50e3]:
+  - generic [ref=f50e35]:
+    - heading "#madrugadasemsono" [level=1] [ref=f50e41]
+    - generic [ref=f50e42] [cursor=pointer]:
+      - button "Compartir" [ref=f50e43]
+      - button "Acciones" [ref=f50e46]
+  - button "Iniciar sesión" [ref=f50e77] [cursor=pointer]

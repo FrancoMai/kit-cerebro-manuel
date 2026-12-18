@@ -1,0 +1,107 @@
+- generic [ref=f26e2]:
+  - generic [ref=f26e3]:
+    - generic [ref=f26e4]: Checkout Seguro
+    - generic [ref=f26e14]:
+      - strong [ref=f26e15]: 7 personas
+      - text: están comprando ahora mismo
+  - generic [ref=f26e21]:
+    - generic [ref=f26e22]:
+      - heading "Datos personales" [level=3] [ref=f26e23]
+      - generic [ref=f26e26]:
+        - generic [ref=f26e27]:
+          - generic [ref=f26e28]: Correo electrónico *
+          - textbox "Correo electrónico *" [ref=f26e29]
+          - paragraph [ref=f26e30]: Aquí recibirás tu producto inmediatamente después de la compra
+        - generic [ref=f26e31]:
+          - generic [ref=f26e32]:
+            - generic [ref=f26e33]: Nombre *
+            - textbox "Tu nombre *" [ref=f26e34]
+          - generic [ref=f26e35]:
+            - generic [ref=f26e36]: Apellido *
+            - textbox "Tu apellido *" [ref=f26e37]
+    - generic [ref=f26e39]:
+      - paragraph [ref=f26e40]: ⚡ Sumá a tu compra
+      - generic [ref=f26e41]: La oferta expira en 12:28
+      - generic [ref=f26e45]:
+        - generic [ref=f26e46]:
+          - generic [ref=f26e47]: "-75%"
+          - generic [ref=f26e48]:
+            - paragraph [ref=f26e49]: 🔥 Παρατεταμένη ειδική προσφορά 2x1! Το Βιβλίο της Σοφίας 3 και 4
+            - generic [ref=f26e50]:
+              - generic [ref=f26e51]: US$ 15.60
+              - generic [ref=f26e52]: +US$ 3.90
+            - generic [ref=f26e53]: "Το ταξίδι δεν τελειώνει εδώ: οι τόμοι III και IV πάνε τη γνώση ακόμα πιο βαθιά, στην τιμή του ενός. ✓ III · Η κληρονομιά του Ενώχ ✓ IV · Η αλήθεια ✓ 2 βιβλία στην τιμή του 1, αμέσως στο e-mail σου"
+            - button "+ Agregar a tu compra" [ref=f26e54] [cursor=pointer]
+        - generic [ref=f26e55]:
+          - generic [ref=f26e56]: "-75%"
+          - generic [ref=f26e57]:
+            - paragraph [ref=f26e58]: Τα μυστικά ενός πλούσιου, καθαρού και ευτυχισμένου νου
+            - generic [ref=f26e59]:
+              - generic [ref=f26e60]: US$ 19.60
+              - generic [ref=f26e61]: +US$ 4.90
+            - generic [ref=f26e62]: Αν το μυαλό σου δεν σταματά ποτέ, αυτός ο οδηγός σε βοηθά να βρίσκεις ξανά ηρεμία και καθαρότητα κάθε μέρα. ✓ Απλές ασκήσεις για να ηρεμούν οι σκέψεις ✓ Συνήθειες για ένα καθαρό και γαλήνιο μυαλό ✓ Αρκούν λίγα λεπτά την ημέρα
+            - button "+ Agregar a tu compra" [ref=f26e63] [cursor=pointer]
+        - generic [ref=f26e64]:
+          - generic [ref=f26e65]: "-75%"
+          - generic [ref=f26e66]:
+            - paragraph [ref=f26e67]: Απλός οδηγός συνειδητής διατροφής
+            - generic [ref=f26e68]:
+              - generic [ref=f26e69]: US$ 21.60
+              - generic [ref=f26e70]: +US$ 5.40
+            - generic [ref=f26e71]: "Το βιαστικό φαγητό χωρίς προσοχή βαραίνει τη διάθεση: αυτός ο οδηγός σου μαθαίνει να τρως με επίγνωση. ✓ Πώς να αναγνωρίζεις την πραγματική πείνα ✓ Πιο ήρεμα και συνειδητά γεύματα ✓ Απλές ιδέες για κάθε μέρα"
+            - button "+ Agregar a tu compra" [ref=f26e72] [cursor=pointer]
+        - generic [ref=f26e73]:
+          - generic [ref=f26e74]: "-75%"
+          - generic [ref=f26e75]:
+            - paragraph [ref=f26e76]: Ιχνηλάτης συνηθειών + Ημερολόγιο ευγνωμοσύνης και εκδήλωσης
+            - generic [ref=f26e77]:
+              - generic [ref=f26e78]: US$ 23.60
+              - generic [ref=f26e79]: +US$ 5.90
+            - generic [ref=f26e80]: "Οι καλές προθέσεις κρατούν λίγο χωρίς μέθοδο: ο ιχνηλάτης και το ημερολόγιο σε βοηθούν να τις κρατάς κάθε μέρα. ✓ Ιχνηλάτης συνηθειών έτοιμος για χρήση ✓ Ημερολόγιο ευγνωμοσύνης και εκδήλωσης ✓ Βλέπεις την πρόοδό σου μέρα με τη μέρα"
+            - button "+ Agregar a tu compra" [ref=f26e81] [cursor=pointer]
+        - generic [ref=f26e82]:
+          - generic [ref=f26e83]: "-75%"
+          - generic [ref=f26e84]:
+            - paragraph [ref=f26e85]: Ένας απλός οδηγός για να απελευθερωθείς από το αίσθημα ενοχής και έλλειψης
+            - generic [ref=f26e86]:
+              - generic [ref=f26e87]: US$ 27.60
+              - generic [ref=f26e88]: +US$ 6.90
+            - generic [ref=f26e89]: Ένας απλός και πρακτικός οδηγός για να αφήσεις πίσω την ενοχή και το αίσθημα έλλειψης και να νιώσεις ξανά ειρήνη με τον εαυτό σου. ✓ Πώς να αναγνωρίζεις την ενοχή που σε εξαντλεί ✓ Απλές ασκήσεις για εσωτερική γαλήνη ✓ Αρκούν λίγα λεπτά την ημέρα
+            - button "+ Agregar a tu compra" [ref=f26e90] [cursor=pointer]
+      - checkbox "Agregar todas las ofertas a mi compra" [ref=f26e91] [cursor=pointer]
+    - generic [ref=f26e94]:
+      - heading "Método de pago" [level=3] [ref=f26e95]
+      - iframe [ref=f26e109]:
+        - /baseURI: <URL>
+    - generic [ref=f26e110]:
+      - button "Pagar US$ 19.99" [ref=f26e111]
+      - iframe [ref=f26e114]:
+        - /baseURI: <URL>
+    - generic [ref=f26e115]:
+      - button "Resumen del pedido US$ 19.99" [ref=f26e116]:
+        - generic [ref=f26e117]: Resumen del pedido
+        - generic [ref=f26e120]: US$ 19.99
+      - generic [ref=f26e121]:
+        - generic [ref=f26e122]:
+          - generic [ref=f26e123]:
+            - 'img "Το Βιβλίο της Σοφίας 1 και 2: Τα Κλειδιά για το Νέο Ανθρώπινο Ον" [ref=f26e124]'
+            - generic [ref=f26e125]:
+              - paragraph [ref=f26e126]: "Το Βιβλίο της Σοφίας 1 και 2: Τα Κλειδιά για το Νέο Ανθρώπινο Ον"
+              - generic [ref=f26e127]: 🎁 +2 bonos gratis
+            - generic [ref=f26e128]: US$ 19.99
+          - generic [ref=f26e129]:
+            - generic [ref=f26e130]:
+              - generic [ref=f26e131]: "Bono #1: 🎁 Μικρό μάθημα αναπνοής και παρουσίας"
+              - generic [ref=f26e132]: GRATIS
+            - generic [ref=f26e133]:
+              - generic [ref=f26e134]: "Bono #2: 🎁 Συχνότητα 963 Hz"
+              - generic [ref=f26e135]: GRATIS
+        - generic [ref=f26e136]:
+          - generic [ref=f26e137]: Precio total
+          - generic [ref=f26e138]:
+            - generic [ref=f26e139]: US$ 120
+            - text: US$ 19.99
+        - paragraph [ref=f26e140]: Ahorrás US$ 100.01
+    - generic [ref=f26e142]:
+      - generic [ref=f26e143]: Pago seguro
+      - generic [ref=f26e146]: Garantía 7 días

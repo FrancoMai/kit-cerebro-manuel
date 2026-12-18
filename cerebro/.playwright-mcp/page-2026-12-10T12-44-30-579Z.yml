@@ -1,0 +1,75 @@
+- generic [ref=f1e2]:
+  - navigation [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]: ▲
+      - text: Torre de control
+    - button "Hoy" [ref=f1e6] [cursor=pointer]
+    - button "Claude" [ref=f1e9] [cursor=pointer]
+    - button "Ofertas" [ref=f1e12] [cursor=pointer]
+    - button "Pendientes 14" [ref=f1e15] [cursor=pointer]:
+      - text: Pendientes
+      - generic [ref=f1e18]: "14"
+    - button "Mejoras 26" [ref=f1e19] [cursor=pointer]:
+      - text: Mejoras
+      - generic [ref=f1e23]: "26"
+    - button "Sistema 1" [ref=f1e24] [cursor=pointer]:
+      - text: Sistema
+      - generic [ref=f1e28]: "1"
+    - generic [ref=f1e29]:
+      - generic [ref=f1e30]: Actualizado 09:39
+      - text: hace 5 min · se actualiza sola
+  - main [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - heading "Conversaciones con Claude" [level=1] [ref=f1e33]
+      - generic [ref=f1e34]:
+        - generic [ref=f1e35]: Claude tiene 42 en fila
+        - button "Pausar" [ref=f1e36] [cursor=pointer]
+        - generic [ref=f1e37]: ⚠ 1 alarma
+      - generic "Con qué modelo y cuánta potencia de razonamiento hace Claude lo que le mandás desde la torre" [ref=f1e39]:
+        - text: Claude usa
+        - combobox [ref=f1e40] [cursor=pointer]:
+          - option "Fable (el más capaz y el más caro)"
+          - option "Opus (fuerte)" [selected]
+          - option "Sonnet (rápido y económico)"
+          - option "Haiku (el más barato)"
+        - combobox [ref=f1e41] [cursor=pointer]:
+          - option "Potencia baja" [selected]
+          - option "Potencia media"
+          - option "Potencia alta"
+          - option "Potencia muy alta"
+          - option "Potencia máxima"
+    - generic [ref=f1e42]:
+      - generic [ref=f1e43]: Enlazada a tu cerebro. Todo lo que escribís acá se guarda al instante en el diario de Obsidian (01-diario/2026-12-10.md) y Claude trabaja dentro de la carpeta cerebro, con todas tus reglas.
+      - generic [ref=f1e46]:
+        - generic [ref=f1e47]:
+          - button "+ Mensaje nuevo" [ref=f1e48] [cursor=pointer]
+          - button "cada vez que haya un ads que se rechaza si o si cada chat o trabajo qu En fila · 10/12 09:27" [ref=f1e49] [cursor=pointer]:
+            - generic [ref=f1e50]: cada vez que haya un ads que se rechaza si o si cada chat o trabajo qu
+            - generic [ref=f1e53]: En fila · 10/12 09:27
+          - button "PRUEBA TECNICA de la seccion Conversaciones (la escribio Claude en el Hecho · 10/12 09:14" [ref=f1e54] [cursor=pointer]:
+            - generic [ref=f1e55]: PRUEBA TECNICA de la seccion Conversaciones (la escribio Claude en el
+            - generic [ref=f1e58]: Hecho · 10/12 09:14
+          - 'button "en nuestro chat de creación de esta misma torre me dijiste esto: Excep En fila · 10/12 09:08" [ref=f1e59] [cursor=pointer]':
+            - generic [ref=f1e60]: "en nuestro chat de creación de esta misma torre me dijiste esto: Excep"
+            - generic [ref=f1e63]: En fila · 10/12 09:08
+          - button "PRUEBA TECNICA DEL SISTEMA (la escribio Claude para probar la torre, N Hecho · 10/12 08:02" [ref=f1e64] [cursor=pointer]:
+            - generic [ref=f1e65]: PRUEBA TECNICA DEL SISTEMA (la escribio Claude para probar la torre, N
+            - generic [ref=f1e68]: Hecho · 10/12 08:02
+        - generic [ref=f1e69]:
+          - generic [ref=f1e70]:
+            - heading "cada vez que haya un ads que se rechaza si o si cada chat o trabajo qu" [level=3] [ref=f1e71]
+            - generic [ref=f1e72]: En fila
+          - generic [ref=f1e73]:
+            - generic [ref=f1e74]: cada vez que haya un ads que se rechaza si o si cada chat o trabajo que conlleve hacer cambios en ads o subir cosas de ads tiene que revisar a los 15 minutos en loop hasta garantizar que los ads pasaron la revisión y están en estado de programado o activo o al menos que pasaron la revisión y ya fueron aprobados, y si llega a ser que los rechazaron tiene que hacer los cambios correspondientes para que los acepten, máximo apelando 1 vez por ads, luego si vuelven a rechazarlos hace los cambios correspondientes para que los aprueben. y todo esto que lo haga de la manera más optima que garantice la resolucion del problema y sea lo más barato en tokens, y el mínimo uso de mi pc posible y máximo rendimiento posible. esto tiene que quedar cargado en todo el cerebro. como con estonia que me avisaste que se rechazaron los ads podes aplicar esto ya si es que ya no lo estás haciendo
+            - generic [ref=f1e75]: 10/12 09:27 · ✓ Enviado · ✓ Guardado en el cerebro · Opus baja
+            - generic [ref=f1e76]: Claude lo toma solo en 1 o 2 minutos.
+            - generic [ref=f1e81]: "Podés cerrar la torre: sigue solo."
+          - generic [ref=f1e82]:
+            - generic [ref=f1e83]:
+              - textbox "Seguir esta conversación..." [ref=f1e84]
+              - button "Dictar (Ctrl+Shift+M)" [ref=f1e85] [cursor=pointer]
+              - button "+" [ref=f1e89] [cursor=pointer]
+            - generic [ref=f1e90]:
+              - generic [ref=f1e91]: Ctrl + Enter envía
+              - generic [ref=f1e92]: Opus · potencia baja
+              - button "Enviar a Claude" [ref=f1e93] [cursor=pointer]

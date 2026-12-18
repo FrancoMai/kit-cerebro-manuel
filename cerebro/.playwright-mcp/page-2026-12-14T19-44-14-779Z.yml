@@ -1,0 +1,200 @@
+- generic [active] [ref=e1]:
+  - link "🛰️ Ver todo EN VIVO" [ref=e2] [cursor=pointer]:
+    - /url: /vivo
+  - link "📊 Campanas de Meta" [ref=e3] [cursor=pointer]:
+    - /url: /campanas.html
+  - generic [ref=e4]:
+    - navigation [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: ▲
+        - text: Torre de control
+      - button "Hoy" [ref=e8] [cursor=pointer]
+      - button "Nueva tarea" [ref=e11] [cursor=pointer]
+      - button "Ofertas" [ref=e14] [cursor=pointer]
+      - button "Pendientes 3" [ref=e176] [cursor=pointer]:
+        - text: Pendientes
+        - generic [ref=e20]: "3"
+      - button "Mejoras 3" [ref=e21] [cursor=pointer]:
+        - text: Mejoras
+        - generic [ref=e25]: "3"
+      - button "Sistema 2" [ref=e177] [cursor=pointer]:
+        - text: Sistema
+        - generic [ref=e30]: "2"
+      - generic [ref=e31]:
+        - generic [ref=e178]: Actualizado 16:43
+        - text: hace 20 s · se actualiza sola
+    - main [ref=e33]:
+      - generic [ref=e34]:
+        - heading "Sistema" [level=1] [ref=e35]
+        - generic [ref=e36]: ⚠ 2 alarmas
+        - generic "Con qué modelo y cuánta potencia de razonamiento hace Claude lo que le mandás desde la torre" [ref=e180]:
+          - text: Claude usa
+          - combobox [ref=e181] [cursor=pointer]:
+            - option "Fable (el más capaz y el más caro)"
+            - option "Opus (fuerte)" [selected]
+            - option "Sonnet (rápido y económico)"
+            - option "Haiku (el más barato)"
+          - combobox [ref=e182] [cursor=pointer]:
+            - option "Potencia baja" [selected]
+            - option "Potencia media"
+            - option "Potencia alta"
+            - option "Potencia muy alta"
+            - option "Potencia máxima"
+      - generic [ref=e42]:
+        - heading "Alarmas 2" [level=2] [ref=e183]:
+          - text: Alarmas
+          - generic [ref=e184]: "2"
+        - generic [ref=e185]:
+          - generic [ref=e186]:
+            - generic [ref=e187]:
+              - heading "Campana en cuenta equivocada" [level=3] [ref=e188]
+              - generic [ref=e189]: ⚠ activa
+            - paragraph [ref=e190]: "oferta-ecografia-guardia-ro nombra la cuenta act_<CUENTA_META>, donde no se crea (regla 60: solo CP CEREBRO; CP CEREBRO 2 solo metodo 10 y 10)."
+            - paragraph [ref=e191]: "desde 2026-12-14 16:34:56 · aviso al gerente: revisar antes de que gaste"
+            - button "Resolver" [ref=e192] [cursor=pointer]
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - heading "Hay cosas tuyas sin guardar" [level=3] [ref=e195]
+              - generic [ref=e196]: ⚠ activa
+            - paragraph [ref=e197]: 3 mensaje(s) tuyos llevan mas de 2 horas sin guardarse en el cerebro.
+            - paragraph [ref=e198]: desde 2026-12-14 16:39:59 · el guardian de guardado se relanza en la proxima vuelta
+            - button "Resolver" [ref=e199] [cursor=pointer]
+        - heading "Trabajos 2" [level=2] [ref=e200]:
+          - text: Trabajos
+          - generic [ref=e201]: "2"
+        - generic [ref=e202]:
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - heading "HACCP local RO (modelada de Studio Facile)" [level=3] [ref=e205]
+              - generic [ref=e206]: ⚠ Trabado
+            - generic [ref=e207]:
+              - 'generic "A Congruencia etapa A: APROBAR (nombre/promesa literales RO, 3 bonos, 5+4+4, precios y tachados ok, stack 7,4x)" [ref=e208]'
+              - 'generic "2b Portada principal auditoria: APROBAR (titulo literal nombre_corto, diacriticos RO ok, cero ingles, 4 esquinas limpias, sin rastro del competidor; nota: titulo en un solo tono, sin palabra r" [ref=e209]'
+              - 'generic "D Videos final: APROBAR (V1 r3, V2 r4, V3 r3; paginas corte seco, musica 12+ dB bajo voz)" [ref=e210]'
+              - 'generic "B Tienda + landing: LISTO para landing-auditor · store_id c4133d02-f5e5-43fb-917f-a048ee1e9858 · https://<tienda>.impultienda.ar · Impul Pay ON, Markets RO/RON fijo (14" [ref=e211]'
+              - 'generic "B2 Ebook auditoria: CORREGIR: 72 pags, 72 con imagen, rumano sin ingles, estilo fuerte; rehacer pag 3 (indice, mitad blanca), 71 (glosario, hueco blanco); tapa dice ''Planul HACCP D" [ref=e212]'
+              - 'generic "B Landing-auditor: BLOQUEAR: (1) base USD inflada (20,49 vs 89,99 RON/4,9387 = 18,22; bumps y upsells igual); (2) pasarela Impul Pay, Rumania manda Stripe (regla 00d 2026-12-10);" [ref=e213]'
+              - 'generic "B Re-auditoria 2: APROBAR (HTML publicado: {{legal_footer}}, {{price}}, bonos 666,99 cuadra; FAQ opcional regla 56)" [ref=e214]'
+              - 'generic "C Postcompra auditoria: APROBAR: 8 ofertas + B con HTML caja (cualquier toque desbloquea, accept visible sin JS), banner espera, contador 15:00, scroll, rumano sin ingles, boton #40C35" [ref=e215]'
+              - 'generic "Portadas adicionales: LISTO 16/16 (3 bonos + 5 bumps + 4U + 4D, APIMart collage RO, 16 \"imagen nueva guardada\"; listar_productos no expone imagen). OJO: imagenes de bonos en bloque 8" [ref=e216]'
+              - 'generic "B Bonos collage: Bloque 8 con portadas nuevas b1/b2/b3 (subidas a Recursos), publicado y verificado con leer_html; captura _aud/landing-390-bonos-mini.jpg" [ref=e217]'
+              - 'generic "B Carrusel real: Bloque 5 con paginas reales ebook/carrusel/pagina-1..6 (webp <=148 KB, Recursos), verificado leer_html; captura _aud/landing-390-carrusel-mini.jpg; principal bb" [ref=e218]'
+              - 'generic "B2 corregido + entregables 17/17: pag 3 (indice) y 68 (glosar) sin hueco: sprites ya generados (0 USD), sprite-glosar sin bordes negros; PDF 72 pags re-subido mismo ID Drive 1shoiErXVYNjBF2vl236" [ref=e219]'
+              - 'generic "B2 Re-auditoria pags 3 y 68: APROBAR (72 pags; entregables 17/17 segun constructor)" [ref=e220]'
+              - 'generic "E Meta vigia: 3 de 3 anuncios ACTIVE aprobados (v1, v2, v3), sin issues_info, sin rechazos ni apelaciones; campana programada 14/12 00:00 AR; borradores no visibles por Graph" [ref=e221]'
+            - paragraph [ref=e222]: "Paso: B2 Ebook auditoria (6/14)"
+            - paragraph [ref=e223]: el trabajador no esta corriendo y no hay veredicto final
+            - paragraph [ref=e224]: "22 h sin avance · dueño: cola-ofe"
+            - button "Resolver" [ref=e225] [cursor=pointer]
+          - generic [ref=e226]:
+            - generic [ref=e227]:
+              - heading "— S/O ampliacion PT Africa (AO, MZ, CV) — 2026-12-12" [level=3] [ref=e228]
+              - generic [ref=e229]: ⚠ Trabado
+            - paragraph
+            - paragraph [ref=e230]: el trabajador no esta corriendo y no hay veredicto final
+            - paragraph [ref=e231]: "2 d sin avance · dueño: ROAS y ganancias por país"
+            - button "Resolver" [ref=e232] [cursor=pointer]
+        - paragraph [ref=e233]:
+          - text: Lo que le escribiste a Claude está en
+          - link "Conversaciones con Claude" [ref=e234] [cursor=pointer]:
+            - /url: http://127.0.0.1:8787/#
+          - text: .
+        - heading "Chats abiertos 6" [level=2] [ref=e235]:
+          - text: Chats abiertos
+          - generic [ref=e236]: "6"
+        - table [ref=e239]:
+          - rowgroup [ref=e240]:
+            - row [ref=e241]:
+              - columnheader "Chat" [ref=e242]
+              - columnheader "En qué quedó" [ref=e243]
+              - columnheader "Se puede cerrar" [ref=e244]
+              - columnheader "Quieto" [ref=e245]
+            - row [ref=e246]:
+              - cell "Escalado automático de ofertas ganadoras Escalado automático de ofertas ganadoras" [ref=e247]: Escalado automático de ofertas ganadorasEscalado automático de ofertas ganadoras
+              - cell "Una cosa más de cómo va la noche. Hoy a la 01:00 corre el bot de réplica automática. Esas 4 ofertas ya figuran como replicadas, así que no las va a volver a encolar. Solo va a mirar si alguno de los p" [ref=e248]
+              - cell "No tiene 1 mensaje(s) tuyos sin guardar en el cerebro" [ref=e249]:
+                - generic [ref=e250]: "No"
+                - text: tiene 1 mensaje(s) tuyos sin guardar en el cerebro
+              - cell "4 min" [ref=e251]
+            - row [ref=e252]:
+              - cell "Torre de control de ofertas y espionaje Torre de control de ofertas y espionaje" [ref=e253]: Torre de control de ofertas y espionajeTorre de control de ofertas y espionaje
+              - cell "Todavía no está hecho. Puse a trabajar dos sesiones de fondo que siguen corriendo. Te aviso cuando terminen, con lo que quedó probado de verdad. 1. **Torre en una sola app.** Se acaban el \"modo en vi" [ref=e254]
+              - cell "No esta trabajando" [ref=e255]:
+                - generic [ref=e256]: "No"
+                - text: esta trabajando
+              - cell "trabajando" [ref=e257]
+            - row [ref=e258]:
+              - cell "Campañas de ofertas pendientes sin publicar Campañas de ofertas pendientes sin publicar" [ref=e259]: Campañas de ofertas pendientes sin publicarCampañas de ofertas pendientes sin publicar
+              - cell "Este chat ya va en ~262k. Se compacta solo (o /compact). \"Idioma Japonés S/O\" ya está arreglada y la revisé en Meta. Ecografía y Alzheimer todavía no están lanzadas. **Hecho y comprobado:** - **Idio" [ref=e260]
+              - cell "No se uso hace menos de 3 horas" [ref=e261]:
+                - generic [ref=e262]: "No"
+                - text: se uso hace menos de 3 horas
+              - cell "25 min" [ref=e263]
+            - row [ref=e264]:
+              - cell "ROAS y ganancias por país ROAS y ganancias por país" [ref=e265]: ROAS y ganancias por paísROAS y ganancias por país
+              - 'cell "sabiduria-oculta: a medias: Claude recomendo duplicar la tienda de India para UK y Canada y dio prompts para UK-CA, CH+AT y arabe; el pago y la viabilidad quedaron por comprobar en la copia." [ref=e266]'
+              - cell "No se uso hace menos de 3 horas" [ref=e267]:
+                - generic [ref=e268]: "No"
+                - text: se uso hace menos de 3 horas
+              - cell "1 h" [ref=e269]
+            - row [ref=e270]:
+              - cell "Limpieza de disco duro Limpieza de disco duro" [ref=e271]: Limpieza de disco duroLimpieza de disco duro
+              - 'cell "limpieza-disco-icloud: a medias: la copia del iPhone (120.759 archivos, 33,5 GB) estaba copiada a iCloud pero subiendo muy lento; falta que termine de subir, verificar archivo por archivo y borrar el original, y subir por t" [ref=e272]'
+              - 'cell "No quedo a medias: a medias: la copia del iPhone (120.759 archivos, 33,5 GB) estaba copiada a iCloud pero sub" [ref=e273]':
+                - generic [ref=e274]: "No"
+                - text: "quedo a medias: a medias: la copia del iPhone (120.759 archivos, 33,5 GB) estaba copiada a iCloud pero sub"
+              - cell "23 h" [ref=e275]
+            - row [ref=e276]:
+              - cell "Descarga de cambios de Lautaro en Segundo Cerebro Descarga de cambios de Lautaro en Segundo Cerebro" [ref=e277]: Descarga de cambios de Lautaro en Segundo CerebroDescarga de cambios de Lautaro en Segundo Cerebro
+              - 'cell "kit-lautaro: a medias: Claude presento el diseno del modo 2 y espera que Franco elija una opcion; no se instalo ni escribio nada." [ref=e278]'
+              - 'cell "No quedo a medias: a medias: Claude presento el diseno del modo 2 y espera que Franco elija una opcion; no se" [ref=e279]':
+                - generic [ref=e280]: "No"
+                - text: "quedo a medias: a medias: Claude presento el diseno del modo 2 y espera que Franco elija una opcion; no se"
+              - cell "3 d" [ref=e281]
+        - generic [ref=e282]:
+          - generic [ref=e283]:
+            - generic [ref=e284]: Modelo de los trabajadores de ofertas
+            - paragraph [ref=e285]: "Con qué modelo se arman las ofertas (lanzar, clonar, modelar). Predeterminado: Opus con potencia baja. Fable solo si lo elegís vos."
+            - combobox [ref=e286] [cursor=pointer]:
+              - option "Fable (el más capaz y el más caro)"
+              - option "Opus (fuerte)" [selected]
+              - option "Sonnet (rápido y económico)"
+              - option "Haiku (el más barato)"
+            - combobox [ref=e287] [cursor=pointer]:
+              - option "Potencia baja" [selected]
+              - option "Potencia media"
+              - option "Potencia alta"
+              - option "Potencia muy alta"
+              - option "Potencia máxima"
+          - generic [ref=e288]:
+            - generic [ref=e289]: Respaldo de las cuentas publicitarias
+            - 'heading "Última copia: 2026-12-14 02:49" [level=3] [ref=e290]'
+            - paragraph [ref=e291]: Copia diaria (02:45) de campañas, conjuntos, anuncios, textos y números por anuncio y por día de las 3 cuentas, guardada en el cerebro (_adjuntos/respaldo-cp). Con 27 lectura(s) pendiente(s).
+            - paragraph [ref=e292]:
+              - generic [ref=e293]: "francia: 0 anuncios"
+              - generic [ref=e294]: "cp-cerebro: 0 anuncios"
+              - generic [ref=e295]: "cp-cerebro-2: 0 anuncios"
+            - paragraph [ref=e296]: "Tiendas de Impultienda: 78 landings copiadas (2,2 MB), última 2026-12-10 08:45"
+        - generic [ref=e297]:
+          - generic [ref=e298]:
+            - generic [ref=e299]: Bot de campañas
+            - heading "Bot de Luca · 2026-12-14 16:00 · modo VIVO · cuenta act_<CUENTA_META>" [level=3] [ref=e300]
+            - paragraph
+          - generic [ref=e301]:
+            - generic [ref=e302]: Tareas automáticas
+            - 'heading "Con problema: Escala-Presupuesto" [level=3] [ref=e303]'
+            - group [ref=e304]:
+              - generic "Ver las 58 tareas" [ref=e305] [cursor=pointer]
+        - generic [ref=e306]:
+          - generic [ref=e307]:
+            - generic [ref=e308]: Sin guardar (tiene que estar en 0)
+            - paragraph [ref=e309]: "torre-66e4c31a: Franco no responde preguntas (regla 75, Franco 2026-12-12): decidi vos con la regla vigente mas nueva del cerebro (CLAUDE.md y su ficha; la regla mas nueva de Franco manda sobre el pedido, ej. TOPE 10 = cuenta-del-dia.py). Si falta cuota o"
+            - paragraph [ref=e310]: "torre-66e4c31a: Franco no responde preguntas (regla 75, Franco 2026-12-12): decidi vos con la regla vigente mas nueva del cerebro (CLAUDE.md y su ficha; la regla mas nueva de Franco manda sobre el pedido, ej. TOPE 10 = cuenta-del-dia.py). Si falta cuota o"
+            - paragraph [ref=e311]: "torre-66e4c31a: MENSAJE DE FRANCO DESDE LA TORRE sobre 'Ecografia de Guardia en Imagenes (RO) - modelada de studiofacilebook …': ya liberé espacio así que termina la oferta como corresponde y seguí donde la dejaste y terminala y lanzala. -- Cumplilo, segu"
+          - generic [ref=e312]:
+            - generic [ref=e313]: El vigilante resolvió solo hoy
+            - paragraph [ref=e314]: Orden sin duenopasada al gerente (la ve en su proximo mensaje)
+            - paragraph [ref=e315]: Trabajador quietosolo aviso (sin actuar)
+            - paragraph [ref=e316]: Trabajador duplicadosolo aviso (sin actuar)
+        - paragraph [ref=e317]: "Cambios sin guardar en git: 1918 · último guardado: 2026-12-14 16:29|orden: torre sin falsos avisos (enfriamiento Meta, 0x800710E0, tarea automatica) y regla nada pendiente ni trabado · memoria: 334 chats leídos de 1729 sesiones · piezas prendidas: registro, vigilante_avisa, vigilante_actua, bloqueo_trabajadores, sin_duplicados, cola, guardado_auto, telegram, respuestas_torre"
+  - button "+ Nueva tarea" [ref=e175] [cursor=pointer]

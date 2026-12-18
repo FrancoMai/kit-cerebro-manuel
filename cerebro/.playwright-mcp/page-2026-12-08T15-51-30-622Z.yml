@@ -1,0 +1,145 @@
+- generic [ref=f67e2]:
+  - generic [ref=f67e3]:
+    - generic [ref=f67e4]: Checkout Seguro
+    - generic [ref=f67e14]:
+      - strong [ref=f67e15]: 2 personas
+      - text: están comprando ahora mismo
+  - generic [ref=f67e19]:
+    - generic [ref=f67e21]:
+      - generic [ref=f67e22]:
+        - heading "Datos personales" [level=3] [ref=f67e23]
+        - generic [ref=f67e26]:
+          - generic [ref=f67e27]:
+            - generic [ref=f67e28]: Correo electrónico *
+            - textbox "Correo electrónico *" [ref=f67e29]
+            - paragraph [ref=f67e30]: Aquí recibirás tu producto inmediatamente después de la compra
+          - generic [ref=f67e31]:
+            - generic [ref=f67e32]:
+              - generic [ref=f67e33]: Nombre *
+              - textbox "Tu nombre *" [ref=f67e34]
+            - generic [ref=f67e35]:
+              - generic [ref=f67e36]: Apellido *
+              - textbox "Tu apellido *" [ref=f67e37]
+      - generic [ref=f67e39]:
+        - paragraph [ref=f67e40]: ⚡ Sumá a tu compra
+        - generic [ref=f67e41]: La oferta expira en 13:29
+        - generic [ref=f67e45]:
+          - generic [ref=f67e46]:
+            - generic [ref=f67e47]: "-75%"
+            - generic [ref=f67e48]:
+              - paragraph [ref=f67e49]: Солодкі святкові дошки
+              - generic [ref=f67e50]:
+                - generic [ref=f67e51]: US$ 27.84
+                - generic [ref=f67e52]: +US$ 6.96
+              - generic [ref=f67e53]: Пампушки, горіхові рогалики, медівник і фрукти, викладені як у кондитерській. Десерт, що завершує вечір із "вау".
+              - button "+ Agregar a tu compra" [ref=f67e54] [cursor=pointer]
+          - generic [ref=f67e55]:
+            - generic [ref=f67e56]: "-75%"
+            - generic [ref=f67e57]:
+              - paragraph [ref=f67e58]: "Меню на Святвечір і Різдво: 3 повні столи"
+              - generic [ref=f67e59]:
+                - generic [ref=f67e60]: US$ 30.76
+                - generic [ref=f67e61]: +US$ 7.69
+              - generic [ref=f67e62]: Закуски, основна страва і десерт для 3 різних вечорів, включно з 12 стравами Святвечора. Усе з порядком приготування, без стресу.
+              - button "+ Agregar a tu compra" [ref=f67e63] [cursor=pointer]
+          - generic [ref=f67e64]:
+            - generic [ref=f67e65]: "-75%"
+            - generic [ref=f67e66]:
+              - paragraph [ref=f67e67]: Закуски без духовки
+              - generic [ref=f67e68]:
+                - generic [ref=f67e69]: US$ 24.96
+                - generic [ref=f67e70]: +US$ 6.24
+              - generic [ref=f67e71]: 40 холодних закусок без увімкненої плити. Ідеально, коли духовка зайнята качкою чи запеченим м'ясом.
+              - button "+ Agregar a tu compra" [ref=f67e72] [cursor=pointer]
+          - generic [ref=f67e73]:
+            - generic [ref=f67e74]: "-75%"
+            - generic [ref=f67e75]:
+              - paragraph [ref=f67e76]: Святковий стіл з малим бюджетом
+              - generic [ref=f67e77]:
+                - generic [ref=f67e78]: US$ 23.04
+                - generic [ref=f67e79]: +US$ 5.76
+              - generic [ref=f67e80]: Як нагодувати 10 гостей за невеликі гроші, щоб стіл усе одно виглядав багатим. Списки з цінами на кожен продукт.
+              - button "+ Agregar a tu compra" [ref=f67e81] [cursor=pointer]
+          - generic [ref=f67e82]:
+            - generic [ref=f67e83]: "-75%"
+            - generic [ref=f67e84]:
+              - paragraph [ref=f67e85]: Напої до святкових дошок
+              - generic [ref=f67e86]:
+                - generic [ref=f67e87]: US$ 21.12
+                - generic [ref=f67e88]: +US$ 5.28
+              - generic [ref=f67e89]: Глінтвейн, узвар, коктейлі та безалкогольні варіанти до кожної дошки. Рецепти на цілий глечик.
+              - button "+ Agregar a tu compra" [ref=f67e90] [cursor=pointer]
+        - checkbox "Agregar todas las ofertas a mi compra" [ref=f67e91] [cursor=pointer]
+      - generic [ref=f67e94]:
+        - heading "Método de pago" [level=3] [ref=f67e95]
+        - iframe [ref=f67e106]:
+          - generic [ref=f71e9]:
+            - generic [ref=f71e10]: Tarjeta
+            - generic [ref=f71e21]:
+              - generic [ref=f71e24]:
+                - generic [ref=f71e26]:
+                  - generic [aria-hidden] [ref=f71e27]: Número de tarjeta
+                  - generic [ref=f71e29]:
+                    - textbox "Número de tarjeta" [ref=f71e31]:
+                      - /placeholder: <TELEFONO> 1234
+                    - generic:
+                      - generic:
+                        - list "Entre las tarjetas admitidas se incluyen Visa, Mastercard, American Express y Discover.":
+                          - listitem: Visa
+                          - listitem: Mastercard
+                          - listitem: American Express
+                          - listitem: Discover
+                        - generic [aria-hidden]:
+                          - paragraph [aria-hidden]: Entre las tarjetas admitidas se incluyen Visa, Mastercard, American Express y Discover.
+                - generic [ref=f71e34]:
+                  - generic [aria-hidden] [ref=f71e35]: Fecha de vencimiento
+                  - textbox "Fecha de vencimiento" [ref=f71e39]:
+                    - /placeholder: MM/AA
+                - generic [ref=f71e42]:
+                  - generic [aria-hidden] [ref=f71e43]: Código de seguridad
+                  - generic [ref=f71e45]:
+                    - textbox "Código de seguridad" [ref=f71e47]:
+                      - /placeholder: CVC
+                    - generic:
+                      - generic [aria-hidden]: Código de tres dígitos del reverso de la tarjeta
+              - button [aria-hidden]
+      - button "Pagar US$ 18.05" [ref=f67e108]
+      - generic [ref=f67e109]:
+        - button "Resumen del pedido US$ 18.05" [ref=f67e110]:
+          - generic [ref=f67e111]: Resumen del pedido
+          - generic [ref=f67e114]: US$ 18.05
+        - generic [ref=f67e115]:
+          - generic [ref=f67e116]:
+            - generic [ref=f67e117]:
+              - img "Святкові дошки та закуски" [ref=f67e118]
+              - generic [ref=f67e119]:
+                - paragraph [ref=f67e120]: Святкові дошки та закуски
+                - generic [ref=f67e121]: 🎁 +3 bonos gratis
+              - generic [ref=f67e122]: US$ 18.05
+            - generic [ref=f67e123]:
+              - generic [ref=f67e124]:
+                - generic [ref=f67e125]: "Bono #1: Дитячі дошки"
+                - generic [ref=f67e126]: US$ 10
+                - generic [ref=f67e127]: GRATIS
+              - generic [ref=f67e128]:
+                - generic [ref=f67e129]: "Bono #2: План \"що приготувати напередодні\""
+                - generic [ref=f67e130]: US$ 7
+                - generic [ref=f67e131]: GRATIS
+              - generic [ref=f67e132]:
+                - generic [ref=f67e133]: "Bono #3: Етикетки та картки для друку"
+                - generic [ref=f67e134]: US$ 5
+                - generic [ref=f67e135]: GRATIS
+          - generic [ref=f67e136]:
+            - generic [ref=f67e137]: Precio total
+            - generic [ref=f67e138]:
+              - generic [ref=f67e139]: US$ 94.20
+              - text: US$ 18.05
+          - paragraph [ref=f67e140]: Ahorrás US$ 76.15
+      - generic [ref=f67e142]:
+        - generic [ref=f67e143]: Pago seguro
+        - generic [ref=f67e146]: Garantía 7 días
+    - generic [ref=f67e149]:
+      - link "Política de privacidad" [ref=f67e150] [cursor=pointer]:
+        - /url: https://impultienda.ar/privacidad?lang=es-AR
+      - link "Términos y condiciones" [ref=f67e151] [cursor=pointer]:
+        - /url: https://impultienda.ar/terminos?lang=es-AR

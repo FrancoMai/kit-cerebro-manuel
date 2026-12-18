@@ -1,0 +1,141 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]: Chleby bez glutenu
+  - generic [ref=e10]:
+    - generic [ref=e11]: Bez glutenu · nabiału · cukru
+    - heading [level=1] [ref=e12]:
+      - text: Chleb
+      - emphasis [ref=e13]: w 10 minut
+      - text: ", z jednej miski, bez wyrabiania"
+    - paragraph [ref=e14]: 50 prostych przepisów na chleb, bułki, placki i grzanki. Zwykłe składniki z osiedlowego sklepu.
+    - 'img "Okładka e-booka: Chleby bez glutenu, nabiału i cukru" [ref=e16]'
+    - generic [ref=e17]:
+      - generic [ref=e18]: 10 minut
+      - generic [ref=e22]: Jedna miska
+      - generic [ref=e26]: 50 przepisów
+  - generic [ref=e33]:
+    - generic [ref=e34]: Znasz to?
+    - heading [level=2] [ref=e35]:
+      - text: Chleb ze sklepu
+      - emphasis [ref=e36]: znowu zawodzi
+    - list [ref=e37]:
+      - listitem [ref=e38]:
+        - generic [ref=e39]: "!"
+        - generic [ref=e40]: Suchy, kruszący się chleb bez glutenu, za który płacisz krocie.
+      - listitem [ref=e41]:
+        - generic [ref=e42]: "!"
+        - generic [ref=e43]: Długie listy składników, których nie da się przeczytać.
+      - listitem [ref=e44]:
+        - generic [ref=e45]: "!"
+        - generic [ref=e46]: Domowy bochenek, który wychodzi zakalcowaty w środku.
+      - listitem [ref=e47]:
+        - generic [ref=e48]: "!"
+        - generic [ref=e49]: Pytanie „czym zastąpić zwykły chleb?” każdego dnia od nowa.
+  - generic [ref=e51]:
+    - img "Chleby, bułki i grzanki z e-booka" [ref=e52]
+    - generic [ref=e53]: Chleb, bułki, placki i grzanki, wszystko z jednej książki
+  - generic [ref=e57]:
+    - generic [ref=e58]: Co zmienia ta książka
+    - heading [level=2] [ref=e59]:
+      - text: Jedna miska,
+      - emphasis [ref=e60]: zero stresu
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - generic [ref=e63]: "1"
+        - img "Mieszanie składników w misce" [ref=e64]
+        - heading "10 minut i jedna miska" [level=3] [ref=e65]
+        - paragraph [ref=e66]: Mieszasz, wlewasz do formy, pieczesz. Bez wyrabiania i bez specjalnego sprzętu.
+      - generic [ref=e67]:
+        - generic [ref=e68]: "2"
+        - img "Zwykłe składniki ze sklepu" [ref=e69]
+        - heading "Zwykłe składniki ze sklepu" [level=3] [ref=e70]
+        - paragraph [ref=e71]: Nic, czego nie kupisz w osiedlowym markecie.
+      - generic [ref=e72]:
+        - generic [ref=e73]: "3"
+        - img "Pieczywo bez glutenu, nabiału i cukru" [ref=e74]
+        - heading "Bez glutenu, nabiału i cukru" [level=3] [ref=e75]
+        - paragraph [ref=e76]: Każdy z 50 przepisów jest taki od początku do końca.
+      - generic [ref=e77]:
+        - generic [ref=e78]: "4"
+        - img "Bułki i placki z e-booka" [ref=e79]
+        - heading "Chleb, bułki, placki i grzanki" [level=3] [ref=e80]
+        - paragraph [ref=e81]: Jedna książka na śniadania, kolacje i do pracy.
+  - generic [ref=e82]:
+    - generic [ref=e83]:
+      - generic [ref=e84]: Zajrzyj do środka
+      - heading [level=2] [ref=e85]:
+        - text: Tak wyglądają
+        - emphasis [ref=e86]: strony e-booka
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - img "Strona e-booka 1"
+      - generic [ref=e91]:
+        - img "Strona e-booka 2"
+      - generic [ref=e92]:
+        - img "Strona e-booka 3"
+      - generic [ref=e93]:
+        - img "Strona e-booka 4"
+      - generic [ref=e94]:
+        - img "Strona e-booka 5"
+      - generic [ref=e95]:
+        - img "Strona e-booka 6"
+      - generic [ref=e96]:
+        - img "Strona e-booka 7"
+      - generic [ref=e97]:
+        - img "Strona e-booka 8"
+  - generic [ref=e111]:
+    - img "Okładka e-booka Chleby bez glutenu, nabiału i cukru" [ref=e112]
+    - heading [level=2] [ref=e113]:
+      - text: Chleby bez
+      - emphasis [ref=e114]: glutenu, nabiału i cukru
+    - list [ref=e115]:
+      - listitem [ref=e116]: 50 prostych przepisów po polsku
+      - listitem [ref=e120]: Metoda jednej miski, 10 minut
+      - listitem [ref=e124]: 3 bonusy GRATIS
+      - listitem [ref=e128]: E-book na Twój e-mail od razu po zakupie
+    - generic [ref=e132]: "{{price}}"
+    - generic [ref=e133]:
+      - generic [ref=e134]: Ta cena jest dostępna jeszcze przez
+      - text: 15:00
+    - link "Zamawiam e-booka" [ref=e135] [cursor=pointer]:
+      - /url: /checkout
+    - paragraph [ref=e136]: Zakup bezpieczny · dostęp od razu
+  - generic [ref=e144]:
+    - heading [level=3] [ref=e145]:
+      - text: Dostęp
+      - emphasis [ref=e146]: od razu
+    - paragraph [ref=e147]: Po zakupie e-book trafia na Twój e-mail w kilka chwil. Pobierasz i pieczesz jeszcze dziś.
+  - generic [ref=e149]:
+    - generic [ref=e150]: Gratis przy zakupie
+    - heading [level=2] [ref=e151]:
+      - text: Dostajesz też
+      - emphasis [ref=e152]: 3 bonusy
+    - generic [ref=e153]:
+      - generic [ref=e154]:
+        - 'img "Bonus: ściąga z zamienników" [ref=e155]'
+        - generic [ref=e156]:
+          - heading "Ściąga z zamienników" [level=3] [ref=e157]
+          - paragraph [ref=e158]: Czym zastąpić mąkę pszenną, mleko krowie i cukier. Tabele pod ręką w kuchni.
+          - generic [ref=e159]: GRATIS
+      - generic [ref=e160]:
+        - 'img "Bonus: ratunek na zakalec" [ref=e161]'
+        - generic [ref=e162]:
+          - heading "Ratunek na zakalec" [level=3] [ref=e163]
+          - paragraph [ref=e164]: Najczęstsze przyczyny i poprawki krok po kroku.
+          - generic [ref=e165]: GRATIS
+      - generic [ref=e166]:
+        - 'img "Bonus: plan tygodnia z chlebem" [ref=e167]'
+        - generic [ref=e168]:
+          - heading "Plan tygodnia z chlebem" [level=3] [ref=e169]
+          - paragraph [ref=e170]: "7 dni: śniadanie i kolacja na każdy dzień, bez zastanawiania się."
+          - generic [ref=e171]: GRATIS
+    - paragraph [ref=e172]: E-book nie jest poradą medyczną. Przy chorobach i alergiach skonsultuj dietę z lekarzem.
+  - contentinfo [ref=e173]:
+    - generic [ref=e174]:
+      - generic [ref=e175]: Chleby bez glutenu
+      - generic [ref=e176]: "{{legal_footer}}"
+  - generic [aria-hidden] [ref=e177]:
+    - generic [ref=e178]: "{{price}}"
+    - link [ref=e179] [cursor=pointer]:
+      - /url: /checkout
+      - text: Zamawiam

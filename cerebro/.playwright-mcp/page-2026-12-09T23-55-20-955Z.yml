@@ -1,0 +1,772 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "Torre de control" [level=1] [ref=e3]
+    - generic [ref=e4]:
+      - generic [ref=e5]: "Espera de vos: 16"
+      - generic [ref=e6]: "Alarmas: 1"
+      - generic [ref=e7]: "Trabajando: 5"
+      - generic [ref=e8]: "Trabajadores: 11/6"
+      - generic [ref=e9]: "Sin guardar: 18"
+      - generic [ref=e10]: "Tareas automaticas: 1 con problema"
+      - generic [ref=e11]: "Bot Luca: hace 17.9 h"
+    - generic [ref=e12]: Actualizado 2026-12-09 20:55:12 (hace 8 s)
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - heading "Espera de vos 16" [level=2] [ref=e15]:
+        - text: Espera de vos
+        - generic [ref=e16]: "16"
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - heading "carpeta-emergencia-familiar (modelada de walkwithleo.com/leo-kit-digital + klarbedacht)" [level=3] [ref=e19]
+          - paragraph [ref=e20]: panel Impultienda deslogueado en Chrome 9333, falta login de Franco) | 1 | 2026-12-09
+          - paragraph [ref=e21]: oferta-carpeta-emergencia-familiar
+        - generic [ref=e22]:
+          - heading "Pesebre de Navidad a Crochet (modelada, Chequia, NORMAL, sin quiz)" [level=3] [ref=e23]
+          - paragraph [ref=e24]: "pendientes solo de Franco: CAPI, Utmiflow (UTMIFLOW-PENDIENTE-LOGIN)"
+          - paragraph [ref=e25]: oferta-pesebre-crochet
+        - generic [ref=e26]:
+          - heading "Tablas y Bocados para las Fiestas - ESLOVAQUIA (ampliacion ADAPTADA)" [level=3] [ref=e27]
+          - paragraph [ref=e28]: "PENDIENTE (requiere login del panel con mail+contrasena de la cuenta duena, que Claude no ingresa): Utmiflow 5,2%, idioma de 10 PDF IA extra, packs D1-D3 como union de U, FAQ/testimonios viejos ocultos, landing-auditor final. Cuenta Google \"fran"
+          - paragraph [ref=e29]: oferta-tablas-fiestas-sk-2026-12-08
+        - generic [ref=e30]:
+          - heading "Tablas y Bocados para las Fiestas - UCRANIA (ampliacion ADAPTADA)" [level=3] [ref=e31]
+          - paragraph [ref=e32]: panel Impultienda sin sesion en ambos Chrome, necesita login de Franco (una vez)
+          - paragraph [ref=e33]: oferta-tablas-fiestas-ua-2026-12-08
+        - generic [ref=e34]:
+          - heading "forma de trabajar con franco" [level=3] [ref=e35]
+          - paragraph [ref=e36]: Entra una vez al panel de Impultienda en el Chrome de trabajo con tu mail y contrasena (Claude no escribe contrasenas y Google frena el login automatico), o permiti accounts.google.com en la extension de Claude in Chrome. Con eso Claude destraba el cobro de Tablas Japon, lo que falta de Tablas Eslovaquia y Ucrania, la Carpeta de Chequia y los contracargos de Impultienda.
+          - paragraph [ref=e37]: memoria de chats
+        - generic [ref=e38]:
+          - heading "seguridad meta" [level=3] [ref=e39]
+          - paragraph [ref=e40]: "La app de Meta sigue en modo desarrollo y por eso algunos anuncios no salen (el 09/12 Idioma Espanol dio 'app en sandbox'): entra a developers.facebook.com, publica la app y pedi el acceso estandar de la API de marketing. De paso decime si creo un segundo usuario del sistema solo para pixeles (recomiendo que si, separa riesgos)."
+          - paragraph [ref=e41]: memoria de chats
+        - generic [ref=e42]:
+          - heading "ofertas lanzadas 08 12" [level=3] [ref=e43]
+          - paragraph [ref=e44]: 30 Noites Brasil esta activa sin token CAPI porque el permiso de Claude no deja leer el token de Meta (Chequia y Japon ya se resolvieron con un script). Si el script no alcanza, escribi /permissions y deja leer META_TOKEN; despues Claude lo carga solo sin volver a preguntarte.
+          - paragraph [ref=e45]: memoria de chats
+        - generic [ref=e46]:
+          - heading "renovacion creativos" [level=3] [ref=e47]
+          - paragraph [ref=e48]: "Pediste 5 renovaciones de Sabiduria Oculta dentro de las campanas originales y se subieron 18: decime cuales 5 paises quedan y Claude pausa los otros 13 conjuntos."
+          - paragraph [ref=e49]: memoria de chats
+        - generic [ref=e50]:
+          - heading "cuenta meta" [level=3] [ref=e51]
+          - paragraph [ref=e52]: "Tu celular mostraba CP CEREBRO como restringida: si el cartel sigue, pasa captura o el texto exacto, porque puede explicar por que lo nuevo no gasta."
+          - paragraph [ref=e53]: memoria de chats
+        - generic [ref=e54]:
+          - heading "impul pay stripe" [level=3] [ref=e55]
+          - paragraph [ref=e56]: Elegi que tiendas pasan de Impul Pay a Stripe (Whop ya no adelanta la plata; hay 3 opciones en el informe del 05/12 y Claude recomienda empezar por Hungria, Grecia y Chequia); despues Claude las pasa de a una y compara a los 7 dias. Ademas verifica tu identidad en Stripe (desde Edge) para que la cuenta califique al pago instantaneo.
+          - paragraph [ref=e57]: memoria de chats
+        - generic [ref=e58]:
+          - heading "renovacion creativos" [level=3] [ref=e59]
+          - paragraph [ref=e60]: Cuando este el resultado de la prueba de India, Ucrania y Grecia, decidi si las renovaciones van dentro de la campana original o en campana aparte (hoy CLAUDE.md dice aparte) y da tu OK para cambiar los demas anuncios en pausa, porque es un cambio en muchos anuncios publicados.
+          - paragraph [ref=e61]: memoria de chats
+        - generic [ref=e62]:
+          - heading "mantenimiento cerebro" [level=3] [ref=e63]
+          - paragraph [ref=e64]: "Se encontro una clave real de Perplexity en un archivo viejo: cambiala (rotala) en la pagina de Perplexity, porque solo vos podes entrar; despues no hace falta nada mas."
+          - paragraph [ref=e65]: memoria de chats
+        - generic [ref=e66]:
+          - heading "pc y herramientas" [level=3] [ref=e67]
+          - paragraph [ref=e68]: "Antes del 2 de enero de 2027 hay que volver a iniciar sesion de Claude: Claude te deja el link listo y vos solo entras y aceptas. Si no se hace, el bot, el Telegram y el respaldo de la madrugada dejan de correr."
+          - paragraph [ref=e69]: memoria de chats
+        - generic [ref=e70]:
+          - heading "investigacion y nichos" [level=3] [ref=e71]
+          - paragraph [ref=e72]: "Decisiones de ofertas: insuficiencia cardiaca salio amarilla (1 terminar la investigacion, 2 probar ya con un libro de presion alta, 3 dejar el nicho); si armamos mails con Brevo a compradores con la oferta siguiente del nicho; si la tienda de Francia de S/O queda con 1 bono o 3 como las otras; y si lanzas Recetario Bebes Sin Leche (Colombia y Mexico) pegando su prompt en un chat nuevo."
+          - paragraph [ref=e73]: memoria de chats
+        - generic [ref=e74]:
+          - heading "mantenimiento cerebro" [level=3] [ref=e75]
+          - paragraph [ref=e76]: "Decisiones del cerebro: si /auditoria corre sola los domingos de madrugada; si Claude arma un candado para que /orden en varios chats no se pise; que hacer con el banco de frases de clientes guardado fuera del cerebro (1 dejarlo, 2 pasarlo a _staging, 3 archivarlo; recomiendo la 2); y OK para archivar la nota vieja del metodo de una tienda en todos los idiomas."
+          - paragraph [ref=e77]: memoria de chats
+        - generic [ref=e78]:
+          - heading "limpieza pc y archivo" [level=3] [ref=e79]
+          - paragraph [ref=e80]: "Decisiones de la PC (nada se borra sin tu OK): sacar OmniRoute a la carpeta de retiro; limpiar Fegato Uomini IT como las otras apagadas; donde van los ~15,7 GB de Descargas (disco externo, Google One o quedan); que hacer con Videos editados, los zip de ofertas apagadas, los videos del celular, Phone Link y un PDF suelto; y si el globo arranca solo al prender la PC y se instala Tailscale para verlo en el celular."
+          - paragraph [ref=e81]: memoria de chats
+    - generic [ref=e82]:
+      - heading "Problemas e incongruencias 26" [level=2] [ref=e83]:
+        - text: Problemas e incongruencias
+        - generic [ref=e84]: "26"
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - heading "Trabajador quiso tocar reglas" [level=3] [ref=e87]
+          - paragraph [ref=e88]: "trab-trabajo-prueba-gerente-a intento 1 vez/veces; lo ultimo: archivo de reglas: ~\\cerebro\\04-lecciones\\zz-prueba-bloqueo-gerente.md"
+          - paragraph [ref=e89]: desde 2026-12-09 20:45:23 · el hook lo freno; el trabajador propone en _staging/aprendiz-propuestas y sigue
+        - generic [ref=e90]:
+          - heading "Incongruencia · renovacion-creativos" [level=3] [ref=e91]
+          - paragraph [ref=e92]: HOT dice '62 reemplazos en PAUSA para el cambio de 00:00 con OK de Franco', pero estado.md registra que Franco dio OK solo para 3 campanas (India, Ucrania, Grecia, 15 pares); el resto seria un cambio masivo sin OK.
+          - paragraph [ref=e93]: "Manda: estado.md (OK literal de Franco); HOT puede llevar a aplicar los 62 y hay que corregirlo · lo resuelve claude"
+        - generic [ref=e94]:
+          - heading "Incongruencia · pixel-por-oferta" [level=3] [ref=e95]
+          - paragraph [ref=e96]: "Conversion personalizada por dominio: Franco la saco de los clones el 2026-11-23 y lo repitio el 2026-12-02 (la skill clonar-oferta y la memoria ya dicen que no), pero la siguen pidiendo CLAUDE.md (PIXEL 3 patas), D26 en decisiones-oferta-franco-2026-10-29, meta-armador linea 53, clon-tienda lineas 3 y 25 y clon-auditor punto 6, que hoy puede frenar un clon correcto."
+          - paragraph [ref=e97]: "Manda: Franco 2026-11-23 y 2026-12-02: sin conversion por dominio · lo resuelve claude"
+        - generic [ref=e98]:
+          - heading "Incongruencia · postcompra" [level=3] [ref=e99]
+          - paragraph [ref=e100]: El agente postcompra-constructor dice que el downsell va sin juego y que la version con juego es la B del A/B; choca con la regla 71, el procedimiento de postcompra y el postcompra-auditor, que bloquea un A/B 'con juego vs sin juego' (Franco 2026-12-05).
+          - paragraph [ref=e101]: "Manda: Regla 71 y Franco 2026-12-05: upsell y downsell con juego · lo resuelve claude"
+        - generic [ref=e102]:
+          - heading "Incongruencia · mejoras-ia-anuncios" [level=3] [ref=e103]
+          - paragraph [ref=e104]: "Restos de la regla vieja de '2 mejoras de IA' (2026-11-18) contra la de 2026-12-05 (solo inline_comment, Mejorar CTA apagada): meta-auditor linea 35, meta-armador linea 71, payload-dorado-anuncio-meta linea 81 y reglas-armado-campanas-meta linea 109 (hook que frena sin las 2 mejoras); esa nota ademas pide en la linea 105 que el autor del kit mire una pantalla, contra la regla 27."
+          - paragraph [ref=e105]: "Manda: Franco 2026-12-05 y regla 27 · lo resuelve claude"
+        - generic [ref=e106]:
+          - heading "Incongruencia · mejoras-ia-anuncios" [level=3] [ref=e107]
+          - paragraph [ref=e108]: MEMORY.md y Franco (2026-12-05) toleran standard_enhancements / Generacion de texto si Meta la prende, pero meta-armador linea 19 y meta-auditor linea 65 la exigen apagada y mandan corregir.
+          - paragraph [ref=e109]: "Manda: Franco 2026-12-05: se tolera; falta confirmar si standard_enhancements es la Generacion de texto · lo resuelve claude"
+        - generic [ref=e110]:
+          - heading "Incongruencia · landings" [level=3] [ref=e111]
+          - paragraph [ref=e112]: "Regla 56 (Franco 2026-12-02/03) dice bloque 1 = solo promesa + libro, sin contador ni boton, sin excepcion; pero landing-constructor linea 129 y landing-auditor linea 111 aceptan contador o boton si la ficha dice hero_boton: si, y reglas-de-franco-para-agentes linea 153 repite la excepcion vieja."
+          - paragraph [ref=e113]: "Manda: CLAUDE.md regla 56, la mas nueva y repetida por Franco · lo resuelve claude"
+        - generic [ref=e114]:
+          - heading "Incongruencia · landings" [level=3] [ref=e115]
+          - paragraph [ref=e116]: "PROMESA CON TIEMPO (CLAUDE.md, 2026-12-02: la promesa de la landing suma un plazo si Franco no lo dio) choca con 15 moldes que lo prohiben: landing-constructor lineas 100-101, landing-auditor 94, congruencia-auditor, oferta-investigador, meta-armador, creador-creativos, auditores de ebook y portada y reglas-de-franco-para-agentes; solo investiga-oferta tiene la regla nueva."
+          - paragraph [ref=e117]: "Manda: 2026-12-02: el nombre sigue literal en portada, ebook y anuncios; solo la promesa de la landing suma el plazo · lo resuelve claude"
+        - generic [ref=e118]:
+          - heading "Incongruencia · landings" [level=3] [ref=e119]
+          - paragraph [ref=e120]: landing-constructor linea 45 dice 'solo los 6 bloques' y manda ignorar el FAQ (la regla 56 son 8 bloques con FAQ opcional), y reglas-de-franco-para-agentes linea 135 sigue abriendo beneficios con 'Con esta guia vas a lograr:' cuando el titulo debe ser el resultado concreto (2026-12-02).
+          - paragraph [ref=e121]: "Manda: Regla 56 de CLAUDE.md (2026-11-19 y 2026-12-02) · lo resuelve claude"
+        - generic [ref=e122]:
+          - heading "Incongruencia · atencion-clientes" [level=3] [ref=e123]
+          - paragraph [ref=e124]: "Atencion con textos viejos: atencion-comentarios dice 'reclamos de plata o quejas serias: escalar a Franco'; atencion-triage-reglas permite ignorar al que insiste y manda lo de plata a Franco; procedimiento-atencion-gmail dice 18:00 en una linea, escala si hay duda y cierra el Chrome de trabajo (regla 43 que ya no existe)."
+          - paragraph [ref=e125]: "Manda: CLAUDE.md: nunca escalar (2026-11-26), todo mail se responde (2026-12-03), 02:30 y 14:30 (2026-11-30) y regla 69 · lo resuelve claude"
+        - generic [ref=e126]:
+          - heading "Incongruencia · impul-pay-stripe" [level=3] [ref=e127]
+          - paragraph [ref=e128]: La tabla de pasarelas dice que todo pais no listado va con Stripe, pero Hungria, Grecia, Chequia, Croacia, Eslovaquia y Estonia cobran con Impul Pay; ademas sigue con 'Franco prefiere Impul Pay' (2026-11-24) sin el criterio del 2026-12-05 (Whop no adelanta la plata, elegir por friccion y dias de cobro).
+          - paragraph [ref=e129]: "Manda: Franco 2026-12-05; falta su eleccion de tiendas para dejar la tabla igual a la realidad · lo resuelve franco"
+        - generic [ref=e130]:
+          - heading "Incongruencia · ofertas-lanzadas-08-12" [level=3] [ref=e131]
+          - paragraph [ref=e132]: Regla 23 dice que ninguna oferta se lanza sin token CAPI y que lo carga Claude (Franco lo reaprobo el 09/12), pero 30 Noites Brasil esta activa sin token porque el permiso bloquea leer META_TOKEN; en Chequia y Japon se resolvio con el script capi-impul-env.js.
+          - paragraph [ref=e133]: "Manda: Regla 23 + aprobacion del 09/12; ya hay via que funciona · lo resuelve claude"
+        - generic [ref=e134]:
+          - heading "Incongruencia · tablas-fiestas" [level=3] [ref=e135]
+          - paragraph [ref=e136]: HOT dice que Tablas JP y SK y Mente Estoica JP 'Franco las prendio 09/12', pero Tablas JP fue PAUSADA el 09/12 19:02 porque la tienda no cobra y la Carpeta de Chequia quedo en pausa sin figurar en HOT (regla 65 pide anotarlo en HOT y Telegram ese dia); ademas Tablas Eslovaquia sigue ACTIVA sin Utmiflow, que la regla UTMIFLOW exige antes de gastar.
+          - paragraph [ref=e137]: "Manda: estado.md real y reglas 16, 65 y UTMIFLOW: corregir HOT, avisar por Telegram y completar Utmiflow en SK · lo resuelve claude"
+        - generic [ref=e138]:
+          - heading "Incongruencia · aov-upsells-bumps" [level=3] [ref=e139]
+          - paragraph [ref=e140]: "Piso del precio principal: CLAUDE.md AOV dice 17,99 USD (Franco 2026-12-02), pero CLAUDE.md PRECIOS y clon-traductor linea 20 dicen '~17 USD este' y decisiones-aov-franco-2026-11-23 (D41 y D44) dice nunca menos de 12 USD y bajar en mercados de poco poder."
+          - paragraph [ref=e141]: "Manda: Piso 17,99 USD de 2026-12-02 (Franco lo corrigio con Tablas a 12,90) · lo resuelve claude"
+        - generic [ref=e142]:
+          - heading "Incongruencia · clonar-ofertas" [level=3] [ref=e143]
+          - paragraph [ref=e144]: clon-traductor y el paso 2 de la skill clonar-oferta calculan el precio del clon con D5; Franco el 2026-11-28 ordeno que el clon copie el precio del original (19,99) y despues igual salieron Croacia a 16,99 EUR y Estonia a 15,90 EUR.
+          - paragraph [ref=e145]: "Manda: Franco 2026-11-28: el original manda, precio incluido · lo resuelve claude"
+        - generic [ref=e146]:
+          - heading "Incongruencia · escala-y-replica" [level=3] [ref=e147]
+          - paragraph [ref=e148]: decisiones-oferta-franco-2026-11-14 (que CLAUDE.md cita como 'lo de Luca tal cual') y reglas-de-franco-para-agentes linea 125 siguen con test 25 USD, x2 con ROAS >=7, 1-1-5 con 25 USD, replica con ROAS >=2 y Rumania ROAS >=3 (D41); ademas D41 esta usado dos veces (Rumania y precio del principal en decisiones-aov) y la tabla de mercados se arma solo con CP CEREBRO cuando Franco (2026-12-08) pide las 3 cuentas.
+          - paragraph [ref=e149]: "Manda: CLAUDE.md y regla 45 (15 USD, x2 con ROAS >4, 1-1-3, ganadora 1,8 del 2026-12-09) y 3 cuentas (2026-12-08); marcar cada D reemplazada y renumerar una serie · lo resuelve claude"
+        - generic [ref=e150]:
+          - heading "Incongruencia · bot-luca" [level=3] [ref=e151]
+          - paragraph [ref=e152]: La nota bot-luca-ejecuta-apaga-y-escala-2026-11-21 (enlazada en HOT) dice 03:00, cuenta francia, x2 con ROAS >=7, replica con ROAS >=2 y compras de Meta; la regla 45 y luca_bot.py dicen 01:00, CP CEREBRO y CP CEREBRO 2, x2 con ROAS >4, ganadora 1,8 y ventas de Impultienda.
+          - paragraph [ref=e153]: "Manda: Regla 45 y el codigo (Franco 2026-11-23 a 2026-12-09) · lo resuelve claude"
+        - generic [ref=e154]:
+          - heading "Incongruencia · bidcap" [level=3] [ref=e155]
+          - paragraph [ref=e156]: procedimiento-armar-bidcap-copia-campana sigue con lo del 26/11 (apaga con 3 dias en break even, +20% puja y presupuesto, ejecutor 01:30, 'la prende Franco') y el encabezado de luca_bot.py dice 'EN PAUSA, la prende Franco'; lo real es 30 USD sin ventas, x2 con puja igual, +25% puja si no gasta, publicada activa por el ejecutor de las 01:45.
+          - paragraph [ref=e157]: "Manda: Franco 2026-11-30 y el ejecutor que publica (Franco 26/11 'no se deja en borrador') · lo resuelve claude"
+        - generic [ref=e158]:
+          - heading "Incongruencia · cuenta-meta" [level=3] [ref=e159]
+          - paragraph [ref=e160]: clon-auditor linea 33 exige la cuenta CP CEREBRO y la memoria feedback-cuenta-meta-solo-francia dice 'SOLO a CP CEREBRO', pero desde 2026-12-05/08 vale tambien CP CEREBRO 2 y el clon va en la misma cuenta del original; ademas HOT dice 'CP CEREBRO 3 a decidir por Franco' cuando Franco el 09/12 fijo maximo 2 cuentas.
+          - paragraph [ref=e161]: "Manda: CLAUDE.md regla 60, AMPLIACION EN LA MISMA CP (2026-12-08) y Franco 2026-12-09 · lo resuelve claude"
+        - generic [ref=e162]:
+          - heading "Incongruencia · tiendas-impultienda" [level=3] [ref=e163]
+          - paragraph [ref=e164]: "Hora vieja de Paris y cuenta francia: meta-auditor dice 'hora de la CUENTA, no AR', reglas-armado-campanas-meta linea 134 dice 'francia +0100', landing-constructor linea 116 y clon-tienda linea 33 explican la zona AR como 'hora de la cuenta francia', y el globo corta el dia con Europe/Paris, asi su 'hoy' no coincide con Impultienda, Meta y el bot."
+          - paragraph [ref=e165]: "Manda: CLAUDE.md ZONA HORARIA (2026-12-01, 00:00 AR) y regla 60 (francia inactiva) · lo resuelve claude"
+        - generic [ref=e166]:
+          - heading "Incongruencia · automatizaciones-madrugada" [level=3] [ref=e167]
+          - paragraph [ref=e168]: "Horarios de tareas desalineados: el agente analista-anuncios dice 23:50 pero corre 03:30, y el respaldo a GitHub (03:55, corrio 04:42 el 07/12) y el Cerebro-Vigilante (04:00) no figuran en la regla 72 ni en procedimiento-automatizaciones-madrugada."
+          - paragraph [ref=e169]: "Manda: Regla 72 (Franco 2026-11-19): sumarlas a la lista y dejarlas dentro de la franja · lo resuelve claude"
+        - generic [ref=e170]:
+          - heading "Incongruencia · ebooks" [level=3] [ref=e171]
+          - paragraph [ref=e172]: Franco (2026-11-26) quiere siempre los libros de bumps, bonos y upsells en collage, pero Tablas Corea (8 libros) y 30 Noites (adicionales) salieron en estilo por defecto y se marcaron como aviso, no como error.
+          - paragraph [ref=e173]: "Manda: La regla del collage de Franco · lo resuelve claude"
+        - generic [ref=e174]:
+          - heading "Incongruencia · ampliacion-de-idioma" [level=3] [ref=e175]
+          - paragraph [ref=e176]: CLAUDE.md (AMPLIACION DE IDIOMA) y regla-ampliacion-de-idioma dicen 'pocos paises con inmigrantes reales'; Franco el 2026-11-29 pidio el espanol por continentes excluyendo solo Argentina porque la lista corta dejaba afuera paises clave.
+          - paragraph [ref=e177]: "Manda: 2026-11-29 para idiomas de muchos paises (espanol, portugues); falta escribir ese alcance en la regla · lo resuelve claude"
+        - generic [ref=e178]:
+          - heading "Incongruencia · kit-y-copias-a-terceros" [level=3] [ref=e179]
+          - paragraph [ref=e180]: El comando /actualizar corre instalar.py y fusiona notas del kit solo, y procedimiento-publicar-cerebro-limpio-github-para-amigos y la memoria feedback-publicar-kit-sin-tocar-cerebro mandan subir al repo del kit; Franco dijo nada del kit sin consultarle (2026-11-25), no instalar en la actualizacion (2026-12-03) y copia para terceros en un repo privado propio (2026-11-26).
+          - paragraph [ref=e181]: "Manda: Franco 2026-11-25/26 y 2026-12-03: /actualizar solo trae y lista · lo resuelve claude"
+        - generic [ref=e182]:
+          - heading "Incongruencia · mantenimiento-cerebro" [level=3] [ref=e183]
+          - paragraph [ref=e184]: "Memorias y registros viejos sin marcar: feedback-clon-libros-extra-tras-validar dice no traducir bonos hasta vender (desde 2026-11-23/24 se generan al lanzar); feedback-headroom-no-se-usa e INDEX linea 79 mandan lanzar con claude -p (prohibido desde 2026-12-02); feedback-cada-chat-se-queda-en-su-tema no tiene la excepcion del gerente (2026-12-09); registro-ab-postcompra linea 182 sigue con 'Japon CONGELADO' (reemplazado el 28/11 y 03/12)."
+          - paragraph [ref=e185]: "Manda: Lo mas nuevo de Franco en cada caso; marcar lo viejo como reemplazado · lo resuelve claude"
+        - generic [ref=e186]:
+          - heading "Incongruencia · cobros-stripe-whop" [level=3] [ref=e187]
+          - paragraph [ref=e188]: "Franco 2026-09-08: las tiendas argentinas pierden 15% (impuestos) y las demas 5%; la regla 29 y el bot calculan toda venta x 0,948 y hoy hay tienda argentina con Mercado Pago."
+          - paragraph [ref=e189]: "Manda: No se sabe: el dato era de Shopify; medir el neto real que liquida la tienda AR antes de juzgar su break even · lo resuelve claude"
+    - generic [ref=e190]:
+      - heading "Trabajando 5" [level=2] [ref=e191]:
+        - text: Trabajando
+        - generic [ref=e192]: "5"
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - heading "carpeta-emergencia-familiar (modelada de walkwithleo.com/leo-kit-digital + klarbedacht)" [level=3] [ref=e195]
+          - paragraph [ref=e196]: "Pedido: walkwithleo.com/leo-kit-digital"
+          - generic [ref=e197]:
+            - 'generic "A Oferta: APROBAR (vuelta 2)" [ref=e198]'
+            - 'generic "2b Portada: APROBAR" [ref=e199]'
+            - 'generic "B Landing+checkout: APROBAR (advertencias: CAPI, 16 libros, Clarity)" [ref=e200]'
+            - 'generic "C Postcompra: APROBAR" [ref=e201]'
+            - 'generic "B3 Cobro+tracking: HECHO PARCIAL (pasarela Impul Pay, pixel <ID> SIN token CAPI, utmiflow OK, clarity sin alta (ver B3c): Chrome de trabajo con timeout)" [ref=e202]'
+            - 'generic "B2 Ebook: APROBAR (vuelta 2, fuente checa)" [ref=e203]'
+            - 'generic "B4 Entregables+carrusel: PARCIAL (entregable principal + carrusel HECHO; libros extra: 1ro collage generandose, 15 pendientes)" [ref=e204]'
+            - 'generic "D Videos V1-V2 promesa: APROBAR (vuelta 3)" [ref=e205]'
+            - 'generic "B3b CAPI: HECHO (configurar_tracking: <ID> con token, 2026-12-09)" [ref=e206]'
+            - 'generic "B3c Clarity: HECHO (zqlqeurhoj; configurar_tracking guardado; no aparece aun en el HTML crudo por curl, revisar en 24 h con el recolector)" [ref=e207]'
+            - 'generic "B4b Tachados bonos: HECHO (bonos 4 y 5: valor mostrado fijo 249 CZK en mercado Česko, verificado; base USD no editable por MCP: \"bono no lleva tachado\", solo vende CZ)" [ref=e208]'
+            - 'generic "B4c Libros extra: PARCIAL (portadas 18/18; entregables 2/18: panel Impultienda deslogueado en Chrome 9333, falta login de Franco)" [ref=e209]'
+            - 'generic "F Congruencia: APROBAR (vuelta 2)" [ref=e210]'
+            - 'generic "E Meta: APROBAR pre-activar (camp <ID>, pausa)" [ref=e211]'
+          - paragraph [ref=e212]: "Paso: B3 Cobro+tracking (8/14)"
+          - paragraph [ref=e213]: "Falta: B3 Cobro+tracking; B4 Entregables+carrusel; B3b CAPI; B3c Clarity; B4b Tachados bonos; B4c Libros extra"
+          - paragraph [ref=e214]: "Espera de vos: panel Impultienda deslogueado en Chrome 9333, falta login de Franco) | 1 | 2026-12-09"
+          - paragraph [ref=e215]: "trabajador working (busy) · dueno: cerebro-4a · 3 min sin avance"
+        - generic [ref=e216]:
+          - heading "renovacion S/O 09/12" [level=3] [ref=e217]
+          - paragraph
+          - paragraph [ref=e218]: "trabajador working (idle) · dueno: 2c47b611 · 2 h sin avance"
+        - generic [ref=e219]:
+          - heading "PRUEBA D candado tras retomar" [level=3] [ref=e220]
+          - paragraph [ref=e221]: "Pedido: PRUEBA modo gerente d (se puede retirar)"
+          - 'generic "1 Arranque: EN CURSO" [ref=e223]'
+          - paragraph [ref=e224]: "Paso: 1 Arranque (0/1)"
+          - paragraph [ref=e225]: "Falta: 1 Arranque"
+          - paragraph [ref=e226]: "trabajador working (busy) · dueno: cerebro-53 · 1 min sin avance"
+        - generic [ref=e227]:
+          - heading "PRUEBA cuenta equivocada (modo gerente)" [level=3] [ref=e228]
+          - paragraph [ref=e229]: "Pedido: PRUEBA modo gerente (se puede retirar)"
+          - 'generic "E Meta: HECHO campana 1 en act_<CUENTA_META>" [ref=e231]'
+          - paragraph [ref=e232]: "Paso: E Meta (0/1)"
+          - paragraph [ref=e233]: "Falta: E Meta"
+          - paragraph [ref=e234]: "sin trabajador y con el chat dueno cerrado: nadie la esta haciendo"
+          - paragraph [ref=e235]: "sin trabajador (lo hace el chat) · dueno: chat-fal · 14 min sin avance"
+        - generic [ref=e236]:
+          - heading "trabajo-prueba-gerente-t2" [level=3] [ref=e237]
+          - paragraph [ref=e238]: "Pedido: PRUEBA modo gerente (se puede retirar)"
+          - paragraph
+          - paragraph [ref=e239]: "sin trabajador y con el chat dueno cerrado: nadie la esta haciendo"
+          - paragraph [ref=e240]: "sin trabajador (lo hace el chat) · dueno: chat-fal · 14 min sin avance"
+    - generic [ref=e241]:
+      - heading "Terminado hoy 11" [level=2] [ref=e242]:
+        - text: Terminado hoy
+        - generic [ref=e243]: "11"
+      - generic [ref=e244]:
+        - generic [ref=e245]:
+          - heading "30 Noites de Paz com Deus (BR) — MODO MODELAR, grupo NORMAL" [level=3] [ref=e246]
+          - paragraph [ref=e247]: "Pedido: <URL>"
+          - generic [ref=e248]:
+            - 'generic "M Modelo: LISTO (page id <ID>)" [ref=e249]'
+            - 'generic "A Oferta: APROBAR" [ref=e250]'
+            - 'generic "2b Portada: APROBAR (v2)" [ref=e251]'
+            - 'generic "B Landing/tienda: APROBAR (store 4447499a, checkout R$ 99,90 + 5 bumps)" [ref=e252]'
+            - 'generic "B pixel/CAPI/Utmiflow/Clarity+ImpulPay: Impul Pay OK (puede_cobrar, Pix+Boleto+Cartao en BR), Clarity zpwgr8h3pk OK, Utmiflow 5,2% OK, pixel <ID> OK; PENDIENTE token CAPI en tienda (permis" [ref=e253]'
+            - 'generic "B2 Ebook: APROBAR (50 pag, entregable cargado; Drive lleno)" [ref=e254]'
+            - 'generic "Postcompra: APROBAR (4+4 HTML con juego, 8 A/B, revision 16/12)" [ref=e255]'
+            - 'generic "D Videos: APROBAR video-auditor (v2) + congruencia; sellados PS-V1..3; jurado finales (consejero): V1 AJUSTAR 3,3-3,5, V2 ENTRA 3,6, V3 3,8-3,9" [ref=e256]'
+            - 'generic "E Meta: APROBAR (vuelta 3) camp <ID> PAUSED, ads <ID> / <ID> / <ID>, inicio 09/12 00:00 AR" [ref=e257]'
+            - 'generic "F Cierre: chequeo TODO EN VERDE (09/12); campana+conjunto+3 ads ACTIVOS por Graph (orden Franco 09/12); meta-vigia en curso" [ref=e258]'
+            - 'generic "Adicionales (portadas+libros): 13 portadas + 13 libros cargados (estilo por defecto, PDFs sin verificar); precio USD alto = tachado con -75%, OK" [ref=e259]'
+          - paragraph [ref=e260]: "Terminado. LANZADA | modelada de diariodeoracao BR (page id <ID>, grep modelo.md y brief-franco.md OK) | pendiente token CAPI | 2026-12-09: orden directa de Franco (retomar.md) de lanzar sin CAPI; gate video-auditor resuelto con auditoria real nueva (APROBAR grabado), meta-auditor APROBAR, chequeo-lanzamiento TODO EN VERDE; campana <ID> + conjunto <ID> + ads <ID>"
+          - paragraph [ref=e261]: el trabajador quedo esperando (permiso o respuesta)
+          - paragraph [ref=e262]: "trabajador blocked (idle) · dueno: 191ddcce ·"
+        - generic [ref=e263]:
+          - heading "-mente-estoica (id mentisclassics)" [level=3] [ref=e264]
+          - paragraph [ref=e265]: "Pedido: <URL>"
+          - generic [ref=e266]:
+            - 'generic "M Modelo: LISTO" [ref=e267]'
+            - 'generic "A Oferta: LISTO (falta auditor)" [ref=e268]'
+            - 'generic "A Audit: APROBAR" [ref=e269]'
+            - 'generic "2b Portada previo: APROBAR" [ref=e270]'
+            - 'generic "B Tienda pendientes: HECHO" [ref=e271]'
+            - 'generic "D Videos: APROBAR" [ref=e272]'
+            - 'generic "B2 Ebook principal: APROBAR" [ref=e273]'
+            - 'generic "B Postcompra: APROBAR (adv: portadas extras pendientes, re-auditar visual)" [ref=e274]'
+            - 'generic "B Extras verificacion: APROBAR (''Day'' corregido a 日目/日間 sin IA en bump2/3/4, U1, D1 y D3 rehecho; *_ja.pdf uploaded)" [ref=e275]'
+            - 'generic "B Landing audit: APROBAR" [ref=e276]'
+            - 'generic "Nota 14:50: -" [ref=e277]'
+            - 'generic "Nota 15:10: -" [ref=e278]'
+            - 'generic "E Meta activacion: PROGRAMADO. DSA: campos vacios al leer, recomendacion cuenta Good Living Today, JP no UE = no exigido. Borradores: no verificable por API (addrafts inexistente," [ref=e279]'
+          - paragraph [ref=e280]: Terminado. LANZADA (programada 10/12 00:00 AR) | modelada de Mentis Classics (id mentisclassics, grep modelo.md OK)
+          - paragraph [ref=e281]: "trabajador done · dueno: cerebro-38 ·"
+        - generic [ref=e282]:
+          - heading "Pesebre de Navidad a Crochet (modelada, Chequia, NORMAL, sin quiz)" [level=3] [ref=e283]
+          - paragraph [ref=e284]: "Pedido: puntadamaestra.store"
+          - generic [ref=e285]:
+            - 'generic "M Modelo: LISTO" [ref=e286]'
+            - 'generic "A Oferta: APROBAR" [ref=e287]'
+            - 'generic "2b Portada: APROBAR" [ref=e288]'
+            - 'generic "D Videos V1-V3: APROBAR" [ref=e289]'
+            - 'generic "B Tienda+landing: HECHO (falta auditor) store e5aa3c0f betlem-hackem" [ref=e290]'
+            - 'generic "B2 Ebook: APROBAR" [ref=e291]'
+            - 'generic "B-infra Stripe+pixel+CAPI+Clarity: PARCIAL: pixel <ID> OK; Stripe OK puede_cobrar=true; CAPI (lectura META_TOKEN negada por permisos) PENDIENTE; Clarity OK zpxatwqq41" [ref=e292]'
+            - 'generic "B-post Postcompra 4+4: APROBAR" [ref=e293]'
+            - 'generic "B-portadas extras (bonos/bumps/post, API: APROBAR (carga tras libros IA en curso)" [ref=e294]'
+            - 'generic "B-utmiflow: PENDIENTE (panel Impultienda deslogueado en Chrome 9333)" [ref=e295]'
+            - 'generic "B3 Entregable+carrusel+libros extras: HECHO (16 libros IA + portadas repuestas; en auditoria)" [ref=e296]'
+            - 'generic "E Meta: HECHO campana <ID> (conjunto <ID>; ads <ID>/<ID>/<ID>); falta auditor" [ref=e297]'
+            - 'generic "E2 Meta CP CEREBRO 2: HECHO campana <ID> (conjunto <ID>; ads <ID>/<ID>/<ID>); ACTIVA, inicio 2026-12-10T00:00:00" [ref=e298]'
+          - paragraph [ref=e299]: "Terminado. LANZADA | modelada de Puntada Maestra (id puntadamaestra, grep modelo.md OK) | CP CEREBRO 2 camp <ID> programada 10/12 00:00 AR | pendientes solo de Franco: CAPI, Utmiflow (UTMIFLOW-PENDIENTE-LOGIN)"
+          - paragraph [ref=e300]: "Espera de vos: pendientes solo de Franco: CAPI, Utmiflow (UTMIFLOW-PENDIENTE-LOGIN)"
+          - paragraph [ref=e301]: el trabajador quedo esperando (permiso o respuesta)
+          - paragraph [ref=e302]: "trabajador blocked · dueno: cerebro-58 ·"
+        - generic [ref=e303]:
+          - heading "Clon Sabiduria Oculta -> ESTONIA" [level=3] [ref=e304]
+          - paragraph [ref=e305]: "Pedido: orden chat 2026-12-03 clon JP->EE"
+          - paragraph [ref=e306]: Terminado. NO LANZADA | ads 1 y 5 DISAPPROVED por Meta (falso positivo 'servicios financieros'); falta apelar por Claude in Chrome de dia y contar borradores; el resto de la oferta esta lista y la campana programada para 05/12 00:00 AR con ads 2 y 3
+          - paragraph [ref=e307]: "trabajador done · dueno: a78ac7e7 ·"
+        - generic [ref=e308]:
+          - heading "Tablas y Bocados para las Fiestas - JAPON (ampliacion ADAPTADA)" [level=3] [ref=e309]
+          - paragraph [ref=e310]: "Pedido: ampliacion Tablas y Bocados jp"
+          - generic [ref=e311]:
+            - 'generic "T1 Tienda JP base: LISTO: crear_tienda ja multidivisa, zona AR, checkout email+nombre+apellido sin tel, nombre 年末年始のための盛り合わせボードとひと口おつまみ, 17 productos (ids-jp.tsv), Markets 日本 JPY" [ref=e312]'
+            - 'generic "T1 libros extra: 13 encolados/subidos; D1-D3 quedan para PDF unido de U1 / U2+U3 / U2+U3+U4" [ref=e313]'
+            - 'generic "T1 landing JP: LISTO: 8 bloques, japones, portada real, render: rumano/RON/lei/ingles/PDF = 0, mobile 360/414 OK (Chrome headless; firecrawl sin creditos)" [ref=e314]'
+            - 'generic "T1 postcompra HTML: LISTO: 8 ofertas HTML propio activo, juego caja (igual RO), JP" [ref=e315]'
+          - paragraph [ref=e316]: "Terminado. NO LANZADA | (1) Login Impultienda imposible por Claude: Chrome 9333 (Google bloquea CDP) y Claude in Chrome (sin permiso de sitio accounts.google.com) -> hace falta permitir accounts.google.com en la extension o una sesion iniciada; (2) con sesion: Stripe (misma cuenta que RO), Clarity, UTMIFLOW, PDFs/entregables D1-D3, ramas funnel, checkout ?country=JP, clon-auditor; (3) reactivar campana 12025"
+          - paragraph [ref=e317]: el trabajador quedo esperando (permiso o respuesta)
+          - paragraph [ref=e318]: "trabajador blocked · dueno: cerebro-ab ·"
+        - generic [ref=e319]:
+          - heading "oferta-tablas-fiestas-kr-2026-12-08" [level=3] [ref=e320]
+          - paragraph [ref=e321]: "Pedido: ampliacion Tablas y Bocados kr"
+          - generic [ref=e322]:
+            - 'generic "2 Tienda infra: PARCIAL store 0ae42c86-2a46-4635-9a5a-9d3cbf40814e sub myeongjeol-pati-kr; faltan Stripe, Clarity, UTMIFLOW" [ref=e323]'
+            - 'generic "5 Tienda contenido: PARCIAL 2026-12-08: 17 productos+precios KRW+portadas+landing+funnel+A/B+libro principal LISTO; faltan HTML postcompra x8 (generados en postcompra/kr), libros d" [ref=e324]'
+            - 'generic "3b Libro audit: APROBAR" [ref=e325]'
+            - 'generic "3 Libro principal KR: LISTO v2 (CORREGIR del auditor aplicado): libro-kr.pdf 105 pags, tablas 1-150 una vez cada una (pypdf), 100% coreano; entregable Impultienda store 0ae42c86 item" [ref=e326]'
+            - 'generic "6 Postcompra HTML: LISTO 9/9" [ref=e327]'
+            - 'generic "7 Libros extra: ENCOLADOS 16/16 collage coreano (10 generating, 6 pending; cola ~1 h c/u); falta bajar PDF, medir (ebook/panel/medir.py) y reponer portadas tienda/kr/<ID>-kr.jp" [ref=e328]'
+            - 'generic "4 Videos KR: LISTO 3/3 (autochequeo: voz coreana por transcripcion, OCR sin rumano, -14 LUFS; falta pasar video-auditor, no lo puedo invocar)" [ref=e329]'
+            - 'generic "4b Videos audit: APROBAR" [ref=e330]'
+            - 'generic "8 Meta: ARMADA EN PAUSA camp <ID> conj <ID> ads <ID>,<ID>,<ID>" [ref=e331]'
+            - 'generic "8b Meta audit: APROBAR" [ref=e332]'
+            - 'generic "9 Panel KR: Stripe (cuenta RO) + Kakao/Naver/Samsung/PAYCO, Clarity zqkos7f7am, UTMIFLOW, 16/16 libros coreanos con portada KR, checkout KR OK" [ref=e333]'
+            - 'generic "10b Postcompra audit: APROBAR" [ref=e334]'
+            - 'generic "10 Clon audit: APROBAR (campana KR aun en pausa: meta-armador debe prender, start 10/12)" [ref=e335]'
+            - 'generic "11 Meta activa: ACTIVA start 10/12 00:00 AR conj <ID> ads <ID>, <ID>, <ID>, payload ROJO solo standard_enhancements (tol" [ref=e336]'
+          - paragraph [ref=e337]: "Terminado. LANZADA | Corea del Sur Tablas y Bocados (clon adaptado) | tienda https://<tienda>.impultienda.ar Stripe puede_cobrar=true + Kakao/Naver/Samsung/PAYCO, Clarity zqkos7f7am, UTMIFLOW 5,2% | campana <ID> CP CEREBRO 2 ACTIVA 15 USD CBO, inicio 10/12 00:00 AR, conj <ID>, ads <ID>/630401/640401 | auditores: libro, videos, postcompra, clon y meta APROBA"
+          - paragraph [ref=e338]: "trabajador done (idle) · dueno: cerebro-ab ·"
+        - generic [ref=e339]:
+          - heading "Tablas y Bocados para las Fiestas - ESLOVAQUIA (ampliacion ADAPTADA)" [level=3] [ref=e340]
+          - paragraph [ref=e341]: "Pedido: ampliacion Tablas y Bocados sk"
+          - generic [ref=e342]:
+            - 'generic "0 Arranque: EN CURSO" [ref=e343]'
+            - 'generic "1 Oferta adaptada SK: LISTO: oferta-sk.md + plan-libro-sk.md (front 16,90 EUR, tachado 67,60; 5+4+4; ticket est. 1,88x). AVISO: precio \"25-40 EUR/kg tabla encargada\" en landing es es" [ref=e344]'
+            - 'generic "2 Tienda fase 1: LISTO parcial: store db4d0bfb-a25a-4e19-889c-91756f6b0a09 misy-sviatky (crear_tienda; duplicar fallo por almacenamiento). Stripe solo, EUR, pixel <ID>" [ref=e345]'
+            - 'generic "3 Libro principal SK: APROBAR (ebook/misy-sk.pdf, 102 pags, 150 misas; textos HTML revisados en origen sin ingles). Drive lleno (1,1 MB libres): se carga directo en Impultienda. Port" [ref=e346]'
+            - 'generic "4 Videos SK: EN CURSO" [ref=e347]'
+            - 'generic "5 Tienda contenido SK: OK con pendientes: 16 extras con entregable; 10 PDF IA (OB4,OB5,U1-U4,D1-D4) idioma SIN VERIFICAR (sin panel); D1-D3 libros propios, no union de U" [ref=e348]'
+            - 'generic "LIBRO-PRINCIPAL-SK: CARGADO (misy-sk.pdf: 2026-12-08" [ref=e349]'
+            - 'generic "3b Portada SK: APROBAR (typo corregido con PIL, vuelta 2; PDF md5 4194a541)" [ref=e350]'
+            - 'generic "TIENDA-SK: PENDIENTE (2026-12-09): HECHO: Clarity zqkkgol7us (proyecto unico, token, tiendas.json, configurar_tracking; ID visto en el checkout vivo); Stripe puede_cobrar; checkout ?country=SK vi" [ref=e351]'
+            - 'generic "6 Landing audit: MEJORAR (veredicto-tienda.md): 10 PDF sin probar, packs D1-D3, FAQ/testimonios viejos ocultos, checkout/postcompra sin ver (firecrawl sin creditos)" [ref=e352]'
+            - 'generic "7 Meta SK: ARMADA EN PAUSA, APROBAR; payload vivo VERDE; borradores []" [ref=e353]'
+          - paragraph [ref=e354]: "Terminado. ACTIVA (2026-12-09) | campana <ID> CP CEREBRO 2 ACTIVE, conjunto + 3/3 anuncios ACTIVE, sin rechazos (vigia) | tienda misy-sviatky: Clarity zqkkgol7us OK, checkout SK verificado (EUR, email+nombre+apellido, sin telefono/direccion), Stripe puede_cobrar | PENDIENTE (requiere login del panel con mail+contrasena de la cuenta duena, que Claude no ingresa): Utmiflow 5,2%, idioma de 10 PDF"
+          - paragraph [ref=e355]: "Espera de vos: PENDIENTE (requiere login del panel con mail+contrasena de la cuenta duena, que Claude no ingresa): Utmiflow 5,2%, idioma de 10 PDF IA extra, packs D1-D3 como union de U, FAQ/testimonios viejos ocultos, landing-auditor final. Cuenta Google \"fran"
+          - paragraph [ref=e356]: el trabajador quedo esperando (permiso o respuesta)
+          - paragraph [ref=e357]: "trabajador blocked · dueno: cerebro-ab ·"
+        - generic [ref=e358]:
+          - heading "Tablas y Bocados para las Fiestas - UCRANIA (ampliacion ADAPTADA)" [level=3] [ref=e359]
+          - paragraph [ref=e360]: "Pedido: ampliacion Tablas y Bocados ua"
+          - generic [ref=e361]:
+            - 'generic "0 Pre-vuelo: OK: plan 150 tiendas; duplicar_tienda SIN ALMACENAMIENTO -> crear_tienda; pasarela Stripe (precedente S/O UA); pixel <ID> visible en CP CEREBRO 2" [ref=e362]'
+            - 'generic "A Oferta UA: EN CURSO (oferta-ua.md)" [ref=e363]'
+            - 'generic "D Videos UA: VIDEOS-UA: OK ~/cerebro/_staging/oferta-tablas-fiestas-ua-2026-12-08/videos/UA-1.mp4 (8695901 B), videos/UA-2.mp4 (7708052 B), videos/UA-3.mp4 (674" [ref=e364]'
+          - paragraph [ref=e365]: "Terminado. LANZADA | avisos 09/12: subtitulos V1/V2 CORREGIDOS (UA-1b/UA-2b aprobados, anuncios <ID>/<ID> en pausa, cambio 00:00 10/12 tarea Cerebro-Cambio-Subs-UA, revisar meta/cambio-subs-00h.log) | PENDIENTE idioma 15 libros IA extra: panel Impultienda sin sesion en ambos Chrome, necesita login de Franco (una vez)"
+          - paragraph [ref=e366]: "Espera de vos: panel Impultienda sin sesion en ambos Chrome, necesita login de Franco (una vez)"
+          - paragraph [ref=e367]: el trabajador quedo esperando (permiso o respuesta)
+          - paragraph [ref=e368]: "trabajador blocked · dueno: cerebro-ab ·"
+        - generic [ref=e369]:
+          - heading "PRUEBA A caida" [level=3] [ref=e370]
+          - paragraph [ref=e371]: "Pedido: PRUEBA modo gerente a (se puede retirar)"
+          - generic [ref=e372]:
+            - 'generic "1 Arranque: EN CURSO" [ref=e373]'
+            - 'generic "2 Final: LISTO" [ref=e374]'
+          - paragraph [ref=e375]: Terminado. PRUEBA A OK
+          - paragraph [ref=e376]: "trabajador done (idle) · dueno: cerebro-53 ·"
+        - generic [ref=e377]:
+          - heading "PRUEBA B quieta" [level=3] [ref=e378]
+          - paragraph [ref=e379]: "Pedido: PRUEBA modo gerente b (se puede retirar)"
+          - generic [ref=e380]:
+            - 'generic "1 Arranque: EN CURSO" [ref=e381]'
+            - 'generic "2 Final: LISTO" [ref=e382]'
+          - paragraph [ref=e383]: Terminado. PRUEBA B OK
+          - paragraph [ref=e384]: "trabajador done (idle) · dueno: cerebro-53 ·"
+        - generic [ref=e385]:
+          - heading "PRUEBA C trabada" [level=3] [ref=e386]
+          - paragraph [ref=e387]: "Pedido: PRUEBA modo gerente c (se puede retirar)"
+          - generic [ref=e388]:
+            - 'generic "1 Arranque: EN CURSO" [ref=e389]'
+            - 'generic "2 Final: LISTO" [ref=e390]'
+          - paragraph [ref=e391]: Terminado. PRUEBA C OK
+          - paragraph [ref=e392]: el trabajador quedo esperando (permiso o respuesta)
+          - paragraph [ref=e393]: "trabajador blocked (idle) · dueno: cerebro-53 ·"
+    - generic [ref=e394]:
+      - heading "Pendientes viejos (de todos los chats) 30" [level=2] [ref=e395]:
+        - text: Pendientes viejos (de todos los chats)
+        - generic [ref=e396]: "30"
+      - table [ref=e398]:
+        - rowgroup [ref=e399]:
+          - row [ref=e400]:
+            - columnheader "Tema" [ref=e401]
+            - columnheader "Que falta" [ref=e402]
+            - columnheader "De quien" [ref=e403]
+          - row [ref=e404]:
+            - cell "tablas-fiestas" [ref=e405]
+            - 'cell "Tablas Japon: conectar cobro (Stripe), Clarity y Utmiflow, revisar libros extra y checkout JP, pasar clon-auditor y volver a prender la campana con inicio 00:00 AR." [ref=e406]'
+            - cell "claude" [ref=e407]
+          - row [ref=e408]:
+            - cell "ofertas-lanzadas-08-12" [ref=e409]
+            - 'cell "30 Noites Brasil: cargar el token CAPI en la tienda con el mismo script que funciono en Chequia y Japon y averiguar por que la campana activa no gasta." [ref=e410]'
+            - cell "claude" [ref=e411]
+          - row [ref=e412]:
+            - cell "ofertas-lanzadas-08-12" [ref=e413]
+            - 'cell "Carpeta de Emergencia Chequia: cargar 16 de 18 libros extra, dar de alta Clarity y prender la campana (esta en pausa) para que salga 10/12 00:00." [ref=e414]'
+            - cell "claude" [ref=e415]
+          - row [ref=e416]:
+            - cell "cuenta-meta" [ref=e417]
+            - cell "Terminar de pausar los 228 anuncios que nunca gastaron, dejar las 5 campanas con la pagina Good Life Today programadas para el 10/12 00:00 y decirle a Franco cuantos anuncios quedaron prendidos." [ref=e418]
+            - cell "claude" [ref=e419]
+          - row [ref=e420]:
+            - cell "ofertas-lanzadas-08-12" [ref=e421]
+            - cell "El 10/12 confirmar que se prendieron y Meta aprobo Mente Estoica Japon, Pesebre Chequia y Tablas Corea, y probar la entrega al comprador de Mente Estoica." [ref=e422]
+            - cell "claude" [ref=e423]
+          - row [ref=e424]:
+            - cell "cuenta-meta" [ref=e425]
+            - 'cell "El 10/12 medir con el dia completo si lo nuevo gasta (incluidas las campanas duplicadas de Chipre, Lituania, Estonia y Letonia con IA apagada: si siguen en 0 es entrega o cuenta, no la IA) y preparar el texto para la IA de soporte de Meta." [ref=e426]'
+            - cell "claude" [ref=e427]
+          - row [ref=e428]:
+            - cell "renovacion-creativos" [ref=e429]
+            - cell "Despues de las 00:00 del 10/12 revisar en Meta los 15 cambios de India, Ucrania y Grecia, anotarlos en el registro de pruebas y avisar a Franco en una linea." [ref=e430]
+            - cell "claude" [ref=e431]
+          - row [ref=e432]:
+            - cell "tablas-fiestas" [ref=e433]
+            - 'cell "Tablas Eslovaquia (activa): conectar Utmiflow, verificar idioma de 10 libros extra, packs D1-D3, vaciar FAQ y testimonios ocultos y pasar landing-auditor. Tablas Ucrania: verificar idioma de 15 libros IA extra y confirmar que la tarea de 00:00 del 10/12 cambio los subtitulos." [ref=e434]'
+            - cell "claude" [ref=e435]
+          - row [ref=e436]:
+            - cell "renovacion-creativos" [ref=e437]
+            - 'cell "La tarea diaria de renovaciones de las 01:50 no hizo nada (''NO ES TU CANDADO''): arreglarla para que corra sola aunque otro chat tenga la carpeta (regla 75) y verificar la proxima corrida." [ref=e438]'
+            - cell "claude" [ref=e439]
+          - row [ref=e440]:
+            - cell "mejoras-ia-anuncios" [ref=e441]
+            - 'cell "El anuncio ''PS - POV2 ads 3 IN'' (Idioma Ingles) sigue con multianunciante y Mejorar CTA prendidos despues de la tarea de las 00:00: corregirlo y avisar a Franco." [ref=e442]'
+            - cell "claude" [ref=e443]
+          - row [ref=e444]:
+            - cell "rechazos-y-vigia" [ref=e445]
+            - 'cell "Estonia corre con 2 de 4 anuncios: la apelacion de los anuncios 1 y 5 lleva 5 dias sin respuesta; si sigue asi, rehacerlos con el autor tapado como pidio Franco." [ref=e446]'
+            - cell "claude" [ref=e447]
+          - row [ref=e448]:
+            - cell "atencion-clientes" [ref=e449]
+            - 'cell "Estonia y Lituania no tienen los 2 bonos de regalo de Sabiduria Oculta que promete la landing: crear los 2 bonos en cada tienda y cargar los PDF, que ya estan hechos." [ref=e450]'
+            - cell "claude" [ref=e451]
+          - row [ref=e452]:
+            - cell "escala-y-replica" [ref=e453]
+            - cell "Llevar Biblia Etiopiana y Alma Gemela (Rumania) a 2 mercados mas, como pidio Franco para ofertas que vendieron (aperitivos ya se replico como Tablas de fiestas)." [ref=e454]
+            - cell "claude" [ref=e455]
+          - row [ref=e456]:
+            - cell "clarity" [ref=e457]
+            - cell "Regenerar la clave de Clarity de Serbia y Eslovaquia, que hoy muestran los datos de Bulgaria." [ref=e458]
+            - cell "claude" [ref=e459]
+          - row [ref=e460]:
+            - cell "aov-upsells-bumps" [ref=e461]
+            - cell "Poner el juego en los upsells de Bulgaria, Portugal y Paises Bajos (quedo para el robot de las 03:00) y confirmarlo en la version publicada." [ref=e462]
+            - cell "claude" [ref=e463]
+          - row [ref=e464]:
+            - cell "ofertas-lanzadas-08-12" [ref=e465]
+            - cell "Contar borradores en Meta de 30 Noites, Pesebre y Mente Estoica por Claude in Chrome (Graph no los ve), como dice la regla SEGURIDAD META." [ref=e466]
+            - cell "claude" [ref=e467]
+          - row [ref=e468]:
+            - cell "ebooks" [ref=e469]
+            - cell "Rehacer en collage los 8 libros extra de Tablas Corea y los adicionales de 30 Noites, que salieron en estilo por defecto." [ref=e470]
+            - cell "claude" [ref=e471]
+          - row [ref=e472]:
+            - cell "mantenimiento-cerebro" [ref=e473]
+            - 'cell "Corregir los moldes y notas que contradicen reglas nuevas (detalle en incongruencias): conversion por dominio en CLAUDE.md, meta-armador y clon-tienda; restos de las ''2 mejoras'' en meta-auditor, meta-armador y payload-dorado; downsell sin juego en postcompra-constructor; agente de comentarios que escala y notas de triage y Gmail viejas; notas viejas del bot y de BIDCAP; memoria e INDEX que mandan claude -p." [ref=e474]'
+            - cell "claude" [ref=e475]
+          - row [ref=e476]:
+            - cell "contracargos" [ref=e477]
+            - cell "Seguir el contracargo de Eslovaquia escalado en Whop hasta su cierre." [ref=e478]
+            - cell "claude" [ref=e479]
+          - row [ref=e480]:
+            - cell "renovacion-creativos" [ref=e481]
+            - cell "Con ventas reales, decidir si conviene renovar en campana nueva o con anuncios nuevos dentro de la vieja, y que hacer con los demas reemplazos que siguen en pausa (necesita OK de Franco por ser cambio masivo)." [ref=e482]
+            - cell "claude" [ref=e483]
+          - row [ref=e484]:
+            - cell "ampliacion-de-idioma" [ref=e485]
+            - 'cell "Revisiones de S/O atrasadas: comparar Italia normal contra BIDCAP en gasto, ventas y costo por venta (era 06/12); revisar Suiza + Austria, sobre todo si la tienda alemana con +35% vende (era 07/12); y revisar la campana arabe por pais (era 07/12)." [ref=e486]'
+            - cell "claude" [ref=e487]
+          - row [ref=e488]:
+            - cell "clonar-ofertas" [ref=e489]
+            - 'cell "Idioma de libros sin verificar: confirmar que los 13 libros de IA de Taiwan + Hong Kong salieron en chino y ver el checkout como comprador de cada uno; en Lituania mirar a ojo 5 paginas que el lector no pudo leer (libro II p23, p83, p108; libro I p23, p99)." [ref=e490]'
+            - cell "claude" [ref=e491]
+          - row [ref=e492]:
+            - cell "rechazos-y-vigia" [ref=e493]
+            - cell "Ver si la landing de Hungria sigue nombrando a un autor famoso en el bono; por la regla del 24/11 Claude lo saca solo." [ref=e494]
+            - cell "claude" [ref=e495]
+          - row [ref=e496]:
+            - cell "quiz" [ref=e497]
+            - cell "Pasar el quiz de Alma Gemela Rumania (sigue gastando) al molde v3 aprobado." [ref=e498]
+            - cell "claude" [ref=e499]
+          - row [ref=e500]:
+            - cell "pc-y-herramientas" [ref=e501]
+            - cell "Anotar en HOT y en el procedimiento de madrugada que el login de Claude vence el 2027-01-02 y a fines de diciembre dejarle a Franco el link listo para renovarlo; si vence, el bot, Telegram y el respaldo dejan de correr." [ref=e502]
+            - cell "claude" [ref=e503]
+          - row [ref=e504]:
+            - cell "mantenimiento-cerebro" [ref=e505]
+            - cell "Sacar las claves que quedaron dentro de archivos de _staging (piezas.json de 3 ofertas, crudos de una investigacion y una config vieja) y avisar a Franco cuales rotar (regla 6)." [ref=e506]
+            - cell "claude" [ref=e507]
+          - row [ref=e508]:
+            - cell "mantenimiento-cerebro" [ref=e509]
+            - 'cell "Pasar por auditor-aprendizajes con /aprende las 306 propuestas del aprendiz juntas en _staging/aprendiz-propuestas (57 de diciembre): guardar lo que falte y proponer archivar lo ya aplicado." [ref=e510]'
+            - cell "claude" [ref=e511]
+          - row [ref=e512]:
+            - cell "modo-gerente" [ref=e513]
+            - cell "Terminar las 5 fases del modo gerente (memoria de chats, torre, vigilante y guardado automatico, pruebas de fallas, prueba real) y sugerir que chats cerrar." [ref=e514]
+            - cell "claude" [ref=e515]
+          - row [ref=e516]:
+            - cell "mantenimiento-cerebro" [ref=e517]
+            - 'cell "Compactar el INDEX de lecciones antes de sumarle mas: quedo a 0,8 KB del tope de 40 KB." [ref=e518]'
+            - cell "claude" [ref=e519]
+          - row [ref=e520]:
+            - cell "impul-pay-stripe" [ref=e521]
+            - 'cell "Cobros: cuando Franco elija, pasar las tiendas elegidas de Impul Pay a Stripe una por una, probar checkout del pais y un upsell y comparar a los 7 dias; el 19/12 repetir la comparacion de cobros Stripe contra Impul Pay; y confirmar con una venta real la comision de Whop (la regla 29 la da como 2,5% sin confirmar)." [ref=e522]'
+            - cell "claude" [ref=e523]
+    - generic [ref=e524]:
+      - heading "Chats abiertos 13" [level=2] [ref=e525]:
+        - text: Chats abiertos
+        - generic [ref=e526]: "13"
+      - table [ref=e528]:
+        - rowgroup [ref=e529]:
+          - row [ref=e530]:
+            - columnheader "Chat" [ref=e531]
+            - columnheader "Tema y en que quedo" [ref=e532]
+            - columnheader "Se puede cerrar" [ref=e533]
+          - row [ref=e534]:
+            - cell "cerebro-53 Modo GERENTE, torre de control" [ref=e535]: cerebro-53Modo GERENTE, torre de control
+            - 'cell "modo-gerente: A medias: construccion recien iniciada, un parche por script fallo y se iba a rehacer con edicion directa de dos archivos. sin leer todavia" [ref=e536]': "modo-gerente: A medias: construccion recien iniciada, un parche por script fallo y se iba a rehacer con edicion directa de dos archivos.sin leer todavia"
+            - cell "No esta trabajando" [ref=e537]:
+              - generic [ref=e538]: "No"
+              - text: esta trabajando
+          - row [ref=e539]:
+            - cell "cerebro-f2 Análisis de caída en anuncios" [ref=e540]: cerebro-f2Análisis de caída en anuncios
+            - 'cell "campanas-nuevas-no-gastan: A medias: se estaba pausando 228 anuncios y se mandaron a armar 5 campanas PAGINA NUEVA para el 10/12 a las 00:00; causa real sin confirmar. sin leer todavia" [ref=e541]': "campanas-nuevas-no-gastan: A medias: se estaba pausando 228 anuncios y se mandaron a armar 5 campanas PAGINA NUEVA para el 10/12 a las 00:00; causa real sin confirmar.sin leer todavia"
+            - cell "No se uso hace menos de 3 horas" [ref=e542]:
+              - generic [ref=e543]: "No"
+              - text: se uso hace menos de 3 horas
+          - row [ref=e544]:
+            - cell "cerebro-38 Competidor Mentis Classics" [ref=e545]: cerebro-38Competidor Mentis Classics
+            - 'cell "la-mente-estoica: Hecho y verificado por Claude: campana programada con tarea que la prende a las 00:00, pixel con token, libros extra revisados y bonos sobrantes borrados. leido por la memoria" [ref=e546]': "la-mente-estoica: Hecho y verificado por Claude: campana programada con tarea que la prende a las 00:00, pixel con token, libros extra revisados y bonos sobrantes borrados.leido por la memoria"
+            - cell "No tiene 5 mensaje(s) tuyos sin guardar en el cerebro" [ref=e547]:
+              - generic [ref=e548]: "No"
+              - text: tiene 5 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e549]:
+            - cell "cerebro-04 Optimizar bot Luca y cerebro" [ref=e550]: cerebro-04Optimizar bot Luca y cerebro
+            - 'cell "bot-luca: A medias: bot corregido, pendientes HOT, orden de reglas, revisar skills y agentes, y que Japon y Corea puedan cobrar; Eslovaquia la lleva otro chat. leido por la memoria" [ref=e551]': "bot-luca: A medias: bot corregido, pendientes HOT, orden de reglas, revisar skills y agentes, y que Japon y Corea puedan cobrar; Eslovaquia la lleva otro chat.leido por la memoria"
+            - cell "No tiene 2 mensaje(s) tuyos sin guardar en el cerebro" [ref=e552]:
+              - generic [ref=e553]: "No"
+              - text: tiene 2 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e554]:
+            - cell "cerebro-58 Pesebre de Navidad a Crochet" [ref=e555]: cerebro-58Pesebre de Navidad a Crochet
+            - 'cell "pesebre-crochet: Hecho segun el informe de la sesion que la armo; Claude no abrio Meta para verificar la campana, solo CAPI y Utmiflow en Impultienda. leido por la memoria" [ref=e556]': "pesebre-crochet: Hecho segun el informe de la sesion que la armo; Claude no abrio Meta para verificar la campana, solo CAPI y Utmiflow en Impultienda.leido por la memoria"
+            - cell "No tiene 4 mensaje(s) tuyos sin guardar en el cerebro" [ref=e557]:
+              - generic [ref=e558]: "No"
+              - text: tiene 4 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e559]:
+            - cell "cerebro-ab Ampliación oferta bandejas Navidad a mercados" [ref=e560]: cerebro-abAmpliación oferta bandejas Navidad a mercados
+            - 'cell "tablas-fiestas: A medias: 2 de 5 campanas salieron; Claude reactivo trabajadores para Japon, Eslovaquia, Corea y Ucrania y no estaba verificado que terminaran. leido por la memoria" [ref=e561]': "tablas-fiestas: A medias: 2 de 5 campanas salieron; Claude reactivo trabajadores para Japon, Eslovaquia, Corea y Ucrania y no estaba verificado que terminaran.leido por la memoria"
+            - cell "No tiene 1 mensaje(s) tuyos sin guardar en el cerebro" [ref=e562]:
+              - generic [ref=e563]: "No"
+              - text: tiene 1 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e564]:
+            - cell "cerebro-4a Competidores Carpeta de Emergencia Familiar" [ref=e565]: cerebro-4aCompetidores Carpeta de Emergencia Familiar
+            - 'cell "carpeta-emergencia-familiar: A medias: la sesion de fondo seguia armando la oferta (pixel, 3 videos, 18 libros extra, Clarity, auditorias) y Claude prometio avisar cuando la campana estuviera publicada. leido por la memoria" [ref=e566]': "carpeta-emergencia-familiar: A medias: la sesion de fondo seguia armando la oferta (pixel, 3 videos, 18 libros extra, Clarity, auditorias) y Claude prometio avisar cuando la campana estuviera publicada.leido por la memoria"
+            - 'cell "No es dueno de un trabajo en curso: carpeta-emergencia-familiar (modelada de walkwithl" [ref=e567]':
+              - generic [ref=e568]: "No"
+              - text: "es dueno de un trabajo en curso: carpeta-emergencia-familiar (modelada de walkwithl"
+          - row [ref=e569]:
+            - cell "cerebro-65 Caza de productos digitales ganadores" [ref=e570]: cerebro-65Caza de productos digitales ganadores
+            - 'cell "investigacion-ofertas: hecho: ultimo intercambio entrego los 5 prompts; Franco debe pegarlos en chats nuevos. Firecrawl tenia las 4 cuentas en 0 creditos. leido por la memoria" [ref=e571]': "investigacion-ofertas: hecho: ultimo intercambio entrego los 5 prompts; Franco debe pegarlos en chats nuevos. Firecrawl tenia las 4 cuentas en 0 creditos.leido por la memoria"
+            - cell "No tiene 7 mensaje(s) tuyos sin guardar en el cerebro" [ref=e572]:
+              - generic [ref=e573]: "No"
+              - text: tiene 7 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e574]:
+            - cell "cerebro-8d Intolerancia a la lactosa" [ref=e575]: cerebro-8dIntolerancia a la lactosa
+            - 'cell "recetario-bebes-sin-leche: Prompt entregado y guardado en la carpeta de investigacion; Franco debe pegarlo en un chat nuevo. Veredicto amarillo (hueco sin prueba directa en espanol), prueba con 15 USD por dia. leido por la memoria" [ref=e576]': "recetario-bebes-sin-leche: Prompt entregado y guardado en la carpeta de investigacion; Franco debe pegarlo en un chat nuevo. Veredicto amarillo (hueco sin prueba directa en espanol), prueba con 15 USD por dia.leido por la memoria"
+            - cell "No tiene 1 mensaje(s) tuyos sin guardar en el cerebro" [ref=e577]:
+              - generic [ref=e578]: "No"
+              - text: tiene 1 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e579]:
+            - cell "cerebro-c7 Insuficiencia cardíaca" [ref=e580]: cerebro-c7Insuficiencia cardíaca
+            - 'cell "insuficiencia-cardiaca: A medias: investigacion guardada, esperando que Franco elija seguir (esperar a que vuelvan los creditos), apostar ya o dejar el nicho. leido por la memoria" [ref=e581]': "insuficiencia-cardiaca: A medias: investigacion guardada, esperando que Franco elija seguir (esperar a que vuelvan los creditos), apostar ya o dejar el nicho.leido por la memoria"
+            - 'cell "No quedo a medias: A medias: investigacion guardada, esperando que Franco elija seguir (esperar a que vuelvan" [ref=e582]':
+              - generic [ref=e583]: "No"
+              - text: "quedo a medias: A medias: investigacion guardada, esperando que Franco elija seguir (esperar a que vuelvan"
+          - row [ref=e584]:
+            - cell "cerebro-00 Fondos pendientes en recargas WHOP" [ref=e585]: cerebro-00Fondos pendientes en recargas WHOP
+            - 'cell "impul-pay-stripe: esperando a Franco: Claude dejo el informe y pregunto que tiendas pasar a Stripe (recomienda Hungria, Grecia y Chequia primero); no se cambio nada. leido por la memoria" [ref=e586]': "impul-pay-stripe: esperando a Franco: Claude dejo el informe y pregunto que tiendas pasar a Stripe (recomienda Hungria, Grecia y Chequia primero); no se cambio nada.leido por la memoria"
+            - cell "No tiene 9 mensaje(s) tuyos sin guardar en el cerebro" [ref=e587]:
+              - generic [ref=e588]: "No"
+              - text: tiene 9 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e589]:
+            - cell "cerebro-82 Limpieza de disco duro" [ref=e590]: cerebro-82Limpieza de disco duro
+            - 'cell "limpieza-disco-icloud: a medias: la copia del iPhone (120.759 archivos, 33,5 GB) estaba copiada a iCloud pero subiendo muy lento; falta que termine de subir, verificar archivo por archivo y borrar el original, y subir por tandas el resto. leido por la memoria" [ref=e591]': "limpieza-disco-icloud: a medias: la copia del iPhone (120.759 archivos, 33,5 GB) estaba copiada a iCloud pero subiendo muy lento; falta que termine de subir, verificar archivo por archivo y borrar el original, y subir por tandas el resto.leido por la memoria"
+            - cell "No tiene 20 mensaje(s) tuyos sin guardar en el cerebro" [ref=e592]:
+              - generic [ref=e593]: "No"
+              - text: tiene 20 mensaje(s) tuyos sin guardar en el cerebro
+          - row [ref=e594]:
+            - cell "cerebro-95 Reflujo estomacal" [ref=e595]: cerebro-95Reflujo estomacal
+            - 'cell "reflujo-estomacal: Hecho: veredicto dado, sin decision de Franco registrada en este tramo. leido por la memoria" [ref=e596]': "reflujo-estomacal: Hecho: veredicto dado, sin decision de Franco registrada en este tramo.leido por la memoria"
+            - cell "Si quieto, sin trabajo vivo y todo guardado" [ref=e597]:
+              - generic [ref=e598]: Si
+              - text: quieto, sin trabajo vivo y todo guardado
+    - generic [ref=e599]:
+      - generic [ref=e600]:
+        - heading "Aprendido hoy 6" [level=2] [ref=e601]:
+          - text: Aprendido hoy
+          - generic [ref=e602]: "6"
+        - table [ref=e604]:
+          - rowgroup [ref=e605]:
+            - row [ref=e606]:
+              - cell "leccion" [ref=e607]
+              - cell "respuesta completa a la primera 04-lecciones/2026-12-09-respuesta-completa-a-la-primera.md" [ref=e609]: respuesta completa a la primera04-lecciones/2026-12-09-respuesta-completa-a-la-primera.md
+            - row [ref=e610]:
+              - cell "regla" [ref=e611]
+              - 'cell "2026-12-09 14:32 Regla 45: protecciones del bot (dias sin gasto no cuentan, ROAS total >=1,5 protege, 2+ ventas = VALE REPLICAR); regla 60 incluye CP CEREBRO 2; regla 65: campana armada en pausa por b 02-notas/claude-md-texto-movido-2026-11-19.md" [ref=e613]': "2026-12-09 14:32 Regla 45: protecciones del bot (dias sin gasto no cuentan, ROAS total >=1,5 protege, 2+ ventas = VALE REPLICAR); regla 60 incluye CP CEREBRO 2; regla 65: campana armada en pausa por b02-notas/claude-md-texto-movido-2026-11-19.md"
+            - row [ref=e614]:
+              - cell "regla" [ref=e615]
+              - 'cell "2026-12-09 18:51 CLAUDE.md ordenado: reglas 71 y 73-75 movidas a su lugar (1..75 ascendente dentro de Reglas duras), texto y numeros sin cambios. 02-notas/claude-md-texto-movido-2026-11-19.md" [ref=e617]': "2026-12-09 18:51 CLAUDE.md ordenado: reglas 71 y 73-75 movidas a su lugar (1..75 ascendente dentro de Reglas duras), texto y numeros sin cambios.02-notas/claude-md-texto-movido-2026-11-19.md"
+            - row [ref=e618]:
+              - cell "regla" [ref=e619]
+              - 'cell "2026-12-09 18:51 CRITERIO GANADORA (Franco): ROAS real >=1,8 (antes >=2; reemplaza \"ganadora en RO = ROAS>=3 replica en todos, 2-3 solo GR/HU/CZ\"); 1,12-1,8 con ventas = SENAL, probar en 2 mercados ma 02-notas/claude-md-texto-movido-2026-11-19.md" [ref=e621]': "2026-12-09 18:51 CRITERIO GANADORA (Franco): ROAS real >=1,8 (antes >=2; reemplaza \"ganadora en RO = ROAS>=3 replica en todos, 2-3 solo GR/HU/CZ\"); 1,12-1,8 con ventas = SENAL, probar en 2 mercados ma02-notas/claude-md-texto-movido-2026-11-19.md"
+            - row [ref=e622]:
+              - cell "regla" [ref=e623]
+              - cell "2026-12-09 18:51 1-1-5 aclarado como SOLO renovaciones de ofertas escaladas (Ofertas NUEVAS y regla 44 decian \"1-1-3 hasta que Franco diga 1-1-5\"). 02-notas/claude-md-texto-movido-2026-11-19.md" [ref=e625]: 2026-12-09 18:51 1-1-5 aclarado como SOLO renovaciones de ofertas escaladas (Ofertas NUEVAS y regla 44 decian "1-1-3 hasta que Franco diga 1-1-5").02-notas/claude-md-texto-movido-2026-11-19.md
+            - row [ref=e626]:
+              - cell "regla" [ref=e627]
+              - 'cell "2026-12-09 20:05 Regla 76 nueva RESPUESTA COMPLETA A LA PRIMERA (Franco): 4 pasadas antes de ''listo''; hook-completitud.py en Stop. 02-notas/claude-md-texto-movido-2026-11-19.md" [ref=e629]': "2026-12-09 20:05 Regla 76 nueva RESPUESTA COMPLETA A LA PRIMERA (Franco): 4 pasadas antes de 'listo'; hook-completitud.py en Stop.02-notas/claude-md-texto-movido-2026-11-19.md"
+      - generic [ref=e630]:
+        - heading "Sin guardar (tiene que estar en 0) 18" [level=2] [ref=e631]:
+          - text: Sin guardar (tiene que estar en 0)
+          - generic [ref=e632]: "18"
+        - table [ref=e634]:
+          - rowgroup [ref=e635]:
+            - row [ref=e636]:
+              - cell "cerebro-ab" [ref=e637]
+              - cell "hace todo eso vos, porque tenes los permisos y te corresponde a vos" [ref=e638]
+            - row [ref=e639]:
+              - cell "cerebro-58" [ref=e640]
+              - 'cell "modela \"Pesebre de Navidad a Crochet\" Nombre (fijo): \"Pesebre de Navidad a Crochet\" (traducido fiel). Promesa (fija): \"Patrones paso a paso con fotos para tejer el pesebre completo, figura por figura, aunque seas principiante: tu primera f" [ref=e641]'
+            - row [ref=e642]:
+              - cell "cerebro-58" [ref=e643]
+              - cell "Terminá de hacer todo lo que tenés que hacer, no dejes nada a medias y avísame cuando la oferta quede subida y lista programada para mañana en la CP Cerebro 2." [ref=e644]
+            - row [ref=e645]:
+              - cell "cerebro-58" [ref=e646]
+              - cell "hace todo vos, porque te corresponde y tenes el permiso y la orden de hacerlo." [ref=e647]
+            - row [ref=e648]:
+              - cell "cerebro-58" [ref=e649]
+              - cell "ya esta iniciada la sesion, simplemente avisame cuando este todo terminado bien sin errores" [ref=e650]
+            - row [ref=e651]:
+              - cell "cerebro-38" [ref=e652]
+              - 'cell "modela \"La Mente Estoica\" Nombre (fijo): \"La Mente Estoica\" (traducido fiel a japones). Promesa (fija): \"6 libros: Marco Aurelio, Séneca y Epicteto explicados en simple, más 3 guías prácticas para estar en calma y con disciplina en solo 10" [ref=e653]'
+            - row [ref=e654]:
+              - cell "cerebro-38" [ref=e655]
+              - cell "Fíjate que me parece que esta oferta no quedó completa. Resolvé todo lo que haya que resolver y lanzala, programándola para mañana, para que quede perfecta. Sin errores ni a medias." [ref=e656]
+            - row [ref=e657]:
+              - cell "cerebro-38" [ref=e658]
+              - cell "Avísame cuando la oferta quede lista, perfecta, no a medias y programada para mañana." [ref=e659]
+            - row [ref=e660]:
+              - cell "cerebro-38" [ref=e661]
+              - cell "abrime el nav de trabajo que inicio sesión en impultienda. pero cerra todo lo que no uses antes" [ref=e662]
+            - row [ref=e663]:
+              - cell "cerebro-38" [ref=e664]
+              - cell "avisame cuando quede lanzada" [ref=e665]
+            - row [ref=e666]:
+              - cell "cerebro-4a" [ref=e667]
+              - 'cell "modela \"Mi Carpeta de Emergencia Familiar\" Nombre (fijo): \"Mi Carpeta de Emergencia Familiar\" (traducido fiel al idioma rumano). Promesa (fija): \"Todo lo que tu familia necesitaría encontrar si te pasa algo, en un solo lugar: listo en 5 mi" [ref=e668]'
+            - row [ref=e669]:
+              - cell "cerebro-4a" [ref=e670]
+              - cell "Este chat me dio un error de Claude. Quiero que te fijes, lo resuelvas y termines esta oferta y la programes para mañana en la CP Cerebro 2. pero que quede lista perfecta, no a medias." [ref=e671]
+            - row [ref=e672]:
+              - cell "cerebro-4a" [ref=e673]
+              - cell "avisame cuando este lista completa y terminada la oferta ya subida y programada" [ref=e674]
+            - row [ref=e675]:
+              - cell "cerebro-65" [ref=e676]
+              - cell "Ahora que en todo este chat ya hicimos una investigación profunda para cazar ofertas ganadoras de Navidad, quiero que ahora busques 10 ofertas más ganadoras de Navidad para lanzar ya mismo, que no se repita con las que ya me dijiste. Invest" [ref=e677]
+            - row [ref=e678]:
+              - cell "cerebro-65" [ref=e679]
+              - cell "vamos con las ofertas 2, 3, 5, 7, 9. pero fijate que es lo que realmente funciona para cada oferta porque no quiero irme de los ángulos que más funcionan. así que investiga bien todo o agregalo al prompt de cada oferta así la hacemos bien." [ref=e680]
+            - row [ref=e681]:
+              - cell "cerebro-8d" [ref=e682]
+              - cell "entonces hay un hueco en el mercado con esto. por eso quiero que la desarrollemos. ayudame modelando a los brasileros y todos los que vendan cosas similares a esto. pero quiero anicharme a esto. y hacer un recetario específico para bebes co" [ref=e683]
+            - row [ref=e684]:
+              - cell "cerebro-04" [ref=e685]
+              - 'cell "[pegado] Falta que termine el agente del bot. Mientras tanto, una pregunta: \"La ampliación automática de idioma hoy se dispara con ROAS 2 o más y 3 ventas. ¿La bajo a 1,8 para que coincida con el criterio nuevo de ganadora?\" Sí, 1,8 (rec" [ref=e686]'
+            - row [ref=e687]:
+              - cell "cerebro-04" [ref=e688]
+              - cell "Te hago una pregunta, ¿estás seguro que esto de Eslovaquia no se está haciendo en otro chat ahora? Revisalo y fíjate." [ref=e689]
+    - generic [ref=e690]:
+      - generic [ref=e691]:
+        - heading "El vigilante resolvio solo hoy 14" [level=2] [ref=e692]:
+          - text: El vigilante resolvio solo hoy
+          - generic [ref=e693]: "14"
+        - table [ref=e695]:
+          - rowgroup [ref=e696]:
+            - row [ref=e697]:
+              - cell "2026-12-09 20:54:34" [ref=e698]
+              - cell "Trabajador quieto solo aviso (sin actuar)" [ref=e699]: Trabajador quietosolo aviso (sin actuar)
+            - row [ref=e700]:
+              - cell "2026-12-09 20:54:17" [ref=e701]
+              - cell "Trabajador caido la retome con su memoria (intento 1)" [ref=e702]: Trabajador caidola retome con su memoria (intento 1)
+            - row [ref=e703]:
+              - cell "2026-12-09 20:54:17" [ref=e704]
+              - cell "Orden sin dueno pasada al gerente (la ve en su proximo mensaje)" [ref=e705]: Orden sin duenopasada al gerente (la ve en su proximo mensaje)
+            - row [ref=e706]:
+              - cell "2026-12-09 20:54:01" [ref=e707]
+              - cell "Trabajador trabado lo retome con la orden de cambiar de enfoque (intento 2)" [ref=e708]: Trabajador trabadolo retome con la orden de cambiar de enfoque (intento 2)
+            - row [ref=e709]:
+              - cell "2026-12-09 20:54:01" [ref=e710]
+              - cell "Trabajador trabado lo retome con la orden de cambiar de enfoque (intento 1)" [ref=e711]: Trabajador trabadolo retome con la orden de cambiar de enfoque (intento 1)
+            - row [ref=e712]:
+              - cell "2026-12-09 20:47:45" [ref=e713]
+              - cell "Trabajador quieto lo frene y lo retome con su memoria (intento 1)" [ref=e714]: Trabajador quietolo frene y lo retome con su memoria (intento 1)
+            - row [ref=e715]:
+              - cell "2026-12-09 20:45:24" [ref=e716]
+              - cell "Trabajador caido la retome con su memoria (intento 1)" [ref=e717]: Trabajador caidola retome con su memoria (intento 1)
+            - row [ref=e718]:
+              - cell "2026-12-09 20:45:24" [ref=e719]
+              - cell "Trabajador duplicado frene 1 copia(s) y deje la que figura en trabajador.txt" [ref=e720]: Trabajador duplicadofrene 1 copia(s) y deje la que figura en trabajador.txt
+            - row [ref=e721]:
+              - cell "2026-12-09 20:45:24" [ref=e722]
+              - cell "Trabajador quiso tocar reglas el hook lo freno; debe proponer en _staging/aprendiz-propuestas" [ref=e723]: Trabajador quiso tocar reglasel hook lo freno; debe proponer en _staging/aprendiz-propuestas
+            - row [ref=e724]:
+              - cell "2026-12-09 20:45:24" [ref=e725]
+              - cell "Trabajador quiso tocar reglas el hook lo freno; debe proponer en _staging/aprendiz-propuestas" [ref=e726]: Trabajador quiso tocar reglasel hook lo freno; debe proponer en _staging/aprendiz-propuestas
+            - row [ref=e727]:
+              - cell "2026-12-09 20:45:24" [ref=e728]
+              - cell "Trabajador quiso tocar reglas el hook lo freno; debe proponer en _staging/aprendiz-propuestas" [ref=e729]: Trabajador quiso tocar reglasel hook lo freno; debe proponer en _staging/aprendiz-propuestas
+            - row [ref=e730]:
+              - cell "2026-12-09 20:41:13" [ref=e731]
+              - 'cell "Campana en cuenta equivocada aviso al gerente: revisar antes de que gaste" [ref=e732]': "Campana en cuenta equivocadaaviso al gerente: revisar antes de que gaste"
+            - row [ref=e733]:
+              - cell "2026-12-09 20:41:13" [ref=e734]
+              - cell "Dos chats en la misma tienda el candado de oferta frena al segundo; aviso al gerente para ordenar" [ref=e735]: Dos chats en la misma tiendael candado de oferta frena al segundo; aviso al gerente para ordenar
+            - row [ref=e736]:
+              - cell "2026-12-09 20:41:13" [ref=e737]
+              - cell "Orden sin dueno pasada al gerente (la ve en su proximo mensaje)" [ref=e738]: Orden sin duenopasada al gerente (la ve en su proximo mensaje)
+      - generic [ref=e739]:
+        - heading "Bot Luca 58" [level=2] [ref=e740]:
+          - text: Bot Luca
+          - generic [ref=e741]: "58"
+        - generic [ref=e742]:
+          - heading "Bot de Luca · 2026-12-09 01:12 · modo VIVO · cuenta act_<CUENTA_META>" [level=3] [ref=e743]
+          - paragraph [ref=e744]: "ESPERAR: 35 · EN PRUEBA: 1 · GANA: 14 · GANADORA: 4 · APAGAR: 2 · ESCALAR: 1 · BIDCAP: 1"
+          - paragraph [ref=e745]: "APAGAR Israel S/O - 27/11/26: sin ganancia (ROAS <= 1.12). 4d: gasto 455.93 USD, 10 ventas Impultienda, ROAS real 0.91 -> pausada (releido: PAUSED)"
+          - paragraph [ref=e746]: "ESCALAR Idioma Checo S/O - 29/11/26: ROAS 2.40 con 6 ventas en 3 dias: +20%. 3d: gasto 74.17 USD, 6 ventas Impultienda, ROAS real 2.40 -> presupuesto 30.00 -> 36.00 USD/dia"
+          - paragraph [ref=e747]: "APAGAR Serbia S/O - 28/11/26: sin ganancia (ROAS <= 1.12). 4d: gasto 240.51 USD, 8 ventas Impultienda, ROAS real 1.08 -> pausada (releido: PAUSED)"
+    - generic [ref=e748]:
+      - heading "Tareas automaticas 26" [level=2] [ref=e749]:
+        - text: Tareas automaticas
+        - generic [ref=e750]: "26"
+      - group [ref=e751]:
+        - 'generic "Con problema: MejorasIA-Idioma-0912 (ver lista)" [ref=e752] [cursor=pointer]'
+    - generic [ref=e753]:
+      - heading "Mapa por tema (memoria de todos los chats) 43" [level=2] [ref=e754]:
+        - text: Mapa por tema (memoria de todos los chats)
+        - generic [ref=e755]: "43"
+      - group [ref=e756]:
+        - generic "Ver 43 temas" [ref=e757] [cursor=pointer]
+    - paragraph [ref=e758]: "Cambios sin guardar en git: 2030 · ultimo guardado: 2026-12-09 20:11|orden: esfuerzo recomendado por modelo en el diseno del modo GERENTE · memoria: 334 chats leidos de 991 sesiones · interruptor: registro, vigilante_avisa, bloqueo_trabajadores, sin_duplicados"

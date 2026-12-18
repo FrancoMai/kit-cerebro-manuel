@@ -1,0 +1,1597 @@
+- generic [active] [ref=f9e1]:
+  - navigation [ref=f9e2]:
+    - button "Inicio 2" [ref=f9e3] [cursor=pointer]:
+      - text: Inicio
+      - generic [ref=f9e6]: "2"
+    - button "Ventas" [ref=f9e7] [cursor=pointer]
+    - button "Paises" [ref=f9e10] [cursor=pointer]
+    - button "Ideas" [ref=f9e13] [cursor=pointer]
+    - button "Campanas" [ref=f9e16] [cursor=pointer]
+    - button "Globo" [ref=f9e19] [cursor=pointer]
+    - button "Chats" [ref=f9e22] [cursor=pointer]
+  - main [ref=f9e25]:
+    - generic [ref=f9e26]:
+      - heading "Ideas" [level=1] [ref=f9e27]
+      - generic [ref=f9e28]: al dia 17:11
+    - generic [ref=f9e29]:
+      - generic [ref=f9e31]:
+        - combobox [ref=f9e32]:
+          - option "Todos los origenes" [selected]
+          - option "Modelando a nosotros"
+          - option "Modelando a otros"
+          - option "Mis ideas"
+        - combobox [ref=f9e33]:
+          - option "Todos los nichos" [selected]
+          - option "belleza / peluqueria"
+          - option "desarrollo personal / estoicismo"
+          - option "educacion / padres"
+          - option "esoterico / espiritual"
+          - option "examenes / transporte"
+          - option "familia / cuidado de mayores"
+          - option "fitness / entrenadores"
+          - option "hobby / asado y parrillas"
+          - option "hobby / carpinteria"
+          - option "hobby / relojeria"
+          - option "idiomas / migrantes con trabajo"
+          - option "manualidades / crochet"
+          - option "negocios / pymes"
+          - option "oficios / calefaccion"
+          - option "oficios / electricidad"
+          - option "oficios / masaje terapeutico"
+          - option "oficios / normativa"
+          - option "oficios / seguridad incendio"
+          - option "recetas / fiestas"
+          - option "religion / Biblia"
+          - option "salud / dieta"
+          - option "salud / dolor fisico"
+          - option "salud / recetas"
+          - option "salud / suelo pelvico"
+          - option "software / arquitectura"
+        - combobox [ref=f9e34]:
+          - option "Todos los mercados" [selected]
+          - option "Argentina"
+          - option "Austria"
+          - option "Brasil"
+          - option "Suiza"
+          - option "Chequia"
+          - option "Alemania"
+          - option "España"
+          - option "Francia"
+          - option "Reino Unido"
+          - option "Grecia"
+          - option "Hungría"
+          - option "Italia"
+          - option "Japón"
+          - option "Corea del Sur"
+          - option "México"
+          - option "Polonia"
+          - option "Portugal"
+          - option "Rumanía"
+          - option "Eslovaquia"
+          - option "Ucrania"
+          - option "Estados Unidos"
+      - generic [ref=f9e35]:
+        - generic [ref=f9e36]:
+          - generic [ref=f9e37]: Modelando a nosotros
+          - generic [ref=f9e38]: 0%
+          - generic [ref=f9e39]: 0 ganadoras de 49 lanzadas
+        - generic [ref=f9e40]:
+          - generic [ref=f9e41]: Modelando a otros
+          - generic [ref=f9e42]: 8%
+          - generic [ref=f9e43]: 2 ganadoras de 25 lanzadas
+        - generic [ref=f9e44]:
+          - generic [ref=f9e45]: Mis ideas
+          - generic [ref=f9e46]: 33%
+          - generic [ref=f9e47]: 1 ganadoras de 3 lanzadas
+      - group [ref=f9e48]:
+        - generic "Acierto por nicho y por mercado" [ref=f9e49] [cursor=pointer]
+      - heading "Modelando a nosotros 5" [level=2] [ref=f9e50]:
+        - text: Modelando a nosotros
+        - generic [ref=f9e51]: "5"
+      - generic [ref=f9e52]: esoterico / espiritual
+      - generic [ref=f9e54]:
+        - generic [ref=f9e55]: Puntaje 27
+        - generic [ref=f9e57]: Oferta base
+        - heading "Sabiduria Oculta (variantes de subnicho)" [level=3] [ref=f9e58]
+        - generic [ref=f9e59]: Pack de libros de sabiduria antigua
+        - generic [ref=f9e60]:
+          - text: propio · - anuncios · 93 dias ·
+          - link "ver fuente" [ref=f9e61] [cursor=pointer]:
+            - /url: /_staging/torre/ofertas.json%20(Impultienda):%20Japon%2048%20ventas%20ROAS%201,56;%20Francia%20185%20ventas
+        - generic [ref=f9e62]: esoterico / espiritual ·
+        - generic [ref=f9e63]: Variantes (marca las que quieras)
+        - generic [ref=f9e64] [cursor=pointer]:
+          - checkbox "Sabiduria Antigua para Duenos de Negocio Decidir con calma bajo presion con 30 lecciones antiguas 27 Por que" [ref=f9e65]
+          - generic [ref=f9e66]:
+            - text: Sabiduria Antigua para Duenos de Negocio
+            - generic [ref=f9e67]: Decidir con calma bajo presion con 30 lecciones antiguas
+            - generic [ref=f9e68]: "27"
+            - group [ref=f9e72]:
+              - generic "Por que" [ref=f9e73]
+        - generic [ref=f9e74] [cursor=pointer]:
+          - checkbox "Sabiduria Antigua para el Duelo Atravesar una perdida con textos que consolaron por siglos 27 Por que" [ref=f9e75]
+          - generic [ref=f9e76]:
+            - text: Sabiduria Antigua para el Duelo
+            - generic [ref=f9e77]: Atravesar una perdida con textos que consolaron por siglos
+            - generic [ref=f9e78]: "27"
+            - group [ref=f9e82]:
+              - generic "Por que" [ref=f9e83]
+        - generic [ref=f9e84] [cursor=pointer]:
+          - checkbox "Secretos Antiguos del Amor Duradero Lo que las tradiciones antiguas ensenan para que la pareja dure 27 Por que" [ref=f9e85]
+          - generic [ref=f9e86]:
+            - text: Secretos Antiguos del Amor Duradero
+            - generic [ref=f9e87]: Lo que las tradiciones antiguas ensenan para que la pareja dure
+            - generic [ref=f9e88]: "27"
+            - group [ref=f9e92]:
+              - generic "Por que" [ref=f9e93]
+        - generic [ref=f9e94] [cursor=pointer]:
+          - checkbox "Sabiduria Antigua del Dinero Principios de prosperidad de los textos antiguos 27 Por que" [ref=f9e95]
+          - generic [ref=f9e96]:
+            - text: Sabiduria Antigua del Dinero
+            - generic [ref=f9e97]: Principios de prosperidad de los textos antiguos
+            - generic [ref=f9e98]: "27"
+            - group [ref=f9e102]:
+              - generic "Por que" [ref=f9e103]
+        - generic [ref=f9e104] [cursor=pointer]:
+          - checkbox "Remedios de los Monasterios Lo que los monjes usaban para la salud 27 Por que" [ref=f9e105]
+          - generic [ref=f9e106]:
+            - text: Remedios de los Monasterios
+            - generic [ref=f9e107]: Lo que los monjes usaban para la salud
+            - generic [ref=f9e108]: "27"
+            - group [ref=f9e112]:
+              - generic "Por que" [ref=f9e113]
+        - generic [ref=f9e114]:
+          - button "Lanzar para manana" [ref=f9e115] [cursor=pointer]
+          - generic [ref=f9e116]:
+            - textbox [ref=f9e117]: 2026-12-15
+            - button "Poner en cola" [ref=f9e118] [cursor=pointer]
+          - button "Descartar" [ref=f9e119] [cursor=pointer]
+      - generic [ref=f9e120]: religion / Biblia
+      - generic [ref=f9e122]:
+        - generic [ref=f9e123]: Puntaje 20
+        - generic [ref=f9e125]: Oferta base
+        - heading "Biblia Etiope de 88 libros (variantes)" [level=3] [ref=f9e126]
+        - generic [ref=f9e127]: Los libros que quedaron fuera de la Biblia
+        - generic [ref=f9e128]:
+          - text: propio · - anuncios · 10 dias ·
+          - link "ver fuente" [ref=f9e129] [cursor=pointer]:
+            - /url: /_staging/torre/ofertas.json:%20Rumania%2010%20ventas%20ROAS%201,71;%20Ucrania%204%20ventas%201,87
+        - generic [ref=f9e130]: religion / Biblia ·
+        - generic [ref=f9e131]: Variantes (marca las que quieras)
+        - generic [ref=f9e132] [cursor=pointer]:
+          - checkbox "El Libro de Enoc Explicado Leer Enoc entendiendo cada capitulo 20 Por que" [ref=f9e133]
+          - generic [ref=f9e134]:
+            - text: El Libro de Enoc Explicado
+            - generic [ref=f9e135]: Leer Enoc entendiendo cada capitulo
+            - generic [ref=f9e136]: "20"
+            - group [ref=f9e140]:
+              - generic "Por que" [ref=f9e141]
+        - generic [ref=f9e142] [cursor=pointer]:
+          - checkbox "Biblia Etiope con Guia de Estudio Estudiar los 88 libros en 90 dias 20 Por que" [ref=f9e143]
+          - generic [ref=f9e144]:
+            - text: Biblia Etiope con Guia de Estudio
+            - generic [ref=f9e145]: Estudiar los 88 libros en 90 dias
+            - generic [ref=f9e146]: "20"
+            - group [ref=f9e150]:
+              - generic "Por que" [ref=f9e151]
+        - generic [ref=f9e152] [cursor=pointer]:
+          - checkbox "Profecias Olvidadas Las profecias de los libros excluidos 20 Por que" [ref=f9e153]
+          - generic [ref=f9e154]:
+            - text: Profecias Olvidadas
+            - generic [ref=f9e155]: Las profecias de los libros excluidos
+            - generic [ref=f9e156]: "20"
+            - group [ref=f9e160]:
+              - generic "Por que" [ref=f9e161]
+        - generic [ref=f9e162] [cursor=pointer]:
+          - checkbox "Mujeres de los Libros Perdidos Historias de mujeres que la Biblia no conto 20 Por que" [ref=f9e163]
+          - generic [ref=f9e164]:
+            - text: Mujeres de los Libros Perdidos
+            - generic [ref=f9e165]: Historias de mujeres que la Biblia no conto
+            - generic [ref=f9e166]: "20"
+            - group [ref=f9e170]:
+              - generic "Por que" [ref=f9e171]
+        - generic [ref=f9e172] [cursor=pointer]:
+          - checkbox "Historias Biblicas Perdidas para Nietos Contarle a tus nietos las historias olvidadas 20 Por que" [ref=f9e173]
+          - generic [ref=f9e174]:
+            - text: Historias Biblicas Perdidas para Nietos
+            - generic [ref=f9e175]: Contarle a tus nietos las historias olvidadas
+            - generic [ref=f9e176]: "20"
+            - group [ref=f9e180]:
+              - generic "Por que" [ref=f9e181]
+        - generic [ref=f9e182]:
+          - button "Lanzar para manana" [ref=f9e183] [cursor=pointer]
+          - generic [ref=f9e184]:
+            - textbox [ref=f9e185]: 2026-12-15
+            - button "Poner en cola" [ref=f9e186] [cursor=pointer]
+          - button "Descartar" [ref=f9e187] [cursor=pointer]
+      - generic [ref=f9e188]: manualidades
+      - generic [ref=f9e190]:
+        - generic [ref=f9e191]: Puntaje 20
+        - generic [ref=f9e193]: Oferta base
+        - heading "Pesebre de Navidad a Crochet (variantes)" [level=3] [ref=f9e194]
+        - generic [ref=f9e195]: Tejer el pesebre completo a crochet
+        - generic [ref=f9e196]:
+          - text: propio · - anuncios · 17 dias ·
+          - link "ver fuente" [ref=f9e197] [cursor=pointer]:
+            - /url: /torre_app.ofertas_ventas%2014/12:%20CZ%208%20ventas%20ROAS%203,72%20(GANADORA)
+        - generic [ref=f9e198]: manualidades / crochet ·
+        - generic [ref=f9e199]: Variantes (marca las que quieras)
+        - generic [ref=f9e200] [cursor=pointer]:
+          - checkbox "Conejos y Huevos de Pascua a Crochet El set de Pascua tejido en 2 semanas 20 Por que" [ref=f9e201]
+          - generic [ref=f9e202]:
+            - text: Conejos y Huevos de Pascua a Crochet
+            - generic [ref=f9e203]: El set de Pascua tejido en 2 semanas
+            - generic [ref=f9e204]: "20"
+            - group [ref=f9e208]:
+              - generic "Por que" [ref=f9e209]
+        - generic [ref=f9e210] [cursor=pointer]:
+          - checkbox "Santos y Angeles a Crochet Figuras religiosas tejidas para regalar 20 Por que" [ref=f9e211]
+          - generic [ref=f9e212]:
+            - text: Santos y Angeles a Crochet
+            - generic [ref=f9e213]: Figuras religiosas tejidas para regalar
+            - generic [ref=f9e214]: "20"
+            - group [ref=f9e218]:
+              - generic "Por que" [ref=f9e219]
+        - generic [ref=f9e220] [cursor=pointer]:
+          - checkbox "Mantita y Muneco del Bautismo El regalo tejido del bautismo 20 Por que" [ref=f9e221]
+          - generic [ref=f9e222]:
+            - text: Mantita y Muneco del Bautismo
+            - generic [ref=f9e223]: El regalo tejido del bautismo
+            - generic [ref=f9e224]: "20"
+            - group [ref=f9e228]:
+              - generic "Por que" [ref=f9e229]
+        - generic [ref=f9e230] [cursor=pointer]:
+          - checkbox "Prendas a Crochet para Hombre Camisas y chalecos a crochet que el usa 20 Por que" [ref=f9e231]
+          - generic [ref=f9e232]:
+            - text: Prendas a Crochet para Hombre
+            - generic [ref=f9e233]: Camisas y chalecos a crochet que el usa
+            - generic [ref=f9e234]: "20"
+            - group [ref=f9e238]:
+              - generic "Por que" [ref=f9e239]
+        - generic [ref=f9e240] [cursor=pointer]:
+          - checkbox "Pesebres a Crochet para Vender Tejer y vender pesebres en Navidad 20 Por que" [ref=f9e241]
+          - generic [ref=f9e242]:
+            - text: Pesebres a Crochet para Vender
+            - generic [ref=f9e243]: Tejer y vender pesebres en Navidad
+            - generic [ref=f9e244]: "20"
+            - group [ref=f9e248]:
+              - generic "Por que" [ref=f9e249]
+        - generic [ref=f9e250]:
+          - button "Lanzar para manana" [ref=f9e251] [cursor=pointer]
+          - generic [ref=f9e252]:
+            - textbox [ref=f9e253]: 2026-12-15
+            - button "Poner en cola" [ref=f9e254] [cursor=pointer]
+          - button "Descartar" [ref=f9e255] [cursor=pointer]
+      - generic [ref=f9e256]: recetas
+      - generic [ref=f9e258]:
+        - generic [ref=f9e259]: Puntaje 14
+        - generic [ref=f9e261]: Oferta base
+        - heading "Tablas y Bocados para las Fiestas (variantes)" [level=3] [ref=f9e262]
+        - generic [ref=f9e263]: Tablas y bocados faciles para recibir
+        - generic [ref=f9e264]:
+          - text: propio · - anuncios · 10 dias ·
+          - link "ver fuente" [ref=f9e265] [cursor=pointer]:
+            - /url: /_staging/torre/ofertas.json:%20Grecia%2016%20ventas%20ROAS%201,68;%20Rumania%205%20ventas%201,97
+        - generic [ref=f9e266]: recetas / fiestas ·
+        - generic [ref=f9e267]: Variantes (marca las que quieras)
+        - generic [ref=f9e268] [cursor=pointer]:
+          - checkbox "Tablas para Vender desde Casa Armar tablas que se venden a 40 USD con costo de 10 14 Por que" [ref=f9e269]
+          - generic [ref=f9e270]:
+            - text: Tablas para Vender desde Casa
+            - generic [ref=f9e271]: Armar tablas que se venden a 40 USD con costo de 10
+            - generic [ref=f9e272]: "14"
+            - group [ref=f9e276]:
+              - generic "Por que" [ref=f9e277]
+        - generic [ref=f9e278] [cursor=pointer]:
+          - checkbox "Tablas para Cumpleanos y Reuniones Recibir 20 personas sin cocinar todo el dia 14 Por que" [ref=f9e279]
+          - generic [ref=f9e280]:
+            - text: Tablas para Cumpleanos y Reuniones
+            - generic [ref=f9e281]: Recibir 20 personas sin cocinar todo el dia
+            - generic [ref=f9e282]: "14"
+            - group [ref=f9e286]:
+              - generic "Por que" [ref=f9e287]
+        - generic [ref=f9e288] [cursor=pointer]:
+          - checkbox "Mesa de Pascua sin Estres La mesa de Pascua lista en 2 horas 14 Por que" [ref=f9e289]
+          - generic [ref=f9e290]:
+            - text: Mesa de Pascua sin Estres
+            - generic [ref=f9e291]: La mesa de Pascua lista en 2 horas
+            - generic [ref=f9e292]: "14"
+            - group [ref=f9e296]:
+              - generic "Por que" [ref=f9e297]
+        - generic [ref=f9e298] [cursor=pointer]:
+          - checkbox "Tablas Livianas sin Culpa Picadas ricas con la mitad de calorias 14 Por que" [ref=f9e299]
+          - generic [ref=f9e300]:
+            - text: Tablas Livianas sin Culpa
+            - generic [ref=f9e301]: Picadas ricas con la mitad de calorias
+            - generic [ref=f9e302]: "14"
+            - group [ref=f9e306]:
+              - generic "Por que" [ref=f9e307]
+        - generic [ref=f9e308] [cursor=pointer]:
+          - checkbox "Mesa Dulce y Salada para Eventos Catering casero para eventos chicos 14 Por que" [ref=f9e309]
+          - generic [ref=f9e310]:
+            - text: Mesa Dulce y Salada para Eventos
+            - generic [ref=f9e311]: Catering casero para eventos chicos
+            - generic [ref=f9e312]: "14"
+            - group [ref=f9e316]:
+              - generic "Por que" [ref=f9e317]
+        - generic [ref=f9e318]:
+          - button "Lanzar para manana" [ref=f9e319] [cursor=pointer]
+          - generic [ref=f9e320]:
+            - textbox [ref=f9e321]: 2026-12-15
+            - button "Poner en cola" [ref=f9e322] [cursor=pointer]
+          - button "Descartar" [ref=f9e323] [cursor=pointer]
+      - generic [ref=f9e324]: desarrollo personal
+      - generic [ref=f9e326]:
+        - generic [ref=f9e327]: Puntaje 9
+        - generic [ref=f9e329]: Oferta base
+        - heading "La Mente Estoica (variantes)" [level=3] [ref=f9e330]
+        - generic [ref=f9e331]: Calma y control con filosofia estoica
+        - generic [ref=f9e332]:
+          - text: propio + Mente estoica (pagina ES) · 2 anuncios · 1 dias ·
+          - link "ver fuente" [ref=f9e333] [cursor=pointer]:
+            - /url: /torre%2014/12:%20JP%205%20ventas%20ROAS%202,64%20(senal);%20competidor%20'Mente%20estoica'%20activo%20ES%20https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e334]: desarrollo personal / estoicismo ·
+        - generic [ref=f9e335]: Variantes (marca las que quieras)
+        - generic [ref=f9e336] [cursor=pointer]:
+          - checkbox "Estoicismo contra la Ansiedad Dejar de rumiar en 21 dias con ejercicios estoicos 9 Por que" [ref=f9e337]
+          - generic [ref=f9e338]:
+            - text: Estoicismo contra la Ansiedad
+            - generic [ref=f9e339]: Dejar de rumiar en 21 dias con ejercicios estoicos
+            - generic [ref=f9e340]: "9"
+            - group [ref=f9e344]:
+              - generic "Por que" [ref=f9e345]
+        - generic [ref=f9e346] [cursor=pointer]:
+          - checkbox "Estoicismo para Duenos de Negocio Decidir sin miedo bajo presion 9 Por que" [ref=f9e347]
+          - generic [ref=f9e348]:
+            - text: Estoicismo para Duenos de Negocio
+            - generic [ref=f9e349]: Decidir sin miedo bajo presion
+            - generic [ref=f9e350]: "9"
+            - group [ref=f9e354]:
+              - generic "Por que" [ref=f9e355]
+        - generic [ref=f9e356] [cursor=pointer]:
+          - 'checkbox "Padres Estoicos No gritarle a tus hijos: la calma estoica 9 Por que" [ref=f9e357]'
+          - generic [ref=f9e358]:
+            - text: Padres Estoicos
+            - generic [ref=f9e359]: "No gritarle a tus hijos: la calma estoica"
+            - generic [ref=f9e360]: "9"
+            - group [ref=f9e364]:
+              - generic "Por que" [ref=f9e365]
+        - generic [ref=f9e366] [cursor=pointer]:
+          - checkbox "El Hombre Estoico despues de los 40 Disciplina y calma para la segunda mitad 9 Por que" [ref=f9e367]
+          - generic [ref=f9e368]:
+            - text: El Hombre Estoico despues de los 40
+            - generic [ref=f9e369]: Disciplina y calma para la segunda mitad
+            - generic [ref=f9e370]: "9"
+            - group [ref=f9e374]:
+              - generic "Por que" [ref=f9e375]
+        - generic [ref=f9e376] [cursor=pointer]:
+          - checkbox "Diario Estoico de 365 Dias Una reflexion por dia en 5 minutos 9 Por que" [ref=f9e377]
+          - generic [ref=f9e378]:
+            - text: Diario Estoico de 365 Dias
+            - generic [ref=f9e379]: Una reflexion por dia en 5 minutos
+            - generic [ref=f9e380]: "9"
+            - group [ref=f9e384]:
+              - generic "Por que" [ref=f9e385]
+        - generic [ref=f9e386]:
+          - button "Lanzar para manana" [ref=f9e387] [cursor=pointer]
+          - generic [ref=f9e388]:
+            - textbox [ref=f9e389]: 2026-12-15
+            - button "Poner en cola" [ref=f9e390] [cursor=pointer]
+          - button "Descartar" [ref=f9e391] [cursor=pointer]
+      - heading "Modelando a otros 19" [level=2] [ref=f9e392]:
+        - text: Modelando a otros
+        - generic [ref=f9e393]: "19"
+      - generic [ref=f9e394]: guias visuales profesionales
+      - generic [ref=f9e395]:
+        - generic [ref=f9e396]:
+          - generic [ref=f9e397]: Puntaje 11
+          - generic [ref=f9e399]: Oferta base
+          - heading "Kinesiologia aplicada al entrenamiento + 4 bonos" [level=3] [ref=f9e400]
+          - generic [ref=f9e401]: Entender el movimiento para entrenar mejor
+          - generic [ref=f9e402]:
+            - text: Daily Finds Hub + Elevify (2 vendedores) · 13 anuncios · 8 dias ·
+            - link "ver fuente" [ref=f9e403] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e404]: fitness / entrenadores ·
+          - generic [ref=f9e405]: Variantes (marca las que quieras)
+          - generic [ref=f9e406] [cursor=pointer]:
+            - checkbox "Chinesiologia per Personal Trainer Corregir cualquier ejercicio sabiendo el musculo 11 Por que" [ref=f9e407]
+            - generic [ref=f9e408]:
+              - text: Chinesiologia per Personal Trainer
+              - generic [ref=f9e409]: Corregir cualquier ejercicio sabiendo el musculo
+              - generic [ref=f9e410]: "11"
+              - group [ref=f9e414]:
+                - generic "Por que" [ref=f9e415]
+          - generic [ref=f9e416] [cursor=pointer]:
+            - checkbox "Biomecanica para Instructoras de Pilates Clases seguras para alumnas 50+ 11 Por que" [ref=f9e417]
+            - generic [ref=f9e418]:
+              - text: Biomecanica para Instructoras de Pilates
+              - generic [ref=f9e419]: Clases seguras para alumnas 50+
+              - generic [ref=f9e420]: "11"
+              - group [ref=f9e424]:
+                - generic "Por que" [ref=f9e425]
+          - generic [ref=f9e426] [cursor=pointer]:
+            - checkbox "Atlas de Ejercicios para Fisioterapeutas El ejercicio exacto para cada lesion 11 Por que" [ref=f9e427]
+            - generic [ref=f9e428]:
+              - text: Atlas de Ejercicios para Fisioterapeutas
+              - generic [ref=f9e429]: El ejercicio exacto para cada lesion
+              - generic [ref=f9e430]: "11"
+              - group [ref=f9e434]:
+                - generic "Por que" [ref=f9e435]
+          - generic [ref=f9e436] [cursor=pointer]:
+            - checkbox "Biomecanica del CrossFit Tecnica sin lesiones en levantamientos 11 Por que" [ref=f9e437]
+            - generic [ref=f9e438]:
+              - text: Biomecanica del CrossFit
+              - generic [ref=f9e439]: Tecnica sin lesiones en levantamientos
+              - generic [ref=f9e440]: "11"
+              - group [ref=f9e444]:
+                - generic "Por que" [ref=f9e445]
+          - generic [ref=f9e446] [cursor=pointer]:
+            - checkbox "Entrenar a Mayores de 60 Fuerza segura para alumnos 60+ 11 Por que" [ref=f9e447]
+            - generic [ref=f9e448]:
+              - text: Entrenar a Mayores de 60
+              - generic [ref=f9e449]: Fuerza segura para alumnos 60+
+              - generic [ref=f9e450]: "11"
+              - group [ref=f9e454]:
+                - generic "Por que" [ref=f9e455]
+          - generic [ref=f9e456]:
+            - button "Lanzar para manana" [ref=f9e457] [cursor=pointer]
+            - generic [ref=f9e458]:
+              - textbox [ref=f9e459]: 2026-12-15
+              - button "Poner en cola" [ref=f9e460] [cursor=pointer]
+            - button "Descartar" [ref=f9e461] [cursor=pointer]
+        - generic [ref=f9e462]:
+          - generic [ref=f9e463]: Puntaje 11
+          - generic [ref=f9e465]: Oferta base
+          - heading "Equilibrado hidraulico de calefaccion en 58 paginas dibujadas" [level=3] [ref=f9e466]
+          - generic [ref=f9e467]: Calcular y ajustar el equilibrado hidraulico paso a paso con dibujos
+          - generic [ref=f9e468]:
+            - text: Fenix Library · 12 anuncios · 0 dias ·
+            - link "ver fuente" [ref=f9e469] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e470]: oficios / calefaccion ·
+          - generic [ref=f9e471]: Variantes (marca las que quieras)
+          - generic [ref=f9e472] [cursor=pointer]:
+            - checkbox "Equilibrado Hidraulico Sin Errores Cumplir la norma del equilibrado sin perder una tarde por cliente 11 Por que" [ref=f9e473]
+            - generic [ref=f9e474]:
+              - text: Equilibrado Hidraulico Sin Errores
+              - generic [ref=f9e475]: Cumplir la norma del equilibrado sin perder una tarde por cliente
+              - generic [ref=f9e476]: "11"
+              - group [ref=f9e480]:
+                - generic "Por que" [ref=f9e481]
+          - generic [ref=f9e482] [cursor=pointer]:
+            - checkbox "Bomba de Calor Explicada con Dibujos Dimensionar una bomba de calor sin llamar al fabricante 11 Por que" [ref=f9e483]
+            - generic [ref=f9e484]:
+              - text: Bomba de Calor Explicada con Dibujos
+              - generic [ref=f9e485]: Dimensionar una bomba de calor sin llamar al fabricante
+              - generic [ref=f9e486]: "11"
+              - group [ref=f9e490]:
+                - generic "Por que" [ref=f9e491]
+          - generic [ref=f9e492] [cursor=pointer]:
+            - checkbox "Caldera y Circuito Dibujados Diagnosticar una caldera en 15 minutos 11 Por que" [ref=f9e493]
+            - generic [ref=f9e494]:
+              - text: Caldera y Circuito Dibujados
+              - generic [ref=f9e495]: Diagnosticar una caldera en 15 minutos
+              - generic [ref=f9e496]: "11"
+              - group [ref=f9e500]:
+                - generic "Por que" [ref=f9e501]
+          - generic [ref=f9e502] [cursor=pointer]:
+            - checkbox "Tu Calefaccion Gasta de Mas Bajar la factura de calefaccion ajustando tu instalacion 11 Por que" [ref=f9e503]
+            - generic [ref=f9e504]:
+              - text: Tu Calefaccion Gasta de Mas
+              - generic [ref=f9e505]: Bajar la factura de calefaccion ajustando tu instalacion
+              - generic [ref=f9e506]: "11"
+              - group [ref=f9e510]:
+                - generic "Por que" [ref=f9e511]
+          - generic [ref=f9e512] [cursor=pointer]:
+            - checkbox "Examen de Calefaccion en 58 Paginas Aprobar la habilitacion a la primera 11 Por que" [ref=f9e513]
+            - generic [ref=f9e514]:
+              - text: Examen de Calefaccion en 58 Paginas
+              - generic [ref=f9e515]: Aprobar la habilitacion a la primera
+              - generic [ref=f9e516]: "11"
+              - group [ref=f9e520]:
+                - generic "Por que" [ref=f9e521]
+          - generic [ref=f9e522]:
+            - button "Lanzar para manana" [ref=f9e523] [cursor=pointer]
+            - generic [ref=f9e524]:
+              - textbox [ref=f9e525]: 2026-12-15
+              - button "Poner en cola" [ref=f9e526] [cursor=pointer]
+            - button "Descartar" [ref=f9e527] [cursor=pointer]
+        - generic [ref=f9e528]:
+          - generic [ref=f9e529]: Puntaje 11
+          - generic [ref=f9e531]: Oferta base
+          - heading "Colorimetria capilar aplicada + 4 ebooks bonus" [level=3] [ref=f9e532]
+          - generic [ref=f9e533]: Lograr el color exacto que pide la clienta sin correcciones
+          - generic [ref=f9e534]:
+            - text: Elevify · 7 anuncios · 2 dias ·
+            - link "ver fuente" [ref=f9e535] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e536]: belleza / peluqueria ·
+          - generic [ref=f9e537]: Variantes (marca las que quieras)
+          - generic [ref=f9e538] [cursor=pointer]:
+            - checkbox "Corregir un Color Arruinado Arreglar un tinte fallido sin danar el pelo 11 Por que" [ref=f9e539]
+            - generic [ref=f9e540]:
+              - text: Corregir un Color Arruinado
+              - generic [ref=f9e541]: Arreglar un tinte fallido sin danar el pelo
+              - generic [ref=f9e542]: "11"
+              - group [ref=f9e546]:
+                - generic "Por que" [ref=f9e547]
+          - generic [ref=f9e548] [cursor=pointer]:
+            - checkbox "Rubios Perfectos sin Amarillo Matizar rubios sin tono naranja 11 Por que" [ref=f9e549]
+            - generic [ref=f9e550]:
+              - text: Rubios Perfectos sin Amarillo
+              - generic [ref=f9e551]: Matizar rubios sin tono naranja
+              - generic [ref=f9e552]: "11"
+              - group [ref=f9e556]:
+                - generic "Por que" [ref=f9e557]
+          - generic [ref=f9e558] [cursor=pointer]:
+            - checkbox "Cubrir Canas al 100% Cobertura total de canas en la primera aplicacion 11 Por que" [ref=f9e559]
+            - generic [ref=f9e560]:
+              - text: Cubrir Canas al 100%
+              - generic [ref=f9e561]: Cobertura total de canas en la primera aplicacion
+              - generic [ref=f9e562]: "11"
+              - group [ref=f9e566]:
+                - generic "Por que" [ref=f9e567]
+          - generic [ref=f9e568] [cursor=pointer]:
+            - checkbox "Balayage Paso a Paso Balayage natural sin cortes marcados 11 Por que" [ref=f9e569]
+            - generic [ref=f9e570]:
+              - text: Balayage Paso a Paso
+              - generic [ref=f9e571]: Balayage natural sin cortes marcados
+              - generic [ref=f9e572]: "11"
+              - group [ref=f9e576]:
+                - generic "Por que" [ref=f9e577]
+          - generic [ref=f9e578] [cursor=pointer]:
+            - checkbox "Teñirte en Casa como en la Peluqueria Color de peluqueria en casa sin manchas 11 Por que" [ref=f9e579]
+            - generic [ref=f9e580]:
+              - text: Teñirte en Casa como en la Peluqueria
+              - generic [ref=f9e581]: Color de peluqueria en casa sin manchas
+              - generic [ref=f9e582]: "11"
+              - group [ref=f9e586]:
+                - generic "Por que" [ref=f9e587]
+          - generic [ref=f9e588]:
+            - button "Lanzar para manana" [ref=f9e589] [cursor=pointer]
+            - generic [ref=f9e590]:
+              - textbox [ref=f9e591]: 2026-12-15
+              - button "Poner en cola" [ref=f9e592] [cursor=pointer]
+            - button "Descartar" [ref=f9e593] [cursor=pointer]
+        - generic [ref=f9e594]:
+          - generic [ref=f9e595]: Puntaje 11
+          - generic [ref=f9e597]: Oferta base
+          - heading "Anatomia y biomecanica del entrenamiento de fuerza + 4 bonos" [level=3] [ref=f9e598]
+          - generic [ref=f9e599]: Entender que musculo trabaja cada ejercicio y corregir la tecnica
+          - generic [ref=f9e600]:
+            - text: Elevify · 2 anuncios · 15 dias ·
+            - link "ver fuente" [ref=f9e601] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e602]: fitness / entrenadores ·
+          - generic [ref=f9e603]: Variantes (marca las que quieras)
+          - generic [ref=f9e604] [cursor=pointer]:
+            - checkbox "Biomecanica para Entrenadores Personales Corregir la tecnica del alumno en 1 sesion 11 Por que" [ref=f9e605]
+            - generic [ref=f9e606]:
+              - text: Biomecanica para Entrenadores Personales
+              - generic [ref=f9e607]: Corregir la tecnica del alumno en 1 sesion
+              - generic [ref=f9e608]: "11"
+              - group [ref=f9e612]:
+                - generic "Por que" [ref=f9e613]
+          - generic [ref=f9e614] [cursor=pointer]:
+            - checkbox "Fuerza Despues de los 40 sin Lesiones Entrenar fuerte cuidando rodillas y espalda 11 Por que" [ref=f9e615]
+            - generic [ref=f9e616]:
+              - text: Fuerza Despues de los 40 sin Lesiones
+              - generic [ref=f9e617]: Entrenar fuerte cuidando rodillas y espalda
+              - generic [ref=f9e618]: "11"
+              - group [ref=f9e622]:
+                - generic "Por que" [ref=f9e623]
+          - generic [ref=f9e624] [cursor=pointer]:
+            - 'checkbox "Gluteos y Piernas: la Anatomia Saber que ejercicio da forma a cada zona 11 Por que" [ref=f9e625]'
+            - generic [ref=f9e626]:
+              - text: "Gluteos y Piernas: la Anatomia"
+              - generic [ref=f9e627]: Saber que ejercicio da forma a cada zona
+              - generic [ref=f9e628]: "11"
+              - group [ref=f9e632]:
+                - generic "Por que" [ref=f9e633]
+          - generic [ref=f9e634] [cursor=pointer]:
+            - checkbox "Volver a Entrenar tras una Lesion El plan visual para volver sin recaer 11 Por que" [ref=f9e635]
+            - generic [ref=f9e636]:
+              - text: Volver a Entrenar tras una Lesion
+              - generic [ref=f9e637]: El plan visual para volver sin recaer
+              - generic [ref=f9e638]: "11"
+              - group [ref=f9e642]:
+                - generic "Por que" [ref=f9e643]
+          - generic [ref=f9e644] [cursor=pointer]:
+            - checkbox "Fuerza en Casa con Mancuernas Rutinas dibujadas para entrenar en casa 11 Por que" [ref=f9e645]
+            - generic [ref=f9e646]:
+              - text: Fuerza en Casa con Mancuernas
+              - generic [ref=f9e647]: Rutinas dibujadas para entrenar en casa
+              - generic [ref=f9e648]: "11"
+              - group [ref=f9e652]:
+                - generic "Por que" [ref=f9e653]
+          - generic [ref=f9e654]:
+            - button "Lanzar para manana" [ref=f9e655] [cursor=pointer]
+            - generic [ref=f9e656]:
+              - textbox [ref=f9e657]: 2026-12-15
+              - button "Poner en cola" [ref=f9e658] [cursor=pointer]
+            - button "Descartar" [ref=f9e659] [cursor=pointer]
+        - generic [ref=f9e660]:
+          - generic [ref=f9e661]: Puntaje 8
+          - generic [ref=f9e663]: Oferta base
+          - heading "210 mapas mentales de Revit" [level=3] [ref=f9e664]
+          - generic [ref=f9e665]: Dominar Revit con mapas visuales
+          - generic [ref=f9e666]:
+            - text: pagina BR · 1 anuncios · 3 dias ·
+            - link "ver fuente" [ref=f9e667] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e668]: software / arquitectura ·
+          - generic [ref=f9e669]: Variantes (marca las que quieras)
+          - generic [ref=f9e670] [cursor=pointer]:
+            - checkbox "Revit para Arquitectos en Mapas Proyectar en Revit el doble de rapido 8 Por que" [ref=f9e671]
+            - generic [ref=f9e672]:
+              - text: Revit para Arquitectos en Mapas
+              - generic [ref=f9e673]: Proyectar en Revit el doble de rapido
+              - generic [ref=f9e674]: "8"
+              - group [ref=f9e678]:
+                - generic "Por que" [ref=f9e679]
+          - generic [ref=f9e680] [cursor=pointer]:
+            - checkbox "AutoCAD en Mapas Comandos de AutoCAD en una pagina 8 Por que" [ref=f9e681]
+            - generic [ref=f9e682]:
+              - text: AutoCAD en Mapas
+              - generic [ref=f9e683]: Comandos de AutoCAD en una pagina
+              - generic [ref=f9e684]: "8"
+              - group [ref=f9e688]:
+                - generic "Por que" [ref=f9e689]
+          - generic [ref=f9e690] [cursor=pointer]:
+            - checkbox "Excel para Contadores en Mapas Las formulas del contador en mapas 8 Por que" [ref=f9e691]
+            - generic [ref=f9e692]:
+              - text: Excel para Contadores en Mapas
+              - generic [ref=f9e693]: Las formulas del contador en mapas
+              - generic [ref=f9e694]: "8"
+              - group [ref=f9e698]:
+                - generic "Por que" [ref=f9e699]
+          - generic [ref=f9e700] [cursor=pointer]:
+            - checkbox "SketchUp para Carpinteros Disenar muebles en SketchUp 8 Por que" [ref=f9e701]
+            - generic [ref=f9e702]:
+              - text: SketchUp para Carpinteros
+              - generic [ref=f9e703]: Disenar muebles en SketchUp
+              - generic [ref=f9e704]: "8"
+              - group [ref=f9e708]:
+                - generic "Por que" [ref=f9e709]
+          - generic [ref=f9e710] [cursor=pointer]:
+            - checkbox "BIM para Constructoras Implementar BIM en tu pyme 8 Por que" [ref=f9e711]
+            - generic [ref=f9e712]:
+              - text: BIM para Constructoras
+              - generic [ref=f9e713]: Implementar BIM en tu pyme
+              - generic [ref=f9e714]: "8"
+              - group [ref=f9e718]:
+                - generic "Por que" [ref=f9e719]
+          - generic [ref=f9e720]:
+            - button "Lanzar para manana" [ref=f9e721] [cursor=pointer]
+            - generic [ref=f9e722]:
+              - textbox [ref=f9e723]: 2026-12-15
+              - button "Poner en cola" [ref=f9e724] [cursor=pointer]
+            - button "Descartar" [ref=f9e725] [cursor=pointer]
+        - generic [ref=f9e726]:
+          - generic [ref=f9e727]: Puntaje 7
+          - generic [ref=f9e729]: Oferta base
+          - heading "Cada norma con su porque (guias tecnicas)" [level=3] [ref=f9e730]
+          - generic [ref=f9e731]: Entender la normativa del oficio con el por que de cada regla
+          - generic [ref=f9e732]:
+            - text: Digital Guides · 5 anuncios · 22 dias ·
+            - link "ver fuente" [ref=f9e733] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e734]: oficios / normativa ·
+          - generic [ref=f9e735]: Variantes (marca las que quieras)
+          - generic [ref=f9e736] [cursor=pointer]:
+            - checkbox "Reglamento Electrico Explicado Cada articulo del reglamento con dibujo 7 Por que" [ref=f9e737]
+            - generic [ref=f9e738]:
+              - text: Reglamento Electrico Explicado
+              - generic [ref=f9e739]: Cada articulo del reglamento con dibujo
+              - generic [ref=f9e740]: "7"
+              - group [ref=f9e744]:
+                - generic "Por que" [ref=f9e745]
+          - generic [ref=f9e746] [cursor=pointer]:
+            - checkbox "El Diferencial Explicado por Dentro Entender la transmision para repararla 7 Por que" [ref=f9e747]
+            - generic [ref=f9e748]:
+              - text: El Diferencial Explicado por Dentro
+              - generic [ref=f9e749]: Entender la transmision para repararla
+              - generic [ref=f9e750]: "7"
+              - group [ref=f9e754]:
+                - generic "Por que" [ref=f9e755]
+          - generic [ref=f9e756] [cursor=pointer]:
+            - checkbox "Normas de Gas Dibujadas Pasar la inspeccion de gas 7 Por que" [ref=f9e757]
+            - generic [ref=f9e758]:
+              - text: Normas de Gas Dibujadas
+              - generic [ref=f9e759]: Pasar la inspeccion de gas
+              - generic [ref=f9e760]: "7"
+              - group [ref=f9e764]:
+                - generic "Por que" [ref=f9e765]
+          - generic [ref=f9e766] [cursor=pointer]:
+            - checkbox "Normas de Obra para Maestros Mayores Cumplir la norma en obra 7 Por que" [ref=f9e767]
+            - generic [ref=f9e768]:
+              - text: Normas de Obra para Maestros Mayores
+              - generic [ref=f9e769]: Cumplir la norma en obra
+              - generic [ref=f9e770]: "7"
+              - group [ref=f9e774]:
+                - generic "Por que" [ref=f9e775]
+          - generic [ref=f9e776] [cursor=pointer]:
+            - checkbox "Licencia Profesional Explicada Aprobar la licencia profesional 7 Por que" [ref=f9e777]
+            - generic [ref=f9e778]:
+              - text: Licencia Profesional Explicada
+              - generic [ref=f9e779]: Aprobar la licencia profesional
+              - generic [ref=f9e780]: "7"
+              - group [ref=f9e784]:
+                - generic "Por que" [ref=f9e785]
+          - generic [ref=f9e786]:
+            - button "Lanzar para manana" [ref=f9e787] [cursor=pointer]
+            - generic [ref=f9e788]:
+              - textbox [ref=f9e789]: 2026-12-15
+              - button "Poner en cola" [ref=f9e790] [cursor=pointer]
+            - button "Descartar" [ref=f9e791] [cursor=pointer]
+        - generic [ref=f9e792]:
+          - generic [ref=f9e793]: Puntaje 7
+          - generic [ref=f9e795]: Oferta base
+          - heading "PES PAV PEI ilustrado en 48 laminas" [level=3] [ref=f9e796]
+          - generic [ref=f9e797]: Entender las habilitaciones de seguridad electrica con laminas
+          - generic [ref=f9e798]:
+            - text: Studio Facile · 5 anuncios · 3 dias ·
+            - link "ver fuente" [ref=f9e799] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e800]: oficios / electricidad ·
+          - generic [ref=f9e801]: Variantes (marca las que quieras)
+          - generic [ref=f9e802] [cursor=pointer]:
+            - checkbox "Seguridad Electrica sin Siglas Que significa cada habilitacion y que podes hacer con ella 7 Por que" [ref=f9e803]
+            - generic [ref=f9e804]:
+              - text: Seguridad Electrica sin Siglas
+              - generic [ref=f9e805]: Que significa cada habilitacion y que podes hacer con ella
+              - generic [ref=f9e806]: "7"
+              - group [ref=f9e810]:
+                - generic "Por que" [ref=f9e811]
+          - generic [ref=f9e812] [cursor=pointer]:
+            - checkbox "Despues del Curso de Seguridad Lo que el curso no te explico, en laminas 7 Por que" [ref=f9e813]
+            - generic [ref=f9e814]:
+              - text: Despues del Curso de Seguridad
+              - generic [ref=f9e815]: Lo que el curso no te explico, en laminas
+              - generic [ref=f9e816]: "7"
+              - group [ref=f9e820]:
+                - generic "Por que" [ref=f9e821]
+          - generic [ref=f9e822] [cursor=pointer]:
+            - checkbox "Plan de Seguridad Electrica para tu Empresa Cumplir la norma en tu taller sin consultor 7 Por que" [ref=f9e823]
+            - generic [ref=f9e824]:
+              - text: Plan de Seguridad Electrica para tu Empresa
+              - generic [ref=f9e825]: Cumplir la norma en tu taller sin consultor
+              - generic [ref=f9e826]: "7"
+              - group [ref=f9e830]:
+                - generic "Por que" [ref=f9e831]
+          - generic [ref=f9e832] [cursor=pointer]:
+            - checkbox "Electricista Ilustrado Avanzado Tableros y protecciones dibujados 7 Por que" [ref=f9e833]
+            - generic [ref=f9e834]:
+              - text: Electricista Ilustrado Avanzado
+              - generic [ref=f9e835]: Tableros y protecciones dibujados
+              - generic [ref=f9e836]: "7"
+              - group [ref=f9e840]:
+                - generic "Por que" [ref=f9e841]
+          - generic [ref=f9e842] [cursor=pointer]:
+            - checkbox "Examen de Seguridad Electrica Aprobar la habilitacion a la primera 7 Por que" [ref=f9e843]
+            - generic [ref=f9e844]:
+              - text: Examen de Seguridad Electrica
+              - generic [ref=f9e845]: Aprobar la habilitacion a la primera
+              - generic [ref=f9e846]: "7"
+              - group [ref=f9e850]:
+                - generic "Por que" [ref=f9e851]
+          - generic [ref=f9e852]:
+            - button "Lanzar para manana" [ref=f9e853] [cursor=pointer]
+            - generic [ref=f9e854]:
+              - textbox [ref=f9e855]: 2026-12-15
+              - button "Poner en cola" [ref=f9e856] [cursor=pointer]
+            - button "Descartar" [ref=f9e857] [cursor=pointer]
+        - generic [ref=f9e858]:
+          - generic [ref=f9e859]: Puntaje 7
+          - generic [ref=f9e861]: Oferta base
+          - heading "Mantenimiento de alarmas de incendio en 58 paginas" [level=3] [ref=f9e862]
+          - generic [ref=f9e863]: Hacer el mantenimiento de la central de alarma segun la norma
+          - generic [ref=f9e864]:
+            - text: Fenix Library · 3 anuncios · 0 dias ·
+            - link "ver fuente" [ref=f9e865] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e866]: oficios / seguridad incendio ·
+          - generic [ref=f9e867]: Variantes (marca las que quieras)
+          - generic [ref=f9e868] [cursor=pointer]:
+            - checkbox "Alarmas de Incendio desde Cero Tu primer mantenimiento de alarma sin dudas 7 Por que" [ref=f9e869]
+            - generic [ref=f9e870]:
+              - text: Alarmas de Incendio desde Cero
+              - generic [ref=f9e871]: Tu primer mantenimiento de alarma sin dudas
+              - generic [ref=f9e872]: "7"
+              - group [ref=f9e876]:
+                - generic "Por que" [ref=f9e877]
+          - generic [ref=f9e878] [cursor=pointer]:
+            - checkbox "Norma de Alarmas 2026 Explicada Lo que cambia en la norma y como cumplirla 7 Por que" [ref=f9e879]
+            - generic [ref=f9e880]:
+              - text: Norma de Alarmas 2026 Explicada
+              - generic [ref=f9e881]: Lo que cambia en la norma y como cumplirla
+              - generic [ref=f9e882]: "7"
+              - group [ref=f9e886]:
+                - generic "Por que" [ref=f9e887]
+          - generic [ref=f9e888] [cursor=pointer]:
+            - checkbox "Tu Local a Prueba de Inspeccion Pasar la inspeccion de incendio sin multas 7 Por que" [ref=f9e889]
+            - generic [ref=f9e890]:
+              - text: Tu Local a Prueba de Inspeccion
+              - generic [ref=f9e891]: Pasar la inspeccion de incendio sin multas
+              - generic [ref=f9e892]: "7"
+              - group [ref=f9e896]:
+                - generic "Por que" [ref=f9e897]
+          - generic [ref=f9e898] [cursor=pointer]:
+            - checkbox "Seguridad de Incendio en tu Edificio Lo que el administrador debe revisar cada mes 7 Por que" [ref=f9e899]
+            - generic [ref=f9e900]:
+              - text: Seguridad de Incendio en tu Edificio
+              - generic [ref=f9e901]: Lo que el administrador debe revisar cada mes
+              - generic [ref=f9e902]: "7"
+              - group [ref=f9e906]:
+                - generic "Por que" [ref=f9e907]
+          - generic [ref=f9e908] [cursor=pointer]:
+            - checkbox "Construir en Zona Sismica Dibujado La norma sismica en dibujos 7 Por que" [ref=f9e909]
+            - generic [ref=f9e910]:
+              - text: Construir en Zona Sismica Dibujado
+              - generic [ref=f9e911]: La norma sismica en dibujos
+              - generic [ref=f9e912]: "7"
+              - group [ref=f9e916]:
+                - generic "Por que" [ref=f9e917]
+          - generic [ref=f9e918]:
+            - button "Lanzar para manana" [ref=f9e919] [cursor=pointer]
+            - generic [ref=f9e920]:
+              - textbox [ref=f9e921]: 2026-12-15
+              - button "Poner en cola" [ref=f9e922] [cursor=pointer]
+            - button "Descartar" [ref=f9e923] [cursor=pointer]
+        - generic [ref=f9e924]:
+          - generic [ref=f9e925]: Puntaje 4
+          - generic [ref=f9e927]: Oferta base
+          - heading "Atlas visual de dolor referido para masajistas" [level=3] [ref=f9e928]
+          - generic [ref=f9e929]: Saber en 10 segundos donde trabajar segun donde le duele al cliente, con un mapa por pagina
+          - generic [ref=f9e930]:
+            - text: Massage Atlas · 30 anuncios · 7 dias ·
+            - link "ver fuente" [ref=f9e931] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e932]: oficios / masaje terapeutico ·
+          - generic [ref=f9e933]: Variantes (marca las que quieras)
+          - generic [ref=f9e934] [cursor=pointer]:
+            - checkbox "Mapa de Dolor del Cliente Encontra el origen del dolor antes de tocar al cliente 4 Por que" [ref=f9e935]
+            - generic [ref=f9e936]:
+              - text: Mapa de Dolor del Cliente
+              - generic [ref=f9e937]: Encontra el origen del dolor antes de tocar al cliente
+              - generic [ref=f9e938]: "4"
+              - group [ref=f9e942]:
+                - generic "Por que" [ref=f9e943]
+          - generic [ref=f9e944] [cursor=pointer]:
+            - 'checkbox "Masajear o No: la Guia de Contraindicaciones Que hacer con varices, hernia y presion alta sin arriesgar al cliente 4 Por que" [ref=f9e945]'
+            - generic [ref=f9e946]:
+              - text: "Masajear o No: la Guia de Contraindicaciones"
+              - generic [ref=f9e947]: Que hacer con varices, hernia y presion alta sin arriesgar al cliente
+              - generic [ref=f9e948]: "4"
+              - group [ref=f9e952]:
+                - generic "Por que" [ref=f9e953]
+          - generic [ref=f9e954] [cursor=pointer]:
+            - checkbox "Escala de Presion Profunda Profundidad justa desde la primera sesion sin lastimarte los dedos 4 Por que" [ref=f9e955]
+            - generic [ref=f9e956]:
+              - text: Escala de Presion Profunda
+              - generic [ref=f9e957]: Profundidad justa desde la primera sesion sin lastimarte los dedos
+              - generic [ref=f9e958]: "4"
+              - group [ref=f9e962]:
+                - generic "Por que" [ref=f9e963]
+          - generic [ref=f9e964] [cursor=pointer]:
+            - 'checkbox "Por que Vuelve el Dolor Que el dolor no vuelva a la semana: el punto que todos olvidan 4 Por que" [ref=f9e965]'
+            - generic [ref=f9e966]:
+              - text: Por que Vuelve el Dolor
+              - generic [ref=f9e967]: "Que el dolor no vuelva a la semana: el punto que todos olvidan"
+              - generic [ref=f9e968]: "4"
+              - group [ref=f9e972]:
+                - generic "Por que" [ref=f9e973]
+          - generic [ref=f9e974] [cursor=pointer]:
+            - checkbox "Atlas del Dolor para Masajear en Casa Aliviar a tu pareja en 10 minutos sabiendo donde apretar 4 Por que" [ref=f9e975]
+            - generic [ref=f9e976]:
+              - text: Atlas del Dolor para Masajear en Casa
+              - generic [ref=f9e977]: Aliviar a tu pareja en 10 minutos sabiendo donde apretar
+              - generic [ref=f9e978]: "4"
+              - group [ref=f9e982]:
+                - generic "Por que" [ref=f9e983]
+          - generic [ref=f9e984]:
+            - button "Lanzar para manana" [ref=f9e985] [cursor=pointer]
+            - generic [ref=f9e986]:
+              - textbox [ref=f9e987]: 2026-12-15
+              - button "Poner en cola" [ref=f9e988] [cursor=pointer]
+            - button "Descartar" [ref=f9e989] [cursor=pointer]
+      - generic [ref=f9e990]: guias visuales examenes
+      - generic [ref=f9e992]:
+        - generic [ref=f9e993]: Puntaje 11
+        - generic [ref=f9e995]: Oferta base
+        - heading "Examen de competencia profesional en transporte de mercancias en 59 paginas" [level=3] [ref=f9e996]
+        - generic [ref=f9e997]: Aprobar el examen de transportista con un tema por pagina dibujado
+        - generic [ref=f9e998]:
+          - text: Fenix Library · 14 anuncios · 0 dias ·
+          - link "ver fuente" [ref=f9e999] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1000]: examenes / transporte ·
+        - generic [ref=f9e1001]: Variantes (marca las que quieras)
+        - generic [ref=f9e1002] [cursor=pointer]:
+          - checkbox "Tu Empresa de Transporte Habilitada El examen que te deja abrir tu empresa de camiones, en 59 paginas 11 Por que" [ref=f9e1003]
+          - generic [ref=f9e1004]:
+            - text: Tu Empresa de Transporte Habilitada
+            - generic [ref=f9e1005]: El examen que te deja abrir tu empresa de camiones, en 59 paginas
+            - generic [ref=f9e1006]: "11"
+            - group [ref=f9e1010]:
+              - generic "Por que" [ref=f9e1011]
+        - generic [ref=f9e1012] [cursor=pointer]:
+          - checkbox "Examen de Transportista sin Curso de 2.000 Prepararte solo con dibujos en lugar de pagar un curso caro 11 Por que" [ref=f9e1013]
+          - generic [ref=f9e1014]:
+            - text: Examen de Transportista sin Curso de 2.000
+            - generic [ref=f9e1015]: Prepararte solo con dibujos en lugar de pagar un curso caro
+            - generic [ref=f9e1016]: "11"
+            - group [ref=f9e1020]:
+              - generic "Por que" [ref=f9e1021]
+        - generic [ref=f9e1022] [cursor=pointer]:
+          - checkbox "Costos del Camion Dibujados Calcular el costo por km sin errores 11 Por que" [ref=f9e1023]
+          - generic [ref=f9e1024]:
+            - text: Costos del Camion Dibujados
+            - generic [ref=f9e1025]: Calcular el costo por km sin errores
+            - generic [ref=f9e1026]: "11"
+            - group [ref=f9e1030]:
+              - generic "Por que" [ref=f9e1031]
+        - generic [ref=f9e1032] [cursor=pointer]:
+          - checkbox "Examen de Transporte de Pasajeros Aprobar el examen de pasajeros con 1 tema por pagina 11 Por que" [ref=f9e1033]
+          - generic [ref=f9e1034]:
+            - text: Examen de Transporte de Pasajeros
+            - generic [ref=f9e1035]: Aprobar el examen de pasajeros con 1 tema por pagina
+            - generic [ref=f9e1036]: "11"
+            - group [ref=f9e1040]:
+              - generic "Por que" [ref=f9e1041]
+        - generic [ref=f9e1042] [cursor=pointer]:
+          - checkbox "El Tacografo Explicado con Dibujos Evitar multas de tacografo en cada control 11 Por que" [ref=f9e1043]
+          - generic [ref=f9e1044]:
+            - text: El Tacografo Explicado con Dibujos
+            - generic [ref=f9e1045]: Evitar multas de tacografo en cada control
+            - generic [ref=f9e1046]: "11"
+            - group [ref=f9e1050]:
+              - generic "Por que" [ref=f9e1051]
+        - generic [ref=f9e1052]:
+          - button "Lanzar para manana" [ref=f9e1053] [cursor=pointer]
+          - generic [ref=f9e1054]:
+            - textbox [ref=f9e1055]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1056] [cursor=pointer]
+          - button "Descartar" [ref=f9e1057] [cursor=pointer]
+      - generic [ref=f9e1058]: ebook familia
+      - generic [ref=f9e1060]:
+        - generic [ref=f9e1061]: Puntaje 6
+        - generic [ref=f9e1063]: Oferta base
+        - 'heading "Cuando la memoria se apaga: libro digital para familias" [level=3] [ref=f9e1064]'
+        - generic [ref=f9e1065]: Acompanar a un familiar con perdida de memoria sin agotarte
+        - generic [ref=f9e1066]:
+          - text: pagina pequena RO · 3 anuncios · 0 dias ·
+          - link "ver fuente" [ref=f9e1067] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1068]: familia / cuidado de mayores ·
+        - generic [ref=f9e1069]: Variantes (marca las que quieras)
+        - generic [ref=f9e1070] [cursor=pointer]:
+          - checkbox "Cuidar a Mama con Alzheimer sin Quemarte Rutinas para el dia que bajan las discusiones 3 Por que" [ref=f9e1071]
+          - generic [ref=f9e1072]:
+            - text: Cuidar a Mama con Alzheimer sin Quemarte
+            - generic [ref=f9e1073]: Rutinas para el dia que bajan las discusiones
+            - generic [ref=f9e1074]: "3"
+            - group [ref=f9e1078]:
+              - generic "Por que" [ref=f9e1079]
+        - generic [ref=f9e1080] [cursor=pointer]:
+          - checkbox "Ejercicios para la Memoria del Abuelo 10 minutos diarios de juegos que lo mantienen activo 6 Por que" [ref=f9e1081]
+          - generic [ref=f9e1082]:
+            - text: Ejercicios para la Memoria del Abuelo
+            - generic [ref=f9e1083]: 10 minutos diarios de juegos que lo mantienen activo
+            - generic [ref=f9e1084]: "6"
+            - group [ref=f9e1088]:
+              - generic "Por que" [ref=f9e1089]
+        - generic [ref=f9e1090] [cursor=pointer]:
+          - checkbox "Carpeta del Cuidador Todo lo legal y medico en un solo lugar 3 Por que" [ref=f9e1091]
+          - generic [ref=f9e1092]:
+            - text: Carpeta del Cuidador
+            - generic [ref=f9e1093]: Todo lo legal y medico en un solo lugar
+            - generic [ref=f9e1094]: "3"
+            - group [ref=f9e1098]:
+              - generic "Por que" [ref=f9e1099]
+        - generic [ref=f9e1100] [cursor=pointer]:
+          - checkbox "Casa Segura para el Abuelo Adaptar la casa en un fin de semana 6 Por que" [ref=f9e1101]
+          - generic [ref=f9e1102]:
+            - text: Casa Segura para el Abuelo
+            - generic [ref=f9e1103]: Adaptar la casa en un fin de semana
+            - generic [ref=f9e1104]: "6"
+            - group [ref=f9e1108]:
+              - generic "Por que" [ref=f9e1109]
+        - generic [ref=f9e1110] [cursor=pointer]:
+          - checkbox "Que Decirle Cuando No te Reconoce Frases que calman en lugar de discutir 3 Por que" [ref=f9e1111]
+          - generic [ref=f9e1112]:
+            - text: Que Decirle Cuando No te Reconoce
+            - generic [ref=f9e1113]: Frases que calman en lugar de discutir
+            - generic [ref=f9e1114]: "3"
+            - group [ref=f9e1118]:
+              - generic "Por que" [ref=f9e1119]
+        - generic [ref=f9e1120]:
+          - button "Lanzar para manana" [ref=f9e1121] [cursor=pointer]
+          - generic [ref=f9e1122]:
+            - textbox [ref=f9e1123]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1124] [cursor=pointer]
+          - button "Descartar" [ref=f9e1125] [cursor=pointer]
+      - generic [ref=f9e1126]: guias visuales escolares
+      - generic [ref=f9e1128]:
+        - generic [ref=f9e1129]: Puntaje 4
+        - generic [ref=f9e1131]: Oferta base
+        - heading "Toda la matematica en 120 mapas" [level=3] [ref=f9e1132]
+        - generic [ref=f9e1133]: Entender toda la matematica escolar con mapas visuales
+        - generic [ref=f9e1134]:
+          - text: Valen Restrepo / ReadyKit Guides (paginas publicas) · 17 anuncios · 1 dias ·
+          - link "ver fuente" [ref=f9e1135] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1136]: educacion / padres ·
+        - generic [ref=f9e1137]: Variantes (marca las que quieras)
+        - generic [ref=f9e1138] [cursor=pointer]:
+          - checkbox "Ayuda a tu Hijo con Matematica Explicarle a tu hijo cualquier tema en 5 minutos 2 Por que" [ref=f9e1139]
+          - generic [ref=f9e1140]:
+            - text: Ayuda a tu Hijo con Matematica
+            - generic [ref=f9e1141]: Explicarle a tu hijo cualquier tema en 5 minutos
+            - generic [ref=f9e1142]: "2"
+            - group [ref=f9e1146]:
+              - generic "Por que" [ref=f9e1147]
+        - generic [ref=f9e1148] [cursor=pointer]:
+          - checkbox "Mapas para el Examen de Ingreso Repasar todo en 2 semanas 8 Por que" [ref=f9e1149]
+          - generic [ref=f9e1150]:
+            - text: Mapas para el Examen de Ingreso
+            - generic [ref=f9e1151]: Repasar todo en 2 semanas
+            - generic [ref=f9e1152]: "8"
+            - group [ref=f9e1156]:
+              - generic "Por que" [ref=f9e1157]
+        - generic [ref=f9e1158] [cursor=pointer]:
+          - checkbox "Matematica de Primaria en Mapas Tablas y fracciones sin llanto 4 Por que" [ref=f9e1159]
+          - generic [ref=f9e1160]:
+            - text: Matematica de Primaria en Mapas
+            - generic [ref=f9e1161]: Tablas y fracciones sin llanto
+            - generic [ref=f9e1162]: "4"
+            - group [ref=f9e1166]:
+              - generic "Por que" [ref=f9e1167]
+        - generic [ref=f9e1168] [cursor=pointer]:
+          - checkbox "Toda la Fisica y Quimica en Mapas El secundario de ciencias en mapas 4 Por que" [ref=f9e1169]
+          - generic [ref=f9e1170]:
+            - text: Toda la Fisica y Quimica en Mapas
+            - generic [ref=f9e1171]: El secundario de ciencias en mapas
+            - generic [ref=f9e1172]: "4"
+            - group [ref=f9e1176]:
+              - generic "Por que" [ref=f9e1177]
+        - generic [ref=f9e1178] [cursor=pointer]:
+          - checkbox "Matematica para Adultos que la Odiaron Porcentajes, cuentas y finanzas en mapas 4 Por que" [ref=f9e1179]
+          - generic [ref=f9e1180]:
+            - text: Matematica para Adultos que la Odiaron
+            - generic [ref=f9e1181]: Porcentajes, cuentas y finanzas en mapas
+            - generic [ref=f9e1182]: "4"
+            - group [ref=f9e1186]:
+              - generic "Por que" [ref=f9e1187]
+        - generic [ref=f9e1188]:
+          - button "Lanzar para manana" [ref=f9e1189] [cursor=pointer]
+          - generic [ref=f9e1190]:
+            - textbox [ref=f9e1191]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1192] [cursor=pointer]
+          - button "Descartar" [ref=f9e1193] [cursor=pointer]
+      - generic [ref=f9e1194]: hobby / construir
+      - generic [ref=f9e1196]:
+        - generic [ref=f9e1197]: Puntaje 4
+        - generic [ref=f9e1199]: Oferta base
+        - 'heading "30 proyectos de asado: construi tu parrilla, barril y ahumador" [level=3] [ref=f9e1200]'
+        - generic [ref=f9e1201]: Construir tu propio asador con planos
+        - generic [ref=f9e1202]:
+          - text: Creativo Digital · 6 anuncios · 12 dias ·
+          - link "ver fuente" [ref=f9e1203] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1204]: hobby / asado y parrillas ·
+        - generic [ref=f9e1205]: Variantes (marca las que quieras)
+        - generic [ref=f9e1206] [cursor=pointer]:
+          - checkbox "Ahumador Casero de Temperatura Estable Ahumar carne perfecta con tu ahumador casero 4 Por que" [ref=f9e1207]
+          - generic [ref=f9e1208]:
+            - text: Ahumador Casero de Temperatura Estable
+            - generic [ref=f9e1209]: Ahumar carne perfecta con tu ahumador casero
+            - generic [ref=f9e1210]: "4"
+            - group [ref=f9e1214]:
+              - generic "Por que" [ref=f9e1215]
+        - generic [ref=f9e1216] [cursor=pointer]:
+          - checkbox "Fabrica Parrillas y Vendelas Un ingreso extra soldando parrillas 4 Por que" [ref=f9e1217]
+          - generic [ref=f9e1218]:
+            - text: Fabrica Parrillas y Vendelas
+            - generic [ref=f9e1219]: Un ingreso extra soldando parrillas
+            - generic [ref=f9e1220]: "4"
+            - group [ref=f9e1224]:
+              - generic "Por que" [ref=f9e1225]
+        - generic [ref=f9e1226] [cursor=pointer]:
+          - checkbox "Tu Barril Asador en un Fin de Semana El barril asador con planos medidos 4 Por que" [ref=f9e1227]
+          - generic [ref=f9e1228]:
+            - text: Tu Barril Asador en un Fin de Semana
+            - generic [ref=f9e1229]: El barril asador con planos medidos
+            - generic [ref=f9e1230]: "4"
+            - group [ref=f9e1234]:
+              - generic "Por que" [ref=f9e1235]
+        - generic [ref=f9e1236] [cursor=pointer]:
+          - checkbox "Horno de Barro para el Patio El horno de pizza y pan en tu patio 4 Por que" [ref=f9e1237]
+          - generic [ref=f9e1238]:
+            - text: Horno de Barro para el Patio
+            - generic [ref=f9e1239]: El horno de pizza y pan en tu patio
+            - generic [ref=f9e1240]: "4"
+            - group [ref=f9e1244]:
+              - generic "Por que" [ref=f9e1245]
+        - generic [ref=f9e1246] [cursor=pointer]:
+          - checkbox "Parrillas Regionales Parrilla para anticuchos/espetos segun tu pais 4 Por que" [ref=f9e1247]
+          - generic [ref=f9e1248]:
+            - text: Parrillas Regionales
+            - generic [ref=f9e1249]: Parrilla para anticuchos/espetos segun tu pais
+            - generic [ref=f9e1250]: "4"
+            - group [ref=f9e1254]:
+              - generic "Por que" [ref=f9e1255]
+        - generic [ref=f9e1256]:
+          - button "Lanzar para manana" [ref=f9e1257] [cursor=pointer]
+          - generic [ref=f9e1258]:
+            - textbox [ref=f9e1259]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1260] [cursor=pointer]
+          - button "Descartar" [ref=f9e1261] [cursor=pointer]
+      - generic [ref=f9e1262]: negocios
+      - generic [ref=f9e1264]:
+        - generic [ref=f9e1265]: Puntaje 4
+        - generic [ref=f9e1267]: Oferta base
+        - heading "43 ebooks de negocios (bundle PDF)" [level=3] [ref=f9e1268]
+        - generic [ref=f9e1269]: Las estrategias de negocio que funcionan en un pack
+        - generic [ref=f9e1270]:
+          - text: Business Explained · 7 anuncios · 25 dias ·
+          - link "ver fuente" [ref=f9e1271] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1272]: negocios / pymes ·
+        - generic [ref=f9e1273]: Variantes (marca las que quieras)
+        - generic [ref=f9e1274] [cursor=pointer]:
+          - checkbox "Pack del Gerente Liderar equipos con 20 libros resumidos 4 Por que" [ref=f9e1275]
+          - generic [ref=f9e1276]:
+            - text: Pack del Gerente
+            - generic [ref=f9e1277]: Liderar equipos con 20 libros resumidos
+            - generic [ref=f9e1278]: "4"
+            - group [ref=f9e1282]:
+              - generic "Por que" [ref=f9e1283]
+        - generic [ref=f9e1284] [cursor=pointer]:
+          - 'checkbox "Pack del Dueno de Pyme Vender, contratar y cobrar: el pack 4 Por que" [ref=f9e1285]'
+          - generic [ref=f9e1286]:
+            - text: Pack del Dueno de Pyme
+            - generic [ref=f9e1287]: "Vender, contratar y cobrar: el pack"
+            - generic [ref=f9e1288]: "4"
+            - group [ref=f9e1292]:
+              - generic "Por que" [ref=f9e1293]
+        - generic [ref=f9e1294] [cursor=pointer]:
+          - checkbox "Pack del Vendedor Cerrar mas ventas con 15 libros 4 Por que" [ref=f9e1295]
+          - generic [ref=f9e1296]:
+            - text: Pack del Vendedor
+            - generic [ref=f9e1297]: Cerrar mas ventas con 15 libros
+            - generic [ref=f9e1298]: "4"
+            - group [ref=f9e1302]:
+              - generic "Por que" [ref=f9e1303]
+        - generic [ref=f9e1304] [cursor=pointer]:
+          - checkbox "Pack de Finanzas Personales Ordenar tu plata en 30 dias 4 Por que" [ref=f9e1305]
+          - generic [ref=f9e1306]:
+            - text: Pack de Finanzas Personales
+            - generic [ref=f9e1307]: Ordenar tu plata en 30 dias
+            - generic [ref=f9e1308]: "4"
+            - group [ref=f9e1312]:
+              - generic "Por que" [ref=f9e1313]
+        - generic [ref=f9e1314] [cursor=pointer]:
+          - checkbox "Pack de Negocios en tu Idioma Los clasicos de negocios traducidos 4 Por que" [ref=f9e1315]
+          - generic [ref=f9e1316]:
+            - text: Pack de Negocios en tu Idioma
+            - generic [ref=f9e1317]: Los clasicos de negocios traducidos
+            - generic [ref=f9e1318]: "4"
+            - group [ref=f9e1322]:
+              - generic "Por que" [ref=f9e1323]
+        - generic [ref=f9e1324]:
+          - button "Lanzar para manana" [ref=f9e1325] [cursor=pointer]
+          - generic [ref=f9e1326]:
+            - textbox [ref=f9e1327]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1328] [cursor=pointer]
+          - button "Descartar" [ref=f9e1329] [cursor=pointer]
+      - generic [ref=f9e1330]: idiomas para trabajo
+      - generic [ref=f9e1332]:
+        - generic [ref=f9e1333]: Puntaje 4
+        - generic [ref=f9e1335]: Oferta base
+        - heading "Aleman B1/B2 para cuidadores (libro de entrenamiento)" [level=3] [ref=f9e1336]
+        - generic [ref=f9e1337]: Aprobar el B2 de enfermeria para trabajar en Alemania
+        - generic [ref=f9e1338]:
+          - text: Die Master Serie · 3 anuncios · 3 dias ·
+          - link "ver fuente" [ref=f9e1339] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1340]: idiomas / migrantes con trabajo ·
+        - generic [ref=f9e1341]: Variantes (marca las que quieras)
+        - generic [ref=f9e1342] [cursor=pointer]:
+          - checkbox "Aleman B2 para Enfermeria El examen de enfermeria en aleman aprobado a la primera 4 Por que" [ref=f9e1343]
+          - generic [ref=f9e1344]:
+            - text: Aleman B2 para Enfermeria
+            - generic [ref=f9e1345]: El examen de enfermeria en aleman aprobado a la primera
+            - generic [ref=f9e1346]: "4"
+            - group [ref=f9e1350]:
+              - generic "Por que" [ref=f9e1351]
+        - generic [ref=f9e1352] [cursor=pointer]:
+          - checkbox "Examen de Integracion Pasar el examen de residencia 7 Por que" [ref=f9e1353]
+          - generic [ref=f9e1354]:
+            - text: Examen de Integracion
+            - generic [ref=f9e1355]: Pasar el examen de residencia
+            - generic [ref=f9e1356]: "7"
+            - group [ref=f9e1360]:
+              - generic "Por que" [ref=f9e1361]
+        - generic [ref=f9e1362] [cursor=pointer]:
+          - checkbox "Examen de Idioma Suiza El examen de naturalizacion suizo 7 Por que" [ref=f9e1363]
+          - generic [ref=f9e1364]:
+            - text: Examen de Idioma Suiza
+            - generic [ref=f9e1365]: El examen de naturalizacion suizo
+            - generic [ref=f9e1366]: "7"
+            - group [ref=f9e1370]:
+              - generic "Por que" [ref=f9e1371]
+        - generic [ref=f9e1372] [cursor=pointer]:
+          - checkbox "Frases de Aleman para Cuidar Mayores Hablar con el paciente desde el dia 1 4 Por que" [ref=f9e1373]
+          - generic [ref=f9e1374]:
+            - text: Frases de Aleman para Cuidar Mayores
+            - generic [ref=f9e1375]: Hablar con el paciente desde el dia 1
+            - generic [ref=f9e1376]: "4"
+            - group [ref=f9e1380]:
+              - generic "Por que" [ref=f9e1381]
+        - generic [ref=f9e1382] [cursor=pointer]:
+          - checkbox "Aleman para Medicos Extranjeros El examen de idioma medico 4 Por que" [ref=f9e1383]
+          - generic [ref=f9e1384]:
+            - text: Aleman para Medicos Extranjeros
+            - generic [ref=f9e1385]: El examen de idioma medico
+            - generic [ref=f9e1386]: "4"
+            - group [ref=f9e1390]:
+              - generic "Por que" [ref=f9e1391]
+        - generic [ref=f9e1392]:
+          - button "Lanzar para manana" [ref=f9e1393] [cursor=pointer]
+          - generic [ref=f9e1394]:
+            - textbox [ref=f9e1395]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1396] [cursor=pointer]
+          - button "Descartar" [ref=f9e1397] [cursor=pointer]
+      - generic [ref=f9e1398]: guias visuales hobby
+      - generic [ref=f9e1399]:
+        - generic [ref=f9e1400]:
+          - generic [ref=f9e1401]: Puntaje 4
+          - generic [ref=f9e1403]: Oferta base
+          - heading "Carpinteria en 54 paginas dibujadas" [level=3] [ref=f9e1404]
+          - generic [ref=f9e1405]: Hacer tus primeros muebles de madera con un paso por pagina
+          - generic [ref=f9e1406]:
+            - text: Fenix Library · 3 anuncios · 9 dias ·
+            - link "ver fuente" [ref=f9e1407] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e1408]: hobby / carpinteria ·
+          - generic [ref=f9e1409]: Variantes (marca las que quieras)
+          - generic [ref=f9e1410] [cursor=pointer]:
+            - checkbox "Tus Primeros Muebles de Madera Tu primer mueble terminado en un fin de semana 4 Por que" [ref=f9e1411]
+            - generic [ref=f9e1412]:
+              - text: Tus Primeros Muebles de Madera
+              - generic [ref=f9e1413]: Tu primer mueble terminado en un fin de semana
+              - generic [ref=f9e1414]: "4"
+              - group [ref=f9e1418]:
+                - generic "Por que" [ref=f9e1419]
+          - generic [ref=f9e1420] [cursor=pointer]:
+            - checkbox "Carpinteria para el Jubilado Un hobby que llena la casa de muebles propios 4 Por que" [ref=f9e1421]
+            - generic [ref=f9e1422]:
+              - text: Carpinteria para el Jubilado
+              - generic [ref=f9e1423]: Un hobby que llena la casa de muebles propios
+              - generic [ref=f9e1424]: "4"
+              - group [ref=f9e1428]:
+                - generic "Por que" [ref=f9e1429]
+          - generic [ref=f9e1430] [cursor=pointer]:
+            - checkbox "Uniones de Madera Dibujadas Uniones que no se aflojan sin tornillos 4 Por que" [ref=f9e1431]
+            - generic [ref=f9e1432]:
+              - text: Uniones de Madera Dibujadas
+              - generic [ref=f9e1433]: Uniones que no se aflojan sin tornillos
+              - generic [ref=f9e1434]: "4"
+              - group [ref=f9e1438]:
+                - generic "Por que" [ref=f9e1439]
+          - generic [ref=f9e1440] [cursor=pointer]:
+            - checkbox "Restaurar Muebles Viejos Devolverle la vida a un mueble de la abuela en 3 tardes 4 Por que" [ref=f9e1441]
+            - generic [ref=f9e1442]:
+              - text: Restaurar Muebles Viejos
+              - generic [ref=f9e1443]: Devolverle la vida a un mueble de la abuela en 3 tardes
+              - generic [ref=f9e1444]: "4"
+              - group [ref=f9e1448]:
+                - generic "Por que" [ref=f9e1449]
+          - generic [ref=f9e1450] [cursor=pointer]:
+            - checkbox "Carpinteria para Vender Hacer piezas chicas que se venden en ferias 4 Por que" [ref=f9e1451]
+            - generic [ref=f9e1452]:
+              - text: Carpinteria para Vender
+              - generic [ref=f9e1453]: Hacer piezas chicas que se venden en ferias
+              - generic [ref=f9e1454]: "4"
+              - group [ref=f9e1458]:
+                - generic "Por que" [ref=f9e1459]
+          - generic [ref=f9e1460]:
+            - button "Lanzar para manana" [ref=f9e1461] [cursor=pointer]
+            - generic [ref=f9e1462]:
+              - textbox [ref=f9e1463]: 2026-12-15
+              - button "Poner en cola" [ref=f9e1464] [cursor=pointer]
+            - button "Descartar" [ref=f9e1465] [cursor=pointer]
+        - generic [ref=f9e1466]:
+          - generic [ref=f9e1467]: Puntaje 4
+          - generic [ref=f9e1469]: Oferta base
+          - 'heading "Relojeria: ancora, rubies y puentes en 56 paginas" [level=3] [ref=f9e1470]'
+          - generic [ref=f9e1471]: Entender y reparar un reloj mecanico con dibujos
+          - generic [ref=f9e1472]:
+            - text: Fenix Library · 2 anuncios · 8 dias ·
+            - link "ver fuente" [ref=f9e1473] [cursor=pointer]:
+              - /url: https://www.facebook.com/ads/library/?id=<ID>
+          - generic [ref=f9e1474]: hobby / relojeria ·
+          - generic [ref=f9e1475]: Variantes (marca las que quieras)
+          - generic [ref=f9e1476] [cursor=pointer]:
+            - checkbox "El Reloj Mecanico por Dentro Saber si tu reloj necesita service sin pagar un tasador 4 Por que" [ref=f9e1477]
+            - generic [ref=f9e1478]:
+              - text: El Reloj Mecanico por Dentro
+              - generic [ref=f9e1479]: Saber si tu reloj necesita service sin pagar un tasador
+              - generic [ref=f9e1480]: "4"
+              - group [ref=f9e1484]:
+                - generic "Por que" [ref=f9e1485]
+          - generic [ref=f9e1486] [cursor=pointer]:
+            - checkbox "Tu Primer Service de Reloj Desarmar y limpiar un reloj mecanico sin romperlo 4 Por que" [ref=f9e1487]
+            - generic [ref=f9e1488]:
+              - text: Tu Primer Service de Reloj
+              - generic [ref=f9e1489]: Desarmar y limpiar un reloj mecanico sin romperlo
+              - generic [ref=f9e1490]: "4"
+              - group [ref=f9e1494]:
+                - generic "Por que" [ref=f9e1495]
+          - generic [ref=f9e1496] [cursor=pointer]:
+            - checkbox "Comprar un Reloj Usado sin que te Estafen Detectar un reloj trucho en 5 minutos 4 Por que" [ref=f9e1497]
+            - generic [ref=f9e1498]:
+              - text: Comprar un Reloj Usado sin que te Estafen
+              - generic [ref=f9e1499]: Detectar un reloj trucho en 5 minutos
+              - generic [ref=f9e1500]: "4"
+              - group [ref=f9e1504]:
+                - generic "Por que" [ref=f9e1505]
+          - generic [ref=f9e1506] [cursor=pointer]:
+            - checkbox "Relojero desde Casa Empezar a cobrar reparaciones simples 4 Por que" [ref=f9e1507]
+            - generic [ref=f9e1508]:
+              - text: Relojero desde Casa
+              - generic [ref=f9e1509]: Empezar a cobrar reparaciones simples
+              - generic [ref=f9e1510]: "4"
+              - group [ref=f9e1514]:
+                - generic "Por que" [ref=f9e1515]
+          - generic [ref=f9e1516] [cursor=pointer]:
+            - checkbox "El Reloj del Abuelo Restaurar el reloj heredado 4 Por que" [ref=f9e1517]
+            - generic [ref=f9e1518]:
+              - text: El Reloj del Abuelo
+              - generic [ref=f9e1519]: Restaurar el reloj heredado
+              - generic [ref=f9e1520]: "4"
+              - group [ref=f9e1524]:
+                - generic "Por que" [ref=f9e1525]
+          - generic [ref=f9e1526]:
+            - button "Lanzar para manana" [ref=f9e1527] [cursor=pointer]
+            - generic [ref=f9e1528]:
+              - textbox [ref=f9e1529]: 2026-12-15
+              - button "Poner en cola" [ref=f9e1530] [cursor=pointer]
+            - button "Descartar" [ref=f9e1531] [cursor=pointer]
+      - generic [ref=f9e1532]: salud / recetas
+      - generic [ref=f9e1534]:
+        - generic [ref=f9e1535]: Puntaje 3
+        - generic [ref=f9e1537]: Oferta base
+        - 'heading "Metodo Deshincha 21: menus de 21 dias + lista de compras" [level=3] [ref=f9e1538]'
+        - generic [ref=f9e1539]: Deshinchar el abdomen con menus de 21 dias
+        - generic [ref=f9e1540]:
+          - text: Metodo Deshincha 21 · 1 anuncios · 3 dias ·
+          - link "ver fuente" [ref=f9e1541] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1542]: salud / dieta ·
+        - generic [ref=f9e1543]: Variantes (marca las que quieras)
+        - generic [ref=f9e1544] [cursor=pointer]:
+          - checkbox "Menu Antiinflamatorio para la Menopausia Deshinchar en 21 dias sin pasar hambre 3 Por que" [ref=f9e1545]
+          - generic [ref=f9e1546]:
+            - text: Menu Antiinflamatorio para la Menopausia
+            - generic [ref=f9e1547]: Deshinchar en 21 dias sin pasar hambre
+            - generic [ref=f9e1548]: "3"
+            - group [ref=f9e1552]:
+              - generic "Por que" [ref=f9e1553]
+        - generic [ref=f9e1554] [cursor=pointer]:
+          - checkbox "21 Dias para el Intestino Irritable Comer sin hinchazon 3 Por que" [ref=f9e1555]
+          - generic [ref=f9e1556]:
+            - text: 21 Dias para el Intestino Irritable
+            - generic [ref=f9e1557]: Comer sin hinchazon
+            - generic [ref=f9e1558]: "3"
+            - group [ref=f9e1562]:
+              - generic "Por que" [ref=f9e1563]
+        - generic [ref=f9e1564] [cursor=pointer]:
+          - checkbox "Menu Desinflamatorio para Dos Plan para la pareja 3 Por que" [ref=f9e1565]
+          - generic [ref=f9e1566]:
+            - text: Menu Desinflamatorio para Dos
+            - generic [ref=f9e1567]: Plan para la pareja
+            - generic [ref=f9e1568]: "3"
+            - group [ref=f9e1572]:
+              - generic "Por que" [ref=f9e1573]
+        - generic [ref=f9e1574] [cursor=pointer]:
+          - checkbox "Deshinchar despues de las Fiestas Bajar la hinchazon de enero 3 Por que" [ref=f9e1575]
+          - generic [ref=f9e1576]:
+            - text: Deshinchar despues de las Fiestas
+            - generic [ref=f9e1577]: Bajar la hinchazon de enero
+            - generic [ref=f9e1578]: "3"
+            - group [ref=f9e1582]:
+              - generic "Por que" [ref=f9e1583]
+        - generic [ref=f9e1584] [cursor=pointer]:
+          - checkbox "Desayunos Desinflamatorios 10 desayunos antiinflamatorios 3 Por que" [ref=f9e1585]
+          - generic [ref=f9e1586]:
+            - text: Desayunos Desinflamatorios
+            - generic [ref=f9e1587]: 10 desayunos antiinflamatorios
+            - generic [ref=f9e1588]: "3"
+            - group [ref=f9e1592]:
+              - generic "Por que" [ref=f9e1593]
+        - generic [ref=f9e1594]:
+          - button "Lanzar para manana" [ref=f9e1595] [cursor=pointer]
+          - generic [ref=f9e1596]:
+            - textbox [ref=f9e1597]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1598] [cursor=pointer]
+          - button "Descartar" [ref=f9e1599] [cursor=pointer]
+      - generic [ref=f9e1600]: guias visuales salud
+      - generic [ref=f9e1602]:
+        - generic [ref=f9e1603]: Puntaje 2
+        - generic [ref=f9e1605]: Oferta base
+        - heading "Entrenamiento del suelo pelvico en 58 paginas" [level=3] [ref=f9e1606]
+        - generic [ref=f9e1607]: Fortalecer el suelo pelvico con ejercicios dibujados paso a paso
+        - generic [ref=f9e1608]:
+          - text: Fenix Library · 10 anuncios · 0 dias ·
+          - link "ver fuente" [ref=f9e1609] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f9e1610]: salud / suelo pelvico ·
+        - generic [ref=f9e1611]: Variantes (marca las que quieras)
+        - generic [ref=f9e1612] [cursor=pointer]:
+          - checkbox "Suelo Pelvico para Hombres Recuperar el control despues de los 50 con 10 minutos por dia 2 Por que" [ref=f9e1613]
+          - generic [ref=f9e1614]:
+            - text: Suelo Pelvico para Hombres
+            - generic [ref=f9e1615]: Recuperar el control despues de los 50 con 10 minutos por dia
+            - generic [ref=f9e1616]: "2"
+            - group [ref=f9e1620]:
+              - generic "Por que" [ref=f9e1621]
+        - generic [ref=f9e1622] [cursor=pointer]:
+          - checkbox "Suelo Pelvico Despues del Parto Volver a reir y saltar sin perdidas en 6 semanas 2 Por que" [ref=f9e1623]
+          - generic [ref=f9e1624]:
+            - text: Suelo Pelvico Despues del Parto
+            - generic [ref=f9e1625]: Volver a reir y saltar sin perdidas en 6 semanas
+            - generic [ref=f9e1626]: "2"
+            - group [ref=f9e1630]:
+              - generic "Por que" [ref=f9e1631]
+        - generic [ref=f9e1632] [cursor=pointer]:
+          - checkbox "Suelo Pelvico en la Menopausia Cortar las perdidas al toser en 30 dias 2 Por que" [ref=f9e1633]
+          - generic [ref=f9e1634]:
+            - text: Suelo Pelvico en la Menopausia
+            - generic [ref=f9e1635]: Cortar las perdidas al toser en 30 dias
+            - generic [ref=f9e1636]: "2"
+            - group [ref=f9e1640]:
+              - generic "Por que" [ref=f9e1641]
+        - generic [ref=f9e1642] [cursor=pointer]:
+          - checkbox "Suelo Pelvico para Correr Correr sin miedo a perdidas 2 Por que" [ref=f9e1643]
+          - generic [ref=f9e1644]:
+            - text: Suelo Pelvico para Correr
+            - generic [ref=f9e1645]: Correr sin miedo a perdidas
+            - generic [ref=f9e1646]: "2"
+            - group [ref=f9e1650]:
+              - generic "Por que" [ref=f9e1651]
+        - generic [ref=f9e1652] [cursor=pointer]:
+          - checkbox "Guia de Suelo Pelvico para Instructoras de Pilates Armar clases de suelo pelvico seguras 2 Por que" [ref=f9e1653]
+          - generic [ref=f9e1654]:
+            - text: Guia de Suelo Pelvico para Instructoras de Pilates
+            - generic [ref=f9e1655]: Armar clases de suelo pelvico seguras
+            - generic [ref=f9e1656]: "2"
+            - group [ref=f9e1660]:
+              - generic "Por que" [ref=f9e1661]
+        - generic [ref=f9e1662]:
+          - button "Lanzar para manana" [ref=f9e1663] [cursor=pointer]
+          - generic [ref=f9e1664]:
+            - textbox [ref=f9e1665]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1666] [cursor=pointer]
+          - button "Descartar" [ref=f9e1667] [cursor=pointer]
+      - heading "Mis ideas 2" [level=2] [ref=f9e1668]:
+        - text: Mis ideas
+        - generic [ref=f9e1669]: "2"
+      - generic [ref=f9e1670]: salud / recetas
+      - generic [ref=f9e1672]:
+        - generic [ref=f9e1673]: Puntaje 3
+        - generic [ref=f9e1675]: Oferta base
+        - heading "Recetario para diabeticos tipo 2 (diabetes 60+ en 3 libros)" [level=3] [ref=f9e1676]
+        - generic [ref=f9e1677]: Comer rico controlando el azucar
+        - generic [ref=f9e1678]:
+          - text: "banco #50 · - anuncios · - dias ·"
+          - link "ver fuente" [ref=f9e1679] [cursor=pointer]:
+            - /url: /02-notas/banco-de-ideas-de-ofertas.md%20fila%2050
+        - generic [ref=f9e1680]: salud / recetas ·
+        - generic [ref=f9e1681]: Variantes (marca las que quieras)
+        - generic [ref=f9e1682] [cursor=pointer]:
+          - checkbox "Postres para Diabeticos Postres que no suben el azucar 3 Por que" [ref=f9e1683]
+          - generic [ref=f9e1684]:
+            - text: Postres para Diabeticos
+            - generic [ref=f9e1685]: Postres que no suben el azucar
+            - generic [ref=f9e1686]: "3"
+            - group [ref=f9e1690]:
+              - generic "Por que" [ref=f9e1691]
+        - generic [ref=f9e1692] [cursor=pointer]:
+          - checkbox "Fiestas sin Picos de Azucar Navidad y cumpleanos sin descontrol 3 Por que" [ref=f9e1693]
+          - generic [ref=f9e1694]:
+            - text: Fiestas sin Picos de Azucar
+            - generic [ref=f9e1695]: Navidad y cumpleanos sin descontrol
+            - generic [ref=f9e1696]: "3"
+            - group [ref=f9e1700]:
+              - generic "Por que" [ref=f9e1701]
+        - generic [ref=f9e1702] [cursor=pointer]:
+          - checkbox "30 Desayunos para Diabeticos Empezar el dia con el azucar estable 3 Por que" [ref=f9e1703]
+          - generic [ref=f9e1704]:
+            - text: 30 Desayunos para Diabeticos
+            - generic [ref=f9e1705]: Empezar el dia con el azucar estable
+            - generic [ref=f9e1706]: "3"
+            - group [ref=f9e1710]:
+              - generic "Por que" [ref=f9e1711]
+        - generic [ref=f9e1712] [cursor=pointer]:
+          - checkbox "Cocinar para tu Pareja Diabetica Un menu que come toda la familia 3 Por que" [ref=f9e1713]
+          - generic [ref=f9e1714]:
+            - text: Cocinar para tu Pareja Diabetica
+            - generic [ref=f9e1715]: Un menu que come toda la familia
+            - generic [ref=f9e1716]: "3"
+            - group [ref=f9e1720]:
+              - generic "Por que" [ref=f9e1721]
+        - generic [ref=f9e1722] [cursor=pointer]:
+          - 'checkbox "Prediabetes: 21 Dias de Recetas Bajar el azucar antes de que sea diabetes 3 Por que" [ref=f9e1723]'
+          - generic [ref=f9e1724]:
+            - text: "Prediabetes: 21 Dias de Recetas"
+            - generic [ref=f9e1725]: Bajar el azucar antes de que sea diabetes
+            - generic [ref=f9e1726]: "3"
+            - group [ref=f9e1730]:
+              - generic "Por que" [ref=f9e1731]
+        - generic [ref=f9e1732]:
+          - button "Lanzar para manana" [ref=f9e1733] [cursor=pointer]
+          - generic [ref=f9e1734]:
+            - textbox [ref=f9e1735]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1736] [cursor=pointer]
+          - button "Descartar" [ref=f9e1737] [cursor=pointer]
+      - generic [ref=f9e1738]: salud / dolor fisico
+      - generic [ref=f9e1740]:
+        - generic [ref=f9e1741]: Puntaje 2
+        - generic [ref=f9e1743]: Oferta base
+        - heading "Psoas tenso / espalda baja" [level=3] [ref=f9e1744]
+        - generic [ref=f9e1745]: Soltar el psoas y aliviar la espalda baja
+        - generic [ref=f9e1746]:
+          - text: "banco #93 · - anuncios · - dias ·"
+          - link "ver fuente" [ref=f9e1747] [cursor=pointer]:
+            - /url: /02-notas/banco-de-ideas-de-ofertas.md%20fila%2093
+        - generic [ref=f9e1748]: salud / dolor fisico ·
+        - generic [ref=f9e1749]: Variantes (marca las que quieras)
+        - generic [ref=f9e1750] [cursor=pointer]:
+          - checkbox "Psoas de Oficina 10 minutos para soltar la espalda despues de 8 horas sentado 2 Por que" [ref=f9e1751]
+          - generic [ref=f9e1752]:
+            - text: Psoas de Oficina
+            - generic [ref=f9e1753]: 10 minutos para soltar la espalda despues de 8 horas sentado
+            - generic [ref=f9e1754]: "2"
+            - group [ref=f9e1758]:
+              - generic "Por que" [ref=f9e1759]
+        - generic [ref=f9e1760] [cursor=pointer]:
+          - checkbox "Espalda Baja despues de los 60 Levantarte sin dolor cada manana 2 Por que" [ref=f9e1761]
+          - generic [ref=f9e1762]:
+            - text: Espalda Baja despues de los 60
+            - generic [ref=f9e1763]: Levantarte sin dolor cada manana
+            - generic [ref=f9e1764]: "2"
+            - group [ref=f9e1768]:
+              - generic "Por que" [ref=f9e1769]
+        - generic [ref=f9e1770] [cursor=pointer]:
+          - checkbox "Espalda del Conductor Manejar horas sin dolor 2 Por que" [ref=f9e1771]
+          - generic [ref=f9e1772]:
+            - text: Espalda del Conductor
+            - generic [ref=f9e1773]: Manejar horas sin dolor
+            - generic [ref=f9e1774]: "2"
+            - group [ref=f9e1778]:
+              - generic "Por que" [ref=f9e1779]
+        - generic [ref=f9e1780] [cursor=pointer]:
+          - checkbox "Mapa del Dolor de Espalda Saber de donde viene tu dolor de espalda 2 Por que" [ref=f9e1781]
+          - generic [ref=f9e1782]:
+            - text: Mapa del Dolor de Espalda
+            - generic [ref=f9e1783]: Saber de donde viene tu dolor de espalda
+            - generic [ref=f9e1784]: "2"
+            - group [ref=f9e1788]:
+              - generic "Por que" [ref=f9e1789]
+        - generic [ref=f9e1790] [cursor=pointer]:
+          - checkbox "Psoas del Corredor Correr sin tirones en la cadera 2 Por que" [ref=f9e1791]
+          - generic [ref=f9e1792]:
+            - text: Psoas del Corredor
+            - generic [ref=f9e1793]: Correr sin tirones en la cadera
+            - generic [ref=f9e1794]: "2"
+            - group [ref=f9e1798]:
+              - generic "Por que" [ref=f9e1799]
+        - generic [ref=f9e1800]:
+          - button "Lanzar para manana" [ref=f9e1801] [cursor=pointer]
+          - generic [ref=f9e1802]:
+            - textbox [ref=f9e1803]: 2026-12-15
+            - button "Poner en cola" [ref=f9e1804] [cursor=pointer]
+          - button "Descartar" [ref=f9e1805] [cursor=pointer]

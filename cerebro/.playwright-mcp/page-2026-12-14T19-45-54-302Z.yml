@@ -1,0 +1,916 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - heading "Torre de control al dia 16:45" [level=1] [ref=f3e16]:
+      - text: Torre de control
+      - generic [ref=f3e4]: al dia 16:45
+    - navigation [ref=f3e5]:
+      - button "Inicio11" [ref=f3e1160] [cursor=pointer]
+      - button "Ofertas y ventas" [ref=f3e1161] [cursor=pointer]
+      - button "Paises" [ref=f3e1162] [cursor=pointer]
+      - button "Ideas" [ref=f3e1163] [cursor=pointer]
+      - button "Campanas" [ref=f3e1164] [cursor=pointer]
+      - button "Globo" [ref=f3e1165] [cursor=pointer]
+      - button "Chats y tareas" [ref=f3e1166] [cursor=pointer]
+  - main [ref=f3e13]:
+    - generic [ref=f3e14]:
+      - generic [ref=f3e1167]:
+        - generic [ref=f3e1168]:
+          - text: Ventas totales (Impultienda)
+          - generic [ref=f3e1169]: "952"
+        - generic [ref=f3e1170]:
+          - text: Gasto Meta total
+          - generic [ref=f3e1171]: 27.341 USD
+        - generic [ref=f3e1172]:
+          - text: ROAS real total
+          - generic [ref=f3e1173]: 1,16
+        - generic [ref=f3e1174]:
+          - text: Ofertas ganadoras
+          - generic [ref=f3e1175]: "3"
+      - generic [ref=f3e1176]:
+        - textbox "Buscar oferta" [ref=f3e1177]
+        - generic [ref=f3e1178]: 1,8+ 1,06-1,8 pierde
+      - generic [ref=f3e1182]:
+        - generic [ref=f3e1183]:
+          - heading "GANADORA Sabiduria Oculta" [level=3] [ref=f3e1184]:
+            - generic [ref=f3e1185]: GANADORA
+            - text: Sabiduria Oculta
+          - generic [ref=f3e1186]:
+            - generic [ref=f3e1187]: 845 ventas
+            - generic [ref=f3e1188]: ROAS 1,54
+          - generic [ref=f3e1190]: Gasto 18.100 USD · Ingresos 27.919 USD · Ganancia 8.367 USD
+          - generic [ref=f3e1191]:
+            - 'generic "Hungría: 80 ventas" [ref=f3e1192]':
+              - img "HU" [ref=f3e1193]
+              - text: "80"
+            - 'generic "Japón: 75 ventas" [ref=f3e1194]':
+              - img "JP" [ref=f3e1195]
+              - text: "75"
+            - 'generic "Ucrania: 65 ventas" [ref=f3e1196]':
+              - img "UA" [ref=f3e1197]
+              - text: "65"
+            - 'generic "Chequia: 59 ventas" [ref=f3e1198]':
+              - img "CZ" [ref=f3e1199]
+              - text: "59"
+            - 'generic "Israel: 56 ventas" [ref=f3e1200]':
+              - img "IL" [ref=f3e1201]
+              - text: "56"
+            - 'generic "Portugal: 55 ventas" [ref=f3e1202]':
+              - img "PT" [ref=f3e1203]
+              - text: "55"
+            - 'generic "Rumanía: 55 ventas" [ref=f3e1204]':
+              - img "RO" [ref=f3e1205]
+              - text: "55"
+            - 'generic "Francia: 53 ventas" [ref=f3e1206]':
+              - img "FR" [ref=f3e1207]
+              - text: "53"
+          - group [ref=f3e1208]:
+            - generic "Ver por pais (48)" [ref=f3e1209] [cursor=pointer]
+        - generic [ref=f3e1210]:
+          - heading "GANADORA Biblia Etiope de 88 libros" [level=3] [ref=f3e1211]:
+            - generic [ref=f3e1212]: GANADORA
+            - text: Biblia Etiope de 88 libros
+          - generic [ref=f3e1213]:
+            - generic [ref=f3e1214]: 23 ventas
+            - generic [ref=f3e1215]: ROAS 1,41
+          - generic [ref=f3e1217]: Gasto 530 USD · Ingresos 746 USD · Ganancia 177 USD
+          - generic [ref=f3e1218]:
+            - 'generic "Rumanía: 14 ventas" [ref=f3e1219]':
+              - img "RO" [ref=f3e1220]
+              - text: "14"
+            - 'generic "Ucrania: 5 ventas" [ref=f3e1221]':
+              - img "UA" [ref=f3e1222]
+              - text: "5"
+            - 'generic "Brasil: 2 ventas" [ref=f3e1223]':
+              - img "BR" [ref=f3e1224]
+              - text: "2"
+            - 'generic "Portugal: 2 ventas" [ref=f3e1225]':
+              - img "PT" [ref=f3e1226]
+              - text: "2"
+            - 'generic "Grecia: 0 ventas" [ref=f3e1227]':
+              - img "GR" [ref=f3e1228]
+              - text: "0"
+            - 'generic "Corea del Sur: 0 ventas" [ref=f3e1229]':
+              - img "KR" [ref=f3e1230]
+              - text: "0"
+          - group [ref=f3e1231]:
+            - generic "Ver por pais (6)" [ref=f3e1232] [cursor=pointer]
+        - generic [ref=f3e1233]:
+          - heading "GANADORA Pesebre de Navidad a Crochet" [level=3] [ref=f3e1234]:
+            - generic [ref=f3e1235]: GANADORA
+            - text: Pesebre de Navidad a Crochet
+          - generic [ref=f3e1236]:
+            - generic [ref=f3e1237]: 9 ventas
+            - generic [ref=f3e1238]: ROAS 2,18
+          - generic [ref=f3e1240]: Gasto 217 USD · Ingresos 473 USD · Ganancia 232 USD
+          - generic [ref=f3e1241]:
+            - 'generic "Chequia: 8 ventas" [ref=f3e1242]':
+              - img "CZ" [ref=f3e1243]
+              - text: "8"
+            - 'generic "Rumanía: 1 ventas" [ref=f3e1244]':
+              - img "RO" [ref=f3e1245]
+              - text: "1"
+          - group [ref=f3e1246]:
+            - generic "Ver por pais (2)" [ref=f3e1247] [cursor=pointer]
+        - generic [ref=f3e1248]:
+          - heading "Tablas y Bocados para las Fiestas" [level=3] [ref=f3e1249]
+          - generic [ref=f3e1250]:
+            - generic [ref=f3e1251]: 29 ventas
+            - generic [ref=f3e1252]: ROAS 1,14
+          - generic [ref=f3e1254]: Gasto 909 USD · Ingresos 1.032 USD · Ganancia 70 USD
+          - generic [ref=f3e1255]:
+            - 'generic "Grecia: 16 ventas" [ref=f3e1256]':
+              - img "GR" [ref=f3e1257]
+              - text: "16"
+            - 'generic "Rumanía: 5 ventas" [ref=f3e1258]':
+              - img "RO" [ref=f3e1259]
+              - text: "5"
+            - 'generic "Eslovaquia: 2 ventas" [ref=f3e1260]':
+              - img "SK" [ref=f3e1261]
+              - text: "2"
+            - 'generic "Corea del Sur: 2 ventas" [ref=f3e1262]':
+              - img "KR" [ref=f3e1263]
+              - text: "2"
+            - 'generic "Ucrania: 1 ventas" [ref=f3e1264]':
+              - img "UA" [ref=f3e1265]
+              - text: "1"
+            - 'generic "Portugal: 1 ventas" [ref=f3e1266]':
+              - img "PT" [ref=f3e1267]
+              - text: "1"
+            - 'generic "Suecia: 1 ventas" [ref=f3e1268]':
+              - img "SE" [ref=f3e1269]
+              - text: "1"
+            - 'generic "Brasil: 1 ventas" [ref=f3e1270]':
+              - img "BR" [ref=f3e1271]
+              - text: "1"
+          - group [ref=f3e1272]:
+            - generic "Ver por pais (10)" [ref=f3e1273] [cursor=pointer]
+        - generic [ref=f3e1274]:
+          - heading "Alma Gemela" [level=3] [ref=f3e1275]
+          - generic [ref=f3e1276]:
+            - generic [ref=f3e1277]: 7 ventas
+            - generic [ref=f3e1278]: ROAS 0,39
+          - generic [ref=f3e1280]: Gasto 596 USD · Ingresos 234 USD · Ganancia -374 USD
+          - generic [ref=f3e1281]:
+            - 'generic "Pais sin identificar: 5 ventas" [ref=f3e1282]': "5"
+            - 'generic "Portugal: 1 ventas" [ref=f3e1283]':
+              - img "PT" [ref=f3e1284]
+              - text: "1"
+            - 'generic "Grecia: 1 ventas" [ref=f3e1285]':
+              - img "GR" [ref=f3e1286]
+              - text: "1"
+            - 'generic "Brasil: 0 ventas" [ref=f3e1287]':
+              - img "BR" [ref=f3e1288]
+              - text: "0"
+            - 'generic "Ucrania: 0 ventas" [ref=f3e1289]':
+              - img "UA" [ref=f3e1290]
+              - text: "0"
+            - 'generic "Corea del Sur: 0 ventas" [ref=f3e1291]':
+              - img "KR" [ref=f3e1292]
+              - text: "0"
+          - group [ref=f3e1293]:
+            - generic "Ver por pais (6)" [ref=f3e1294] [cursor=pointer]
+        - generic [ref=f3e1295]:
+          - heading "Higado Sano" [level=3] [ref=f3e1296]
+          - generic [ref=f3e1297]:
+            - generic [ref=f3e1298]: 5 ventas
+            - generic [ref=f3e1299]: ROAS 0,47
+          - generic [ref=f3e1301]: Gasto 232 USD · Ingresos 108 USD · Ganancia -129 USD
+          - generic [ref=f3e1302]:
+            - 'generic "Pais sin identificar: 5 ventas" [ref=f3e1303]': "5"
+            - 'generic "Italia: 0 ventas" [ref=f3e1304]':
+              - img "IT" [ref=f3e1305]
+              - text: "0"
+          - group [ref=f3e1306]:
+            - generic "Ver por pais (2)" [ref=f3e1307] [cursor=pointer]
+        - generic [ref=f3e1308]:
+          - heading "La mente estoica" [level=3] [ref=f3e1309]
+          - generic [ref=f3e1310]:
+            - generic [ref=f3e1311]: 5 ventas
+            - generic [ref=f3e1312]: ROAS 2,64
+          - generic [ref=f3e1314]: Gasto 123 USD · Ingresos 326 USD · Ganancia 185 USD
+          - 'generic "Japón: 5 ventas" [ref=f3e1316]':
+            - img "JP" [ref=f3e1317]
+            - text: "5"
+          - group [ref=f3e1318]:
+            - generic "Ver por pais (1)" [ref=f3e1319] [cursor=pointer]
+        - generic [ref=f3e1320]:
+          - heading "Jp" [level=3] [ref=f3e1321]
+          - generic [ref=f3e1322]:
+            - generic [ref=f3e1323]: 4 ventas
+            - generic [ref=f3e1324]: ROAS -
+          - generic [ref=f3e1326]: Gasto 0 USD · Ingresos 149 USD · Ganancia 141 USD
+          - 'generic "Pais sin identificar: 4 ventas" [ref=f3e1328]': "4"
+          - group [ref=f3e1329]:
+            - generic "Ver por pais (1)" [ref=f3e1330] [cursor=pointer]
+        - generic [ref=f3e1331]:
+          - heading "Pan-pl-test-" [level=3] [ref=f3e1332]
+          - generic [ref=f3e1333]:
+            - generic [ref=f3e1334]: 3 ventas
+            - generic [ref=f3e1335]: ROAS 0,9
+          - generic [ref=f3e1337]: Gasto 71 USD · Ingresos 64 USD · Ganancia -11 USD
+          - 'generic "Pais sin identificar: 3 ventas" [ref=f3e1339]': "3"
+          - group [ref=f3e1340]:
+            - generic "Ver por pais (1)" [ref=f3e1341] [cursor=pointer]
+        - generic [ref=f3e1342]:
+          - heading "Dulces de navidad sin azucar" [level=3] [ref=f3e1343]
+          - generic [ref=f3e1344]:
+            - generic [ref=f3e1345]: 3 ventas
+            - generic [ref=f3e1346]: ROAS 3,67
+          - generic [ref=f3e1348]: Gasto 38 USD · Ingresos 140 USD · Ganancia 94 USD
+          - 'generic "Rumanía: 3 ventas" [ref=f3e1350]':
+            - img "RO" [ref=f3e1351]
+            - text: "3"
+          - group [ref=f3e1352]:
+            - generic "Ver por pais (1)" [ref=f3e1353] [cursor=pointer]
+        - generic [ref=f3e1354]:
+          - heading "Biblia in benzi desenate" [level=3] [ref=f3e1355]
+          - generic [ref=f3e1356]:
+            - generic [ref=f3e1357]: 2 ventas
+            - generic [ref=f3e1358]: ROAS 0,7
+          - generic [ref=f3e1360]: Gasto 102 USD · Ingresos 72 USD · Ganancia -34 USD
+          - 'generic "Rumanía: 2 ventas" [ref=f3e1362]':
+            - img "RO" [ref=f3e1363]
+            - text: "2"
+          - group [ref=f3e1364]:
+            - generic "Ver por pais (1)" [ref=f3e1365] [cursor=pointer]
+        - generic [ref=f3e1366]:
+          - heading "Tarot" [level=3] [ref=f3e1367]
+          - generic [ref=f3e1368]:
+            - generic [ref=f3e1369]: 2 ventas
+            - generic [ref=f3e1370]: ROAS 0,9
+          - generic [ref=f3e1372]: Gasto 101 USD · Ingresos 90 USD · Ganancia -15 USD
+          - 'generic "Rumanía: 2 ventas" [ref=f3e1374]':
+            - img "RO" [ref=f3e1375]
+            - text: "2"
+          - group [ref=f3e1376]:
+            - generic "Ver por pais (1)" [ref=f3e1377] [cursor=pointer]
+        - generic [ref=f3e1378]:
+          - heading "Metodo pratico perche i bambini da 4 a 8 anni leggano con fluidita in 3 settimane (10 minuti al giorno, senza frustrazione ne battaglie)" [level=3] [ref=f3e1379]
+          - generic [ref=f3e1380]:
+            - generic [ref=f3e1381]: 2 ventas
+            - generic [ref=f3e1382]: ROAS 0,74
+          - generic [ref=f3e1384]: Gasto 87 USD · Ingresos 64 USD · Ganancia -26 USD
+          - 'generic "Italia: 2 ventas" [ref=f3e1386]':
+            - img "IT" [ref=f3e1387]
+            - text: "2"
+          - group [ref=f3e1388]:
+            - generic "Ver por pais (1)" [ref=f3e1389] [cursor=pointer]
+        - generic [ref=f3e1390]:
+          - heading "Rodilla it ginocchio" [level=3] [ref=f3e1391]
+          - generic [ref=f3e1392]:
+            - generic [ref=f3e1393]: 2 ventas
+            - generic [ref=f3e1394]: ROAS 0,96
+          - generic [ref=f3e1396]: Gasto 73 USD · Ingresos 70 USD · Ganancia -7 USD
+          - 'generic "Italia: 2 ventas" [ref=f3e1398]':
+            - img "IT" [ref=f3e1399]
+            - text: "2"
+          - group [ref=f3e1400]:
+            - generic "Ver por pais (1)" [ref=f3e1401] [cursor=pointer]
+        - generic [ref=f3e1402]:
+          - heading "Rugaciuni ortodoxe" [level=3] [ref=f3e1403]
+          - generic [ref=f3e1404]:
+            - generic [ref=f3e1405]: 1 ventas
+            - generic [ref=f3e1406]: ROAS 0,13
+          - generic [ref=f3e1408]: Gasto 120 USD · Ingresos 16 USD · Ganancia -105 USD
+          - 'generic "Rumanía: 1 ventas" [ref=f3e1410]':
+            - img "RO" [ref=f3e1411]
+            - text: "1"
+          - group [ref=f3e1412]:
+            - generic "Ver por pais (1)" [ref=f3e1413] [cursor=pointer]
+        - generic [ref=f3e1414]:
+          - heading "Mapa oculto del cuerpo" [level=3] [ref=f3e1415]
+          - generic [ref=f3e1416]:
+            - generic [ref=f3e1417]: 1 ventas
+            - generic [ref=f3e1418]: ROAS 0,4
+          - generic [ref=f3e1420]: Gasto 95 USD · Ingresos 38 USD · Ganancia -59 USD
+          - 'generic "Rumanía: 1 ventas" [ref=f3e1422]':
+            - img "RO" [ref=f3e1423]
+            - text: "1"
+          - group [ref=f3e1424]:
+            - generic "Ver por pais (1)" [ref=f3e1425] [cursor=pointer]
+        - generic [ref=f3e1426]:
+          - heading "Guida passo dopo passo perche il tuo bebe da 0 a 2 anni dorma tutta la notte senza lasciarlo piangere da solo" [level=3] [ref=f3e1427]
+          - generic [ref=f3e1428]:
+            - generic [ref=f3e1429]: 1 ventas
+            - generic [ref=f3e1430]: ROAS 0,34
+          - generic [ref=f3e1432]: Gasto 65 USD · Ingresos 22 USD · Ganancia -44 USD
+          - 'generic "Italia: 1 ventas" [ref=f3e1434]':
+            - img "IT" [ref=f3e1435]
+            - text: "1"
+          - group [ref=f3e1436]:
+            - generic "Ver por pais (1)" [ref=f3e1437] [cursor=pointer]
+        - generic [ref=f3e1438]:
+          - heading "Pressione alta" [level=3] [ref=f3e1439]
+          - generic [ref=f3e1440]:
+            - generic [ref=f3e1441]: 1 ventas
+            - generic [ref=f3e1442]: ROAS 0,43
+          - generic [ref=f3e1444]: Gasto 51 USD · Ingresos 22 USD · Ganancia -30 USD
+          - generic [ref=f3e1445]:
+            - 'generic "Italia: 1 ventas" [ref=f3e1446]':
+              - img "IT" [ref=f3e1447]
+              - text: "1"
+            - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1448]': "0"
+          - group [ref=f3e1449]:
+            - generic "Ver por pais (2)" [ref=f3e1450] [cursor=pointer]
+        - generic [ref=f3e1451]:
+          - heading "Nuggetsy-pl-test-" [level=3] [ref=f3e1452]
+          - generic [ref=f3e1453]:
+            - generic [ref=f3e1454]: 1 ventas
+            - generic [ref=f3e1455]: ROAS 0,31
+          - generic [ref=f3e1457]: Gasto 48 USD · Ingresos 15 USD · Ganancia -34 USD
+          - 'generic "Polonia: 1 ventas" [ref=f3e1459]':
+            - img "PL" [ref=f3e1460]
+            - text: "1"
+          - group [ref=f3e1461]:
+            - generic "Ver por pais (1)" [ref=f3e1462] [cursor=pointer]
+        - generic [ref=f3e1463]:
+          - heading "Carpeta de emergencia familiar" [level=3] [ref=f3e1464]
+          - generic [ref=f3e1465]:
+            - generic [ref=f3e1466]: 1 ventas
+            - generic [ref=f3e1467]: ROAS 0,43
+          - generic [ref=f3e1469]: Gasto 46 USD · Ingresos 20 USD · Ganancia -28 USD
+          - 'generic "Chequia: 1 ventas" [ref=f3e1471]':
+            - img "CZ" [ref=f3e1472]
+            - text: "1"
+          - group [ref=f3e1473]:
+            - generic "Ver por pais (1)" [ref=f3e1474] [cursor=pointer]
+        - generic [ref=f3e1475]:
+          - heading "Cena de navidad poca plata" [level=3] [ref=f3e1476]
+          - generic [ref=f3e1477]:
+            - generic [ref=f3e1478]: 1 ventas
+            - generic [ref=f3e1479]: ROAS 0,76
+          - generic [ref=f3e1481]: Gasto 40 USD · Ingresos 30 USD · Ganancia -11 USD
+          - 'generic "Hungría: 1 ventas" [ref=f3e1483]':
+            - img "HU" [ref=f3e1484]
+            - text: "1"
+          - group [ref=f3e1485]:
+            - generic "Ver por pais (1)" [ref=f3e1486] [cursor=pointer]
+        - generic [ref=f3e1487]:
+          - heading "Munecos de navidad a crochet" [level=3] [ref=f3e1488]
+          - generic [ref=f3e1489]:
+            - generic [ref=f3e1490]: 1 ventas
+            - generic [ref=f3e1491]: ROAS 0,57
+          - generic [ref=f3e1493]: Gasto 36 USD · Ingresos 20 USD · Ganancia -17 USD
+          - 'generic "Grecia: 1 ventas" [ref=f3e1495]':
+            - img "GR" [ref=f3e1496]
+            - text: "1"
+          - group [ref=f3e1497]:
+            - generic "Ver por pais (1)" [ref=f3e1498] [cursor=pointer]
+        - generic [ref=f3e1499]:
+          - heading "Dulces de navidad para vender" [level=3] [ref=f3e1500]
+          - generic [ref=f3e1501]:
+            - generic [ref=f3e1502]: 1 ventas
+            - generic [ref=f3e1503]: ROAS 0,67
+          - generic [ref=f3e1505]: Gasto 32 USD · Ingresos 21 USD · Ganancia -12 USD
+          - 'generic "Grecia: 1 ventas" [ref=f3e1507]':
+            - img "GR" [ref=f3e1508]
+            - text: "1"
+          - group [ref=f3e1509]:
+            - generic "Ver por pais (1)" [ref=f3e1510] [cursor=pointer]
+        - generic [ref=f3e1511]:
+          - heading "Ecg ilustrado" [level=3] [ref=f3e1512]
+          - generic [ref=f3e1513]:
+            - generic [ref=f3e1514]: 1 ventas
+            - generic [ref=f3e1515]: ROAS 1,41
+          - generic [ref=f3e1517]: Gasto 21 USD · Ingresos 30 USD · Ganancia 7 USD
+          - 'generic "Rumanía: 1 ventas" [ref=f3e1519]':
+            - img "RO" [ref=f3e1520]
+            - text: "1"
+          - group [ref=f3e1521]:
+            - generic "Ver por pais (1)" [ref=f3e1522] [cursor=pointer]
+        - generic [ref=f3e1523]:
+          - heading "Apicultura ilustrada" [level=3] [ref=f3e1524]
+          - generic [ref=f3e1525]:
+            - generic [ref=f3e1526]: 1 ventas
+            - generic [ref=f3e1527]: ROAS 1,12
+          - generic [ref=f3e1529]: Gasto 18 USD · Ingresos 20 USD · Ganancia 1 USD
+          - 'generic "Rumanía: 1 ventas" [ref=f3e1531]':
+            - img "RO" [ref=f3e1532]
+            - text: "1"
+          - group [ref=f3e1533]:
+            - generic "Ver por pais (1)" [ref=f3e1534] [cursor=pointer]
+        - generic [ref=f3e1535]:
+          - heading "Bidcap 19, 27, 28, 29" [level=3] [ref=f3e1536]
+          - generic [ref=f3e1537]:
+            - generic [ref=f3e1538]: 0 ventas
+            - generic [ref=f3e1539]: ROAS 0
+          - generic [ref=f3e1541]: Gasto 759 USD · Ingresos 0 USD · Ganancia -759 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1543]': "0"
+          - group [ref=f3e1544]:
+            - generic "Ver por pais (1)" [ref=f3e1545] [cursor=pointer]
+        - generic [ref=f3e1546]:
+          - heading "Bidcap arg" [level=3] [ref=f3e1547]
+          - generic [ref=f3e1548]:
+            - generic [ref=f3e1549]: 0 ventas
+            - generic [ref=f3e1550]: ROAS 0
+          - generic [ref=f3e1552]: Gasto 470 USD · Ingresos 0 USD · Ganancia -470 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1554]': "0"
+          - group [ref=f3e1555]:
+            - generic "Ver por pais (1)" [ref=f3e1556] [cursor=pointer]
+        - generic [ref=f3e1557]:
+          - heading "Bidcap 48, 45, 41" [level=3] [ref=f3e1558]
+          - generic [ref=f3e1559]:
+            - generic [ref=f3e1560]: 0 ventas
+            - generic [ref=f3e1561]: ROAS 0
+          - generic [ref=f3e1563]: Gasto 430 USD · Ingresos 0 USD · Ganancia -430 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1565]': "0"
+          - group [ref=f3e1566]:
+            - generic "Ver por pais (1)" [ref=f3e1567] [cursor=pointer]
+        - generic [ref=f3e1568]:
+          - heading "Pocket 19" [level=3] [ref=f3e1569]
+          - generic [ref=f3e1570]:
+            - generic [ref=f3e1571]: 0 ventas
+            - generic [ref=f3e1572]: ROAS 0
+          - generic [ref=f3e1574]: Gasto 386 USD · Ingresos 0 USD · Ganancia -386 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1576]': "0"
+          - group [ref=f3e1577]:
+            - generic "Ver por pais (1)" [ref=f3e1578] [cursor=pointer]
+        - generic [ref=f3e1579]:
+          - heading "Esp | bidcap 11, 16, 60, 36, 99" [level=3] [ref=f3e1580]
+          - generic [ref=f3e1581]:
+            - generic [ref=f3e1582]: 0 ventas
+            - generic [ref=f3e1583]: ROAS 0
+          - generic [ref=f3e1585]: Gasto 380 USD · Ingresos 0 USD · Ganancia -380 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1587]': "0"
+          - group [ref=f3e1588]:
+            - generic "Ver por pais (1)" [ref=f3e1589] [cursor=pointer]
+        - generic [ref=f3e1590]:
+          - heading "Bidcap 28,29" [level=3] [ref=f3e1591]
+          - generic [ref=f3e1592]:
+            - generic [ref=f3e1593]: 0 ventas
+            - generic [ref=f3e1594]: ROAS 0
+          - generic [ref=f3e1596]: Gasto 371 USD · Ingresos 0 USD · Ganancia -371 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1598]': "0"
+          - group [ref=f3e1599]:
+            - generic "Ver por pais (1)" [ref=f3e1600] [cursor=pointer]
+        - generic [ref=f3e1601]:
+          - heading "Testeos" [level=3] [ref=f3e1602]
+          - generic [ref=f3e1603]:
+            - generic [ref=f3e1604]: 0 ventas
+            - generic [ref=f3e1605]: ROAS 0
+          - generic [ref=f3e1607]: Gasto 364 USD · Ingresos 0 USD · Ganancia -364 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1609]': "0"
+          - group [ref=f3e1610]:
+            - generic "Ver por pais (1)" [ref=f3e1611] [cursor=pointer]
+        - generic [ref=f3e1612]:
+          - heading "| cbo mix 1, 5, 10, 14" [level=3] [ref=f3e1613]
+          - generic [ref=f3e1614]:
+            - generic [ref=f3e1615]: 0 ventas
+            - generic [ref=f3e1616]: ROAS 0
+          - generic [ref=f3e1618]: Gasto 338 USD · Ingresos 0 USD · Ganancia -338 USD
+          - 'generic "Francia: 0 ventas" [ref=f3e1620]':
+            - img "FR" [ref=f3e1621]
+            - text: "0"
+          - group [ref=f3e1622]:
+            - generic "Ver por pais (1)" [ref=f3e1623] [cursor=pointer]
+        - generic [ref=f3e1624]:
+          - heading "Venecia 1-1-15 fr | 24-10" [level=3] [ref=f3e1625]
+          - generic [ref=f3e1626]:
+            - generic [ref=f3e1627]: 0 ventas
+            - generic [ref=f3e1628]: ROAS 0
+          - generic [ref=f3e1630]: Gasto 326 USD · Ingresos 0 USD · Ganancia -326 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1632]': "0"
+          - group [ref=f3e1633]:
+            - generic "Ver por pais (1)" [ref=f3e1634] [cursor=pointer]
+        - generic [ref=f3e1635]:
+          - heading "Bidcap 19, 14, 10, 5, 1" [level=3] [ref=f3e1636]
+          - generic [ref=f3e1637]:
+            - generic [ref=f3e1638]: 0 ventas
+            - generic [ref=f3e1639]: ROAS 0
+          - generic [ref=f3e1641]: Gasto 307 USD · Ingresos 0 USD · Ganancia -307 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1643]': "0"
+          - group [ref=f3e1644]:
+            - generic "Ver por pais (1)" [ref=f3e1645] [cursor=pointer]
+        - generic [ref=f3e1646]:
+          - heading "Costcap 4 n. pixel" [level=3] [ref=f3e1647]
+          - generic [ref=f3e1648]:
+            - generic [ref=f3e1649]: 0 ventas
+            - generic [ref=f3e1650]: ROAS 0
+          - generic [ref=f3e1652]: Gasto 173 USD · Ingresos 0 USD · Ganancia -173 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1654]': "0"
+          - group [ref=f3e1655]:
+            - generic "Ver por pais (1)" [ref=f3e1656] [cursor=pointer]
+        - generic [ref=f3e1657]:
+          - heading "Roascap 19, 14, 5, 27, 28" [level=3] [ref=f3e1658]
+          - generic [ref=f3e1659]:
+            - generic [ref=f3e1660]: 0 ventas
+            - generic [ref=f3e1661]: ROAS 0
+          - generic [ref=f3e1663]: Gasto 148 USD · Ingresos 0 USD · Ganancia -148 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1665]': "0"
+          - group [ref=f3e1666]:
+            - generic "Ver por pais (1)" [ref=f3e1667] [cursor=pointer]
+        - generic [ref=f3e1668]:
+          - heading "Cbo mix v. pixel" [level=3] [ref=f3e1669]
+          - generic [ref=f3e1670]:
+            - generic [ref=f3e1671]: 0 ventas
+            - generic [ref=f3e1672]: ROAS 0
+          - generic [ref=f3e1674]: Gasto 104 USD · Ingresos 0 USD · Ganancia -104 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1676]': "0"
+          - group [ref=f3e1677]:
+            - generic "Ver por pais (1)" [ref=f3e1678] [cursor=pointer]
+        - generic [ref=f3e1679]:
+          - heading "30 noches de paz con dios" [level=3] [ref=f3e1680]
+          - generic [ref=f3e1681]:
+            - generic [ref=f3e1682]: 0 ventas
+            - generic [ref=f3e1683]: ROAS 0
+          - generic [ref=f3e1685]: Gasto 76 USD · Ingresos 0 USD · Ganancia -76 USD
+          - 'generic "Brasil: 0 ventas" [ref=f3e1687]':
+            - img "BR" [ref=f3e1688]
+            - text: "0"
+          - group [ref=f3e1689]:
+            - generic "Ver por pais (1)" [ref=f3e1690] [cursor=pointer]
+        - generic [ref=f3e1691]:
+          - heading "Pocket 10" [level=3] [ref=f3e1692]
+          - generic [ref=f3e1693]:
+            - generic [ref=f3e1694]: 0 ventas
+            - generic [ref=f3e1695]: ROAS 0
+          - generic [ref=f3e1697]: Gasto 75 USD · Ingresos 0 USD · Ganancia -75 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1699]': "0"
+          - group [ref=f3e1700]:
+            - generic "Ver por pais (1)" [ref=f3e1701] [cursor=pointer]
+        - generic [ref=f3e1702]:
+          - heading "Somn bebe toata noaptea" [level=3] [ref=f3e1703]
+          - generic [ref=f3e1704]:
+            - generic [ref=f3e1705]: 0 ventas
+            - generic [ref=f3e1706]: ROAS 0
+          - generic [ref=f3e1708]: Gasto 62 USD · Ingresos 0 USD · Ganancia -62 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1710]':
+            - img "RO" [ref=f3e1711]
+            - text: "0"
+          - group [ref=f3e1712]:
+            - generic "Ver por pais (1)" [ref=f3e1713] [cursor=pointer]
+        - generic [ref=f3e1714]:
+          - heading "Cartea celor 200 de ritualuri" [level=3] [ref=f3e1715]
+          - generic [ref=f3e1716]:
+            - generic [ref=f3e1717]: 0 ventas
+            - generic [ref=f3e1718]: ROAS 0
+          - generic [ref=f3e1720]: Gasto 52 USD · Ingresos 0 USD · Ganancia -52 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1722]':
+            - img "RO" [ref=f3e1723]
+            - text: "0"
+          - group [ref=f3e1724]:
+            - generic "Ver por pais (1)" [ref=f3e1725] [cursor=pointer]
+        - generic [ref=f3e1726]:
+          - heading "Guida passo passo perche tuo figlio da 2 a 4 anni passi dall'indicare al chiedere con le parole in 21 giorni, senza frustrazione ne capricci." [level=3] [ref=f3e1727]
+          - generic [ref=f3e1728]:
+            - generic [ref=f3e1729]: 0 ventas
+            - generic [ref=f3e1730]: ROAS 0
+          - generic [ref=f3e1732]: Gasto 48 USD · Ingresos 0 USD · Ganancia -48 USD
+          - 'generic "Italia: 0 ventas" [ref=f3e1734]':
+            - img "IT" [ref=f3e1735]
+            - text: "0"
+          - group [ref=f3e1736]:
+            - generic "Ver por pais (1)" [ref=f3e1737] [cursor=pointer]
+        - generic [ref=f3e1738]:
+          - heading "Cortisolo 28 giorni ventas" [level=3] [ref=f3e1739]
+          - generic [ref=f3e1740]:
+            - generic [ref=f3e1741]: 0 ventas
+            - generic [ref=f3e1742]: ROAS 0
+          - generic [ref=f3e1744]: Gasto 48 USD · Ingresos 0 USD · Ganancia -48 USD
+          - 'generic "Italia: 0 ventas" [ref=f3e1746]':
+            - img "IT" [ref=f3e1747]
+            - text: "0"
+          - group [ref=f3e1748]:
+            - generic "Ver por pais (1)" [ref=f3e1749] [cursor=pointer]
+        - generic [ref=f3e1750]:
+          - heading "Spiteria uitata a bunicii" [level=3] [ref=f3e1751]
+          - generic [ref=f3e1752]:
+            - generic [ref=f3e1753]: 0 ventas
+            - generic [ref=f3e1754]: ROAS 0
+          - generic [ref=f3e1756]: Gasto 48 USD · Ingresos 0 USD · Ganancia -48 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1758]':
+            - img "RO" [ref=f3e1759]
+            - text: "0"
+          - group [ref=f3e1760]:
+            - generic "Ver por pais (1)" [ref=f3e1761] [cursor=pointer]
+        - generic [ref=f3e1762]:
+          - heading "Pocket 29" [level=3] [ref=f3e1763]
+          - generic [ref=f3e1764]:
+            - generic [ref=f3e1765]: 0 ventas
+            - generic [ref=f3e1766]: ROAS 0
+          - generic [ref=f3e1768]: Gasto 47 USD · Ingresos 0 USD · Ganancia -47 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1770]': "0"
+          - group [ref=f3e1771]:
+            - generic "Ver por pais (1)" [ref=f3e1772] [cursor=pointer]
+        - generic [ref=f3e1773]:
+          - heading "Numerele ingerilor" [level=3] [ref=f3e1774]
+          - generic [ref=f3e1775]:
+            - generic [ref=f3e1776]: 0 ventas
+            - generic [ref=f3e1777]: ROAS 0
+          - generic [ref=f3e1779]: Gasto 47 USD · Ingresos 0 USD · Ganancia -47 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1781]':
+            - img "RO" [ref=f3e1782]
+            - text: "0"
+          - group [ref=f3e1783]:
+            - generic "Ver por pais (1)" [ref=f3e1784] [cursor=pointer]
+        - generic [ref=f3e1785]:
+          - heading "Lumanari comestibile craciun" [level=3] [ref=f3e1786]
+          - generic [ref=f3e1787]:
+            - generic [ref=f3e1788]: 0 ventas
+            - generic [ref=f3e1789]: ROAS 0
+          - generic [ref=f3e1791]: Gasto 45 USD · Ingresos 0 USD · Ganancia -45 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1793]':
+            - img "RO" [ref=f3e1794]
+            - text: "0"
+          - group [ref=f3e1795]:
+            - generic "Ver por pais (1)" [ref=f3e1796] [cursor=pointer]
+        - generic [ref=f3e1797]:
+          - 'heading "Manifestazione nascosta: le tecniche pratiche che nessuno ti ha mai insegnato" [level=3] [ref=f3e1798]'
+          - generic [ref=f3e1799]:
+            - generic [ref=f3e1800]: 0 ventas
+            - generic [ref=f3e1801]: ROAS 0
+          - generic [ref=f3e1803]: Gasto 44 USD · Ingresos 0 USD · Ganancia -44 USD
+          - 'generic "Italia: 0 ventas" [ref=f3e1805]':
+            - img "IT" [ref=f3e1806]
+            - text: "0"
+          - group [ref=f3e1807]:
+            - generic "Ver por pais (1)" [ref=f3e1808] [cursor=pointer]
+        - generic [ref=f3e1809]:
+          - heading "Test atasament anxios" [level=3] [ref=f3e1810]
+          - generic [ref=f3e1811]:
+            - generic [ref=f3e1812]: 0 ventas
+            - generic [ref=f3e1813]: ROAS 0
+          - generic [ref=f3e1815]: Gasto 41 USD · Ingresos 0 USD · Ganancia -41 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1817]':
+            - img "RO" [ref=f3e1818]
+            - text: "0"
+          - group [ref=f3e1819]:
+            - generic "Ver por pais (1)" [ref=f3e1820] [cursor=pointer]
+        - generic [ref=f3e1821]:
+          - heading "Galletas de navidad como de pasteleria" [level=3] [ref=f3e1822]
+          - generic [ref=f3e1823]:
+            - generic [ref=f3e1824]: 0 ventas
+            - generic [ref=f3e1825]: ROAS 0
+          - generic [ref=f3e1827]: Gasto 40 USD · Ingresos 0 USD · Ganancia -40 USD
+          - 'generic "Chequia: 0 ventas" [ref=f3e1829]':
+            - img "CZ" [ref=f3e1830]
+            - text: "0"
+          - group [ref=f3e1831]:
+            - generic "Ver por pais (1)" [ref=f3e1832] [cursor=pointer]
+        - generic [ref=f3e1833]:
+          - heading "Cbo francia" [level=3] [ref=f3e1834]
+          - generic [ref=f3e1835]:
+            - generic [ref=f3e1836]: 0 ventas
+            - generic [ref=f3e1837]: ROAS 0
+          - generic [ref=f3e1839]: Gasto 35 USD · Ingresos 0 USD · Ganancia -35 USD
+          - 'generic "Francia: 0 ventas" [ref=f3e1841]':
+            - img "FR" [ref=f3e1842]
+            - text: "0"
+          - group [ref=f3e1843]:
+            - generic "Ver por pais (1)" [ref=f3e1844] [cursor=pointer]
+        - generic [ref=f3e1845]:
+          - heading "Costcap 4 v. pixel" [level=3] [ref=f3e1846]
+          - generic [ref=f3e1847]:
+            - generic [ref=f3e1848]: 0 ventas
+            - generic [ref=f3e1849]: ROAS 0
+          - generic [ref=f3e1851]: Gasto 34 USD · Ingresos 0 USD · Ganancia -34 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1853]': "0"
+          - group [ref=f3e1854]:
+            - generic "Ver por pais (1)" [ref=f3e1855] [cursor=pointer]
+        - generic [ref=f3e1856]:
+          - heading "Articolazioni leggere it | 18/11/26" [level=3] [ref=f3e1857]
+          - generic [ref=f3e1858]:
+            - generic [ref=f3e1859]: 0 ventas
+            - generic [ref=f3e1860]: ROAS 0
+          - generic [ref=f3e1862]: Gasto 33 USD · Ingresos 0 USD · Ganancia -33 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1864]': "0"
+          - group [ref=f3e1865]:
+            - generic "Ver por pais (1)" [ref=f3e1866] [cursor=pointer]
+        - generic [ref=f3e1867]:
+          - heading "Notti fresche" [level=3] [ref=f3e1868]
+          - generic [ref=f3e1869]:
+            - generic [ref=f3e1870]: 0 ventas
+            - generic [ref=f3e1871]: ROAS 0
+          - generic [ref=f3e1873]: Gasto 32 USD · Ingresos 0 USD · Ganancia -32 USD
+          - generic [ref=f3e1874]:
+            - 'generic "Italia: 0 ventas" [ref=f3e1875]':
+              - img "IT" [ref=f3e1876]
+              - text: "0"
+            - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1877]': "0"
+          - group [ref=f3e1878]:
+            - generic "Ver por pais (2)" [ref=f3e1879] [cursor=pointer]
+        - generic [ref=f3e1880]:
+          - heading "Costcap 19, 14, 5, 27, 28" [level=3] [ref=f3e1881]
+          - generic [ref=f3e1882]:
+            - generic [ref=f3e1883]: 0 ventas
+            - generic [ref=f3e1884]: ROAS 0
+          - generic [ref=f3e1886]: Gasto 26 USD · Ingresos 0 USD · Ganancia -26 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1888]': "0"
+          - group [ref=f3e1889]:
+            - generic "Ver por pais (1)" [ref=f3e1890] [cursor=pointer]
+        - generic [ref=f3e1891]:
+          - heading "Dinamici terapeutice" [level=3] [ref=f3e1892]
+          - generic [ref=f3e1893]:
+            - generic [ref=f3e1894]: 0 ventas
+            - generic [ref=f3e1895]: ROAS 0
+          - generic [ref=f3e1897]: Gasto 25 USD · Ingresos 0 USD · Ganancia -25 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1899]':
+            - img "RO" [ref=f3e1900]
+            - text: "0"
+          - group [ref=f3e1901]:
+            - generic "Ver por pais (1)" [ref=f3e1902] [cursor=pointer]
+        - generic [ref=f3e1903]:
+          - heading "Costcap francia" [level=3] [ref=f3e1904]
+          - generic [ref=f3e1905]:
+            - generic [ref=f3e1906]: 0 ventas
+            - generic [ref=f3e1907]: ROAS 0
+          - generic [ref=f3e1909]: Gasto 24 USD · Ingresos 0 USD · Ganancia -24 USD
+          - 'generic "Francia: 0 ventas" [ref=f3e1911]':
+            - img "FR" [ref=f3e1912]
+            - text: "0"
+          - group [ref=f3e1913]:
+            - generic "Ver por pais (1)" [ref=f3e1914] [cursor=pointer]
+        - generic [ref=f3e1915]:
+          - heading "Cbo mix 48, 45, 41" [level=3] [ref=f3e1916]
+          - generic [ref=f3e1917]:
+            - generic [ref=f3e1918]: 0 ventas
+            - generic [ref=f3e1919]: ROAS 0
+          - generic [ref=f3e1921]: Gasto 23 USD · Ingresos 0 USD · Ganancia -23 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1923]': "0"
+          - group [ref=f3e1924]:
+            - generic "Ver por pais (1)" [ref=f3e1925] [cursor=pointer]
+        - generic [ref=f3e1926]:
+          - heading "Psihologia intunecata" [level=3] [ref=f3e1927]
+          - generic [ref=f3e1928]:
+            - generic [ref=f3e1929]: 0 ventas
+            - generic [ref=f3e1930]: ROAS 0
+          - generic [ref=f3e1932]: Gasto 19 USD · Ingresos 0 USD · Ganancia -19 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1934]':
+            - img "RO" [ref=f3e1935]
+            - text: "0"
+          - group [ref=f3e1936]:
+            - generic "Ver por pais (1)" [ref=f3e1937] [cursor=pointer]
+        - generic [ref=f3e1938]:
+          - heading "Pocket 28" [level=3] [ref=f3e1939]
+          - generic [ref=f3e1940]:
+            - generic [ref=f3e1941]: 0 ventas
+            - generic [ref=f3e1942]: ROAS 0
+          - generic [ref=f3e1944]: Gasto 19 USD · Ingresos 0 USD · Ganancia -19 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1946]': "0"
+          - group [ref=f3e1947]:
+            - generic "Ver por pais (1)" [ref=f3e1948] [cursor=pointer]
+        - generic [ref=f3e1949]:
+          - heading "Tipul de atasament" [level=3] [ref=f3e1950]
+          - generic [ref=f3e1951]:
+            - generic [ref=f3e1952]: 0 ventas
+            - generic [ref=f3e1953]: ROAS 0
+          - generic [ref=f3e1955]: Gasto 10 USD · Ingresos 0 USD · Ganancia -10 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e1957]':
+            - img "RO" [ref=f3e1958]
+            - text: "0"
+          - group [ref=f3e1959]:
+            - generic "Ver por pais (1)" [ref=f3e1960] [cursor=pointer]
+        - generic [ref=f3e1961]:
+          - heading "Usa | bidcap 11, 16, 60, 36, 99" [level=3] [ref=f3e1962]
+          - generic [ref=f3e1963]:
+            - generic [ref=f3e1964]: 0 ventas
+            - generic [ref=f3e1965]: ROAS 0
+          - generic [ref=f3e1967]: Gasto 10 USD · Ingresos 0 USD · Ganancia -10 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1969]': "0"
+          - group [ref=f3e1970]:
+            - generic "Ver por pais (1)" [ref=f3e1971] [cursor=pointer]
+        - generic [ref=f3e1972]:
+          - heading "Bidcap esp 34, 36, 77, 106" [level=3] [ref=f3e1973]
+          - generic [ref=f3e1974]:
+            - generic [ref=f3e1975]: 0 ventas
+            - generic [ref=f3e1976]: ROAS 0
+          - generic [ref=f3e1978]: Gasto 9 USD · Ingresos 0 USD · Ganancia -9 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1980]': "0"
+          - group [ref=f3e1981]:
+            - generic "Ver por pais (1)" [ref=f3e1982] [cursor=pointer]
+        - generic [ref=f3e1983]:
+          - heading "Venecia 1-1-16 arg impultienda | 24-10" [level=3] [ref=f3e1984]
+          - generic [ref=f3e1985]:
+            - generic [ref=f3e1986]: 0 ventas
+            - generic [ref=f3e1987]: ROAS 0
+          - generic [ref=f3e1989]: Gasto 9 USD · Ingresos 0 USD · Ganancia -9 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e1991]': "0"
+          - group [ref=f3e1992]:
+            - generic "Ver por pais (1)" [ref=f3e1993] [cursor=pointer]
+        - generic [ref=f3e1994]:
+          - heading "Bidcap 41" [level=3] [ref=f3e1995]
+          - generic [ref=f3e1996]:
+            - generic [ref=f3e1997]: 0 ventas
+            - generic [ref=f3e1998]: ROAS 0
+          - generic [ref=f3e2000]: Gasto 9 USD · Ingresos 0 USD · Ganancia -9 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e2002]': "0"
+          - group [ref=f3e2003]:
+            - generic "Ver por pais (1)" [ref=f3e2004] [cursor=pointer]
+        - generic [ref=f3e2005]:
+          - heading "Mex | bidcap 11, 16, 60, 36, 99" [level=3] [ref=f3e2006]
+          - generic [ref=f3e2007]:
+            - generic [ref=f3e2008]: 0 ventas
+            - generic [ref=f3e2009]: ROAS 0
+          - generic [ref=f3e2011]: Gasto 8 USD · Ingresos 0 USD · Ganancia -8 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e2013]': "0"
+          - group [ref=f3e2014]:
+            - generic "Ver por pais (1)" [ref=f3e2015] [cursor=pointer]
+        - generic [ref=f3e2016]:
+          - heading "Carta de papa noel para tu hijo" [level=3] [ref=f3e2017]
+          - generic [ref=f3e2018]:
+            - generic [ref=f3e2019]: 0 ventas
+            - generic [ref=f3e2020]: ROAS 0
+          - generic [ref=f3e2022]: Gasto 5 USD · Ingresos 0 USD · Ganancia -5 USD
+          - 'generic "Portugal: 0 ventas" [ref=f3e2024]':
+            - img "PT" [ref=f3e2025]
+            - text: "0"
+          - group [ref=f3e2026]:
+            - generic "Ver por pais (1)" [ref=f3e2027] [cursor=pointer]
+        - generic [ref=f3e2028]:
+          - heading "Cbo 19" [level=3] [ref=f3e2029]
+          - generic [ref=f3e2030]:
+            - generic [ref=f3e2031]: 0 ventas
+            - generic [ref=f3e2032]: ROAS 0
+          - generic [ref=f3e2034]: Gasto 5 USD · Ingresos 0 USD · Ganancia -5 USD
+          - 'generic "Pais sin identificar: 0 ventas" [ref=f3e2036]': "0"
+          - group [ref=f3e2037]:
+            - generic "Ver por pais (1)" [ref=f3e2038] [cursor=pointer]
+        - generic [ref=f3e2039]:
+          - heading "Planner 2027" [level=3] [ref=f3e2040]
+          - generic [ref=f3e2041]:
+            - generic [ref=f3e2042]: 0 ventas
+            - generic [ref=f3e2043]: ROAS 0
+          - generic [ref=f3e2045]: Gasto 4 USD · Ingresos 0 USD · Ganancia -4 USD
+          - 'generic "Corea del Sur: 0 ventas" [ref=f3e2047]':
+            - img "KR" [ref=f3e2048]
+            - text: "0"
+          - group [ref=f3e2049]:
+            - generic "Ver por pais (1)" [ref=f3e2050] [cursor=pointer]
+        - generic [ref=f3e2051]:
+          - heading "Electricista ilustrado" [level=3] [ref=f3e2052]
+          - generic [ref=f3e2053]:
+            - generic [ref=f3e2054]: 0 ventas
+            - generic [ref=f3e2055]: ROAS 0
+          - generic [ref=f3e2057]: Gasto 4 USD · Ingresos 0 USD · Ganancia -4 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e2059]':
+            - img "RO" [ref=f3e2060]
+            - text: "0"
+          - group [ref=f3e2061]:
+            - generic "Ver por pais (1)" [ref=f3e2062] [cursor=pointer]
+        - generic [ref=f3e2063]:
+          - heading "Plan haccp dibujado" [level=3] [ref=f3e2064]
+          - generic [ref=f3e2065]:
+            - generic [ref=f3e2066]: 0 ventas
+            - generic [ref=f3e2067]: ROAS 0
+          - generic [ref=f3e2069]: Gasto 3 USD · Ingresos 0 USD · Ganancia -3 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e2071]':
+            - img "RO" [ref=f3e2072]
+            - text: "0"
+          - group [ref=f3e2073]:
+            - generic "Ver por pais (1)" [ref=f3e2074] [cursor=pointer]
+        - generic [ref=f3e2075]:
+          - heading "Tu local a prueba de inspeccion de incendios" [level=3] [ref=f3e2076]
+          - generic [ref=f3e2077]:
+            - generic [ref=f3e2078]: 0 ventas
+            - generic [ref=f3e2079]: ROAS 0
+          - generic [ref=f3e2081]: Gasto 3 USD · Ingresos 0 USD · Ganancia -3 USD
+          - 'generic "Italia: 0 ventas" [ref=f3e2083]':
+            - img "IT" [ref=f3e2084]
+            - text: "0"
+          - group [ref=f3e2085]:
+            - generic "Ver por pais (1)" [ref=f3e2086] [cursor=pointer]
+        - generic [ref=f3e2087]:
+          - heading "Bola de navidad bordada" [level=3] [ref=f3e2088]
+          - generic [ref=f3e2089]:
+            - generic [ref=f3e2090]: 0 ventas
+            - generic [ref=f3e2091]: ROAS 0
+          - generic [ref=f3e2093]: Gasto 2 USD · Ingresos 0 USD · Ganancia -2 USD
+          - 'generic "Ucrania: 0 ventas" [ref=f3e2095]':
+            - img "UA" [ref=f3e2096]
+            - text: "0"
+          - group [ref=f3e2097]:
+            - generic "Ver por pais (1)" [ref=f3e2098] [cursor=pointer]
+        - generic [ref=f3e2099]:
+          - heading "Navidad con jesus para ninos" [level=3] [ref=f3e2100]
+          - generic [ref=f3e2101]:
+            - generic [ref=f3e2102]: 0 ventas
+            - generic [ref=f3e2103]: ROAS 0
+          - generic [ref=f3e2105]: Gasto 2 USD · Ingresos 0 USD · Ganancia -2 USD
+          - 'generic "Croacia: 0 ventas" [ref=f3e2107]':
+            - img "HR" [ref=f3e2108]
+            - text: "0"
+          - group [ref=f3e2109]:
+            - generic "Ver por pais (1)" [ref=f3e2110] [cursor=pointer]
+        - generic [ref=f3e2111]:
+          - heading "Misterio en la cena de navidad" [level=3] [ref=f3e2112]
+          - generic [ref=f3e2113]:
+            - generic [ref=f3e2114]: 0 ventas
+            - generic [ref=f3e2115]: ROAS 0
+          - generic [ref=f3e2117]: Gasto 2 USD · Ingresos 0 USD · Ganancia -2 USD
+          - 'generic "Grecia: 0 ventas" [ref=f3e2119]':
+            - img "GR" [ref=f3e2120]
+            - text: "0"
+          - group [ref=f3e2121]:
+            - generic "Ver por pais (1)" [ref=f3e2122] [cursor=pointer]
+        - generic [ref=f3e2123]:
+          - heading "Excel informe mensual" [level=3] [ref=f3e2124]
+          - generic [ref=f3e2125]:
+            - generic [ref=f3e2126]: 0 ventas
+            - generic [ref=f3e2127]: ROAS 0
+          - generic [ref=f3e2129]: Gasto 1 USD · Ingresos 0 USD · Ganancia -1 USD
+          - 'generic "Rumanía: 0 ventas" [ref=f3e2131]':
+            - img "RO" [ref=f3e2132]
+            - text: "0"
+          - group [ref=f3e2133]:
+            - generic "Ver por pais (1)" [ref=f3e2134] [cursor=pointer]
+      - generic [ref=f3e2135]: "De donde sale cada numero:Ventas: Impultienda: total por tienda desde 2026-09-01 (impul-vida-tiendas.json, 2026-12-14) + noches siguientes (ventas-tienda-historico.json)Gasto: Meta API, toda la vida, CP CEREBRO + CP CEREBRO 2 + francia (meta-vida-campanas.json, foto de replica_auto.py) (foto 2026-12-14 15:01)Cruce: tienda <-> campana por subdominio de la URL del anuncio (replica_auto.analizar)Ingresos: solo los cobrados en USD (las tiendas en ARS no suman al ROAS)Ganadora: un mercado con 8+ ventas Impultienda y ROAS real >= 1,8 (CLAUDE.md)"

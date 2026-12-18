@@ -1,0 +1,46 @@
+{
+ "sabiduria-oculta|rumano": {
+  "campana": "<ID>",
+  "fecha": "2026-11-27"
+ },
+ "sabiduria-oculta|japones": {
+  "campana": "<ID>",
+  "fecha": "2026-12-13"
+ },
+ "sabiduria-oculta|hungaro": {
+  "campana": "<ID>",
+  "fecha": "2026-11-27"
+ },
+ "sabiduria-oculta|griego": {
+  "campana": "<ID>",
+  "fecha": "2026-11-27"
+ },
+ "sabiduria-oculta|frances": {
+  "campana": "<ID>",
+  "fecha": "2026-11-28"
+ },
+ "sabiduria-oculta|checo": {
+  "campana": "<ID>",
+  "fecha": "2026-11-28"
+ },
+ "sabiduria-oculta|?": {
+  "campana": "<ID>",
+  "fecha": "2026-11-28"
+ },
+ "sabiduria-oculta|hebreo": {
+  "campana": "<ID>",
+  "fecha": "2026-12-13"
+ },
+ "sabiduria-oculta|sueco": {
+  "campana": "<ID>",
+  "fecha": "2026-12-06"
+ },
+ "sabiduria-oculta|ingles": {
+  "campana": "<ID>",
+  "fecha": "2026-12-06"
+ },
+ "biblia etiopiana ro 20261203|rumano": {
+  "campana": "<ID>",
+  "fecha": "2026-12-13"
+ }
+}

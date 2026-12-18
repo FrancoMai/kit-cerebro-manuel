@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>El Globo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="<URL>" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fondo:#06080b; --vidrio:rgba(11,16,23,.64); --vidrio-2:rgba(16,24,34,.74);
+  --borde:rgba(201,211,222,.10); --borde-2:rgba(74,159,208,.28);
+  --plata:#c9d3de; --texto:#e8eef4; --tenue:#8593a3; --apagado:#56626f;
+  --celeste:#4a9fd0; --celeste-2:#8fd0f5; --ambar:#f2b84b; --verde:#3ddc97; --lila:#b48cff; --rojo:#ff7a7a;
+  --sombra:0 10px 40px rgba(0,0,0,.45); --r:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--fondo);color:var(--texto);
+  font-family:"Space Grotesk",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+.num{font-variant-numeric:tabular-nums}
+.hud-font{font-family:Rajdhani,"Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+button{font-family:inherit}
+
+/* ------------- fondo ------------- */
+#estrellas{position:fixed;inset:0;z-index:0;pointer-events:none}
+#vineta{position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(6,8,11,0) 55%,rgba(6,8,11,.85) 100%)}
+#scan{position:fixed;inset:0;z-index:6;pointer-events:none;opacity:.03;
+  background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
+#globo{position:fixed;inset:0;z-index:2}
+#flash{position:fixed;inset:0;z-index:7;pointer-events:none;opacity:0;transition:opacity .4s;
+  box-shadow:inset 0 0 160px 30px var(--flash,rgba(61,220,151,.55))}
+#flash.on{opacity:1}
+
+/* ------------- grilla HUD ------------- */
+#hud{position:fixed;inset:0;z-index:5;display:grid;pointer-events:none;
+  grid-template-columns:minmax(300px,360px) 1fr minmax(300px,360px);
+  grid-template-rows:auto auto auto 1fr auto;gap:12px 14px;padding:14px 16px 16px}
+#hud>*{pointer-events:auto}
+header{grid-column:1/-1;display:flex;align-items:center;gap:16px;padding:6px 6px 0}
+.titulo{display:flex;flex-direction:column;gap:2px}
+.titulo b{font-family:Rajdhani,sans-serif;font-weight:700;font-size:22px;letter-spacing:.22em;color:var(--plata)}
+.titulo span{font-size:12px;color:var(--tenue);letter-spacing:.04em}
+.envivo{display:flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;
+  border:1px solid rgba(61,220,151,.35);background:rgba(61,220,151,.08);font-size:12px;font-weight:600;color:var(--verde)}
+.envivo i{width:8px;height:8px;border-radius:50%;background:var(--verde);animation:latido 1.6s infinite}
+.envivo.caido{border-color:rgba(255,122,122,.4);background:rgba(255,122,122,.08);color:var(--rojo)}
+.envivo.caido i{background:var(--rojo);animation:none}
+@keyframes latido{0%{box-shadow:0 0 0 0 rgba(61,220,151,.6)}70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
+.sep{flex:1}
+.reloj{font-family:Rajdhani,sans-serif;font-weight:600;font-size:26px;letter-spacing:.08em;color:var(--plata)}
+.reloj small{font-size:12px;color:var(--tenue);letter-spacing:.12em;margin-left:6px}
+.btn{appearance:none;border:1px solid var(--borde);background:var(--vidrio);color:var(--plata);border-radius:10px;
+  height:36px;padding:0 12px;font:500 13px "Space Grotesk",sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn:hover{border-color:var(--borde-2);color:#fff}
+.btn.activo{border-color:rgba(74,159,208,.6);color:var(--celeste-2)}
+.btn svg{width:16px;height:16px}
+
+/* ------------- fechas ------------- */
+#fechas{grid-column:2;grid-row:2;justify-self:center;display:flex;align-items:center;gap:4px;padding:4px;border-radius:12px;
+  background:var(--vidrio);border:1px solid var(--borde);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:relative;max-width:100%}
+.fe{appearance:none;border:0;background:transparent;color:var(--tenue);font:600 13px "Space Grotesk",sans-serif;padding:7px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.fe:hover{color:var(--texto)}
+.fe.on{background:rgba(74,159,208,.2);color:var(--celeste-2);box-shadow:inset 0 0 0 1px rgba(74,159,208,.45)}
+.fe .punto{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--verde);margin-right:6px;vertical-align:middle;animation:latido 1.6s infinite}
+#pop{position:absolute;top:calc(100% + 8px);right:0;z-index:20;padding:14px;border-radius:12px;background:rgba(10,15,22,.97);
+  border:1px solid var(--borde-2);box-shadow:var(--sombra);display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;width:max-content;max-width:calc(100vw - 32px)}
+#pop[hidden]{display:none}
+#pop label{display:flex;flex-direction:column;gap:5px;font-size:11px;color:var(--tenue);letter-spacing:.08em;text-transform:uppercase}
+#pop input{background:#0d151e;color:var(--texto);border:1px solid var(--borde);border-radius:8px;padding:7px 9px;font:500 14px "Space Grotesk",sans-serif;color-scheme:dark}
+#pop .ok{appearance:none;border:0;border-radius:8px;padding:9px 14px;background:var(--celeste);color:#04121d;font-weight:700;cursor:pointer}
+
+/* ------------- KPIs ------------- */
+#kpis{grid-column:2;grid-row:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-self:start;
+  max-width:1000px;width:100%;justify-self:center;transition:opacity .25s}
+#kpis.cargando{opacity:.45}
+@media (min-width:1900px){ #kpis{grid-template-columns:repeat(8,minmax(0,1fr));max-width:1400px} }
+.kpi{padding:11px 14px;border-radius:12px;background:var(--vidrio);border:1px solid var(--borde);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:relative;overflow:hidden;box-shadow:var(--sombra);min-width:0}
+.kpi::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--acento,var(--plata));opacity:.85}
+.kpi .et{font-family:Rajdhani,sans-serif;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tenue);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi .v{font-weight:600;font-size:clamp(20px,1.6vw,30px);line-height:1.15;margin-top:3px;color:var(--texto);white-space:nowrap}
+.kpi .v.color{color:var(--acento)}
+.kpi .s{font-size:11.5px;color:var(--tenue);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi.salto .v{animation:salto .9s ease}
+@keyframes salto{0%{transform:scale(1)}30%{transform:scale(1.12);text-shadow:0 0 18px currentColor}100%{transform:scale(1)}}
+
+/* ------------- paneles ------------- */
+.panel{background:var(--vidrio);border:1px solid var(--borde);border-radius:var(--r);box-shadow:var(--sombra);
+  backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);min-height:0;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(143,208,245,.06),transparent 30%)}
+.panel h2{margin:0;padding:14px 16px 10px;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--plata)}
+.panel h2 .hud-font{font-size:14px}
+.panel h2 em{font-style:normal;margin-left:auto;font-size:11px;color:var(--tenue);letter-spacing:.06em;font-weight:500;text-transform:none;text-align:right}
+.lista{overflow:auto;padding:0 8px 10px;min-height:0;flex:1;scrollbar-width:thin;scrollbar-color:rgba(201,211,222,.15) transparent}
+.lista[hidden]{display:none}
+.tabs{display:flex;gap:4px;background:rgba(201,211,222,.05);border:1px solid var(--borde);border-radius:10px;padding:3px}
+.tab{appearance:none;border:0;background:transparent;color:var(--tenue);font-size:13px;font-weight:700;padding:5px 10px;border-radius:7px;cursor:pointer}
+.tab.on{background:rgba(74,159,208,.18);color:var(--celeste-2)}
+.leyenda{display:flex;gap:12px;flex-wrap:wrap;padding:0 16px 10px;font-size:11.5px;color:var(--tenue)}
+.leyenda span{display:inline-flex;align-items:center;gap:6px}
+.leyenda i{width:8px;height:8px;border-radius:50%}
+
+#paises{grid-column:1;grid-row:2/6}
+.fila{display:grid;grid-template-columns:28px 1fr auto;gap:2px 10px;align-items:center;padding:10px;border-radius:10px;
+  border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s;position:relative}
+.fila:hover{background:rgba(201,211,222,.05);border-color:var(--borde)}
+.fila.vivo{background:linear-gradient(90deg,rgba(74,159,208,.12),rgba(74,159,208,0) 70%)}
+.fila.vivo::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:2px;border-radius:2px;background:var(--celeste);box-shadow:0 0 10px var(--celeste)}
+.bandera{font-size:20px;line-height:1;grid-row:1/3;text-align:center}
+.fila .nom{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fila .vivos{display:flex;gap:6px;justify-content:flex-end}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;border:1px solid var(--borde)}
+.chip i{width:7px;height:7px;border-radius:50%}
+.chip.l{color:var(--celeste-2);border-color:rgba(74,159,208,.35)} .chip.l i{background:var(--celeste);box-shadow:0 0 8px var(--celeste)}
+.chip.c{color:var(--ambar);border-color:rgba(242,184,75,.35)} .chip.c i{background:var(--ambar);box-shadow:0 0 8px var(--ambar)}
+.fila .met{grid-column:2/4;display:flex;flex-wrap:wrap;gap:3px 12px;font-size:12px;color:var(--tenue)}
+.fila .met b{color:var(--plata);font-weight:600}
+.fila .met .v b{color:var(--verde)} .fila .met .u b{color:var(--lila)}
+.fila .met .pos b{color:var(--verde)} .fila .met .neg b{color:var(--rojo)}
+.vacio{padding:18px 12px;color:var(--tenue);font-size:13px;text-align:center}
+.leyenda[hidden]{display:none}
+/* horarios: la hora de cada país comparada con la tuya */
+.fila .hl{font-size:12px;color:var(--tenue);white-space:nowrap;align-self:center} .fila .hl b{color:var(--plata);font-weight:600}
+.fila.hor .hora{font-family:Rajdhani,sans-serif;font-weight:600;font-size:24px;letter-spacing:.04em;color:var(--plata);line-height:1;text-align:right;white-space:nowrap}
+.fila.hor .hora small{font-family:"Space Grotesk",sans-serif;font-size:11.5px;font-weight:500;color:var(--tenue);letter-spacing:.02em;margin-right:6px}
+.fila.hor .nom small{font-weight:500;color:var(--tenue);font-size:12px;margin-left:4px}
+.fila.hor.duerme .hora{color:var(--apagado)}
+.fila.ar{background:linear-gradient(90deg,rgba(201,211,222,.09),rgba(201,211,222,0) 75%);border-color:var(--borde)}
+.fila.ar .hora{color:#fff}
+.fila .met .adel b{color:var(--celeste-2)} .fila .met .atras b{color:var(--ambar)}
+
+#actividad{grid-column:3;grid-row:2/6}
+.ev{display:grid;grid-template-columns:10px 1fr auto;gap:2px 10px;align-items:start;padding:9px 10px;border-radius:10px}
+.ev.nuevo{animation:entra .6s ease both}
+@keyframes entra{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.ev+.ev{border-top:1px solid rgba(201,211,222,.05)}
+.ev .p{width:8px;height:8px;border-radius:50%;margin-top:6px}
+.ev .q{font-size:13px;line-height:1.35}
+.ev .q small{display:block;color:var(--tenue);font-size:11.5px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:230px}
+.ev .h{font-size:11px;color:var(--apagado);white-space:nowrap;margin-top:2px}
+.ev.landing .p{background:var(--celeste);box-shadow:0 0 8px var(--celeste)}
+.ev.checkout .p{background:var(--ambar);box-shadow:0 0 8px var(--ambar)}
+.ev.pago .p{border:1.5px solid var(--ambar)}
+.ev.rechazado .p{border:1.5px solid var(--rojo)} .ev.rechazado .q{color:var(--tenue)}
+.ev.reembolso .p,.ev.contracargo .p{background:var(--rojo);box-shadow:0 0 8px var(--rojo)}
+.ev.reembolso .q,.ev.contracargo .q{color:#ffc9c9}
+.ev.compra{background:linear-gradient(90deg,rgba(61,220,151,.14),rgba(61,220,151,.02));border:1px solid rgba(61,220,151,.25)}
+.ev.compra .p{background:var(--verde);box-shadow:0 0 10px var(--verde)} .ev.compra .q b{color:var(--verde)}
+.ev.upsell{background:linear-gradient(90deg,rgba(180,140,255,.16),rgba(180,140,255,.02));border:1px solid rgba(180,140,255,.32)}
+.ev.upsell .p{background:var(--lila);box-shadow:0 0 10px var(--lila)} .ev.upsell .q b{color:var(--lila)}
+
+/* ------------- embudo ------------- */
+#abajo{grid-column:2;grid-row:5;display:flex;justify-content:center;min-width:0}
+#embudo{padding:10px 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:18px;align-items:center;width:min(760px,100%)}
+.paso{display:flex;flex-direction:column;gap:5px;min-width:0}
+.paso .t,.conv .t{font-family:Rajdhani,sans-serif;font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--tenue);white-space:nowrap}
+.paso .n{font-size:18px;font-weight:600;white-space:nowrap}
+.paso .n small{font-size:12px;color:var(--tenue);font-weight:500;margin-left:6px}
+.paso .barra{height:4px;border-radius:4px;background:rgba(201,211,222,.08);overflow:hidden}
+.paso .barra i{display:block;height:100%;border-radius:4px}
+.conv{text-align:right;white-space:nowrap}
+.conv .n{font-size:22px;font-weight:700;color:var(--celeste-2)}
+
+/* ------------- cartel de venta ------------- */
+#cartel{position:fixed;left:50%;top:240px;z-index:8;transform:translate(-50%,-20px) scale(.96);opacity:0;pointer-events:none;
+  transition:opacity .45s,transform .45s cubic-bezier(.2,1.4,.4,1);--c:61,220,151}
+#cartel.lila{--c:180,140,255}
+#cartel.on{opacity:1;transform:translate(-50%,0) scale(1)}
+#cartel .c{min-width:340px;padding:16px 22px;border-radius:16px;text-align:center;background:rgba(8,14,18,.9);
+  border:1px solid rgba(var(--c),.6);box-shadow:0 0 0 1px rgba(var(--c),.2),0 0 60px rgba(var(--c),.35),var(--sombra)}
+#cartel .k{font-family:Rajdhani,sans-serif;font-weight:700;letter-spacing:.3em;color:rgb(var(--c));font-size:13px}
+#cartel .m{font-size:40px;font-weight:700;color:#fff;margin:2px 0;text-shadow:0 0 24px rgba(var(--c),.65)}
+#cartel .l{font-size:14px;color:var(--plata)}
+
+/* etiqueta del punto viajero */
+.ancla{pointer-events:none;width:0;height:0}
+.tag{position:absolute;left:0;bottom:14px;transform:translateX(-50%);pointer-events:none;white-space:nowrap;
+  font:600 12px "Space Grotesk",sans-serif;color:#fff;background:rgba(6,12,18,.82);border:1px solid var(--tc,#8fd0f5);
+  padding:4px 10px;border-radius:999px;box-shadow:0 0 18px var(--tc,#8fd0f5);transition:border-color .3s,box-shadow .3s}
+.tip{background:rgba(9,14,20,.94);border:1px solid var(--borde-2);border-radius:10px;padding:10px 12px;font:13px "Space Grotesk",sans-serif;color:var(--texto);min-width:180px}
+.tip b{font-size:14px} .tip div{color:var(--tenue);font-size:12px;margin-top:3px} .tip span{color:var(--plata);font-weight:600}
+
+#aviso{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:9;display:none;max-width:min(560px,calc(100% - 32px));
+  background:rgba(40,12,12,.92);border:1px solid rgba(255,122,122,.5);color:#ffd6d6;padding:10px 14px;border-radius:12px;font-size:13px}
+#aviso.on{display:block}
+#avisoSonido{position:fixed;right:20px;bottom:20px;z-index:9;display:none;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;
+  background:rgba(10,20,30,.92);border:1px solid var(--borde-2);color:var(--celeste-2);font-size:13px;cursor:pointer;box-shadow:var(--sombra)}
+#avisoSonido.on{display:flex}
+
+/* ------------- celular / pantallas chicas ------------- */
+@media (max-width:1180px){
+  html,body{height:auto;overflow:visible}
+  #vineta,#scan{display:none}
+  #globo{position:relative;height:60vh;min-height:340px}
+  #hud{position:static;display:flex;flex-direction:column;gap:12px;padding:4px 16px 28px}
+  #hud>*{position:relative;z-index:5}
+  #hud>header{position:absolute;top:0;left:16px;right:16px;z-index:6;padding:12px 0 0;flex-wrap:wrap;gap:10px}
+  #fechas{justify-self:auto;overflow-x:auto;scrollbar-width:none}
+  #pop{position:fixed;top:auto;bottom:16px;left:16px;right:16px;width:auto}
+  #kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi{background:var(--vidrio-2)}
+  .lista{max-height:440px}
+  #cartel{top:90px !important}
+  #cartel .c{min-width:0;width:calc(100vw - 32px)}
+  .reloj{font-size:20px}
+}
+@media (max-width:1180px) and (min-width:700px){ #kpis{grid-template-columns:repeat(4,minmax(0,1fr))} }
+@media (max-width:640px){ #embudo{grid-template-columns:repeat(3,minmax(0,1fr))} .conv{grid-column:1/-1;text-align:left} }
+@media (max-width:520px){
+  .titulo span{display:none} .btn .tx{display:none} #bPantalla{display:none}
+  .titulo b{font-size:15px;letter-spacing:.16em} .reloj{font-size:16px} .reloj small{display:none}
+  .envivo{padding:4px 9px;font-size:11px} .btn{height:32px;padding:0 9px} #hud>header{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){ .envivo i,.ev.nuevo,.kpi.salto .v{animation:none} }
+</style>
+</head>
+<body>
+<canvas id="estrellas"></canvas>
+<div id="globo"></div>
+<div id="vineta"></div>
+<div id="scan"></div>
+<div id="flash"></div>
+
+<div id="hud">
+  <header>
+    <div class="titulo"><b id="marca">EL GLOBO</b><span id="bajada">Todas tus tiendas en vivo · Impultienda + Meta</span></div>
+    <div class="envivo" id="estado"><i></i><span>EN VIVO</span></div>
+    <div class="sep"></div>
+    <div class="reloj num" id="reloj">--:--:--<small id="zonaCorta"></small></div>
+    <button class="btn" id="bSonido" title="Caja registradora al entrar una venta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path id="ondas" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+      <span class="tx">Sonido</span></button>
+    <button class="btn" id="bSeguir" title="El mundo viaja a cada persona que entra o compra">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+      <span class="tx">Seguir</span></button>
+    <button class="btn" id="bPantalla" title="Pantalla completa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      <span class="tx">Pantalla</span></button>
+  </header>
+
+  <nav id="fechas">
+    <button class="fe on" data-r="hoy"><span class="punto"></span>Hoy</button>
+    <button class="fe" data-r="ayer">Ayer</button>
+    <button class="fe" data-r="7">7 días</button>
+    <button class="fe" data-r="30">30 días</button>
+    <button class="fe" data-r="mes">Este mes</button>
+    <button class="fe" data-r="otro" id="bOtro">Elegir fechas</button>
+    <div id="pop" hidden>
+      <label>Desde<input type="date" id="fDesde"></label>
+      <label>Hasta<input type="date" id="fHasta"></label>
+      <button class="ok" id="fOk">Ver</button>
+    </div>
+  </nav>
+
+  <section id="kpis">
+    <div class="kpi" id="kVivo" style="--acento:var(--celeste)"><div class="et">En la página</div><div class="v color num">–</div><div class="s">últimos 2 min</div></div>
+    <div class="kpi" id="kCheck" style="--acento:var(--ambar)"><div class="et">En checkout</div><div class="v color num">–</div><div class="s">por pagar</div></div>
+    <div class="kpi" id="kCompras" style="--acento:var(--verde)"><div class="et">Compras</div><div class="v color num">–</div><div class="s">&nbsp;</div></div>
+    <div class="kpi" id="kUpsells" style="--acento:var(--lila)"><div class="et">Upsells</div><div class="v color num">–</div><div class="s">&nbsp;</div></div>
+    <div class="kpi" id="kFact" style="--acento:var(--verde)"><div class="et">Facturación</div><div class="v num">–</div><div class="s">compras + upsells</div></div>
+    <div class="kpi" id="kGasto" style="--acento:var(--plata)"><div class="et">Invertido</div><div class="v num">–</div><div class="s">Meta</div></div>
+    <div class="kpi" id="kGan" style="--acento:var(--verde)"><div class="et">Ganancia</div><div class="v color num">–</div><div class="s">&nbsp;</div></div>
+    <div class="kpi" id="kRoas" style="--acento:var(--celeste)"><div class="et">ROAS</div><div class="v num">–</div><div class="s">facturación ÷ inversión</div></div>
+  </section>
+
+  <section class="panel" id="paises">
+    <h2><span class="tabs"><button class="tab hud-font" data-tab="paises">Países</button><button class="tab hud-font" data-tab="tiendas">Tiendas</button><button class="tab hud-font" data-tab="horarios">Horarios</button></span><em id="nLista"></em></h2>
+    <div class="leyenda" id="leyenda"><span><i style="background:var(--celeste)"></i>en la página</span><span><i style="background:var(--ambar)"></i>en checkout</span><span><i style="background:var(--verde)"></i>compras</span><span><i style="background:var(--lila)"></i>upsells</span></div>
+    <div class="lista" id="lPaises"><div class="vacio">Conectando…</div></div>
+    <div class="lista" id="lTiendas" hidden></div>
+    <div class="lista" id="lHorarios" hidden><div class="vacio">Cargando los husos…</div></div>
+  </section>
+
+  <section class="panel" id="actividad">
+    <h2><span class="hud-font" id="tActividad">Actividad</span><em id="sActividad">en tiempo real</em></h2>
+    <div class="lista" id="lEventos"><div class="vacio">Conectando…</div></div>
+  </section>
+
+  <section id="abajo"><div class="panel" id="embudo"></div></section>
+</div>
+
+<div id="cartel"><div class="c"><div class="k" id="cTitulo">NUEVA COMPRA</div><div class="m num" id="cMonto"></div><div class="l" id="cLugar"></div></div></div>
+<div id="aviso"></div>
+<div id="avisoSonido">🔊 Tocá la pantalla una vez para que suene la caja</div>
+
+<script src="vendor/globe.gl.min.js"></script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const C = {celeste: "#4a9fd0", celeste2: "#8fd0f5", ambar: "#f2b84b", verde: "#3ddc97", lila: "#b48cff", rojo: "#ff7a7a"};
+const RGB = {landing: "143,208,245", checkout: "242,184,75", pago: "242,184,75", compra: "61,220,151", upsell: "180,140,255",
+  rechazado: "255,122,122", reembolso: "255,122,122", contracargo: "255,122,122"};
+const nombresPais = (() => { try { return new Intl.DisplayNames(["es"], {type: "region"}); } catch (e) { return null; } })();
+const nf0 = new Intl.NumberFormat("es-AR", {maximumFractionDigits: 0});
+const nf1 = new Intl.NumberFormat("es-AR", {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const nf2 = new Intl.NumberFormat("es-AR", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const plural = (n, s) => n === 1 ? s : s + "s";
+const usd = x => (x < 0 ? "−" : "") + "US$ " + (Math.abs(x) >= 1000 ? nf0.format(Math.abs(x)) : nf2.format(Math.abs(x)));
+const usdK = x => (x < 0 ? "−" : "") + "US$ " + (Math.abs(x) >= 100 ? nf0.format(Math.abs(x)) : nf2.format(Math.abs(x)));
+const pct = (a, b) => b ? nf1.format(100 * a / b) + " %" : "–";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const bandera = cc => /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(...[...cc].map(c => 127397 + c.charCodeAt(0))) : "🌐";
+const pais = cc => { if (!/^[A-Z]{2}$/.test(cc)) return "Sin país"; try { return nombresPais ? nombresPais.of(cc) : cc; } catch (e) { return cc; } };
+const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const leer = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const RAIZ = document.documentElement.dataset;
+const DEMO = RAIZ.demo === "1";
+const TZ = (() => { try { const z = RAIZ.zona || Intl.DateTimeFormat().resolvedOptions().timeZone; new Intl.DateTimeFormat("en", {timeZone: z}); return z; } catch (e) { return "UTC"; } })();
+const CASA = [RAIZ.casa, (navigator.language || "").split("-")[1], "AR"].find(x => /^[A-Za-z]{2}$/.test(x || "")).toUpperCase();
+if (RAIZ.nombre) $("#marca").textContent = RAIZ.nombre;
+if (DEMO) $("#bajada").textContent = "Demo con datos inventados · así se ve con tus tiendas";
+$("#zonaCorta").textContent = (() => { try { return new Intl.DateTimeFormat("en-GB", {timeZone: TZ, timeZoneName: "short"}).formatToParts(new Date()).find(p => p.type === "timeZoneName").value; } catch (e) { return CASA; } })();  // Franco 2026-11-29: sigla del huso (Paris = CET/CEST), no el pais
+const hoyAqui = () => new Intl.DateTimeFormat("en-CA", {timeZone: TZ}).format(new Date());
+const sumarDias = (iso, n) => { const [y, m, d] = iso.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); };
+const fechaCorta = iso => { const [y, m, d] = iso.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("es-AR", {day: "numeric", month: "short"}); };
+function hace(seg) { seg = Math.max(0, Math.round(seg)); if (seg < 60) return `hace ${seg} s`; if (seg < 3600) return `hace ${Math.floor(seg / 60)} min`; return null; }
+function hora(t, conDia) {
+  const d = new Date(t * 1000);
+  const h = d.toLocaleTimeString("es-AR", {hour: "2-digit", minute: "2-digit", hour12: false, timeZone: TZ});
+  return conDia ? d.toLocaleDateString("es-AR", {day: "numeric", month: "short", timeZone: TZ}) + " " + h : h;
+}
+
+/* ---------------------------- horarios: la hora de cada país vs la tuya ---------------------------- */
+let HUSOS = {};   // país -> [[ciudad, huso], ...] (vendor/husos.json; el primero es el principal)
+const fmtHuso = {};
+function partes(tz, d) {
+  const f = fmtHuso[tz] || (fmtHuso[tz] = new Intl.DateTimeFormat("en-US", {timeZone: tz, hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit"}));
+  const p = {}; for (const x of f.formatToParts(d)) p[x.type] = x.value;
+  const h = +p.hour % 24, m = +p.minute;
+  // minutos de diferencia con UTC, sacados de la hora de pared (anda en cualquier navegador)
+  return {dia: `${p.year}-${p.month}-${p.day}`, h, m, off: (Date.UTC(+p.year, p.month - 1, +p.day, h, m) - Math.floor(d / 60000) * 60000) / 60000};
+}
+function horaEn(tz, d) {
+  const x = partes(tz, d), ar = partes(TZ, d);
+  return {tz, hh: String(x.h).padStart(2, "0") + ":" + String(x.m).padStart(2, "0"), h: x.h,
+    dif: x.off - ar.off, dia: x.dia > ar.dia ? 1 : x.dia < ar.dia ? -1 : 0};
+}
+const textoDif = m => { if (!m) return "igual"; const a = Math.abs(m), h = Math.floor(a / 60), mm = a % 60;
+  return (m > 0 ? "+" : "−") + h + (mm ? ":" + String(mm).padStart(2, "0") : "") + " h"; };
+const momento = h => h < 6 ? "🌙 de madrugada" : h < 12 ? "🌅 a la mañana" : h < 20 ? "☀️ a la tarde" : "🌙 a la noche";
+const diaSem = (tz, d) => new Intl.DateTimeFormat("es-AR", {timeZone: tz, weekday: "short"}).format(d).replace(".", "");
+function horaPais(cc, d = new Date()) {  // un huso: "18:33" y "+5 h"; varios (EE. UU., México): de la más temprana a la más tarde
+  const z = HUSOS[cc]; if (!z) return null;
+  const hs = z.map(([, tz]) => horaEn(tz, d)), a = hs.reduce((x, y) => y.dif < x.dif ? y : x), b = hs.reduce((x, y) => y.dif > x.dif ? y : x);
+  if (a.dif === b.dif) return {hora: hs[0].hh, dif: cc === CASA ? "tu hora" : textoDif(hs[0].dif), varios: false};
+  return {hora: `${a.hh}–${b.hh}`, dif: `${textoDif(a.dif)} a ${textoDif(b.dif)}`, varios: true,
+    todas: z.map(([c], i) => `${c} ${hs[i].hh}`).join(" · ")};
+}
+
+/* ---------------------------- estrellas ---------------------------- */
+(function estrellas() {
+  const cv = $("#estrellas"), dpr = Math.min(2, devicePixelRatio || 1);
+  function pintar() {
+    cv.width = innerWidth * dpr; cv.height = innerHeight * dpr;
+    cv.style.width = innerWidth + "px"; cv.style.height = innerHeight + "px";
+    const g = cv.getContext("2d"); let s = 7;
+    const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < (innerWidth * innerHeight) / 2600; i++) {
+      const a = r() * 0.55 + 0.08;
+      g.fillStyle = r() < 0.15 ? `rgba(143,208,245,${a})` : `rgba(220,230,240,${a * 0.8})`;
+      g.beginPath(); g.arc(r() * cv.width, r() * cv.height, (r() * 0.9 + 0.2) * dpr, 0, 6.283); g.fill();
+    }
+  }
+  pintar(); addEventListener("resize", pintar);
+})();
+
+/* ---------------------------- estado ---------------------------- */
+let MUNDO = null, CENTROS = {};
+let D = null, primera = true;
+const vistos = new Set(), enFeed = new Set();
+const destellos = [], viajes = [];
+const porPais = {};
+let rango = {r: "hoy", desde: hoyAqui(), hasta: hoyAqui()};
+
+/* ---------------------------- globo ---------------------------- */
+// sin WebGL (aparato viejo, modo ahorro) el globo no arranca: los paneles siguen andando igual
+const el = $("#globo");
+let globo = null;
+try {
+  globo = new Globe(el, {animateIn: true, rendererConfig: {antialias: true, alpha: true}})
+    .backgroundColor("rgba(0,0,0,0)")
+    .globeImageUrl("vendor/tierra-azul.jpg").bumpImageUrl("vendor/relieve.png")
+    .showAtmosphere(true).atmosphereColor(C.celeste).atmosphereAltitude(0.22)
+    .polygonAltitude(0.004).polygonSideColor(() => "rgba(0,0,0,0)")
+    .polygonCapColor(f => relleno(f.properties.cc)).polygonStrokeColor(f => borde(f.properties.cc))
+    .polygonLabel(f => tipPais(f.properties.cc)).polygonsTransitionDuration(0)
+    .pointLat("lat").pointLng("lng").pointColor("color").pointAltitude("alt").pointRadius("r")
+    .pointResolution(12).pointsMerge(false).pointLabel(p => p.tip || "").pointsTransitionDuration(0)
+    .ringLat("lat").ringLng("lng").ringColor(r => t => r.color(t)).ringMaxRadius("max")
+    .ringPropagationSpeed("vel").ringRepeatPeriod("periodo").ringAltitude(0.006)
+    .arcStartLat("a").arcStartLng("b").arcEndLat("c").arcEndLng("d")
+    .arcColor("color").arcStroke("grosor").arcDashLength(0.45).arcDashGap(4).arcDashInitialGap(1)
+    .arcDashAnimateTime("vel").arcAltitudeAutoScale(0.42).arcsTransitionDuration(0)
+    .pathPoints("pts").pathPointLat(p => p[0]).pathPointLng(p => p[1]).pathColor(() => "rgba(143,208,245,0.06)")
+    .pathStroke(null).pathTransitionDuration(0)
+    .htmlLat("lat").htmlLng("lng").htmlAltitude(0.03).htmlElement(d => d.el);
+  const m = globo.globeMaterial();
+  m.shininess = 8;
+  const grilla = [];
+  for (let lat = -80; lat <= 80; lat += 20) grilla.push({pts: Array.from({length: 73}, (_, i) => [lat, -180 + i * 5])});
+  for (let lng = -180; lng < 180; lng += 20) grilla.push({pts: Array.from({length: 37}, (_, i) => [-90 + i * 5, lng])});
+  globo.pathsData(grilla);
+} catch (e) { console.error("globo:", e); globo = null; }
+
+function medir() {
+  if (!globo) return;
+  globo.width(el.clientWidth || innerWidth).height(el.clientHeight || innerHeight);
+}
+// escritorio: el globo vive en el hueco libre (entre los paneles y debajo de los números)
+function encajar() {
+  if (innerWidth >= 1180) {
+    const k = $("#kpis").getBoundingClientRect(), pi = $("#paises").getBoundingClientRect(), pd = $("#actividad").getBoundingClientRect();
+    Object.assign(el.style, {inset: "auto", left: pi.right + "px", top: (k.bottom + 4) + "px",
+      width: Math.max(200, pd.left - pi.right) + "px", height: Math.max(200, $("#embudo").getBoundingClientRect().top - k.bottom - 8) + "px"});
+    $("#cartel").style.top = (k.bottom + 18) + "px";
+  } else {
+    Object.assign(el.style, {inset: "", left: "", top: "", width: "", height: ""});
+    $("#cartel").style.top = "";
+  }
+  medir();
+}
+function altura() {
+  // diámetro del globo = 86 % del lado más corto de su recuadro (deja lugar al brillo de la atmósfera)
+  const ancho = el.clientWidth || innerWidth, alto = el.clientHeight || innerHeight;
+  const tg = (Math.min(ancho, alto) * 0.86 / alto) * Math.tan(25 * Math.PI / 180);
+  return Math.min(4, Math.max(1.4, 1 / Math.sin(Math.atan(tg)) - 1));
+}
+const alturaFoco = () => Math.max(1.25, altura() * 0.72);
+encajar();
+const ctl = globo ? globo.controls() : {};
+if (globo) { ctl.autoRotate = false; ctl.enableDamping = true; ctl.minDistance = 120; ctl.maxDistance = 600;
+  globo.pointOfView({lat: 38, lng: 10, altitude: altura()}, 0); }
+let ultimaAltura = altura();
+function reencajar() {
+  encajar();
+  const a = altura();
+  if (globo && Math.abs(a - ultimaAltura) > 0.03) { ultimaAltura = a; globo.pointOfView({altitude: director.foco ? alturaFoco() : a}, 500); }
+}
+addEventListener("resize", reencajar);
+if (window.ResizeObserver) { const ro = new ResizeObserver(reencajar); ro.observe($("#kpis")); ro.observe($("#embudo")); }
+
+function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967295; }
+function lugar(cc, id) {
+  const c = CENTROS[cc]; if (!c) return null;
+  const ang = hash(id + "a") * 6.283, dist = Math.sqrt(hash(id + "d")) * c[2] * 0.55;
+  return {lat: c[0] + Math.sin(ang) * dist, lng: c[1] + Math.cos(ang) * dist / Math.max(0.35, Math.cos(c[0] * Math.PI / 180))};
+}
+const activo = cc => { const p = porPais[cc]; return p && (p.vivo || p.vivo_checkout || p.visitas || p.compras); };
+const relleno = cc => { const p = porPais[cc]; return p && (p.vivo || p.vivo_checkout) ? "rgba(74,159,208,0.16)" : activo(cc) ? "rgba(74,159,208,0.07)" : "rgba(0,0,0,0)"; };
+const borde = cc => { const p = porPais[cc]; return p && (p.vivo || p.vivo_checkout) ? "rgba(143,208,245,0.95)" : activo(cc) ? "rgba(143,208,245,0.5)" : "rgba(143,208,245,0.13)"; };
+function tipPais(cc) {
+  const p = porPais[cc];
+  let h = `<div class="tip"><b>${bandera(cc)} ${esc(pais(cc))}</b>`;
+  const hp = horaPais(cc);
+  if (hp) h += `<div>Hora local <span>${hp.hora}</span> · ${cc === CASA ? "tu hora" : hp.dif + " vs tu hora"}</div>`;
+  if (!p) return h + `<div>Sin movimiento en ${esc(textoRango())}</div></div>`;
+  h += `<div>Ahora: <span>${p.vivo}</span> en la página · <span>${p.vivo_checkout}</span> en checkout</div>`;
+  h += `<div>${esc(textoRango(true))}: <span>${nf0.format(p.visitas)}</span> visitas · <span>${p.compras}</span> compras · <span>${p.upsells}</span> upsells</div>`;
+  h += `<div>Facturado <span>${usd(p.facturacion)}</span> · invertido <span>${usd(p.gasto)}</span> · ganancia <span>${usd(p.ganancia)}</span></div>`;
+  return h + `</div>`;
+}
+
+/* ------------- el punto viajero: el mundo va a cada persona que entra o compra ------------- */
+const director = {cola: [], ocupado: false, foco: null, libreHasta: 0};
+let seguir = leer("globo-seguir") !== "0";
+const tagFoco = (() => { const a = document.createElement("div"), d = document.createElement("div"); a.className = "ancla"; d.className = "tag"; a.appendChild(d); return a; })();
+const TXT = {landing: "Entró a la página", checkout: "Pasó al checkout", pago: "Está pagando…", rechazado: "Pago rechazado",
+  reembolso: "Reembolso", contracargo: "Contracargo", compra: "Compra", upsell: "Upsell"};
+function posEvento(e) {
+  if (e.orden && D) {
+    const c = D.compras_hoy.find(c => c.id === e.orden);
+    if (c && c.lat != null) return {lat: c.lat, lng: c.lng};
+  }
+  return lugar(e.pais, e.sid || e.id);
+}
+function encolar(e) {
+  director.cola.push(e);
+  // si se junta mucho, se saltean las entradas viejas: las compras y los checkouts no se pierden nunca
+  while (director.cola.length > 6) {
+    const i = director.cola.findIndex(x => x.tipo === "landing");
+    if (i < 0) break;
+    director.cola.splice(i, 1);
+  }
+  if (!director.ocupado) siguiente();
+}
+function siguiente() {
+  const e = director.cola.shift();
+  if (!e) { director.ocupado = false; return; }
+  director.ocupado = true;
+  const pos = posEvento(e);
+  if (!pos) return siguiente();
+  const viaja = mover(pos, e);
+  const llegada = viaja ? 1700 : 300;
+  setTimeout(() => {
+    const rgb = RGB[e.tipo] || RGB.landing, grande = e.tipo === "compra" || e.tipo === "upsell";
+    destellos.push({...pos, max: grande ? 12 : 6, vel: grande ? 5 : 3, periodo: grande ? 700 : 1600, hasta: Date.now() + (grande ? 12000 : 5000),
+      color: t => `rgba(${rgb},${0.95 * (1 - t)})`});
+    if (grande) celebrar(e);
+    pintarGlobo();
+  }, llegada);
+  const espera = {compra: 8000, upsell: 7000, checkout: 4500, pago: 4000, landing: 3200}[e.tipo] || 2600;
+  setTimeout(siguiente, llegada + espera * (director.cola.length > 2 ? 0.5 : 1));
+}
+function mover(pos, e, sinViaje) {
+  const de = director.foco;
+  const rgb = RGB[e.tipo] || RGB.landing;
+  director.foco = {...pos, rgb, e};
+  const d = tagFoco.firstChild;
+  d.textContent = `${bandera(e.pais)} ${e.ciudad || pais(e.pais)} · ${TXT[e.tipo] || e.tipo}${e.usd && (e.tipo === "compra" || e.tipo === "upsell") ? " · " + usd(e.usd) : ""}`;
+  d.style.setProperty("--tc", `rgb(${rgb})`);
+  let viaja = false;
+  if (de && !sinViaje && (Math.abs(de.lat - pos.lat) + Math.abs(de.lng - pos.lng)) > 0.4) {
+    viaja = true;
+    viajes.push({a: de.lat, b: de.lng, c: pos.lat, d: pos.lng, grosor: 0.7, vel: 1700, hasta: Date.now() + 1750,
+      color: [`rgba(${de.rgb},0.05)`, `rgba(${rgb},1)`]});
+  }
+  if (globo && seguir && Date.now() > director.libreHasta) globo.pointOfView({lat: pos.lat - 3, lng: pos.lng, altitude: alturaFoco()}, viaja ? 1700 : 1200);
+  pintarGlobo();
+  return viaja;
+}
+el.addEventListener("pointerdown", () => { director.libreHasta = Date.now() + 20000; });
+
+/* ---------------------------- pintar el globo ---------------------------- */
+let firmaPaises = "";
+function pintarGlobo() {
+  if (!D || !MUNDO || !globo) return;
+  const ahora = Date.now() / 1000, puntos = [], anillos = [], etiquetas = [];
+  for (const s of D.recientes) {
+    const pos = lugar(s.pais, s.id); if (!pos) continue;
+    const a = Math.max(0.12, 0.5 * (1 - s.hace / 900));
+    puntos.push({...pos, r: 0.15, alt: 0.006, color: s.pagina === "checkout" ? `rgba(242,184,75,${a})` : `rgba(143,208,245,${a})`,
+      tip: `<div class="tip"><b>${bandera(s.pais)} ${esc(pais(s.pais))}</b><div>${s.pagina === "checkout" ? "Estuvo en el checkout" : "Visitó la página"} ${hace(s.hace) || ""}</div></div>`});
+  }
+  for (const s of D.vivos) {
+    const pos = lugar(s.pais, s.id); if (!pos) continue;
+    const ck = s.pagina === "checkout";
+    puntos.push({...pos, r: ck ? 0.36 : 0.28, alt: ck ? 0.03 : 0.018, color: ck ? C.ambar : C.celeste2,
+      tip: `<div class="tip"><b>${bandera(s.pais)} ${esc(pais(s.pais))}</b><div>${ck ? "En el checkout" : "En la página"} · <span>${esc(s.tienda)}</span></div><div>Lleva ${s.seg < 60 ? s.seg + " s" : Math.round(s.seg / 60) + " min"}</div></div>`});
+    anillos.push({...pos, max: ck ? 3.6 : 2.4, vel: ck ? 2 : 1.4, periodo: ck ? 1000 : 1600,
+      color: t => ck ? `rgba(242,184,75,${0.85 * (1 - t)})` : `rgba(143,208,245,${0.7 * (1 - t)})`});
+  }
+  for (const p of D.puntos) {  // ciudades de los compradores del período
+    puntos.push({lat: p.lat, lng: p.lng, r: Math.min(0.55, 0.2 + 0.05 * p.n), alt: 0.012, color: C.verde,
+      tip: `<div class="tip"><b>${bandera(p.pais)} ${esc(p.ciudad || pais(p.pais))}</b><div><span>${p.n}</span> ${plural(p.n, "compra")} · ${esc(textoRango())}</div></div>`});
+  }
+  if (D.incluye_hoy) for (const c of D.compras_hoy) {  // compras de la última media hora: laten suave
+    if (c.lat == null || ahora - c.t > 1800) continue;
+    const rgb = c.post ? RGB.upsell : RGB.compra;
+    anillos.push({lat: c.lat, lng: c.lng, max: 2, vel: 1, periodo: 2200, color: t => `rgba(${rgb},${0.7 * (1 - t)})`});
+  }
+  for (const d of destellos) anillos.push(d);
+  const f = director.foco;
+  if (f) {  // el punto viajero
+    puntos.push({lat: f.lat, lng: f.lng, r: 0.5, alt: 0.05, color: `rgb(${f.rgb})`});
+    anillos.push({lat: f.lat, lng: f.lng, max: 4.5, vel: 2.4, periodo: 900, color: t => `rgba(${f.rgb},${1 - t})`});
+    etiquetas.push({lat: f.lat, lng: f.lng, el: tagFoco});
+  }
+  globo.pointsData(puntos).ringsData(anillos).htmlElementsData(etiquetas).arcsData(viajes.filter(v => v.hasta > Date.now()));
+  // los países se repintan solo si cambió algo (rehacer 177 polígonos cuesta)
+  const firma = MUNDO.features.map(x => relleno(x.properties.cc) + borde(x.properties.cc)).join("|");
+  if (firma !== firmaPaises) { firmaPaises = firma; globo.polygonCapColor(x => relleno(x.properties.cc)).polygonStrokeColor(x => borde(x.properties.cc)); }
+}
+setInterval(() => {  // destellos y viajes vencen solos
+  const ahora = Date.now(), n = destellos.length + viajes.length;
+  for (let i = destellos.length - 1; i >= 0; i--) if (destellos[i].hasta < ahora) destellos.splice(i, 1);
+  for (let i = viajes.length - 1; i >= 0; i--) if (viajes[i].hasta < ahora) viajes.splice(i, 1);
+  if (n !== destellos.length + viajes.length) pintarGlobo();
+}, 500);
+
+/* ---------------------------- fechas ---------------------------- */
+function calcularRango(r) {
+  const h = D ? D.hoy : hoyAqui();
+  if (r === "hoy") return {desde: h, hasta: h};
+  if (r === "ayer") return {desde: sumarDias(h, -1), hasta: sumarDias(h, -1)};
+  if (r === "7") return {desde: sumarDias(h, -6), hasta: h};
+  if (r === "30") return {desde: sumarDias(h, -29), hasta: h};
+  if (r === "mes") return {desde: h.slice(0, 8) + "01", hasta: h};
+  return null;
+}
+function textoRango(mayus) {
+  const t = {hoy: "hoy", ayer: "ayer", "7": "últimos 7 días", "30": "últimos 30 días", mes: "este mes"}[rango.r]
+    || (rango.desde === rango.hasta ? fechaCorta(rango.desde) : `${fechaCorta(rango.desde)} – ${fechaCorta(rango.hasta)}`);
+  return mayus ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+}
+function elegir(r, desde, hasta) {
+  const x = r === "otro" ? {desde, hasta} : calcularRango(r);
+  rango = {r, ...x};
+  document.querySelectorAll(".fe").forEach(b => b.classList.toggle("on", b.dataset.r === r));
+  $("#bOtro").textContent = r === "otro" ? textoRango() : "Elegir fechas";
+  $("#kpis").classList.add("cargando");
+  leerVivo();
+}
+document.querySelectorAll(".fe").forEach(b => b.onclick = () => {
+  if (b.dataset.r === "otro") {
+    const p = $("#pop"); p.hidden = !p.hidden;
+    $("#fDesde").value = rango.desde; $("#fHasta").value = rango.hasta;
+    $("#fDesde").max = $("#fHasta").max = D ? D.hoy : hoyAqui();
+    $("#fDesde").min = $("#fHasta").min = D ? D.inicio : "";
+    return;
+  }
+  $("#pop").hidden = true; elegir(b.dataset.r);
+});
+$("#fOk").onclick = () => {
+  let a = $("#fDesde").value, b = $("#fHasta").value;
+  if (!a || !b) return;
+  if (a > b) [a, b] = [b, a];
+  $("#pop").hidden = true; elegir("otro", a, b);
+};
+
+/* ---------------------------- paneles ---------------------------- */
+function setKpi(id, valor, sub, saltar) {
+  const k = $(id), v = k.querySelector(".v");
+  if (v.textContent !== valor) {
+    v.textContent = valor;
+    if (saltar && !primera) { k.classList.remove("salto"); void k.offsetWidth; k.classList.add("salto"); }
+  }
+  if (sub != null) k.querySelector(".s").textContent = sub;
+}
+let pestana = ["tiendas", "horarios"].includes(leer("globo-pestana")) ? leer("globo-pestana") : "paises";
+function pintarPaneles() {
+  const T = D.totales, per = textoRango();
+  setKpi("#kVivo", nf0.format(T.vivo), null, true);
+  setKpi("#kCheck", nf0.format(T.vivo_checkout), null, true);
+  setKpi("#kCompras", nf0.format(T.compras), per, true);
+  setKpi("#kUpsells", nf0.format(T.upsells), usdK(T.fact_upsells), true);
+  setKpi("#kFact", usdK(T.facturacion), "con upsells", true);
+  setKpi("#kGasto", usdK(T.gasto), D.estado.meta_error ? "Meta sin conectar" : D.incluye_hoy && D.estado.meta ? `Meta · ${D.estado.meta}` : `Meta · ${per}`);
+  setKpi("#kGan", usdK(T.ganancia), T.facturacion ? `margen ${pct(T.ganancia, T.facturacion)}` : "sin comisiones ni inversión", true);
+  $("#kGan").style.setProperty("--acento", T.ganancia >= 0 ? "var(--verde)" : "var(--rojo)");
+  setKpi("#kRoas", T.roas == null ? "–" : nf2.format(T.roas), "fact. ÷ inversión");
+  $("#kRoas").style.setProperty("--acento", T.roas == null ? "var(--plata)" : T.roas >= 1.5 ? "var(--verde)" : T.roas < 1 ? "var(--rojo)" : "var(--ambar)");
+
+  for (const k in porPais) delete porPais[k];
+  for (const p of D.paises) porPais[p.cc] = p;
+  const chips = x => (x.vivo ? `<span class="chip l"><i></i>${x.vivo}</span>` : "") + (x.vivo_checkout ? `<span class="chip c"><i></i>${x.vivo_checkout}</span>` : "");
+  const hl = cc => { const hp = horaPais(cc); return hp ? `<span class="hl"${hp.varios ? ` title="${esc(hp.todas)}"` : ""}><b>${hp.hora}</b>${hp.varios ? "" : " " + hp.dif}</span>` : ""; };
+  const ups = x => x.upsells ? `<span class="u"><b>${x.upsells}</b> ${plural(x.upsells, "upsell")}</span>` : "";
+  $("#lPaises").innerHTML = D.paises.length ? D.paises.map(p => `<div class="fila${p.vivo || p.vivo_checkout ? " vivo" : ""}" data-cc="${p.cc}">
+      <div class="bandera">${bandera(p.cc)}</div><div class="nom">${esc(pais(p.cc))}</div><div class="vivos">${hl(p.cc)}${chips(p)}</div>
+      <div class="met"><span><b>${nf0.format(p.visitas)}</b> visitas</span><span><b>${nf0.format(p.checkouts)}</b> checkout</span>
+      <span class="v"><b>${p.compras}</b> ${plural(p.compras, "compra")}</span>${ups(p)}
+      <span><b>${usd(p.facturacion)}</b> fact.</span><span><b>${usd(p.gasto)}</b> inv.</span>
+      <span class="${p.ganancia >= 0 ? "pos" : "neg"}">ganancia <b>${usd(p.ganancia)}</b></span>
+      ${p.gasto ? `<span>ROAS <b>${nf2.format(p.facturacion / p.gasto)}</b></span>` : ""}</div></div>`).join("")
+    : `<div class="vacio">Nadie entró en ${esc(per)}</div>`;
+  $("#lTiendas").innerHTML = D.tiendas.length ? D.tiendas.map(t => `<div class="fila${t.vivo || t.vivo_checkout ? " vivo" : ""}" data-cc="${t.pais}">
+      <div class="bandera">${bandera(t.pais)}</div><div class="nom">${esc(t.nombre)}</div><div class="vivos">${hl(t.pais)}${chips(t)}</div>
+      <div class="met"><span><b>${nf0.format(t.visitas)}</b> visitas</span><span><b>${nf0.format(t.checkouts)}</b> checkout</span>
+      <span class="v"><b>${t.compras}</b> ${plural(t.compras, "compra")}</span>${ups(t)}
+      <span><b>${usd(t.facturacion)}</b> fact.</span><span>${pct(t.compras, t.visitas)} conv.</span></div></div>`).join("")
+    : `<div class="vacio">Nadie entró en ${esc(per)}</div>`;
+  const lista = pestana === "tiendas" ? D.tiendas : D.paises;
+  const vivas = lista.filter(x => x.vivo || x.vivo_checkout).length;
+  $("#nLista").textContent = pestana === "horarios" ? "vs tu hora" : (vivas ? `${vivas} en vivo · ` : "") + `${lista.length} ${per}`;
+  pintarHorarios();
+
+  // actividad: en vivo si el rango incluye hoy; si no, las ventas del período
+  const ahora = Date.now() / 1000;
+  const lista2 = D.incluye_hoy ? [...D.eventos].reverse() : D.ventas;
+  $("#tActividad").textContent = D.incluye_hoy ? "Actividad" : "Ventas";
+  $("#sActividad").textContent = D.incluye_hoy ? "en tiempo real" : per;
+  $("#lEventos").innerHTML = lista2.length ? lista2.map(e => {
+    let q;
+    if (e.tipo === "compra" || e.tipo === "upsell") q = `<b>${TXT[e.tipo]} · ${usd(e.usd)}</b>`;
+    else if (e.tipo === "reembolso" || e.tipo === "contracargo") q = `${TXT[e.tipo]} · ${usd(e.usd)}`;
+    else q = TXT[e.tipo] || ("Página: " + esc(e.tipo));
+    const donde = `${bandera(e.pais)} ${esc(e.ciudad || pais(e.pais))}${e.tienda ? " · " + esc(e.tienda) : ""}`;
+    const nuevo = !primera && !enFeed.has(e.id) ? " nuevo" : "";
+    const cuando = D.incluye_hoy ? (hace(ahora - e.t) || hora(e.t)) : hora(e.t, D.desde !== D.hasta);
+    return `<div class="ev ${esc(e.tipo)}${nuevo}"><i class="p"></i><div class="q">${q}<small>${donde}</small></div><div class="h">${cuando}</div></div>`;
+  }).join("") : `<div class="vacio">${D.incluye_hoy ? "Esperando la primera visita…" : "Sin ventas en " + esc(per)}</div>`;
+  for (const e of lista2) enFeed.add(e.id);
+
+  const pasos = [["Visitas", T.visitas, null, C.celeste], ["Checkout", T.checkouts, T.visitas, C.ambar], ["Compras", T.compras, T.checkouts, C.verde]];
+  $("#embudo").innerHTML = pasos.map(([n, v, base, col]) => `<div class="paso"><span class="t">${n}</span>
+      <span class="n num">${nf0.format(v)}${base != null ? `<small>${pct(v, base)}</small>` : ""}</span>
+      <span class="barra"><i style="width:${T.visitas ? Math.max(1.5, 100 * v / T.visitas) : 0}%;background:${col}"></i></span></div>`).join("") +
+    `<div class="conv"><div class="t">Conversión</div><div class="n num">${pct(T.compras, T.visitas)}</div></div>`;
+
+  $("#estado").classList.toggle("caido", D.estado.impultienda !== "ok");
+  $("#estado span").textContent = D.estado.impultienda === "ok" ? "EN VIVO" : "SIN CONEXIÓN";
+  const av = $("#aviso");
+  if (D.estado.impultienda !== "ok" && D.estado.impultienda !== "arrancando") {
+    av.textContent = "No puedo leer Impultienda: " + D.estado.impultienda + ". Revisá que el Chrome del globo esté abierto con tu sesión (python3 globo.py chrome).";
+    av.classList.add("on");
+  } else av.classList.remove("on");
+}
+// los países donde hay tienda + el tuyo, del que va más adelantado al más atrasado
+function pintarHorarios() {
+  if (pestana !== "horarios" || !Object.keys(HUSOS).length) return;
+  const d = new Date(), ccs = new Set([CASA, ...(D ? D.paises_tiendas || D.tiendas.map(t => t.pais) : [])]);
+  const filas = [...ccs].filter(cc => HUSOS[cc]).map(cc => ({cc, zonas: HUSOS[cc].map(([ciudad, tz]) => ({ciudad, ...horaEn(tz, d)}))}))
+    .sort((a, b) => b.zonas[0].dif - a.zonas[0].dif || pais(a.cc).localeCompare(pais(b.cc), "es"));
+  $("#lHorarios").innerHTML = filas.map(({cc, zonas}) => {
+    const z = zonas[0], ar = cc === CASA;
+    const dif = ar ? "<span><b>tu hora</b></span>" : `<span class="${z.dif > 0 ? "adel" : z.dif < 0 ? "atras" : ""}"><b>${textoDif(z.dif).replace(/^[+−]/, "")}</b>${z.dif ? (z.dif > 0 ? " adelante" : " atrás") : " que vos"}</span>`;
+    const otras = zonas.slice(1).map(o => `<span>${esc(o.ciudad)} <b>${o.hh}</b>${o.dia ? " " + diaSem(o.tz, d) : ""}</span>`).join("");
+    return `<div class="fila hor${ar ? " ar" : ""}${z.h < 6 ? " duerme" : ""}" data-cc="${cc}">
+      <div class="bandera">${bandera(cc)}</div><div class="nom">${esc(pais(cc))}${z.ciudad ? `<small>${esc(z.ciudad)}</small>` : ""}</div>
+      <div class="hora num">${z.dia ? `<small>${diaSem(z.tz, d)}</small>` : ""}${z.hh}</div>
+      <div class="met">${dif}<span>${momento(z.h)}</span>${otras}</div></div>`;
+  }).join("");
+}
+function marcarPestana() {
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("on", b.dataset.tab === pestana));
+  $("#lPaises").hidden = pestana !== "paises"; $("#lTiendas").hidden = pestana !== "tiendas";
+  $("#lHorarios").hidden = pestana !== "horarios"; $("#leyenda").hidden = pestana === "horarios";
+  if (D) pintarPaneles(); else pintarHorarios();
+}
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => { pestana = b.dataset.tab; guardar("globo-pestana", pestana); marcarPestana(); });
+marcarPestana();
+function irAlPais(ev) {  // tocar un país o una tienda lleva el globo ahí
+  const f = ev.target.closest(".fila"); if (!f) return;
+  const c = CENTROS[f.dataset.cc]; if (!c || !globo) return;
+  director.libreHasta = Date.now() + 20000;
+  globo.pointOfView({lat: c[0] - 3, lng: c[1], altitude: alturaFoco()}, 1400);
+}
+$("#lPaises").addEventListener("click", irAlPais);
+$("#lTiendas").addEventListener("click", irAlPais);
+$("#lHorarios").addEventListener("click", irAlPais);
+
+/* ---------------------------- ventas: cartel + caja registradora ---------------------------- */
+// sonidos CC0 de Freesound: "Cash Register Purchase" (compras) y "Cash Register Fake" (upsells)
+const CAJA = {compra: new Audio("vendor/caja-compra.mp3"), upsell: new Audio("vendor/caja-upsell.mp3")};
+CAJA.compra.volume = 0.85; CAJA.upsell.volume = 1;
+for (const a of Object.values(CAJA)) a.preload = "auto";
+let sonido = leer("globo-sonido") !== "0", desbloqueado = !!(navigator.userActivation && navigator.userActivation.hasBeenActive);
+function avisoSonido() { $("#avisoSonido").classList.toggle("on", sonido && !desbloqueado); }
+function desbloquear() {
+  if (desbloqueado) return;
+  desbloqueado = true; avisoSonido();
+  for (const a of Object.values(CAJA)) { a.muted = true; a.play().then(() => { a.pause(); a.currentTime = 0; a.muted = false; }).catch(() => { a.muted = false; }); }
+}
+addEventListener("pointerdown", desbloquear); addEventListener("keydown", desbloquear);
+function sonar(tipo) {
+  if (!sonido) return;
+  const a = CAJA[tipo] || CAJA.compra;
+  try { a.currentTime = 0; } catch (e) {}
+  a.play().catch(() => { desbloqueado = false; avisoSonido(); });
+}
+function marcarSonido() { $("#bSonido").classList.toggle("activo", sonido); $("#ondas").style.opacity = sonido ? 1 : 0.15; avisoSonido(); }
+$("#bSonido").onclick = () => { sonido = !sonido; guardar("globo-sonido", sonido ? "1" : "0"); marcarSonido(); if (sonido) sonar("compra"); };
+marcarSonido();
+$("#bSeguir").classList.toggle("activo", seguir);
+$("#bSeguir").onclick = () => {
+  seguir = !seguir; guardar("globo-seguir", seguir ? "1" : "0"); $("#bSeguir").classList.toggle("activo", seguir);
+  director.libreHasta = 0;
+  if (seguir && director.foco && globo) globo.pointOfView({lat: director.foco.lat - 3, lng: director.foco.lng, altitude: alturaFoco()}, 1200);
+};
+$("#bPantalla").onclick = () => { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); };
+
+let cartelHasta = 0;
+function celebrar(e) {
+  const up = e.tipo === "upsell";
+  $("#cartel").classList.toggle("lila", up);
+  $("#cTitulo").textContent = up ? "UPSELL" : "NUEVA COMPRA";
+  $("#cMonto").textContent = usd(e.usd || 0);
+  $("#cLugar").textContent = `${bandera(e.pais)} ${e.ciudad || pais(e.pais)}${e.tienda ? " · " + e.tienda : ""}`;
+  $("#flash").style.setProperty("--flash", up ? "rgba(180,140,255,.55)" : "rgba(61,220,151,.55)");
+  $("#cartel").classList.add("on"); $("#flash").classList.add("on");
+  sonar(up ? "upsell" : "compra");
+  setTimeout(() => $("#flash").classList.remove("on"), 900);
+  cartelHasta = Date.now() + 6500;
+  setTimeout(() => { if (Date.now() >= cartelHasta) $("#cartel").classList.remove("on"); }, 6600);
+}
+
+/* ---------------------------- reloj y bucle ---------------------------- */
+let minutoReloj = -1;
+setInterval(() => {
+  const d = new Date();
+  $("#reloj").firstChild.textContent = d.toLocaleTimeString("es-AR", {hour12: false, timeZone: TZ});
+  if (d.getMinutes() !== minutoReloj) { minutoReloj = d.getMinutes(); pintarHorarios(); }
+}, 1000);
+
+/* ---------------------------- demo: datos inventados para ver cómo se mueve (solo con data-demo="1") ---------------------------- */
+const demo = (() => {
+  const TIENDAS = [
+    {id: "d1", nombre: "Tienda demo España", cc: "ES", peso: 5, ticket: 19.9},
+    {id: "d2", nombre: "Tienda demo Italia", cc: "IT", peso: 4, ticket: 24.9},
+    {id: "d3", nombre: "Tienda demo México", cc: "MX", peso: 4, ticket: 14.9},
+    {id: "d4", nombre: "Tienda demo EE. UU.", cc: "US", peso: 3, ticket: 27},
+    {id: "d5", nombre: "Tienda demo Polonia", cc: "PL", peso: 2, ticket: 21.9}];
+  const PESO = TIENDAS.reduce((a, t) => a + t.peso, 0);
+  const CIUDADES = {
+    ES: [["Madrid", 40.42, -3.7], ["Barcelona", 41.39, 2.17], ["Sevilla", 37.39, -5.98], ["Valencia", 39.47, -0.38], ["Bilbao", 43.26, -2.93]],
+    IT: [["Roma", 41.9, 12.5], ["Milán", 45.46, 9.19], ["Nápoles", 40.85, 14.27], ["Turín", 45.07, 7.69], ["Bolonia", 44.49, 11.34]],
+    MX: [["Ciudad de México", 19.43, -99.13], ["Guadalajara", 20.67, -103.35], ["Monterrey", 25.69, -100.32], ["Puebla", 19.04, -98.21]],
+    US: [["Nueva York", 40.71, -74.01], ["Miami", 25.76, -80.19], ["Houston", 29.76, -95.37], ["Los Ángeles", 34.05, -118.24], ["Chicago", 41.88, -87.63]],
+    PL: [["Varsovia", 52.23, 21.01], ["Cracovia", 50.06, 19.94], ["Breslavia", 51.11, 17.03]]};
+  const OTROS = ["AR", "CO", "CL", "PE", "FR", "DE", "CH", "PT", "UY"];
+  const LLEGAN = 0.25, P_CHECKOUT = 0.18, P_COMPRA = 0.35, P_UPSELL = 0.3, ROAS = 2.2;  // por segundo y probabilidades
+  const COM = (usd, cc) => usd * (0.029 + 0.02 + (cc === "US" ? 0 : 0.025)) + 0.3;  // pasarela + Impultienda
+  const tienda = Object.fromEntries(TIENDAS.map(t => [t.id, t]));
+  const ses = new Map(), eventos = [], ordenes = [], pendientes = [];
+  const AT = {}, AP = {}, gastoBase = {}, tasaGasto = {};
+  const acum = (o, k) => o[k] || (o[k] = {visitas: 0, checkouts: 0});
+  const t0 = Date.now() / 1000;
+  let n = 0, ultimo = t0;
+  const nid = () => "dm" + (++n).toString(36) + Math.random().toString(36).slice(2, 6);
+  const azar = xs => xs[Math.floor(Math.random() * xs.length)];
+  const porPeso = () => { let r = Math.random() * PESO; for (const t of TIENDAS) if ((r -= t.peso) < 0) return t; return TIENDAS[0]; };
+  function evento(e) { eventos.push({id: "e-" + nid(), ...e}); if (eventos.length > 150) eventos.shift(); }
+  function vender(tid, pais, t, viejo, post) {
+    const ti = tienda[tid], c = CIUDADES[pais] ? azar(CIUDADES[pais]) : null;
+    const usd = post ? Math.round(ti.ticket * (0.45 + Math.random() * 0.4) * 100) / 100 : ti.ticket;
+    const o = {id: nid(), t, pais, ciudad: c ? c[0] : "", lat: c ? c[1] + (Math.random() - 0.5) * 0.3 : null,
+      lng: c ? c[2] + (Math.random() - 0.5) * 0.3 : null, usd, tienda: tid, post};
+    ordenes.push(o);
+    if (!viejo || t > t0 - 1800) evento({t, tipo: post ? "upsell" : "compra", pais, tienda: tid, usd, ciudad: o.ciudad, orden: o.id, viejo: !!viejo});
+    return o;
+  }
+  function entra(ini, viejo, fija) {
+    const t = fija ? tienda[fija.tienda] : porPeso();
+    const pais = fija ? t.cc : Math.random() < 0.9 ? t.cc : azar(OTROS);
+    const dur = 25 + Math.random() * 125, va = fija ? true : Math.random() < P_CHECKOUT;
+    const s = {id: nid(), tienda: t.id, pais, pagina: "landing", ini, ult: ini,
+      ck: va ? ini + dur * 0.6 : null, fin: va ? ini + dur * 0.6 + 30 + Math.random() * 70 : ini + dur,
+      compra: fija ? true : va && Math.random() < P_COMPRA, termino: false, viejo};
+    if (fija) Object.assign(s, fija.s);
+    s.up = s.compra && (fija ? true : Math.random() < P_UPSELL);
+    ses.set(s.id, s);
+    acum(AT, t.id).visitas++; acum(AP, pais).visitas++;
+    evento({t: ini, tipo: "landing", pais, tienda: t.id, sid: s.id, viejo: !!viejo});
+    return s;
+  }
+  function paso(ahora) {
+    const dt = Math.min(10, Math.max(0, ahora - ultimo));
+    ultimo = ahora;
+    for (let i = 0; i < Math.ceil(dt); i++) if (Math.random() < LLEGAN * dt / Math.ceil(dt)) entra(ahora - Math.random() * 2);
+    for (const s of ses.values()) {
+      if (!s.termino) {
+        if (s.ck && s.pagina === "landing" && ahora >= s.ck) {
+          s.pagina = "checkout"; acum(AT, s.tienda).checkouts++; acum(AP, s.pais).checkouts++;
+          evento({t: s.ck, tipo: "checkout", pais: s.pais, tienda: s.tienda, sid: s.id, viejo: false});
+        }
+        if (ahora >= s.fin) {
+          s.termino = true; s.ult = s.fin;
+          if (s.compra) { vender(s.tienda, s.pais, ahora, false, false); if (s.up) pendientes.push({t: ahora + 18 + Math.random() * 20, s}); }
+        } else s.ult = ahora;
+      } else if (ahora - s.fin > 900) ses.delete(s.id);
+    }
+    for (let i = pendientes.length - 1; i >= 0; i--) if (ahora >= pendientes[i].t) {
+      const {s} = pendientes.splice(i, 1)[0]; vender(s.tienda, s.pais, ahora, false, true);
+    }
+  }
+  (function arrancar() {  // el día ya viene andando: historial sin animación
+    const p = partes(TZ, new Date()), trans = Math.max(1800, p.h * 3600 + p.m * 60);
+    for (const t of TIENDAS) {
+      const v = Math.round(t.peso / PESO * LLEGAN * 0.15 * trans * (0.85 + 0.3 * Math.random()));
+      const ck = Math.round(v * P_CHECKOUT), co = Math.round(ck * P_COMPRA);
+      acum(AT, t.id).visitas += v; acum(AT, t.id).checkouts += ck;
+      acum(AP, t.cc).visitas += v; acum(AP, t.cc).checkouts += ck;
+      let fact = 0;
+      for (let i = 0; i < co; i++) {
+        const tt = t0 - 60 - Math.random() * (trans - 60);
+        fact += vender(t.id, t.cc, tt, true, false).usd;
+        if (Math.random() < P_UPSELL) fact += vender(t.id, t.cc, tt + 30, true, true).usd;
+      }
+      gastoBase[t.cc] = (gastoBase[t.cc] || 0) + fact / ROAS;
+      tasaGasto[t.cc] = (tasaGasto[t.cc] || 0) + LLEGAN * t.peso / PESO * P_CHECKOUT * P_COMPRA * t.ticket * 1.15 / ROAS;
+    }
+    for (let i = 0; i < 12; i++) { const s = entra(t0 - 20 - Math.random() * 100, true); s.ult = t0; }
+    // una compra a los pocos segundos de abrir, para ver el cartel y el viaje del punto
+    entra(t0 - 50, true, {tienda: "d1", s: {pagina: "checkout", ck: t0 - 20, fin: t0 + 12}});
+    eventos.sort((a, b) => a.t - b.t);
+  })();
+
+  function foto(desde, hasta) {
+    const ahora = Date.now() / 1000;
+    paso(ahora);
+    const hoy = hoyAqui(), incluye = hasta >= hoy, P = {}, T = {}, puntos = {};
+    const fila = (o, k) => o[k] || (o[k] = {facturacion: 0, comisiones: 0, gasto: 0, fact_upsells: 0, vivo: 0, vivo_checkout: 0,
+      visitas: 0, checkouts: 0, compras: 0, upsells: 0, devoluciones: 0});
+    const tot = fila({}, "total");
+    const sumar = (filas, k, v) => filas.forEach(f => f[k] += v);
+    const punto = (c, cc, k) => { const p = puntos[c[0]] || (puntos[c[0]] = {lat: c[1], lng: c[2], ciudad: c[0], pais: cc, n: 0}); p.n += k; };
+    const ventas = [];
+    // días pasados del rango: números redondos y estables (salen del día, no del azar)
+    for (let d = desde; d <= hasta && d < hoy; d = sumarDias(d, 1)) for (const t of TIENDAS) {
+      const h = k => hash(d + t.id + k), v = Math.round(t.peso / PESO * 2600 * (0.75 + 0.5 * h("v")));
+      const ck = Math.round(v * (0.15 + 0.06 * h("c"))), co = Math.round(ck * (0.3 + 0.12 * h("k"))), up = Math.round(co * 0.3);
+      const fu = up * t.ticket * 0.6, fact = co * t.ticket + fu, com = co * COM(t.ticket, t.cc) + up * COM(t.ticket * 0.6, t.cc);
+      const filas = [fila(P, t.cc), fila(T, t.id), tot];
+      sumar(filas, "visitas", v); sumar(filas, "checkouts", ck); sumar(filas, "compras", co); sumar(filas, "upsells", up);
+      sumar(filas, "facturacion", fact); sumar(filas, "fact_upsells", fu); sumar(filas, "comisiones", com);
+      const g = fact / (1.7 + 1.1 * h("g")); fila(P, t.cc).gasto += g; tot.gasto += g;
+      CIUDADES[t.cc].forEach((c, i) => punto(c, t.cc, Math.round(co * (i === 0 ? 0.4 : 0.6 / (CIUDADES[t.cc].length - 1)))));
+      if (ventas.length < 80) for (let i = 0; i < Math.min(co, 6); i++) {
+        const c = CIUDADES[t.cc][Math.floor(h("c" + i) * CIUDADES[t.cc].length)], post = h("u" + i) < 0.25;
+        const [y, m, dd] = d.split("-").map(Number);
+        ventas.push({id: `v-${d}-${t.id}-${i}`, t: Date.UTC(y, m - 1, dd, 9 + Math.floor(h("h" + i) * 14), Math.floor(h("m" + i) * 60)) / 1000,
+          tipo: post ? "upsell" : "compra", pais: t.cc, ciudad: c[0], usd: post ? Math.round(t.ticket * 60) / 100 : t.ticket, tienda: t.nombre});
+      }
+    }
+    const vivos = [], recientes = [];
+    if (incluye) {
+      for (const [tid, a] of Object.entries(AT)) { const f = fila(T, tid); f.visitas += a.visitas; f.checkouts += a.checkouts; }
+      for (const [cc, a] of Object.entries(AP)) { const f = fila(P, cc); f.visitas += a.visitas; f.checkouts += a.checkouts; }
+      for (const a of Object.values(AT)) { tot.visitas += a.visitas; tot.checkouts += a.checkouts; }
+      for (const o of ordenes) {
+        const filas = [fila(P, o.pais), fila(T, o.tienda), tot];
+        sumar(filas, "facturacion", o.usd); sumar(filas, "comisiones", COM(o.usd, o.pais)); sumar(filas, o.post ? "upsells" : "compras", 1);
+        if (o.post) sumar(filas, "fact_upsells", o.usd);
+        else if (o.lat != null) punto([o.ciudad, o.lat, o.lng], o.pais, 1);
+      }
+      for (const [cc, g] of Object.entries(gastoBase)) { const x = g + tasaGasto[cc] * (ahora - t0); fila(P, cc).gasto += x; tot.gasto += x; }
+      for (const s of ses.values()) {
+        if (!s.termino) {
+          const ck = s.pagina === "checkout";
+          vivos.push({id: s.id, pais: s.pais, pagina: s.pagina, tienda: tienda[s.tienda].nombre, seg: Math.round(ahora - s.ini)});
+          sumar([fila(P, s.pais), fila(T, s.tienda)], ck ? "vivo_checkout" : "vivo", 1);
+        } else recientes.push({id: s.id, pais: s.pais, pagina: s.pagina, hace: Math.round(ahora - s.fin)});
+      }
+    }
+    const cerrar = (f, extra) => {
+      const r = {...f};
+      for (const k of ["facturacion", "comisiones", "gasto", "fact_upsells"]) r[k] = Math.round(r[k] * 100) / 100;
+      for (const k of ["visitas", "checkouts"]) r[k] = Math.round(r[k]);
+      r.ganancia = Math.round((r.facturacion - r.comisiones - r.gasto) * 100) / 100;
+      return {...extra, ...r};
+    };
+    const recibe = f => f.visitas || f.vivo || f.vivo_checkout || f.compras;
+    const paises = Object.entries(P).map(([cc, f]) => cerrar(f, {cc})).filter(recibe)
+      .sort((a, b) => (b.vivo + b.vivo_checkout) - (a.vivo + a.vivo_checkout) || b.facturacion - a.facturacion || b.visitas - a.visitas);
+    const tiendas = Object.entries(T).map(([id, f]) => cerrar(f, {id, nombre: tienda[id].nombre, pais: tienda[id].cc})).filter(recibe)
+      .sort((a, b) => (b.vivo + b.vivo_checkout) - (a.vivo + a.vivo_checkout) || b.facturacion - a.facturacion);
+    const totales = cerrar(tot, {});
+    totales.vivo = vivos.filter(s => s.pagina !== "checkout").length;
+    totales.vivo_checkout = vivos.length - totales.vivo;
+    totales.roas = totales.gasto ? Math.round(totales.facturacion / totales.gasto * 100) / 100 : null;
+    const nombre = id => tienda[id] ? tienda[id].nombre : "";
+    return {
+      ahora, hoy, inicio: sumarDias(hoy, -365), desde, hasta, incluye_hoy: incluye, ventana: 120,
+      vivos, recientes,
+      compras_hoy: incluye ? ordenes.map(o => ({...o, tienda: nombre(o.tienda)})) : [],
+      puntos: Object.values(puntos).filter(p => p.n),
+      eventos: eventos.slice(-60).filter(e => e.t <= ahora).map(e => ({...e, tienda: nombre(e.tienda)})),
+      ventas: ventas.sort((a, b) => b.t - a.t).slice(0, 80),
+      paises, tiendas, totales, paises_tiendas: TIENDAS.map(t => t.cc),
+      estado: {impultienda: "ok", meta: hora(ahora), meta_error: null},
+    };
+  }
+  return {foto};
+})();
+
+let fallos = 0, versionPagina = null;
+async function leerVivo() {
+  const pedido = {...rango};
+  try {
+    let datos;
+    if (DEMO) datos = demo.foto(pedido.desde, pedido.hasta);
+    else {
+      const r = await fetch(`api/vivo?desde=${pedido.desde}&hasta=${pedido.hasta}`, {cache: "no-store"});
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      datos = await r.json();
+    }
+    if (pedido.desde !== rango.desde || pedido.hasta !== rango.hasta) return;  // llegó tarde: ya se eligió otra fecha
+    if (datos.version && !DEMO) { if (versionPagina == null) versionPagina = datos.version; else if (datos.version !== versionPagina) return location.reload(); }
+    D = datos; fallos = 0;
+    $("#kpis").classList.remove("cargando");
+    // la hora del servidor manda: corrige el "hace x s" si el reloj del aparato está corrido
+    const corr = Date.now() / 1000 - D.ahora;
+    for (const lista of [D.eventos, D.compras_hoy, D.ventas]) for (const x of lista) x.t += corr;
+    pintarPaneles();
+    // eventos nuevos -> el punto viajero los recorre en orden
+    const nuevos = D.eventos.filter(e => !vistos.has(e.id));
+    nuevos.forEach(e => vistos.add(e.id));
+    if (primera) {
+      // al abrir: el punto arranca donde pasó lo último (y brilla ahí hasta que llegue algo nuevo)
+      const ult = [...D.eventos].reverse().find(e => posEvento(e));
+      if (ult) mover(posEvento(ult), ult, true);
+    } else {
+      // "lo que no vi, no vi": solo se anima lo que pasa ahora (nada del historial ni de hace más de 2 min)
+      const ahoraS = Date.now() / 1000;
+      nuevos.filter(e => !e.viejo && ahoraS - e.t < 120).sort((a, b) => a.t - b.t).forEach(encolar);
+    }
+    pintarGlobo();
+    primera = false;
+  } catch (e) {
+    fallos++;
+    if (fallos > 2) { $("#estado").classList.add("caido"); $("#estado span").textContent = "SIN CONEXIÓN"; }
+  }
+}
+fetch("vendor/husos.json").then(r => r.json()).then(h => { HUSOS = h; D ? pintarPaneles() : pintarHorarios(); }).catch(() => {});
+fetch("vendor/mundo.json").then(r => r.json()).then(m => {
+  MUNDO = m; CENTROS = m.centros;
+  if (globo) globo.polygonsData(m.features);
+  leerVivo(); setInterval(leerVivo, 3000);
+});
+</script>
+</body>
+</html>

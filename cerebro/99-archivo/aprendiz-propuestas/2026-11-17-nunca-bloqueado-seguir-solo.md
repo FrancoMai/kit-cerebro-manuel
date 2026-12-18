@@ -1,0 +1,6 @@
+# Propuesta aprendiz 2026-11-17: nunca bloqueado, seguir solo (ADD)
+- Senal: un auditor devuelve CORREGIR/BLOQUEAR repetido y el agente u orquestador se frena "esperando a Franco" (Articolazioni IT, videos en BLOQUEADO vuelta 3/3).
+- Causa raiz: el pipeline tenia un tope de vueltas que convertia el rechazo en estado terminal BLOQUEADO en vez de en causa raiz + nuevo intento distinto.
+- Leccion `2026-11-17-auditor-rechaza-nunca-bloquear-resolver-y-lanzar` (Punto clave: rechazo de auditor = diagnosticar causa raiz, cambiar el enfoque (regla 54, nunca reintento igual) y seguir hasta aprobar y lanzar; prohibido estado BLOQUEADO o preguntar a Franco). Parches ya aplicados (lanzar-oferta, ebook/landing-constructor, meta-armador, creador-creativos); memoria feedback-nunca-bloqueado-seguir-solo.
+- INDEX: **Un auditor rechaza otra vez y estás por frenar o preguntar** → causa raiz, otro enfoque, seguir hasta aprobar y lanzar; nunca BLOQUEADO. [[2026-11-17-auditor-rechaza-nunca-bloquear-resolver-y-lanzar]]
+- Checklist: 2026-11-17 | lanzar-oferta + constructores | Si un auditor rechaza, busca la causa raiz, cambia el enfoque y segui hasta aprobar y lanzar; nunca dejes algo BLOQUEADO ni preguntes. [[2026-11-17-auditor-rechaza-nunca-bloquear-resolver-y-lanzar]]

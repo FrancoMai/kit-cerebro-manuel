@@ -1,0 +1,107 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - heading "Rețetar pas cu pas de lumânări comestibile gata în 30 de minute pentru sărbători" [level=1] [ref=f1e6]
+    - paragraph [ref=f1e7]: ca să poți ieși în evidență cu o idee originală
+    - img "Lumânări Comestibile de Crăciun" [ref=f1e9]
+  - generic [ref=f1e11]:
+    - heading "Îți sună cunoscut?" [level=2] [ref=f1e12]
+    - generic [ref=f1e13]:
+      - generic [ref=f1e14]: ✕
+      - paragraph [ref=f1e15]: Masa de Ajun arată la fel în fiecare an și nimeni nu mai zice „wow”.
+    - generic [ref=f1e16]:
+      - generic [ref=f1e17]: ✕
+      - paragraph [ref=f1e18]: Cumperi cadouri din magazin care se uită a doua zi, fără nimic de la tine.
+    - generic [ref=f1e19]:
+      - generic [ref=f1e20]: ✕
+      - paragraph [ref=f1e21]: Ți-e frică să încerci ceva nou și să arunci ingredientele dacă iese prost.
+    - generic [ref=f1e22]:
+      - generic [ref=f1e23]: ✕
+      - paragraph [ref=f1e24]: În decembrie n-ai timp de rețete complicate de cofetărie.
+    - generic [ref=f1e25]:
+      - generic [ref=f1e26]: ✕
+      - paragraph [ref=f1e27]: Toți stau cu ochii în telefon la masă și seara trece fără magie.
+  - generic [ref=f1e29]:
+    - 'img "Oferta de Crăciun: Lumânări Comestibile de Crăciun + 3 bonusuri gratuite" [ref=f1e31]'
+    - paragraph [ref=f1e32]: O lumânare care arde pe masă… și pe care apoi o mănânci cu pâine caldă. Din unt, brânză, slănină sau ciocolată, cu ingrediente de la supermarket.
+  - generic [ref=f1e36]:
+    - heading "Ce vei reuși în acest Crăciun" [level=2] [ref=f1e37]
+    - generic [ref=f1e38]:
+      - img "Prima lumânare aprinsă" [ref=f1e39]
+      - generic [ref=f1e40]:
+        - heading "Prima lumânare aprinsă" [level=3] [ref=f1e41]
+        - paragraph [ref=f1e42]: Vei aprinde prima ta lumânare comestibilă în doar 30 de minute, chiar dacă n-ai mai făcut așa ceva.
+    - generic [ref=f1e43]:
+      - img "Masa ta, cea mai fotografiată" [ref=f1e44]
+      - generic [ref=f1e45]:
+        - heading "Masa ta, cea mai fotografiată" [level=3] [ref=f1e46]
+        - paragraph [ref=f1e47]: Toți musafirii vor scoate telefonul să pozeze masa ta de Crăciun.
+    - generic [ref=f1e48]:
+      - img "Toată familia la masă, fără telefon" [ref=f1e49]
+      - generic [ref=f1e50]:
+        - heading "Toată familia la masă, fără telefon" [level=3] [ref=f1e51]
+        - paragraph [ref=f1e52]: "Lumina caldă îi adună pe toți: râd, povestesc și înmoaie pâinea împreună."
+    - generic [ref=f1e53]:
+      - img "Un cadou făcut de tine care impresionează" [ref=f1e54]
+      - generic [ref=f1e55]:
+        - heading "Un cadou făcut de tine care impresionează" [level=3] [ref=f1e56]
+        - paragraph [ref=f1e57]: Prietenele și familia vor primi ceva unic, făcut cu mâna ta, pe care nu-l vor uita.
+    - generic [ref=f1e58]:
+      - img "Fără eșecuri" [ref=f1e59]
+      - generic [ref=f1e60]:
+        - heading "Fără eșecuri" [level=3] [ref=f1e61]
+        - paragraph [ref=f1e62]: "Fitilul arde corect și lumânarea stă dreaptă: îți iese bine din prima."
+  - generic [ref=f1e63]:
+    - heading "Uite-te înăuntru" [level=2] [ref=f1e65]
+    - generic [ref=f1e68]:
+      - img "Pagină din rețetar" [ref=f1e69]
+      - img "Pagină din rețetar" [ref=f1e70]
+      - img "Pagină din rețetar" [ref=f1e71]
+      - img "Pagină din rețetar" [ref=f1e72]
+      - img "Pagină din rețetar" [ref=f1e73]
+      - img "Pagină din rețetar" [ref=f1e74]
+      - img "Pagină din rețetar" [ref=f1e75]
+      - img "Pagină din rețetar" [ref=f1e76]
+  - generic [ref=f1e87]:
+    - heading "Lumânări Comestibile de Crăciun" [level=2] [ref=f1e90]
+    - img "Lumânări Comestibile de Crăciun" [ref=f1e92]
+    - list [ref=f1e93]:
+      - listitem [ref=f1e94]: ✓ Rețete pas cu pas, cu grame exacte și poză la fiecare pas
+      - listitem [ref=f1e95]: ✓ Lumânări dulci și sărate din ingrediente de la supermarket
+      - listitem [ref=f1e96]: "✓ Arome de Crăciun: cozonac, scorțișoară, portocală, vin fiert"
+      - listitem [ref=f1e97]: "✓ Pagina „Să nu-ți dea greș”: fitilul potrivit și cum nu se topește strâmb"
+      - listitem [ref=f1e98]: ✓ 3 bonusuri incluse gratuit
+    - generic [ref=f1e99]:
+      - generic [ref=f1e100]: US$ 77.28
+      - generic [ref=f1e101]: US$ 19.32
+      - generic [ref=f1e102]: "-75%"
+    - generic [ref=f1e103]:
+      - text: Oferta expiră în
+      - generic [ref=f1e104]: 14:58
+    - link "Vreau rețetarul acum" [ref=f1e105] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=f1e107]:
+    - generic [ref=f1e108]:
+      - generic [ref=f1e109]: "7"
+      - text: zile
+    - heading "Garanție 7 zile" [level=2] [ref=f1e110]
+    - paragraph [ref=f1e111]: Ai 7 zile să încerci rețetele. Dacă nu ești mulțumită, ne scrii și îți dăm banii înapoi. Riscul e zero pentru tine.
+  - generic [ref=f1e113]:
+    - heading "Primești gratuit și 3 bonusuri" [level=2] [ref=f1e114]
+    - generic [ref=f1e117]:
+      - img "Etichete și cutiuțe de cadou" [ref=f1e118]
+      - 'heading "Bonus 1: Etichete și cutiuțe de cadou de printat" [level=3] [ref=f1e119]'
+      - paragraph [ref=f1e120]: Transformi lumânările într-un cadou frumos ambalat.
+      - paragraph [ref=f1e121]: 59 leiGRATUIT
+    - generic [ref=f1e122]:
+      - img "Lumânări sărate" [ref=f1e123]
+      - 'heading "Bonus 2: Lumânări sărate pentru platoul de Revelion" [level=3] [ref=f1e124]'
+      - paragraph [ref=f1e125]: Din unt, brânză și slănină, cu grame exacte.
+      - paragraph [ref=f1e126]: 59 leiGRATUIT
+    - generic [ref=f1e127]:
+      - img "Lumânări pentru copii" [ref=f1e128]
+      - 'heading "Bonus 3: Lumânări pentru copii" [level=3] [ref=f1e129]'
+      - paragraph [ref=f1e130]: Fără foc, de făcut împreună cu cei mici.
+      - paragraph [ref=f1e131]: 49 leiGRATUIT
+    - link "Vreau rețetarul și bonusurile" [ref=f1e132] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=f1e133]: © 2026 Lumânări Comestibile de Crăciun

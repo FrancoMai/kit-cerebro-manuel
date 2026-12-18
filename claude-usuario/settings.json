@@ -1,0 +1,258 @@
+{
+  "env": {
+    "PYTHONUTF8": "1",
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "50",
+    "CLAUDE_CODE_EFFORT_LEVEL": "low"
+  },
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Meta_Ads_MCP__ads_update_entity",
+      "mcp__claude_ai_Meta_Ads_MCP__ads_create_ad_set",
+      "mcp__claude_ai_Meta_Ads_MCP__ads_activate_entity",
+      "Bash(node ~/pl-launch/drvshare9.js *)",
+      "Bash(node ~/pl-launch/rawpublish.js *)",
+      "Bash(node ~/pl-launch/implink.js)",
+      "PowerShell(~/herramientas/*)",
+      "Bash(py -3 ~/herramientas/*)",
+      "Bash(powershell -File ~/herramientas/*)",
+      "Bash(curl *127.0.0.1:9333*)",
+      "Bash(curl -s http://127.0.0.1:9333/json/version*)",
+      "PowerShell",
+      "Bash",
+      "mcp__claude_ai_Shopify",
+      "mcp__claude-in-chrome",
+      "Edit(/~/.claude/skills/anuncios-video/**)",
+      "Edit(/~/.claude/agents/creador-creativos.md)",
+      "Bash(cp * ~/.claude/skills/anuncios-video/*)",
+      "Bash(cp * ~/.claude/agents/*)",
+      "Bash(yt-dlp:*)",
+      "Bash(yt-dlp *)",
+      "PowerShell(yt-dlp *)",
+      "mcp__claude_ai_Impultienda"
+    ]
+  },
+  "model": "opus",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/recordatorios.py\"",
+            "timeout": 15,
+            "statusMessage": "Leyendo recordatorios del cerebro..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-ruteo-pedido.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-antes-de-afirmar.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-secreto-en-el-chat.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-contexto-largo.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-garantias-agentes.py\" prompt"
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-registro-orden.py\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-plata-pide-confirmar.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-criterio-creativos.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude_ai_(Meta_Ads_MCP|Facebook_Ads)__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-armado-meta.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-garantias-agentes.py\" pre-meta"
+          }
+        ]
+      },
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-imagen-grande.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude_ai_(Impultienda|Facebook_Ads)__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-freno-conectores.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Read|Bash|PowerShell|mcp__claude_ai_Impultienda__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-candado-oferta.py\""
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/gerente/hook-reglas-protegidas.py\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-responder-en-espanol.py\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-garantias-agentes.py\" stop"
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-completitud.py\""
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-garantias-agentes.py\" subagent-stop"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"~/herramientas/hook-script-roto.py\"",
+            "timeout": 40
+          }
+        ]
+      }
+    ]
+  },
+  "enableWorkflows": true,
+  "enabledPlugins": {
+    "claude-code-setup@claude-plugins-official": false,
+    "frontend-design@claude-plugins-official": false,
+    "superpowers@claude-plugins-official": false,
+    "code-review@claude-plugins-official": false,
+    "context7@claude-plugins-official": false,
+    "claude-mem@thedotmack": false,
+    "watch@claude-video": false,
+    "ponytail@ponytail": false
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "tododeia-claude-ads": {
+      "source": {
+        "source": "github",
+        "repo": "Hainrixz/claude-ads"
+      }
+    },
+    "claude-video": {
+      "source": {
+        "source": "github",
+        "repo": "bradautomates/claude-video"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/DietrichGebert/ponytail.git"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "low"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "low"
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "tui": "fullscreen",
+  "theme": "dark",
+  "remoteControlAtStartup": true,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true
+}

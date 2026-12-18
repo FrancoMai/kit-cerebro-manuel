@@ -1,0 +1,262 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - heading "Torre de control al dia 16:44" [level=1] [ref=f1e3]:
+      - text: Torre de control
+      - generic [ref=f1e4]: al dia 16:44
+    - navigation [ref=f1e5]:
+      - button "Inicio9" [ref=f1e6] [cursor=pointer]
+      - button "Ofertas y ventas" [ref=f1e7] [cursor=pointer]
+      - button "Paises" [ref=f1e8] [cursor=pointer]
+      - button "Ideas" [ref=f1e9] [cursor=pointer]
+      - button "Campanas" [ref=f1e10] [cursor=pointer]
+      - button "Globo" [ref=f1e11] [cursor=pointer]
+      - button "Chats y tareas" [ref=f1e12] [cursor=pointer]
+  - main [ref=f1e13]:
+    - generic [ref=f1e14]:
+      - generic [ref=f1e15]:
+        - generic [ref=f1e16]:
+          - text: Ganancia del mes
+          - generic [ref=f1e17]: "-3.812 USD"
+          - text: "Meta: 100.000 USD · ROAS 0,81"
+        - generic [ref=f1e18]:
+          - text: Ofertas ganadoras
+          - generic [ref=f1e19]: "3"
+          - text: mercado con 8+ ventas y ROAS 1,8+
+        - generic [ref=f1e20]:
+          - text: Campanas gastando
+          - generic [ref=f1e21]: "92"
+          - text: hoy 899 USD gastado
+        - generic [ref=f1e22]:
+          - text: Trabajos en curso
+          - generic [ref=f1e23]: "9"
+          - text: 1 trabados
+      - generic [ref=f1e24]: "Ganancia y ROAS del mes: tablero.py (Meta + Impultienda, 2026-12-14 16:42). Campanas: Meta API (campanas.json 2026-12-14 15:15)."
+      - heading "Lo que espera de vos" [level=2] [ref=f1e25]
+      - generic [ref=f1e26]:
+        - heading "Alarma Campana en cuenta equivocada" [level=3] [ref=f1e27]:
+          - generic [ref=f1e28]: Alarma
+          - text: Campana en cuenta equivocada
+        - generic [ref=f1e29]: "oferta-ecografia-guardia-ro nombra la cuenta act_<CUENTA_META>, donde no se crea (regla 60: solo CP CEREBRO; CP CEREBRO 2 solo metodo 10 y 10)."
+        - button "Que Claude lo resuelva" [ref=f1e31] [cursor=pointer]
+      - generic [ref=f1e32]:
+        - heading "Alarma Hay cosas tuyas sin guardar" [level=3] [ref=f1e33]:
+          - generic [ref=f1e34]: Alarma
+          - text: Hay cosas tuyas sin guardar
+        - generic [ref=f1e35]: 3 mensaje(s) tuyos llevan mas de 2 horas sin guardarse en el cerebro.
+        - button "Que Claude lo resuelva" [ref=f1e37] [cursor=pointer]
+      - generic [ref=f1e38]:
+        - 'heading "El clon de la Biblia Etiope a Eslovaquia no se pudo hacer: Impultienda tiene 0 tokens, no le alcanza el espacio y pide aceptar la declaracion de derechos." [level=3] [ref=f1e39]'
+        - generic [ref=f1e40]: "Te pide: Comprar tokens y espacio en Impultienda (unos 17 USD por pais) y aceptar la declaracion de derechos del clon"
+        - generic [ref=f1e41]: "Recomendacion: Ya compre tokens y espacio en Impultienda y acepto la declaracion de derechos para clonar la Biblia Etiope a SK; segui con el clon y lanzala para el 15/12 00:00"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e42]
+        - generic [ref=f1e43]:
+          - button "Enviar" [ref=f1e44] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e45] [cursor=pointer]
+      - generic [ref=f1e46]:
+        - 'heading "El clon de Biblia Etiope a Francia no se pudo hacer: Impultienda pide 1637 tokens (~16 USD) y mas espacio, y el saldo es 0." [level=3] [ref=f1e47]'
+        - generic [ref=f1e48]: "Te pide: Comprar ~1700 tokens de clonado y espacio en Impultienda, y aceptar la declaracion de derechos del clon."
+        - generic [ref=f1e49]: "Recomendacion: Compre los tokens y el espacio en Impultienda y acepto la declaracion de derechos. Segui con clona biblia etiope de 88 libros en FR, programada al proximo 00:00 AR"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e50]
+        - generic [ref=f1e51]:
+          - button "Enviar" [ref=f1e52] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e53] [cursor=pointer]
+      - generic [ref=f1e54]:
+        - 'heading "S/O Golfo arabe: 10 campanas creadas y aprobadas pero en pausa; la activacion se corto por memoria baja de la PC." [level=3] [ref=f1e55]'
+        - generic [ref=f1e56]: "Te pide: Aprobar que se corra la activacion antes de 15/12 00:00"
+        - generic [ref=f1e57]: "Recomendacion: si, corre work/activar.py y cerra con meta-vigia, diario y tabla por mercado"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e58]
+        - generic [ref=f1e59]:
+          - button "Enviar" [ref=f1e60] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e61] [cursor=pointer]
+      - generic [ref=f1e62]:
+        - 'heading "URGENTE: Ecografia RO sin anuncios; compartir pixel <ID> con CP CEREBRO 2 fue negado por permisos y la respuesta automatica no lo destraba." [level=3] [ref=f1e63]'
+        - generic [ref=f1e64]: "Te pide: Compartir el pixel con CP CEREBRO 2 en Meta o dar el OK a mano y aprobar el permiso"
+        - generic [ref=f1e65]: "Recomendacion: Ya comparti el pixel con CP CEREBRO 2, termina los anuncios de Ecografia RO"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e66]
+        - generic [ref=f1e67]:
+          - button "Enviar" [ref=f1e68] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e69] [cursor=pointer]
+      - generic [ref=f1e70]:
+        - 'heading "URGENTE: Ecografia RO sin anuncios: CP CEREBRO 2 no tiene acceso al pixel <ID> y el permiso fue negado; la respuesta automatica no vale como OK." [level=3] [ref=f1e71]'
+        - generic [ref=f1e72]: "Te pide: Compartir el pixel con CP CEREBRO 2 en el Business Manager, o autorizarlo escribiendo a mano en el chat"
+        - generic [ref=f1e73]: "Recomendacion: Te autorizo a compartir el pixel <ID> con CP CEREBRO 2 y lanzar Ecografia RO el 15/12 00:00"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e74]
+        - generic [ref=f1e75]:
+          - button "Enviar" [ref=f1e76] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e77] [cursor=pointer]
+      - generic [ref=f1e78]:
+        - 'heading "URGENTE: Claude Code bloquea compartir el pixel <ID> con CP CEREBRO 2 aunque Franco lo autorizo. Campana Ecografia RO en pausa sin anuncios." [level=3] [ref=f1e79]'
+        - generic [ref=f1e80]: "Te pide: En Business Manager: Origenes de datos > Pixeles > <ID> > Asignar cuentas publicitarias > CP CEREBRO 2, y avisar"
+        - generic [ref=f1e81]: "Recomendacion: Listo, comparti el pixel <ID> con CP CEREBRO 2; segui con los anuncios de Ecografia RO"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e82]
+        - generic [ref=f1e83]:
+          - button "Enviar" [ref=f1e84] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e85] [cursor=pointer]
+      - generic [ref=f1e86]:
+        - 'heading "URGENTE: compartir el pixel <ID> con CP CEREBRO 2 fue negado por el sistema de permisos; la respuesta automatica no puede autorizarlo." [level=3] [ref=f1e87]'
+        - generic [ref=f1e88]: "Te pide: Autorizar escribiendo a mano compartir el pixel con CP CEREBRO 2"
+        - generic [ref=f1e89]: "Recomendacion: Te autorizo a compartir el pixel <ID> con CP CEREBRO 2 y terminar los anuncios de Ecografia RO"
+        - textbox "Tu respuesta (o deja vacio y toca 'Hacelo como recomendas')" [ref=f1e90]
+        - generic [ref=f1e91]:
+          - button "Enviar" [ref=f1e92] [cursor=pointer]
+          - button "Hacelo como recomendas" [ref=f1e93] [cursor=pointer]
+      - heading "Pedile algo a Claude" [level=2] [ref=f1e94]
+      - generic [ref=f1e95]:
+        - 'textbox "Escribi lo que quieras: una orden, una idea, una pregunta. Claude lo hace con las reglas del cerebro." [ref=f1e96]'
+        - generic [ref=f1e97]:
+          - button "Mandar a Claude" [ref=f1e98] [cursor=pointer]
+          - generic [ref=f1e99]: Queda en el diario y lo ejecuta el resolutor.
+      - heading "Ofertas que mas venden" [level=2] [ref=f1e100]
+      - generic [ref=f1e101]:
+        - generic [ref=f1e102]:
+          - heading "GANADORA Sabiduria Oculta" [level=3] [ref=f1e103]:
+            - generic [ref=f1e104]: GANADORA
+            - text: Sabiduria Oculta
+          - generic [ref=f1e105]:
+            - generic [ref=f1e106]: 845 ventas
+            - generic [ref=f1e107]: ROAS 1,54
+          - generic [ref=f1e109]: Gasto 18.100 USD · Ingresos 27.919 USD · Ganancia 8.367 USD
+          - generic [ref=f1e110]:
+            - 'generic "Hungría: 80 ventas" [ref=f1e111]':
+              - img "HU" [ref=f1e112]
+              - text: "80"
+            - 'generic "Japón: 75 ventas" [ref=f1e113]':
+              - img "JP" [ref=f1e114]
+              - text: "75"
+            - 'generic "Ucrania: 65 ventas" [ref=f1e115]':
+              - img "UA" [ref=f1e116]
+              - text: "65"
+            - 'generic "Chequia: 59 ventas" [ref=f1e117]':
+              - img "CZ" [ref=f1e118]
+              - text: "59"
+            - 'generic "Israel: 56 ventas" [ref=f1e119]':
+              - img "IL" [ref=f1e120]
+              - text: "56"
+            - 'generic "Portugal: 55 ventas" [ref=f1e121]':
+              - img "PT" [ref=f1e122]
+              - text: "55"
+            - 'generic "Rumanía: 55 ventas" [ref=f1e123]':
+              - img "RO" [ref=f1e124]
+              - text: "55"
+            - 'generic "Francia: 53 ventas" [ref=f1e125]':
+              - img "FR" [ref=f1e126]
+              - text: "53"
+          - group [ref=f1e127]:
+            - generic "Ver por pais (46)" [ref=f1e128] [cursor=pointer]
+        - generic [ref=f1e129]:
+          - heading "GANADORA Biblia Etiope de 88 libros" [level=3] [ref=f1e130]:
+            - generic [ref=f1e131]: GANADORA
+            - text: Biblia Etiope de 88 libros
+          - generic [ref=f1e132]:
+            - generic [ref=f1e133]: 23 ventas
+            - generic [ref=f1e134]: ROAS 1,41
+          - generic [ref=f1e136]: Gasto 530 USD · Ingresos 746 USD · Ganancia 177 USD
+          - generic [ref=f1e137]:
+            - 'generic "Rumanía: 14 ventas" [ref=f1e138]':
+              - img "RO" [ref=f1e139]
+              - text: "14"
+            - 'generic "Ucrania: 5 ventas" [ref=f1e140]':
+              - img "UA" [ref=f1e141]
+              - text: "5"
+            - 'generic "Brasil: 2 ventas" [ref=f1e142]':
+              - img "BR" [ref=f1e143]
+              - text: "2"
+            - 'generic "Portugal: 2 ventas" [ref=f1e144]':
+              - img "PT" [ref=f1e145]
+              - text: "2"
+            - 'generic "Grecia: 0 ventas" [ref=f1e146]':
+              - img "GR" [ref=f1e147]
+              - text: "0"
+            - 'generic "Corea del Sur: 0 ventas" [ref=f1e148]':
+              - img "KR" [ref=f1e149]
+              - text: "0"
+          - group [ref=f1e150]:
+            - generic "Ver por pais (6)" [ref=f1e151] [cursor=pointer]
+        - generic [ref=f1e152]:
+          - heading "GANADORA Pesebre de Navidad a Crochet" [level=3] [ref=f1e153]:
+            - generic [ref=f1e154]: GANADORA
+            - text: Pesebre de Navidad a Crochet
+          - generic [ref=f1e155]:
+            - generic [ref=f1e156]: 9 ventas
+            - generic [ref=f1e157]: ROAS 2,18
+          - generic [ref=f1e159]: Gasto 217 USD · Ingresos 473 USD · Ganancia 232 USD
+          - generic [ref=f1e160]:
+            - 'generic "Chequia: 8 ventas" [ref=f1e161]':
+              - img "CZ" [ref=f1e162]
+              - text: "8"
+            - 'generic "Rumanía: 1 ventas" [ref=f1e163]':
+              - img "RO" [ref=f1e164]
+              - text: "1"
+          - group [ref=f1e165]:
+            - generic "Ver por pais (2)" [ref=f1e166] [cursor=pointer]
+        - generic [ref=f1e167]:
+          - heading "Tablas y Bocados para las Fiestas" [level=3] [ref=f1e168]
+          - generic [ref=f1e169]:
+            - generic [ref=f1e170]: 29 ventas
+            - generic [ref=f1e171]: ROAS 1,14
+          - generic [ref=f1e173]: Gasto 909 USD · Ingresos 1.032 USD · Ganancia 70 USD
+          - generic [ref=f1e174]:
+            - 'generic "Grecia: 16 ventas" [ref=f1e175]':
+              - img "GR" [ref=f1e176]
+              - text: "16"
+            - 'generic "Rumanía: 5 ventas" [ref=f1e177]':
+              - img "RO" [ref=f1e178]
+              - text: "5"
+            - 'generic "Eslovaquia: 2 ventas" [ref=f1e179]':
+              - img "SK" [ref=f1e180]
+              - text: "2"
+            - 'generic "Corea del Sur: 2 ventas" [ref=f1e181]':
+              - img "KR" [ref=f1e182]
+              - text: "2"
+            - 'generic "Ucrania: 1 ventas" [ref=f1e183]':
+              - img "UA" [ref=f1e184]
+              - text: "1"
+            - 'generic "Portugal: 1 ventas" [ref=f1e185]':
+              - img "PT" [ref=f1e186]
+              - text: "1"
+            - 'generic "Suecia: 1 ventas" [ref=f1e187]':
+              - img "SE" [ref=f1e188]
+              - text: "1"
+            - 'generic "Brasil: 1 ventas" [ref=f1e189]':
+              - img "BR" [ref=f1e190]
+              - text: "1"
+          - group [ref=f1e191]:
+            - generic "Ver por pais (10)" [ref=f1e192] [cursor=pointer]
+        - generic [ref=f1e193]:
+          - heading "Alma Gemela" [level=3] [ref=f1e194]
+          - generic [ref=f1e195]:
+            - generic [ref=f1e196]: 7 ventas
+            - generic [ref=f1e197]: ROAS 0,39
+          - generic [ref=f1e199]: Gasto 596 USD · Ingresos 234 USD · Ganancia -374 USD
+          - generic [ref=f1e200]:
+            - 'generic "Pais sin identificar: 5 ventas" [ref=f1e201]': "5"
+            - 'generic "Portugal: 1 ventas" [ref=f1e202]':
+              - img "PT" [ref=f1e203]
+              - text: "1"
+            - 'generic "Grecia: 1 ventas" [ref=f1e204]':
+              - img "GR" [ref=f1e205]
+              - text: "1"
+            - 'generic "Brasil: 0 ventas" [ref=f1e206]':
+              - img "BR" [ref=f1e207]
+              - text: "0"
+            - 'generic "Ucrania: 0 ventas" [ref=f1e208]':
+              - img "UA" [ref=f1e209]
+              - text: "0"
+            - 'generic "Corea del Sur: 0 ventas" [ref=f1e210]':
+              - img "KR" [ref=f1e211]
+              - text: "0"
+          - group [ref=f1e212]:
+            - generic "Ver por pais (6)" [ref=f1e213] [cursor=pointer]
+        - generic [ref=f1e214]:
+          - heading "Higado Sano" [level=3] [ref=f1e215]
+          - generic [ref=f1e216]:
+            - generic [ref=f1e217]: 5 ventas
+            - generic [ref=f1e218]: ROAS 0,47
+          - generic [ref=f1e220]: Gasto 232 USD · Ingresos 108 USD · Ganancia -129 USD
+          - generic [ref=f1e221]:
+            - 'generic "Pais sin identificar: 5 ventas" [ref=f1e222]': "5"
+            - 'generic "Italia: 0 ventas" [ref=f1e223]':
+              - img "IT" [ref=f1e224]
+              - text: "0"
+          - group [ref=f1e225]:
+            - generic "Ver por pais (2)" [ref=f1e226] [cursor=pointer]

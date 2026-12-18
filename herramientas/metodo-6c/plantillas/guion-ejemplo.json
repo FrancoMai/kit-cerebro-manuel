@@ -1,0 +1,66 @@
+{
+ "nota": "ejemplo del método 6C en español: VSL de post-compra de 60 s, sin referencia",
+ "tramos": [
+  [
+   {
+    "escrito": "Una última cosa, te lo prometo. Después el curso es todo tuyo. Cuando lleguen los primeros pedidos, va a aparecer una pregunta.",
+    "dicho": "Una última cosa, te lo prometo. Después el curso es todo tuyo. Cuando lleguen los primeros pedidos, va a aparecer una pregunta.",
+    "duracion": 8
+   },
+   {
+    "escrito": "¿Cuánto cobrar? Al principio casi todas cobran de menos y terminan trabajando gratis.",
+    "dicho": "¿Cuánto cobrar? Al principio casi todas cobran de menos y terminan trabajando gratis.",
+    "duracion": 6
+   },
+   {
+    "escrito": "Y después se pierden entre papelitos: quién encargó, quién pagó la seña.",
+    "dicho": "Y después se pierden entre papelitos: quién encargó, quién pagó la seña.",
+    "duracion": 6
+   },
+   {
+    "escrito": "Por eso armé un panel de ganancias. Funciona en el celular como una aplicación.",
+    "dicho": "Por eso armé un panel de ganancias. Funciona en el celular como una aplicación.",
+    "duracion": 6,
+    "reanclar": true
+   },
+   {
+    "escrito": "Cargas una vez el precio de tus materiales y el panel calcula cuánto te cuesta cada vela.",
+    "dicho": "Cargas una vez el precio de tus materiales y el panel calcula cuánto te cuesta cada vela.",
+    "duracion": 8
+   },
+   {
+    "escrito": "Y te sugiere el precio de venta, por mayor y para eventos. ¿Una boda con 40 velas? Presupuesto listo en un minuto.",
+    "dicho": "Y te sugiere el precio de venta, por mayor y para eventos. ¿Una boda con cuarenta velas? Presupuesto listo en un minuto.",
+    "duracion": 8
+   }
+  ],
+  [
+   {
+    "escrito": "Todos los pedidos en un solo lugar, y a fin de mes ves cuánto te quedó de verdad.",
+    "dicho": "Todos los pedidos en un solo lugar, y a fin de mes ves cuánto te quedó de verdad.",
+    "duracion": 8
+   },
+   {
+    "escrito": "Este panel es solo para las alumnas del curso. Por separado vale 39 dólares, y para ti, 19.",
+    "dicho": "Este panel es solo para las alumnas del curso. Por separado vale treinta y nueve dólares, y para ti, diecinueve.",
+    "duracion": 8
+   },
+   {
+    "escrito": "Sin suscripciones. Tienes 30 días: si no te sirve, basta con un mensaje.",
+    "dicho": "Sin suscripciones. Tienes treinta días: si no te sirve, basta con un mensaje.",
+    "duracion": 6
+   },
+   {
+    "escrito": "El botón está debajo del video y el panel se suma a tu pedido de hoy.",
+    "dicho": "El botón está debajo del video y el panel se suma a tu pedido de hoy.",
+    "duracion": 6,
+    "reanclar": true
+   },
+   {
+    "escrito": "Ahora vuelve a tus velas. ¡Nos vemos en el curso!",
+    "dicho": "Ahora vuelve a tus velas. ¡Nos vemos en el curso!",
+    "duracion": 4
+   }
+  ]
+ ]
+}

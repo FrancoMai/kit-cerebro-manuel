@@ -1,0 +1,16 @@
+{
+  "descubrir": true,
+  "excluir": ["Pagina"],
+  "cuentas": {},
+  "reglas": {
+    "impr_minimas_lectura": 300,
+    "roas_equilibrio": 1.12,
+    "roas_gana": 1.5,
+    "cpa_equilibrio_usd": 20,
+    "factor_neto": 0.9,
+    "carrito_vuela_usd": 5,
+    "carrito_caro_usd": 12,
+    "gasto_sin_carrito_usd": 8,
+    "frecuencia_alta": 2.5
+  }
+}

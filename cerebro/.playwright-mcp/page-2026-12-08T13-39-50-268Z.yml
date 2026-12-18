@@ -1,0 +1,5 @@
+- generic [ref=f75e3]:
+  - generic [ref=f75e35]:
+    - generic:
+      - button "Acciones"
+  - button "Iniciar sesión" [ref=f75e69] [cursor=pointer]

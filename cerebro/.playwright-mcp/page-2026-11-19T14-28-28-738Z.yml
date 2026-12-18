@@ -1,0 +1,96 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Metodo 3P · Piatto, Pausa, Passo
+    - heading "Riporta la pressione verso valori più tranquilli in 21 giorni, con rimedi naturali e senza stravolgere la tua vita" [level=1] [ref=e5]
+    - paragraph [ref=e6]: Il piano di 21 giorni per le donne dopo i 40 che vogliono sentirsi di nuovo tranquille, con gesti semplici di cucina, respiro e movimento.
+    - img "Pressione Alta, Rimedi Naturali" [ref=e8]
+    - link "Scopri cosa c'è dentro ↓" [ref=e9] [cursor=pointer]:
+      - /url: "#offerta"
+  - generic [ref=e11]:
+    - generic [ref=e12]: Ti riconosci?
+    - heading "Quando la pressione comanda la tua giornata" [level=2] [ref=e13]
+    - paragraph [ref=e14]: "Dopo i 40, con la menopausa, tante donne vivono così:"
+    - paragraph [ref=e16]:
+      - strong [ref=e17]: «Mi alzo già con la paura addosso.»
+      - text: Misuri la pressione appena sveglia e il numero decide il tuo umore.
+    - paragraph [ref=e19]:
+      - strong [ref=e20]: «Mangio senza sale e non so più cosa cucinare.»
+      - text: Piatti tristi, sempre uguali, e la sensazione di rinunciare a tutto.
+    - paragraph [ref=e22]:
+      - strong [ref=e23]: «Non so più cosa fare, ho paura di tutto.»
+      - text: Mal di testa, cuore che batte forte, sonno leggero e nessuno che ti dica cosa fare ogni giorno.
+  - generic [ref=e25]:
+    - generic [ref=e26]: Con il Metodo 3P
+    - heading "Giorno dopo giorno, più serenità" [level=2] [ref=e27]
+    - img "Una donna serena con la guida Pressione Alta, Rimedi Naturali" [ref=e28]
+    - paragraph [ref=e29]: Tre gesti semplici, ogni giorno, per 21 giorni.
+    - heading "Con questa guida otterrai:" [level=3] [ref=e30]
+    - generic [ref=e31]:
+      - img "Piatto" [ref=e32]
+      - heading "Piatto" [level=3] [ref=e33]
+      - paragraph [ref=e34]: Torni a goderti la tavola con la tua famiglia, con piatti pieni di gusto, e smetti di sentirti a dieta e in colpa a ogni boccone.
+    - generic [ref=e35]:
+      - img "Pausa" [ref=e36]
+      - heading "Pausa" [level=3] [ref=e37]
+      - paragraph [ref=e38]: La sera ti addormenti più tranquilla e la mattina misuri la pressione senza quel nodo d'ansia allo stomaco.
+    - generic [ref=e39]:
+      - img "Passo" [ref=e40]
+      - heading "Passo" [level=3] [ref=e41]
+      - paragraph [ref=e42]: "Ti senti più leggera e piena di energia: fai le scale e la spesa senza fiato corto e torni a fidarti del tuo corpo."
+  - generic [ref=e44]:
+    - generic [ref=e45]: Sfoglia la guida
+    - heading "Ecco cosa trovi dentro" [level=2] [ref=e46]
+    - paragraph [ref=e47]: Il piano completo di 21 giorni, pagina per pagina, da leggere sul telefono o stampare.
+    - generic [ref=e50]:
+      - img "Pagina Indice" [ref=e51]
+      - img "Pagina Metodo 3P" [ref=e52]
+      - img "Pagina ricetta" [ref=e53]
+      - img "Pagina respiro" [ref=e54]
+      - img "Pagina camminata" [ref=e55]
+      - img "Pagina piano 21 giorni" [ref=e56]
+  - generic [ref=e65]:
+    - generic [ref=e66]: La guida digitale
+    - heading "Pressione Alta, Rimedi Naturali" [level=2] [ref=e67]
+    - img "Pressione Alta, Rimedi Naturali" [ref=e69]
+    - list [ref=e70]:
+      - listitem [ref=e71]: ✓ Il piano di 21 giorni con il Metodo 3P
+      - listitem [ref=e72]: ✓ Menu settimanali con ricette povere di sale
+      - listitem [ref=e73]: ✓ Rituali di respiro e calma per la sera
+      - listitem [ref=e74]: ✓ 3 bonus inclusi oggi
+    - generic [ref=e75]:
+      - generic [ref=e76]: US$ 22
+      - generic [ref=e77]: US$ 88
+      - generic [ref=e78]: "-75%"
+    - paragraph [ref=e79]:
+      - generic [ref=e80]: ⏰ L'offerta scade tra
+      - generic [ref=e81]: 08:52
+    - link "Sì, voglio il piano di 21 giorni" [ref=e82] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=e85]:
+    - generic [ref=e86]:
+      - generic [ref=e87]: "7"
+      - text: giorni
+    - heading "Garanzia 7 giorni" [level=2] [ref=e88]
+    - paragraph [ref=e89]: Se la guida non fa per te, scrivici entro 7 giorni e ti rimborsiamo. Nessuna domanda.
+  - generic [ref=e91]:
+    - generic [ref=e92]: Solo oggi
+    - heading "3 bonus in regalo" [level=2] [ref=e93]
+    - generic [ref=e94]:
+      - img "Bonus 1"
+      - generic [ref=e95]: BONUS 1
+      - generic [ref=e96]:
+        - heading "Sapore Senza Sale" [level=3] [ref=e97]
+        - paragraph [ref=e98]: 30 condimenti ed erbe per dare gusto ai piatti. Incluso
+    - generic [ref=e99]:
+      - img "Bonus 2"
+      - generic [ref=e100]: BONUS 2
+      - generic [ref=e101]:
+        - heading "Tisane della Sera" [level=3] [ref=e102]
+        - paragraph [ref=e103]: 12 infusi per rilassarti prima di dormire. Incluso
+    - generic [ref=e104]:
+      - img "Bonus 3"
+      - generic [ref=e105]: BONUS 3
+      - generic [ref=e106]:
+        - heading "Diario della Pressione" [level=3] [ref=e107]
+        - paragraph [ref=e108]: 21 giorni per annotare valori, pasti e sensazioni. Incluso
+  - contentinfo [ref=e109]: Pressione Alta, Rimedi Naturali · Guida digitale

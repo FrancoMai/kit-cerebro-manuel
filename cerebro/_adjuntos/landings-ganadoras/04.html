@@ -1,0 +1,1264 @@
+<!doctype html>
+<html class="js" lang="es">
+  <head><script data-source-attribution="shopify.exit_interstitial">(()=>{var s=Function.prototype.bind.bind(Function.prototype.call),yt=(c,r)=>{for(let d=c;d;d=Object.getPrototypeOf(d)){let g=Object.getOwnPropertyDescriptor(d,r);if(g)return g}throw new TypeError(`${r} is not defined`)},u=(c,r)=>s(yt(c,r).get),B=(c,r)=>s(yt(c,r).set);var Et=s(String.prototype.endsWith),Pe=s(String.prototype.slice),_=s(RegExp.prototype.exec),Ae=/^_(self|top|parent)$/i,Le=/(^|\s)noreferrer(\s|$)/i,mt=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,We=/^(never|default|always|origin-when-crossorigin)$/i,wt=/^(no-referrer|same-origin|never)$/i,Ie=/\s(musical_ly|trill)_|\sBytedanceWebview\//,ht=c=>Et(c,".")?Pe(c,0,-1):c,_t=c=>{let r=ht(c),d=`.${r}`;return g=>{let m=ht(g);return m===r||Et(m,d)}},bt=(c,r,d)=>c!==void 0&&(c.protocol==="https:"||c.protocol==="http:")&&c.origin!==r&&!d(c.hostname),kt=(c,r,d)=>c!==null&&_(Le,c)!==null?!0:r!==null&&_(mt,r)!==null?_(wt,r)!==null:d,vt=(c,r)=>_(mt,c)!==null||_(We,c)!==null?_(wt,c)!==null:r,L=(c,{metaKey:r,ctrlKey:d,shiftKey:g,button:m})=>c&&_(Ae,c)===null?c:r||d||g||m===1?"_blank":"",Nt=c=>_(Ie,c)!==null;var Te="<URL>",Me="<URL>",G=["rel","referrerpolicy","download","ping","hreflang","type"];function St(c){let r=window;if(r.top!==r)return;let d=document,g=r.navigation,m=location.origin,N=URL,q=u(N.prototype,"href"),Rt=u(N.prototype,"origin"),xt=u(N.prototype,"protocol"),Ot=u(N.prototype,"hostname"),Y=s(Event.prototype.preventDefault),Pt=s(Event.prototype.stopPropagation),j=s(Event.prototype.stopImmediatePropagation),V=s(Event.prototype.composedPath),At=u(Event.prototype,"type"),Lt=u(Event.prototype,"cancelable"),X=u(Event.prototype,"defaultPrevented"),Wt=u(Event.prototype,"bubbles"),It=u(Event.prototype,"currentTarget"),Tt=u(Event.prototype,"eventPhase"),{CAPTURING_PHASE:Mt}=Event,z=u(Event.prototype,"cancelBubble"),Ct=B(Event.prototype,"cancelBubble"),Dt=u(MouseEvent.prototype,"button"),Ft=u(MouseEvent.prototype,"metaKey"),Ht=u(MouseEvent.prototype,"ctrlKey"),$t=u(MouseEvent.prototype,"shiftKey"),Kt=g&&u(NavigateEvent.prototype,"destination"),Ut=g&&u(NavigationDestination.prototype,"url"),J=g&&u(NavigateEvent.prototype,"navigationType"),Bt=g&&u(NavigateEvent.prototype,"formData"),Q=g&&"sourceElement"in NavigateEvent.prototype?u(NavigateEvent.prototype,"sourceElement"):void 0,w=s(Element.prototype.getAttribute),Gt=s(Element.prototype.getAttributeNS),W=s(Element.prototype.setAttribute),qt=u(Element.prototype,"localName"),Yt=u(Element.prototype,"namespaceURI"),jt=s(Document.prototype.querySelector),Vt=s(Document.prototype.querySelectorAll),Xt=u(NodeList.prototype,"length"),zt=s(NodeList.prototype.item),I=u(Node.prototype,"baseURI"),Jt=s(Document.prototype.createElement),Qt=s(HTMLElement.prototype.click),Zt=s(r.open),te=s(location.assign),ee=s(location.replace),ne=encodeURIComponent,oe=s(String.prototype.startsWith),Z=s(r.setTimeout),re=s(r.addEventListener),se=s(r.removeEventListener),tt=s(EventTarget.prototype.addEventListener),et=s(EventTarget.prototype.removeEventListener),nt=Object.defineProperties,ot=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,r];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:u(n[o],t),set:B(n[o],t)}}catch{}return e},ce={click:ot("onclick"),auxclick:ot("onauxclick")},rt=WeakMap,ie=WeakSet,st=s(WeakMap.prototype.get),ae=s(WeakMap.prototype.set),le=s(WeakMap.prototype.delete),ue=s(WeakSet.prototype.add),pe=s(WeakSet.prototype.has),fe=_t(c.site),de=Nt(navigator.userAgent),ct=q(new N(c.exitPath,m)),ge=`${ct}?`,O=(t,e)=>{try{let n=new N(t,e);return{href:q(n),origin:Rt(n),protocol:xt(n),hostname:Ot(n)}}catch{return}},ye=(t,e,n)=>{let o=n?"&noreferrer=1":"";return`${ct}?q=${ne(t.href)}&trigger=${e}${o}`},it=()=>{let t=Vt(d,'meta[name="referrer" i][content]'),e=!1;for(let n=0;n<Xt(t);n+=1)e=vt(w(zt(t,n),"content"),e);return e},at=(t,e,{target:n,noReferrer:o,replaces:a})=>{let f=ye(t,e,o);if(n){Zt(r,f,n,"noopener");return}(a?ee:te)(location,f)},T=t=>bt(t,m,fe),P=0,M,C=!1,he=t=>{if(P>0){M=t;return}t()},Ee=t=>{if(P-=1,t&&(C=!0),P>0)return;let e=C?void 0:M;M=void 0,C=!1,e&&e()},me=t=>t!==void 0&&oe(t.href,ge),lt=t=>{try{return qt(t)}catch{return}},ut=t=>kt(w(t,"rel"),w(t,"referrerpolicy"),it()),we=t=>{let e=Q?Q(t):null,n=e===null?void 0:lt(e);return n==="a"||n==="area"?ut(e):it()},_e=t=>{let e=O(Ut(Kt(t)));if(me(e)){j(t);return}if(!Lt(t)||J(t)==="traverse"||!T(e)||Bt(t)!==null)return;Y(t);let n={target:"",noReferrer:we(t),replaces:J(t)==="replace"};he(()=>at(e,"navigate",n))},R=t=>{let e=w(t,"href");return e===null&&Yt(t)===Te?Gt(t,Me,"href"):e},be=t=>{let e=V(t);for(let n=0;n<e.length;n+=1){let o=e[n],a=lt(o);if(a==="a"||a==="area"){let f=R(o);if(f!==null)return{node:o,href:f}}}},D=t=>{let e=w(t,"target");if(e!==null)return e;let n=jt(d,"base[target]");return n?w(n,"target"):""},ke=t=>{try{return{metaKey:Ft(t),ctrlKey:Ht(t),shiftKey:$t(t),button:Dt(t)}}catch{return}},pt=new ie,ve=t=>{let e=!1,n=()=>{e=!0},o=()=>e||pe(pt,t);return nt(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:a=>{a||n()}}}),o},Ne={click:new rt,auxclick:new rt},Se=(t,e)=>{let n=ce[t],o=Ne[t],a=[],f=p=>{for(let l=0;l<a.length;l+=1)if(a[l]===p)return!0;return!1},b=(p,l,E)=>{let y=s(E);function A(v){let x=y(this,v);return x===!1&&typeof v=="object"&&v!==null&&ue(pt,v),x}return{target:p,accessor:l,handler:E,wrapper:A,inFlight:0}},k=()=>{for(let p=0;p<e.length;p+=1)for(let l=0;l<n.length;l+=1){let E;try{E=n[l].get(e[p])}catch{continue}if(typeof E=="function"){let y=st(o,e[p]);(!y||y.wrapper!==E)&&(y=b(e[p],n[l],E),n[l].set(e[p],y.wrapper),ae(o,e[p],y)),f(y)||(y.inFlight+=1,a[a.length]=y)}break}};return k(),{wrap:k,unwrap:()=>{for(let p=0;p<a.length;p+=1){let l=a[p];l.inFlight-=1,!(l.inFlight>0)&&(st(o,l.target)===l&&le(o,l.target),l.accessor.get(l.target)===l.wrapper&&l.accessor.set(l.target,l.handler))}}}},ft=(t,e,n)=>{let o=R(t),a=o===null?void 0:O(o,I(d));if(!T(a))return;let f={target:de?"":L(D(t),n),noReferrer:ut(t),replaces:!1};return{inWindow:f.target==="",go:()=>at(a,e,f)}},dt=t=>{let e=R(t);if(e===null||w(t,"download")===null)return!1;let n=O(e,I(d));return n!==void 0&&(n.origin===m||n.protocol==="blob:"||n.protocol==="data:")},Re=(t,e)=>R(t)!==null&&!dt(t)&&L(D(t),e)==="",xe=(t,e)=>{let n=R(t);if(n===null)return!1;let o=Jt(d,"a"),a=L(D(t),e);W(o,"href",n),W(o,"target",a||"_self");for(let f=0;f<G.length;f+=1){let b=w(t,G[f]);b!==null&&W(o,G[f],b)}return Qt(o),a===""&&!dt(t)},Oe=(t,e,n,o)=>{P+=1;let a=V(t),f=a.length-1,b=0,k=!1,F=!1,p=i=>{F||(F=!0,Ee(i))},l=i=>{if(k)return;k=!0;let S=X(t),h=S?void 0:ft(n,e,o),U;!S&&(h||i)&&(Y(t),U=ve(t)),Z(r,()=>{if(!U){p(!X(t)&&Re(n,o));return}if(U()){p(!1);return}if(i&&(h=ft(n,e,o),!h)){p(xe(n,o));return}h.go(),p(h.inWindow)},0)},E=(i,S)=>{for(let h=0;h<a.length;h+=1)if(a[h]===i)return S===Mt?f-h:a.length+h;return-1},y=()=>{E(It(t),Tt(t))<=b&&l(!0)},A=i=>{i===t&&l(!1)},v=Se(e,a),x=i=>S=>{if(S===t){if(b=i,z(t)){l(!1);return}v.wrap()}},H=[],$=[],K=Wt(t);if(K){for(let i=0;i<f;i+=1)H[i]=x(f-i),$[i]=x(a.length+i),tt(a[i],e,H[i],!0),tt(a[i],e,$[i],!1);re(r,e,A,!1)}if(Z(r,()=>{if(k||p(!1),k=!0,v.unwrap(),!!K){for(let i=0;i<f;i+=1)et(a[i],e,H[i],!0),et(a[i],e,$[i],!1);se(r,e,A,!1)}},0),!K){l(!0);return}nt(t,{__proto__:null,stopPropagation:{__proto__:null,configurable:!0,value:()=>{y(),Pt(t)}},stopImmediatePropagation:{__proto__:null,configurable:!0,value:()=>{l(!0),j(t)}},cancelBubble:{__proto__:null,configurable:!0,get:()=>z(t),set:i=>{i&&y(),Ct(t,i)}}})},gt=t=>{let e=At(t),n=ke(t);if(!n||e==="auxclick"&&n.button!==1)return;let o=be(t);!o||!T(O(o.href,I(d)))||Oe(t,e,o.node,n)};g?.addEventListener("navigate",_e,!0),r.addEventListener("click",gt,!0),r.addEventListener("auxclick",gt,!0)}St({"site":"saludvivaglobal.myshopify.com","exitPath":"\/url"});})();
+//# sourceURL=exit-interstitial.js
+</script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="<URL>"><link rel="preconnect" href="<URL>" crossorigin><title>
+      +200 🌿 Remedios Ancestrales + 🎁 3 Bonos Exclusivos
+ &ndash; Salud Viva | Global</title>
+
+    
+      <meta name="description" content="LA OFERTA -75% OFF ESTÁ TERMINANDO... 09 Minutos : 00 Segundos +200 RECETAS DE REMEDIOS ANCESTRALES Recupera tu poder en la cama y mejora tu intimidad en solo 7 días con recetas que vienen de generaciones atrás. Este recetario es para ti si... Te cuesta mantenerla firme el tiempo que necesitas — y no sabes si es el est">
+    
+
+    
+
+<meta property="og:site_name" content="Salud Viva | Global">
+<meta property="og:url" content="<URL>">
+<meta property="og:title" content="+200 🌿 Remedios Ancestrales + 🎁 3 Bonos Exclusivos">
+<meta property="og:type" content="website">
+<meta property="og:description" content="LA OFERTA -75% OFF ESTÁ TERMINANDO... 09 Minutos : 00 Segundos +200 RECETAS DE REMEDIOS ANCESTRALES Recupera tu poder en la cama y mejora tu intimidad en solo 7 días con recetas que vienen de generaciones atrás. Este recetario es para ti si... Te cuesta mantenerla firme el tiempo que necesitas — y no sabes si es el est"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="+200 🌿 Remedios Ancestrales + 🎁 3 Bonos Exclusivos">
+<meta name="twitter:description" content="LA OFERTA -75% OFF ESTÁ TERMINANDO... 09 Minutos : 00 Segundos +200 RECETAS DE REMEDIOS ANCESTRALES Recupera tu poder en la cama y mejora tu intimidad en solo 7 días con recetas que vienen de generaciones atrás. Este recetario es para ti si... Te cuesta mantenerla firme el tiempo que necesitas — y no sabes si es el est">
+
+
+    <script type="module">
+      import * as StandardEvents from '<URL>';
+
+      window.StandardEvents = StandardEvents;
+
+      customElements.define('collection-component', StandardEvents.createViewEventElement());
+      customElements.define(
+        'product-component',
+        StandardEvents.createViewEventElement(HTMLElement, { defaultTrigger: 'intersect' }),
+      );
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const template = document.querySelector('main[data-template]')?.dataset.template || '';
+        document.dispatchEvent(
+          new StandardEvents.PageViewEvent({
+            page: { template, title: document.title, url: window.location.href },
+          })
+        );
+      }, { once: true });
+    </script>
+
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/constants.js?v=132983761750457495441788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/pubsub.js?v=25310214064522200911788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/global.js?v=120629414044750144071788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/cart-disclosure-modal.js?v=154804774285276548271788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/cart-disclosure-tooltip.js?v=71764992101190568491788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/details-disclosure.js?v=13653116266235556501788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/details-modal.js?v=25581673532751508451788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/search-form.js?v=133129549252120666541788642666" defer="defer"></script>
+    <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/standard-actions-override.js?v=179748164002689766821788642666" defer="defer"></script><script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/animations.js?v=88693664871331136111788642666" defer="defer"></script><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/<ID>/digital_wallets/dialog">
+<meta id="in-context-paypal-metadata" data-shop-id="<ID>" data-venmo-supported="false" data-environment="production" data-locale="es_ES" data-paypal-v4="true" data-currency="USD">
+<link rel="ucp" href="/.well-known/ucp" version="2026-08-25"><script async="async" src="/checkouts/internal/preloads.js?locale=es-US"></script>
+<link rel="preconnect" href="<URL>" crossorigin="anonymous">
+<script async="async" src="<URL><ID>" crossorigin="anonymous"></script>
+<script id="apple-pay-shop-capabilities" type="application/json">{"shopId":<ID>,"countryCode":"US","currencyCode":"USD","merchantCapabilities":["supports3DS"],"merchantId":"gid:\/\/shopify\/Shop\/<ID>","merchantName":"Salud Viva | Global","requiredBillingContactFields":["postalAddress","email"],"requiredShippingContactFields":["postalAddress","email"],"shippingType":"shipping","supportedNetworks":["visa","masterCard","amex","discover","elo","jcb"],"total":{"type":"pending","label":"Salud Viva | Global","amount":"1.00"},"shopifyPaymentsEnabled":true,"supportsSubscriptions":true}</script>
+<script id="shopify-features" type="application/json">{"accessToken":"<SECRETO>","betas":["rich-media-storefront-analytics"],"domain":"saludvivaglobal.myshopify.com","predictiveSearch":true,"shopId":<ID>,"locale":"es"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "5k1ugw-cy.myshopify.com";
+Shopify.locale = "es";
+Shopify.currency = {"active":"USD","rate":"1.0"};
+Shopify.country = "US";
+Shopify.theme = {"name":"Dawn","id":<ID>,"schema_name":"Dawn","schema_version":"16.0.0","theme_store_id":887,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "saludvivaglobal.myshopify.com/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "<URL>";
+Shopify.SignInWithShop = Shopify.SignInWithShop || {};
+Shopify.SignInWithShop.User = Shopify.SignInWithShop.User || {};
+Shopify.SignInWithShop.User.recognized = false;</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>
+  window.ShopifyPay = window.ShopifyPay || {};
+  window.ShopifyPay.apiHost = "shop.app\/pay";
+  window.ShopifyPay.redirectState = null;
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.SignInWithShop = window.Shopify.SignInWithShop || {};
+  window.Shopify.SignInWithShop.assetMetrics = { sampleRate: 0.25 };
+  window.Shopify.SignInWithShop.eligible = true;
+</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"page"}</script>
+<script defer="defer" async type="module" src="<URL>"></script>
+<script type="module">
+  await import("<URL>");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"backendHost":"c2FsdWR2aXZhZ2xvYmFsLm15c2hvcGlmeS5jb20="});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"avatar":["modules/v2/loader.avatar.es.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.es.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.es.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.es.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.es.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.es.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.es.esm.js"],"init-shop-for-new-customer-accounts":["modules/v2/loader.init-shop-for-new-customer-accounts.es.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.es.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.es.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.es.esm.js"],"listener":["modules/v2/loader.listener.es.esm.js"],"pay-button":["modules/v2/loader.pay-button.es.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.es.esm.js"],"shop-button":["modules/v2/loader.shop-button.es.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.es.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.es.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.es.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.es.esm.js"],"shop-login":["modules/v2/loader.shop-login.es.esm.js"],"shop-toast-manager":["modules/v2/loader.shop-toast-manager.es.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.es.esm.js"]};
+</script>
+<script id="__st">var __st={"a":<ID>,"offset":-10800,"reqid":"4f0be1c7-37db-4ccd-8f49-83687d10b32b-1793464954","pageurl":"saludvivaglobal.myshopify.com\/pages\/recetas-vigor","s":"pages-<ID>","u":"6bd834a61a2b","p":"page","rtyp":"page","rid":<ID>};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='<URL>',D={infoText:'Protegido por hCaptcha',privacyText:'Privacidad',termsText:'Términos'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
+<script integrity="sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js" crossorigin="anonymous"></script>
+<script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script crossorigin="anonymous" defer="defer" src="//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812"></script>
+<script id="shopify-origin-trials" async="async" integrity="sha256-qJbe/jEZBHtr5W/BlA2cKAz3vkXu6vJQyLjgvgCC86g=" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-318ab40a.js" crossorigin="anonymous" onload="window.__shopifyOriginTrialsDone = true" onerror="window.__shopifyOriginTrialsDone = true"></script>
+<script>(()=>{var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("\/\/saludvivaglobal.myshopify.com\/cdn\/shopifycloud\/storefront\/assets\/storefront\/webmcp-23c12384.js","sha256-r8Pww6V2udgtSdaVbcRtdZ4Kg+gXP7aLPZOtQSJPrbM=");})();
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="<URL>",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsHideBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.add("hidden"),t.setAttribute("aria-hidden","true"),n.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.remove("hidden"),t.removeAttribute("aria-hidden"),n.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<script id='scb4127' type='text/javascript' async='' src='<URL>'></script><link id="shopify-accelerated-checkout-styles" rel="stylesheet" media="screen" href="<URL>" crossorigin="anonymous">
+<style id="shopify-accelerated-checkout-cart">
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      </style>
+
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+
+    <style data-shopify>
+      @font-face {
+  font-family: Assistant;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2") format("woff2"),
+       url("//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n4.6e9875ce64e0fefcd3f4446b7ec9036b3ddd2985.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Assistant;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n7.bf44452348ec8b8efa3aa3068825305886b1c83c.woff2") format("woff2"),
+       url("//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n7.0c887fee83f6b3bda822f1150b912c72da0f7b64.woff") format("woff");
+}
+
+      
+      
+      @font-face {
+  font-family: Assistant;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2") format("woff2"),
+       url("//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n4.6e9875ce64e0fefcd3f4446b7ec9036b3ddd2985.woff") format("woff");
+}
+
+
+      
+        :root,
+        .color-scheme-1 {
+          --color-background: 255,255,255;
+        
+          --gradient-background: #ffffff;
+        
+
+        
+
+        --color-foreground: 0,0,0;
+        --color-background-contrast: 191,191,191;
+        --color-shadow: 0,0,0;
+        --color-button: 64,195,80;
+        --color-button-text: 255,255,255;
+        --color-secondary-button: 255,255,255;
+        --color-secondary-button-text: 0,0,0;
+        --color-link: 0,0,0;
+        --color-badge-foreground: 0,0,0;
+        --color-badge-background: 255,255,255;
+        --color-badge-border: 0,0,0;
+        --payment-terms-background-color: rgb(255 255 255);
+      }
+      
+        
+        .color-scheme-2 {
+          --color-background: 243,243,243;
+        
+          --gradient-background: #f3f3f3;
+        
+
+        
+
+        --color-foreground: 18,18,18;
+        --color-background-contrast: 179,179,179;
+        --color-shadow: 18,18,18;
+        --color-button: 18,18,18;
+        --color-button-text: 243,243,243;
+        --color-secondary-button: 243,243,243;
+        --color-secondary-button-text: 18,18,18;
+        --color-link: 18,18,18;
+        --color-badge-foreground: 18,18,18;
+        --color-badge-background: 243,243,243;
+        --color-badge-border: 18,18,18;
+        --payment-terms-background-color: rgb(243 243 243);
+      }
+      
+        
+        .color-scheme-3 {
+          --color-background: 36,40,51;
+        
+          --gradient-background: #242833;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 47,52,66;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 0,0,0;
+        --color-secondary-button: 36,40,51;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 36,40,51;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(36 40 51);
+      }
+      
+        
+        .color-scheme-4 {
+          --color-background: 18,18,18;
+        
+          --gradient-background: #121212;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 146,146,146;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 18,18,18;
+        --color-secondary-button: 18,18,18;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 18,18,18;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(18 18 18);
+      }
+      
+        
+        .color-scheme-5 {
+          --color-background: 51,79,180;
+        
+          --gradient-background: #334fb4;
+        
+
+        
+
+        --color-foreground: 255,255,255;
+        --color-background-contrast: 23,35,81;
+        --color-shadow: 18,18,18;
+        --color-button: 255,255,255;
+        --color-button-text: 51,79,180;
+        --color-secondary-button: 51,79,180;
+        --color-secondary-button-text: 255,255,255;
+        --color-link: 255,255,255;
+        --color-badge-foreground: 255,255,255;
+        --color-badge-background: 51,79,180;
+        --color-badge-border: 255,255,255;
+        --payment-terms-background-color: rgb(51 79 180);
+      }
+      
+
+      body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5 {
+        color: rgba(var(--color-foreground), 0.75);
+        background-color: rgb(var(--color-background));
+      }
+
+      :root {
+        --font-body-family: Assistant, sans-serif;
+        --font-body-style: normal;
+        --font-body-weight: 400;
+        --font-body-weight-bold: 700;
+
+        --font-heading-family: Assistant, sans-serif;
+        --font-heading-style: normal;
+        --font-heading-weight: 400;
+
+        --font-body-scale: 1.0;
+        --font-heading-scale: 1.0;
+
+        --media-padding: px;
+        --media-border-opacity: 0.05;
+        --media-border-width: 1px;
+        --media-radius: 0px;
+        --media-shadow-opacity: 0.0;
+        --media-shadow-horizontal-offset: 0px;
+        --media-shadow-vertical-offset: 4px;
+        --media-shadow-blur-radius: 5px;
+        --media-shadow-visible: 0;
+
+        --page-width: 120rem;
+        --page-width-margin: 0rem;
+
+        --product-card-image-padding: 0.0rem;
+        --product-card-corner-radius: 0.0rem;
+        --product-card-text-alignment: left;
+        --product-card-border-width: 0.0rem;
+        --product-card-border-opacity: 0.1;
+        --product-card-shadow-opacity: 0.0;
+        --product-card-shadow-visible: 0;
+        --product-card-shadow-horizontal-offset: 0.0rem;
+        --product-card-shadow-vertical-offset: 0.4rem;
+        --product-card-shadow-blur-radius: 0.5rem;
+
+        --collection-card-image-padding: 0.0rem;
+        --collection-card-corner-radius: 0.0rem;
+        --collection-card-text-alignment: left;
+        --collection-card-border-width: 0.0rem;
+        --collection-card-border-opacity: 0.1;
+        --collection-card-shadow-opacity: 0.0;
+        --collection-card-shadow-visible: 0;
+        --collection-card-shadow-horizontal-offset: 0.0rem;
+        --collection-card-shadow-vertical-offset: 0.4rem;
+        --collection-card-shadow-blur-radius: 0.5rem;
+
+        --blog-card-image-padding: 0.0rem;
+        --blog-card-corner-radius: 0.0rem;
+        --blog-card-text-alignment: left;
+        --blog-card-border-width: 0.0rem;
+        --blog-card-border-opacity: 0.1;
+        --blog-card-shadow-opacity: 0.0;
+        --blog-card-shadow-visible: 0;
+        --blog-card-shadow-horizontal-offset: 0.0rem;
+        --blog-card-shadow-vertical-offset: 0.4rem;
+        --blog-card-shadow-blur-radius: 0.5rem;
+
+        --badge-corner-radius: 4.0rem;
+
+        --popup-border-width: 1px;
+        --popup-border-opacity: 0.1;
+        --popup-corner-radius: 0px;
+        --popup-shadow-opacity: 0.05;
+        --popup-shadow-horizontal-offset: 0px;
+        --popup-shadow-vertical-offset: 4px;
+        --popup-shadow-blur-radius: 5px;
+
+        --drawer-border-width: 1px;
+        --drawer-border-opacity: 0.1;
+        --drawer-shadow-opacity: 0.0;
+        --drawer-shadow-horizontal-offset: 0px;
+        --drawer-shadow-vertical-offset: 4px;
+        --drawer-shadow-blur-radius: 5px;
+
+        --spacing-sections-desktop: 0px;
+        --spacing-sections-mobile: 0px;
+
+        --grid-desktop-vertical-spacing: 8px;
+        --grid-desktop-horizontal-spacing: 8px;
+        --grid-mobile-vertical-spacing: 4px;
+        --grid-mobile-horizontal-spacing: 4px;
+
+        --text-boxes-border-opacity: 0.1;
+        --text-boxes-border-width: 0px;
+        --text-boxes-radius: 0px;
+        --text-boxes-shadow-opacity: 0.0;
+        --text-boxes-shadow-visible: 0;
+        --text-boxes-shadow-horizontal-offset: 0px;
+        --text-boxes-shadow-vertical-offset: 4px;
+        --text-boxes-shadow-blur-radius: 5px;
+
+        --buttons-radius: 40px;
+        --buttons-radius-outset: 41px;
+        --buttons-border-width: 1px;
+        --buttons-border-opacity: 1.0;
+        --buttons-shadow-opacity: 1.0;
+        --buttons-shadow-visible: 1;
+        --buttons-shadow-horizontal-offset: 0px;
+        --buttons-shadow-vertical-offset: 4px;
+        --buttons-shadow-blur-radius: 5px;
+        --buttons-border-offset: 0.3px;
+
+        --inputs-radius: 0px;
+        --inputs-border-width: 1px;
+        --inputs-border-opacity: 0.55;
+        --inputs-shadow-opacity: 0.0;
+        --inputs-shadow-horizontal-offset: 0px;
+        --inputs-margin-offset: 0px;
+        --inputs-shadow-vertical-offset: 4px;
+        --inputs-shadow-blur-radius: 5px;
+        --inputs-radius-outset: 0px;
+
+        --variant-pills-radius: 40px;
+        --variant-pills-border-width: 1px;
+        --variant-pills-border-opacity: 0.55;
+        --variant-pills-shadow-opacity: 1.0;
+        --variant-pills-shadow-horizontal-offset: 0px;
+        --variant-pills-shadow-vertical-offset: 4px;
+        --variant-pills-shadow-blur-radius: 5px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      }
+
+      html {
+        box-sizing: border-box;
+        font-size: calc(var(--font-body-scale) * 62.5%);
+        height: 100%;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100%;
+        margin: 0;
+        font-size: 1.5rem;
+        letter-spacing: 0.06rem;
+        line-height: calc(1 + 0.8 / var(--font-body-scale));
+        font-family: var(--font-body-family);
+        font-style: var(--font-body-style);
+        font-weight: var(--font-body-weight);
+      }
+
+      @media screen and (min-width: 750px) {
+        body {
+          font-size: 1.6rem;
+        }
+      }
+    </style>
+
+    <link href="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/base.css?v=177946997503462741151788642666" rel="stylesheet" type="text/css" media="all" />
+    <link rel="stylesheet" href="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/component-cart-items.css?v=21057267699993713401788642666" media="print" onload="this.media='all'">
+      <link rel="preload" as="font" href="//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2" type="font/woff2" crossorigin>
+      
+
+      <link rel="preload" as="font" href="//saludvivaglobal.myshopify.com/cdn/fonts/assistant/assistant_n4.9120912a469cad1cc292572851508ca49d12e768.woff2" type="font/woff2" crossorigin>
+      
+<link href="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/component-localization-form.css?v=170315343355214948141788642666" rel="stylesheet" type="text/css" media="all" />
+      <script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/localization-form.js?v=144176611646395275351788642666" defer="defer"></script><link
+        rel="stylesheet"
+        href="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/component-predictive-search.css?v=118923337488134913561788642666"
+        media="print"
+        onload="this.media='all'"
+      ><script>
+      if (Shopify.designMode) {
+        document.documentElement.classList.add('shopify-design-mode');
+      }
+    </script>
+  <!-- BEGIN app block: shopify://apps/trackify-x/blocks/app-embed/f3561b5a-1d26-4c4b-9d29-6bae914fb95d --><!-- Theme app RedRetarget App Hook start -->
+<link rel="dns-prefetch" href="<URL>">
+
+<!-- HOOK JS-->
+
+
+
+
+
+
+
+  
+  <script id="tfx-cart">window.tfxCart = {"note":null,"attributes":{},"original_total_price":0,"total_price":0,"total_discount":0,"total_weight":0.0,"item_count":0,"items":[],"requires_shipping":false,"currency":"USD","items_subtotal_price":0,"cart_level_discount_applications":[],"checkout_charge_amount":0};</script>
+
+
+
+
+<script type="text/javascript">
+  /* ----- TFX Theme hook start ----- */
+  (function (t, r, k, f, y, x) {
+    if (t.tkfy != undefined) return true;
+    t.tkfy = true;
+    y = r.createElement(k); y.src = f; y.async = true;
+    x = r.getElementsByTagName(k)[0]; x.parentNode.insertBefore(y, x);
+  })(window, document, 'script', '<URL>');
+  /* ----- TFX theme hook end ----- */
+</script>
+
+
+<!-- RedRetarget App Hook end -->
+
+<script src="<URL>" defer></script>
+
+
+<!-- END app block --><script src="<URL>" type="text/javascript" defer="defer"></script>
+<link href="<URL>" rel="dns-prefetch">
+<script>
+  window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
+</script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: <ID>,storefrontBaseUrl: "<URL>",extensionsBaseUrl: "<URL>",monorailEndpoint: "<URL>",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a"],webPixelsConfigList: [{"id":"2201223210","configuration":"{\"accountID\":\"selleasy-metrics-track\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"745e4fd4756c34bc1daf7a624967d846","type":"APP","apiClientId":5519923,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_email","read_customer_name","read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2183954474","configuration":"{\"accountID\":\"5k1ugw-cy.myshopify.com__tfxID__64498\",\"storefrontToken\":\"9b63da21544bae982a2649b681f42a92\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"06fa5605c659ffb72a5fbb6797c35744","type":"APP","apiClientId":838114,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0530","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0530","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Salud Viva | Global","paymentSettings":{"currencyCode":"USD"},"myshopifyDomain":"5k1ugw-cy.myshopify.com","countryCode":"US","storefrontUrl":"https:\/\/saludvivaglobal.myshopify.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[],"products":[],"purchasingCompany":null},},"<URL>","610a19cewf693d529pf324840bm6169d9b4",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"false","themeId":"<ID>","themeStoreId":"887","themePublished":"true","eventMetadataId":"983c6bde-aa07-471c-a5a2-104526a2da24","pageType":"page","resourceId":"<ID>","shopId":"<ID>","storefrontBaseUrl":"https:\/\/saludvivaglobal.myshopify.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\"]","isMerchantRequest":"false","hashVersion":"610a19cewf693d529pf324840bm6169d9b4","publish":"custom","events":"[[\"page_viewed\",{}]]"});})();</script><script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'USD';
+  var meta = {"page":{"pageType":"page","resourceType":"page","resourceId":<ID>,"requestId":"4f0be1c7-37db-4ccd-8f49-83687d10b32b-1793464954"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }
+</script>
+<script class="analytics">
+  (function () {
+    var customDocumentWrite = function(content) {
+      var jquery = null;
+
+      if (window.jQuery) {
+        jquery = window.jQuery;
+      } else if (window.Checkout && window.Checkout.$) {
+        jquery = window.Checkout.$;
+      }
+
+      if (jquery) {
+        jquery('body').append(content);
+      }
+    };
+
+    var hasLoggedConversion = function(token) {
+      if (token) {
+        return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+      }
+      return false;
+    }
+
+    var setCookieIfConversion = function(token) {
+      if (token) {
+        var twoMonthsFromNow = new Date(Date.now());
+        twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+        document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+      }
+    }
+
+    var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+    window.ShopifyAnalytics.lib.trekkie = window.trekkie;
+    if (trekkie.integrations) {
+      return;
+    }
+    trekkie.methods = [
+      'identify',
+      'page',
+      'ready',
+      'track',
+      'trackForm',
+      'trackLink'
+    ];
+    trekkie.factory = function(method) {
+      return function() {
+        var args = Array.prototype.slice.call(arguments);
+        args.unshift(method);
+        trekkie.push(args);
+        if (method == 'track' || method == 'page') {
+          var pageUrl;
+          try {
+            pageUrl = window.location.href;
+          } catch (e) {}
+          var pageReferrer;
+          try {
+            pageReferrer = document.referrer;
+          } catch (e) {}
+          try {
+            if (window.__TREKKIE_SHIM_QUEUE == null) {
+              window.__TREKKIE_SHIM_QUEUE = [];
+            }
+            window.__TREKKIE_SHIM_QUEUE.push({
+              from: 'trekkie-stub',
+              method: method,
+              args: args.slice(1),
+              pageContext: {
+                url: pageUrl,
+                referrer: pageReferrer
+              }
+            });
+          } catch (e) {
+            // no-op
+          }
+        }
+        return trekkie;
+      };
+    };
+    for (var i = 0; i < trekkie.methods.length; i++) {
+      var key = trekkie.methods[i];
+      trekkie[key] = trekkie.factory(key);
+    }
+    trekkie.load = function(config) {
+      trekkie.config = config || {};
+      trekkie.config.initialDocumentCookie = document.cookie;
+      
+    };
+    trekkie.load(
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":<ID>,"isMerchantRequest":null,"themeId":<ID>,"themeCityHash":"<ID>","contentLanguage":"es","currency":"USD","eventMetadataId":"983c6bde-aa07-471c-a5a2-104526a2da24"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":false,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+    );
+
+    var loaded = false;
+    trekkie.ready(function() {
+      if (loaded) return;
+      loaded = true;
+
+      window.ShopifyAnalytics.lib = window.trekkie;
+
+      var originalDocumentWrite = document.write;
+      document.write = customDocumentWrite;
+      try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+      document.write = originalDocumentWrite;
+
+      var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+      var token = match? match[1]: undefined;
+      if (!hasLoggedConversion(token)) {
+        setCookieIfConversion(token);
+        
+      }
+    });
+
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"page","resourceType":"page","resourceId":<ID>,"requestId":"4f0be1c7-37db-4ccd-8f49-83687d10b32b-1793464954","shopifyEmitted":true});
+
+    var eventsListenerScript = document.createElement('script');
+    eventsListenerScript.async = true;
+    eventsListenerScript.src = "//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js";
+    document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+})();</script>
+<script
+  defer
+  src="<URL>"
+  data-application="storefront-renderer"
+  data-shop-id="<ID>"
+  data-render-region="gcp-us-east1"
+  data-page-type="page"
+  data-theme-instance-id="<ID>"
+  data-theme-name="Dawn"
+  data-theme-version="16.0.0"
+  data-monorail-region="shop_domain"
+  data-resource-timing-sampling-rate="10"
+  data-shs="true"
+  data-shs-beacon="true"
+  data-shs-export-with-fetch="true"
+  data-shs-logs-sample-rate="1"
+  data-shs-beacon-endpoint="<URL>"
+></script>
+<meta name="shopify-y" content="ea090ec2-a3f4-45e4-994b-679e1e7503ce" data-expiration="<ID>"><meta name="shopify-s" content="5fb935c5-119b-4619-9de9-c52e9563cefe" data-expiration="<ID>"><meta name="request-id" content="4f0be1c7-37db-4ccd-8f49-83687d10b32b-1793464954"        >
+</head>
+
+  <body class="gradient">
+    <a class="skip-to-content-link button visually-hidden" href="#MainContent">
+      Ir directamente al contenido
+    </a><!-- BEGIN sections: header-group -->
+
+<!-- END sections: header-group -->
+
+    <main
+      id="MainContent"
+      class="content-for-layout focus-none"
+      role="main"
+      tabindex="-1"
+      data-template="page"
+    >
+      <!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>+200 🌿 Remedios Ancestrales + 🎁 3 Bonos Exclusivos</title>
+ <link href="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/theme.css?v=60" rel="stylesheet" type="text/css" media="all" />
+ <script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/<ID>/digital_wallets/dialog">
+<meta id="in-context-paypal-metadata" data-shop-id="<ID>" data-venmo-supported="false" data-environment="production" data-locale="es_ES" data-paypal-v4="true" data-currency="USD">
+<link rel="ucp" href="/.well-known/ucp" version="2026-08-25"><script async="async" src="/checkouts/internal/preloads.js?locale=es-US"></script>
+<link rel="preconnect" href="<URL>" crossorigin="anonymous">
+<script async="async" src="<URL><ID>" crossorigin="anonymous"></script>
+<script id="apple-pay-shop-capabilities" type="application/json">{"shopId":<ID>,"countryCode":"US","currencyCode":"USD","merchantCapabilities":["supports3DS"],"merchantId":"gid:\/\/shopify\/Shop\/<ID>","merchantName":"Salud Viva | Global","requiredBillingContactFields":["postalAddress","email"],"requiredShippingContactFields":["postalAddress","email"],"shippingType":"shipping","supportedNetworks":["visa","masterCard","amex","discover","elo","jcb"],"total":{"type":"pending","label":"Salud Viva | Global","amount":"1.00"},"shopifyPaymentsEnabled":true,"supportsSubscriptions":true}</script>
+<script id="shopify-features" type="application/json">{"accessToken":"<SECRETO>","betas":["rich-media-storefront-analytics"],"domain":"saludvivaglobal.myshopify.com","predictiveSearch":true,"shopId":<ID>,"locale":"es"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "5k1ugw-cy.myshopify.com";
+Shopify.locale = "es";
+Shopify.currency = {"active":"USD","rate":"1.0"};
+Shopify.country = "US";
+Shopify.theme = {"name":"Dawn","id":<ID>,"schema_name":"Dawn","schema_version":"16.0.0","theme_store_id":887,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "saludvivaglobal.myshopify.com/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "<URL>";
+Shopify.SignInWithShop = Shopify.SignInWithShop || {};
+Shopify.SignInWithShop.User = Shopify.SignInWithShop.User || {};
+Shopify.SignInWithShop.User.recognized = false;</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>
+  window.ShopifyPay = window.ShopifyPay || {};
+  window.ShopifyPay.apiHost = "shop.app\/pay";
+  window.ShopifyPay.redirectState = null;
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.SignInWithShop = window.Shopify.SignInWithShop || {};
+  window.Shopify.SignInWithShop.assetMetrics = { sampleRate: 0.25 };
+  window.Shopify.SignInWithShop.eligible = true;
+</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"page"}</script>
+<script defer="defer" async type="module" src="<URL>"></script>
+<script type="module">
+  await import("<URL>");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"backendHost":"c2FsdWR2aXZhZ2xvYmFsLm15c2hvcGlmeS5jb20="});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"avatar":["modules/v2/loader.avatar.es.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.es.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.es.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.es.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.es.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.es.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.es.esm.js"],"init-shop-for-new-customer-accounts":["modules/v2/loader.init-shop-for-new-customer-accounts.es.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.es.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.es.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.es.esm.js"],"listener":["modules/v2/loader.listener.es.esm.js"],"pay-button":["modules/v2/loader.pay-button.es.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.es.esm.js"],"shop-button":["modules/v2/loader.shop-button.es.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.es.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.es.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.es.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.es.esm.js"],"shop-login":["modules/v2/loader.shop-login.es.esm.js"],"shop-toast-manager":["modules/v2/loader.shop-toast-manager.es.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.es.esm.js"]};
+</script>
+<script id="__st">var __st={"a":<ID>,"offset":-10800,"reqid":"4f0be1c7-37db-4ccd-8f49-83687d10b32b-1793464954","pageurl":"saludvivaglobal.myshopify.com\/pages\/recetas-vigor","s":"pages-<ID>","u":"6bd834a61a2b","p":"page","rtyp":"page","rid":<ID>};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='<URL>',D={infoText:'Protegido por hCaptcha',privacyText:'Privacidad',termsText:'Términos'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
+<script integrity="sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js" crossorigin="anonymous"></script>
+<script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script crossorigin="anonymous" defer="defer" src="//saludvivaglobal.myshopify.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-f0e26bdf.js?v=20250812"></script>
+<script id="shopify-origin-trials" async="async" integrity="sha256-qJbe/jEZBHtr5W/BlA2cKAz3vkXu6vJQyLjgvgCC86g=" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-318ab40a.js" crossorigin="anonymous" onload="window.__shopifyOriginTrialsDone = true" onerror="window.__shopifyOriginTrialsDone = true"></script>
+<script>(()=>{var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("\/\/saludvivaglobal.myshopify.com\/cdn\/shopifycloud\/storefront\/assets\/storefront\/webmcp-23c12384.js","sha256-r8Pww6V2udgtSdaVbcRtdZ4Kg+gXP7aLPZOtQSJPrbM=");})();
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="<URL>",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsHideBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.add("hidden"),t.setAttribute("aria-hidden","true"),n.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.remove("hidden"),t.removeAttribute("aria-hidden"),n.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<script id='scb4127' type='text/javascript' async='' src='<URL>'></script><link id="shopify-accelerated-checkout-styles" rel="stylesheet" media="screen" href="<URL>" crossorigin="anonymous">
+<style id="shopify-accelerated-checkout-cart">
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      </style>
+
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+ <style>
+   body {
+     margin: 0;
+     padding: 0;
+   }
+ </style>
+</head>
+<body>
+ <!-- Pegar este código completo en Shopify: Pages > tu página > editor de código (ícono "< >") > pegar todo el bloque. NO usar Liquid, esto es HTML+CSS+JS puro. -->
+<div id="va-landing" style="font-family:'Karla',sans-serif;background:#FBF5EA;color:#233229;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding-bottom:96px;position:relative;box-sizing:border-box;width:100%;max-width:100%;margin:0;overflow-x:hidden">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700;800&family=Karla:wght@400;500;600;700;800&display=swap');
+@keyframes vaPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.045);}}
+#va-landing{letter-spacing:-.25px}
+#va-landing a{color:#C1592F;text-decoration:none}
+#va-landing a:hover{color:#A94B26}
+#va-landing .va-reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+#va-landing .va-reveal.va-in{opacity:1;transform:translateY(0)}
+#va-landing .va-cta:hover{background:#A94B26!important}
+#va-landing .va-cta2:hover{background:#173327!important}
+#va-landing img{max-width:100%}
+#va-landing *{max-width:100%;box-sizing:border-box}
+html,body{overflow-x:hidden;width:100%;margin:0}
+#va-landing img[src*="21_37_39"]{width:100%!important;height:auto!important;display:block!important;object-fit:cover!important}
+#va-landing img[src*="21_55_23"]{width:100%!important;height:auto!important;display:block!important;object-fit:cover!important}
+#va-landing img[src*="15_57_07"]{width:100%!important;max-width:480px!important;height:auto!important;display:block!important;object-fit:cover!important}
+
+/* ===== SHOPIFY PAGE HTML MODE FIX ===== */
+#va-landing {
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding-left:0!important;
+  padding-right:0!important;
+}
+
+body:has(#va-landing) {
+  overflow-x:hidden!important;
+}
+
+body:has(#va-landing) .page-width,
+body:has(#va-landing) .rte,
+body:has(#va-landing) .main-page-title,
+body:has(#va-landing) .shopify-section,
+body:has(#va-landing) .content-for-layout {
+  max-width:none!important;
+  width:100%!important;
+  padding-left:0!important;
+  padding-right:0!important;
+}
+
+#va-landing > * {
+  width:100%;
+}
+
+#va-landing img {
+  max-width:100%!important;
+}
+
+</style>
+
+<div style="width:100%;background:#000;padding:20px 16px;text-align:center;box-sizing:border-box">
+  <div style="font-size:18px;font-weight:bold;letter-spacing:.5px;color:#fff;margin-bottom:12px;white-space:nowrap;font-family:-apple-system,sans-serif">LA OFERTA <span style="color:#ff0000">-75% OFF</span> ESTÁ TERMINANDO...</div>
+  <div style="display:flex;justify-content:center;align-items:flex-start;gap:24px">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+      <span id="va-mm-1" style="font-size:40px;font-weight:bold;line-height:1;letter-spacing:-1px;color:#ff0000;font-family:'Courier New',monospace">09</span>
+      <span style="font-size:11px;font-weight:500;color:#fff">Minutos</span>
+    </div>
+    <span style="font-size:40px;font-weight:bold;color:#ff0000;line-height:1;font-family:'Courier New',monospace">:</span>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+      <span id="va-ss-1" style="font-size:40px;font-weight:bold;line-height:1;letter-spacing:-1px;color:#ff0000;font-family:'Courier New',monospace">00</span>
+      <span style="font-size:11px;font-weight:500;color:#fff">Segundos</span>
+    </div>
+  </div>
+</div>
+
+<div style="width:100%;padding:30px 20px 8px;text-align:center;box-sizing:border-box;padding-top:10px">
+  <span style="display:block;font-size:15px;font-weight:800;color:#C1592F;letter-spacing:.3px;margin-bottom:10px">+200 RECETAS DE REMEDIOS ANCESTRALES</span>
+  <h1 style="font-family:'Lora',serif;font-size:30px;line-height:1.15;font-weight:900;color:#1F4738;margin:0 0 14px;margin-bottom:-15px">
+<i style="color:#008A04;font-style:italic">Recupera</i> tu poder en la cama y mejora tu <i style="color:#008A04">intimidad</i> en <u style="color:#008A04">solo 7 días</u> con recetas que vienen de <i style="color:#008A04">generaciones</i> atrás.</h1>
+</div>
+
+<div style="width:100%;padding:16px 20px 4px;box-sizing:border-box">
+</div>
+
+<div style="width:100%;padding:8px 20px 4px;box-sizing:border-box">
+  <img src="<URL>" alt="" style="max-width:100% !important;object-fit:cover !important;border-radius:18px;display:block !important">
+</div>
+
+<div style="width:100%;padding:38px 20px 6px;box-sizing:border-box">
+  <h2 style="font-family:'Lora',serif;font-size:30px;color:#1F4738;margin:0 0 10px;font-weight:800;text-align:center;text-transform:uppercase;margin-top:-15px">Este recetario es para ti si...</h2>
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:14px;overflow:hidden">
+      <img src="<URL>" alt="" style="width:100%;height:227px;object-fit:cover;display:block"><div style="display:flex;gap:12px;align-items:flex-start;padding:17px 18px">
+        <span style="font-size:22px;line-height:1.28;color:#3A4A40;font-weight:600;letter-spacing:-.4px">Te cuesta <b style="color:#C1592F;font-weight:800">mantenerla firme</b> el tiempo que necesitas — y <u>no sabes</u> si es el estrés, el cansancio o la edad.</span>
+      </div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:14px;overflow:hidden">
+      <img src="<URL>" alt="" style="width:100%;height:200px;object-fit:cover;display:block"><div style="display:flex;gap:12px;align-items:flex-start;padding:17px 18px">
+        <span style="font-size:22px;line-height:1.28;color:#3A4A40;font-weight:600;letter-spacing:-.4px"><b style="color:#C1592F;font-weight:800">Terminas antes</b> de lo que quieres, y después sientes <u>frustración</u> de no complacer a tu pareja.</span>
+      </div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:14px;overflow:hidden">
+      <img src="<URL>" alt="" style="width:100%;height:200px;object-fit:cover;display:block"><div style="display:flex;gap:12px;align-items:flex-start;padding:17px 18px">
+        <span style="font-size:22px;line-height:1.28;color:#3A4A40;font-weight:600;letter-spacing:-.4px">Lo peor no es el cuerpo. Es que <b style="color:#C1592F;font-weight:800">empezaste a dudar de ti mismo</b> como hombre, y <u>no tienes con quién hablarlo</u>.</span>
+      </div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:14px;overflow:hidden">
+      <img src="<URL>" alt="" style="width:100%;height:233px;object-fit:cover;display:block"><div style="display:flex;gap:12px;align-items:flex-start;padding:17px 18px">
+        <span style="font-size:22px;line-height:1.28;color:#3A4A40;font-weight:600;letter-spacing:-.4px">Probaste <span style="color:#C1592F;font-weight:800">con pastillas</span>, pero sabes que <b style="color:#C1592F;font-weight:800">solo tapan el problema</b> <u>por un rato</u>.</span>
+      </div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:14px;overflow:hidden">
+      <img src="<URL>" alt="" style="width:100%;height:200px;object-fit:cover;display:block"><div style="display:flex;gap:12px;align-items:flex-start;padding:17px 18px">
+        <span style="font-size:22px;line-height:1.28;color:#3A4A40;font-weight:600;letter-spacing:-.4px">Te gustaría resolverlo con un <span style="color:#C1592F;font-weight:800">camino natural</span>, pero <span style="color:#C1592F;font-weight:800">no sabes</span> <span style="color:#1F4738;font-weight:800"><u>por dónde empezar</u></span>.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="width:100%;padding:16px 20px 4px;box-sizing:border-box">
+  <img src="<URL>" alt="" style="max-width:100% !important;object-fit:cover !important;border-radius:18px;display:block !important">
+</div>
+
+<div style="width:100%;padding:38px 20px 6px;box-sizing:border-box;padding-top:20px">
+  <h2 style="font-family:'Lora',serif;font-size:28px;color:#1F4738;margin:0 0 15px;font-weight:700;text-align:center;margin-top:0px">Con tu Botica de Vigor Ancestral...</h2>
+  <div style="display:flex;flex-direction:column;gap:18px">
+
+    <div class="va-reveal" style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:18px;padding:20px">
+      <div style="display:flex;gap:10px;margin-bottom:14px">
+        <img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px">
+</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <h3 style="font-family:'Lora',serif;font-size:22px;line-height:1.3;color:#1F4738;font-weight:700;margin:0;letter-spacing:-.4px">Vas a <i style="color:#40C350;font-style:normal;font-weight:800">entender qué le pasa realmente a tu cuerpo</i> y vas a tener un plan concreto para recuperar el control.</h3>
+      </div>
+    </div>
+
+    <div class="va-reveal" style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:18px;padding:20px">
+      <div style="display:flex;gap:10px;margin-bottom:14px">
+        <img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px">
+</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <h3 style="font-family:'Lora',serif;font-size:22px;line-height:1.3;color:#1F4738;font-weight:700;margin:0;letter-spacing:-.4px">Vas a poder <i style="font-style:normal;color:#40C350;font-weight:800">disfrutar el momento durando más</i> y complacer a tu mujer como nunca, dejándola sin palabras.</h3>
+      </div>
+    </div>
+
+    <div class="va-reveal" style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:18px;padding:20px">
+      <div style="display:flex;gap:10px;margin-bottom:14px">
+        <img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px">
+</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <h3 style="font-family:'Lora',serif;font-size:22px;line-height:1.3;color:#1F4738;font-weight:700;margin:0;letter-spacing:-.4px">
+<i style="color:#40C350;font-style:normal;font-weight:800">Vas a volver a confiar en ti mismo</i>, sintiéndote hombre de nuevo.</h3>
+      </div>
+    </div>
+
+    <div class="va-reveal" style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:18px;padding:20px">
+      <div style="display:flex;gap:10px;margin-bottom:14px">
+        <img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px">
+</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <h3 style="font-family:'Lora',serif;font-size:22px;line-height:1.3;color:#1F4738;font-weight:700;margin:0;letter-spacing:-.4px">Vas a ir <i style="color:#40C350;font-style:normal;font-weight:800">a la raíz</i>, no a taparlo por un rato más, con recetas que trabajan sobre la causa, no un parche que se te acaba a las horas.</h3>
+      </div>
+    </div>
+
+    <div class="va-reveal" style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:18px;padding:20px">
+      <div style="display:flex;gap:10px;margin-bottom:14px">
+        <img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px"><img src="<URL>" alt="" style="flex:1;min-width:0;height:120px;object-fit:cover;border-radius:15px">
+</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <h3 style="font-family:'Lora',serif;font-size:22px;line-height:1.3;color:#1F4738;font-weight:700;margin:0;letter-spacing:-.4px">Vas a tener <i style="color:#40C350;font-style:normal;font-weight:800">un plan claro, paso a paso</i>, para saber exactamente por dónde arrancar hoy mismo sin adivinar ni probar de todo.</h3>
+      </div>
+    </div>
+
+  </div>
+  <p style="font-family:'Lora',serif;font-size:20px;font-weight:900;color:#1F4738;margin:18px 0 0;text-align:center;font-style:italic">Preparaciones con ingredientes fáciles de conseguir.</p>
+</div>
+
+<div style="width:100%;padding:38px 20px 10px;box-sizing:border-box">
+  <div style="background:#FFFFFF;border-radius:22px;padding:26px 20px;box-shadow:0 12px 32px -12px rgba(31,71,56,.25);border:1px solid #EFE4CC;display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center">
+
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">
+      <span style="background:#C1592F;color:#fff;font-size:12px;font-weight:700;padding:8px 14px;border-radius:100px;letter-spacing:.3px">OFERTA ¡SOLO POR HOY!</span>
+      <span style="background:#F3ECDA;color:#7A6A50;font-size:12px;font-weight:700;padding:8px 14px;border-radius:100px">GARANTÍA DE 7 DÍAS</span>
+    </div>
+
+    <img src="<URL>" alt="" style="max-width:480px !important;object-fit:cover !important;border-radius:15px;display:block !important"><h2 style="font-family:'Lora',serif;font-size:24px;font-weight:900;color:#1F4738;margin:0;line-height:1.2">RECETARIO ANCESTRAL DE LOS REMEDIOS NATURALES: el recetario completo + 3 bonos de regalo</h2>
+
+    <div style="display:flex;align-items:baseline;gap:10px;justify-content:center">
+      <span style="font-size:17px;color:#9A9182;text-decoration:line-through">$80 USD</span>
+      <span style="background:#FCE9E0;color:#C1592F;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px">AHORRÁS 75%</span>
+    </div>
+    <div style="font-size:34px;font-weight:800;color:#1F4738;font-family:'Lora',serif;margin-bottom:-5px;margin-top:-10px">$19.99 <span style="font-size:19px;font-weight:600;color:#7A6A50">USD</span>
+</div>
+
+    <div style="width:100%;background:#000;border-radius:22px;padding:14px;margin:0;text-align:center;color:#fff;box-sizing:border-box">
+      <div style="font-size:19px;font-weight:900;line-height:1.15;text-transform:uppercase;font-family:'Lora',serif">
+        <span style="font-size:19px">⚡</span> ¡LA OFERTA <u style="color:#FF2A20;text-decoration-line:none">-75% OFF</u> +<br><br>REGALOS EXCLUSIVOS <span style="border-bottom:2px solid #fff">EXPIRA PRONTO! ⚡️</span>
+      </div>
+      <div style="margin:12px 0;font-size:16px;line-height:1.2">Solo por estos <span style="color:#ff1f1f;border-bottom:2px solid #ff1f1f">9 minutos</span> llévate todo con este precio + ¡Regalos Gratis!</div>
+      <div>
+        <div style="font-size:26px;font-weight:900;color:#ff1f1f;font-family:'Courier New',monospace">
+          <span id="va-mm-2">09</span><span>:</span><span id="va-ss-2">00</span>
+        </div>
+        <div style="margin-top:3px;font-size:12px;display:flex;justify-content:center;gap:40px">
+          <span>Minutos</span><span>Segundos</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="va-cta" style="text-decoration:none;width:100%;color:#fff;background:#C1592F;font-size:20px;font-weight:700;padding:19px 18px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(193,89,47,.55);display:block;animation:vaPulse 2.2s ease-in-out infinite;box-sizing:border-box">QUIERO MI RECETARIO AHORA</a>
+
+    <div style="display:flex;gap:16px;font-size:12px;font-weight:700;color:#4B5A50;flex-wrap:wrap;justify-content:center">
+      <span style="display:flex;align-items:center;gap:5px"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>COMPRA SEGURA</span>
+      <span style="display:flex;align-items:center;gap:5px"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>ACCESO INSTANTÁNEO</span>
+      <span style="display:flex;align-items:center;gap:5px"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>100% DISCRETO</span>
+    </div>
+
+    <div style="width:100%;height:1px;background:#EFE4CC;margin:8px 0"></div>
+
+    <div style="display:flex;align-items:center;gap:8px;align-self:flex-start">
+      <svg width="26" height="26" viewbox="0 0 24 24" fill="none" stroke="#1F4738" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span style="font-family:'Lora',serif;font-weight:700;color:#40C350;font-size:21px">Garantía de confianza</span>
+    </div>
+    <h3 style="align-self:flex-start;font-family:'Lora',serif;font-size:20px;color:#1F4738;font-weight:600;margin:0">Prueba el recetario 7 días</h3>
+    <p style="margin:0;font-size:16px;line-height:1.35;color:#4B5A50;text-align:left;align-self:flex-start">Si dentro de los primeros <strong><i style="color:#40C350">7 días</i></strong> sientes que no es lo que esperabas, te devolvemos el 100% de tu dinero, sin vueltas.</p>
+    <div style="display:flex;flex-direction:column;gap:12px;font-size:17px;color:#1F4738;font-weight:600;align-self:flex-start">
+      <span style="display:flex;align-items:flex-start;gap:8px;font-size:17px"><svg width="19" height="19" viewbox="0 0 24 24" fill="none" stroke="#40C350" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><polyline points="20 6 9 17 4 12"></polyline></svg>Compra 100% segura</span>
+      <span style="display:flex;align-items:flex-start;gap:8px;font-size:17px"><svg width="19" height="19" viewbox="0 0 24 24" fill="none" stroke="#40C350" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><polyline points="20 6 9 17 4 12"></polyline></svg>Cero riesgo para tu inversión</span>
+      <span style="display:flex;align-items:flex-start;gap:8px">
+        <svg width="19" height="19" viewbox="0 0 24 24" fill="none" stroke="#40C350" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span style="text-align:left;font-size:17px"><b>Privacidad y discreción en tu compra:</b> nada del contenido aparece en el comprobante ni en el resumen de tarjeta.</span>
+      </span>
+    </div>
+  </div>
+</div>
+
+<div style="width:100%;padding:38px 20px 6px;text-align:center;box-sizing:border-box;padding-top:8px">
+  <h2 style="font-family:'Lora',serif;font-size:28px;color:#1F4738;margin:0 0 10px;font-weight:700;text-align:center">ADEMÁS</h2>
+  <p style="text-align:center;font-size:18px;color:#5B6B62;margin:0 0 20px;font-weight:900"><b style="font-weight:900;font-size:21px">TE LLEVAS <i style="font-style:italic;color:#00D05B;font-weight:900">¡GRATIS!</i></b></p>
+  <div style="display:flex;flex-direction:column;gap:18px;text-align:left">
+
+    <div style="display:flex;gap:16px;align-items:flex-start;background:#FFFFFF;border:1px solid #EFE4CC;border-radius:16px;padding:18px">
+      <img src="<URL>" alt="" style="flex-shrink:0;height:170px;width:113px">
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:2px">
+        <span style="font-size:13px;font-weight:700;color:#C1592F;letter-spacing:.3px">BONUS 1</span>
+        <span style="font-weight:700;font-size:24px;color:#1F4738;line-height:1">Protocolo de Emergencia</span>
+        <span style="font-size:17px;color:#5B6B62;line-height:1.3">Una técnica corta para usar la misma noche, antes de la intimidad.</span>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-top:4px">
+          <span style="font-size:16px;font-weight:700;color:#D6321F;text-decoration:line-through">$12 USD</span>
+          <span style="font-size:18px;font-weight:800;color:#2E7D4F">HOY GRATIS</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:16px;align-items:flex-start;background:#FFFFFF;border:1px solid #EFE4CC;border-radius:16px;padding:18px">
+      <img src="<URL>" alt="" style="height:170px;flex-shrink:0;width:113px">
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:2px">
+        <span style="font-size:13px;font-weight:700;color:#C1592F;letter-spacing:.3px">BONUS 2</span>
+        <span style="font-weight:700;font-size:24px;color:#1F4738;line-height:1">Guía herbal para bajar el estrés y la ansiedad</span>
+        <span style="font-size:17px;color:#5B6B62;line-height:1.3">Sueño profundo y mente en calma.</span>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-top:4px">
+          <span style="font-size:16px;font-weight:700;color:#D6321F;text-decoration:line-through">$14 USD</span>
+          <span style="font-size:18px;font-weight:800;color:#2E7D4F">HOY GRATIS</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:16px;align-items:flex-start;background:#FFFFFF;border:1px solid #EFE4CC;border-radius:16px;padding:18px">
+      <img src="<URL>" alt="" style="height:170px;flex-shrink:0;width:113px">
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:2px">
+        <span style="font-size:13px;font-weight:700;color:#C1592F;letter-spacing:.3px">BONUS 3</span>
+        <span style="font-weight:700;font-size:24px;color:#1F4738;line-height:1">Recetas ancestrales para la próstata</span>
+        <span style="font-size:17px;color:#5B6B62;line-height:1.3">Hábitos y preparaciones tradicionales para cuidar tu salud urinaria y prostática a largo plazo.</span>
+        <div style="display:flex;align-items:baseline;gap:8px;margin-top:4px">
+          <span style="font-size:16px;font-weight:700;color:#D6321F;text-decoration:line-through">$15 USD</span>
+          <span style="font-size:18px;font-weight:800;color:#2E7D4F">HOY GRATIS</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div style="width:100%;padding:38px 20px 6px;text-align:center;box-sizing:border-box">
+  <div style="display:flex;gap:8px;margin-bottom:18px">
+    <img src="<URL>" alt="" style="flex:1;object-fit:cover;border-radius:12px;height:96px;width:168px"><img src="<URL>" alt="" style="height:96px;flex:1;object-fit:cover;border-radius:12px"><img src="<URL>" alt="" style="height:96px;flex:1;object-fit:cover;border-radius:12px">
+</div>
+  <h2 style="font-family:'Lora',serif;font-size:25px;color:#1F4738;margin:6px 0 4px;font-weight:900">
+<u style="color:#008151">+1.000</u> hombres ya recuperaron su vigor</h2>
+</div>
+
+<div style="width:100%;padding:6px 20px 10px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box" id="va-testimonials"></div>
+
+<div style="width:100%;padding:38px 20px 10px;box-sizing:border-box">
+  <h2 style="font-family:'Lora',serif;font-size:28px;color:#1F4738;margin:0 0 8px;font-weight:700;text-align:center">Preguntas frecuentes</h2>
+  <p style="text-align:center;font-size:17px;color:#7A6A50;margin:0 0 20px;font-weight:700">Lee esto y quédate 100% tranquilo antes de comprar.</p>
+  <div style="display:flex;flex-direction:column;gap:12px" id="va-faqs"></div>
+</div>
+
+<div style="width:100%;padding:30px 20px 22px;text-align:center;box-sizing:border-box">
+  <a href="#" class="va-cta2" style="text-decoration:none;display:block;width:100%;color:#F3ECDA;background:#1F4738;font-size:19px;font-weight:700;padding:19px 18px;border-radius:14px;box-sizing:border-box">Sí, quiero mi recetario ahora</a>
+</div>
+
+<div style="width:100%;background:#1F4738;color:#B9C6BB;text-align:center;padding:20px 20px;font-size:15px;box-sizing:border-box">© 2026 - Salud Viva | Todos los derechos reservados</div>
+
+<div style="position:fixed;bottom:0;left:0;right:0;background:#FFFFFF;border-top:1px solid #EFE4CC;padding:12px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 -8px 24px -12px rgba(0,0,0,.25);z-index:2000;box-sizing:border-box;max-width:none;width:100%;margin:0">
+  <div style="display:flex;flex-direction:column;line-height:1.1">
+    <span style="font-size:14px;color:#9A9182;text-decoration:line-through">$80</span>
+    <span style="font-size:22px;font-weight:800;color:#1F4738;font-family:'Lora',serif">$19.99</span>
+  </div>
+  <a href="#" class="va-cta" style="flex:1;text-decoration:none;text-align:center;color:#fff;background:#C1592F;font-size:18px;font-weight:700;padding:16px 10px;border-radius:12px;box-sizing:border-box">Comprar ahora</a>
+</div>
+
+</div>
+
+<script>
+(function(){
+  // ⚠️ Reemplazá esta URL por tu link real de checkout / variante de Shopify
+  var CHECKOUT_URL = '<URL><ID>&quantity=1';
+  document.querySelectorAll('#va-landing .va-cta, #va-landing .va-cta2').forEach(function(a){ a.href = CHECKOUT_URL; });
+
+  // Countdown (9 minutos)
+  var deadline = Date.now() + 9 * 60 * 1000;
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function tick(){
+    var left = Math.max(0, Math.round((deadline - Date.now())/1000));
+    var mm = pad(Math.floor(left/60)), ss = pad(left%60);
+    ['va-mm-1','va-mm-2'].forEach(function(id){ var el=document.getElementById(id); if(el) el.textContent = mm; });
+    ['va-ss-1','va-ss-2'].forEach(function(id){ var el=document.getElementById(id); if(el) el.textContent = ss; });
+  }
+  tick(); setInterval(tick, 1000);
+
+  // Reveal on scroll
+  var reveals = document.querySelectorAll('#va-landing .va-reveal');
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('va-in'); obs.unobserve(e.target); } });
+    }, { threshold: 0.2 });
+    reveals.forEach(function(el){ obs.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('va-in'); });
+  }
+
+  // Testimonials
+  var testimonials = [
+    { initial:'M', name:'Martín L.', age:'46 años', text:'Era escéptico total, pensé que era otro invento más. A la semana ya notaba diferencia real, sin pastillas ni efectos raros.' },
+    { initial:'J', name:'Jorge R.', age:'52 años', text:'Lo que más me convenció fue la garantía. Pensé "si no funciona, pido el reembolso y listo". Terminé sin ganas de devolverlo.' },
+    { initial:'D', name:'Diego S.', age:'39 años', text:'Llega todo por mail, nadie se entera de nada. Ni en el resumen de la tarjeta aparece algo raro. Eso me sacó el miedo a comprarlo.' },
+    { initial:'F', name:'Fernando P.', age:'58 años', text:'Con las pastillas duraba lo que duraba el efecto y después seguía igual. Acá até la raíz del problema y el cambio se nota todos los días, no solo esa noche.' },
+    { initial:'A', name:'Alejandro V.', age:'44 años', text:'Los ingredientes los consigues en cualquier verdulería o dietética. Pensé que iba a ser complicado y en realidad lo armé en mi cocina el primer día.' },
+    { initial:'R', name:'Ricardo M.', age:'61 años', text:'Tengo 61 y creía que ya era tarde para mí. Me equivoqué. Volví a sentirme como hace años, y mi mujer lo notó antes que yo.' },
+    { initial:'S', name:'Sebastián G.', age:'35 años', text:'Lo que me pasaba también era ansiedad y estrés, no solo el cuerpo. Con la guía herbal dormí mejor y eso solo ya cambió todo.' },
+    { initial:'C', name:'Carlos N.', age:'48 años', text:'No tuve que adivinar nada, seguí el plan de 30 días tal cual estaba y a las dos semanas ya veía resultado. Es simple de seguir.' },
+    { initial:'G', name:'Gustavo T.', age:'55 años', text:'Dudaba de que algo natural pudiera hacer diferencia real. Después de probarlo entiendo por qué mucha gente prefiere esto antes que un fármaco.' },
+    { initial:'P', name:'Pablo E.', age:'41 años', text:'Volví a sentirme seguro de mí mismo en la intimidad. Eso no tiene precio, y encima me costó menos que una salida a comer.' },
+    { initial:'N', name:'Nicolás H.', age:'50 años', text:'Probé el protocolo de emergencia antes de una noche importante y funcionó. Ahí terminé de confiar en todo el resto del recetario.' }
+  ];
+  var tHtml = testimonials.map(function(t){
+    return '<div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:16px;padding:20px">' +
+      '<div style="display:flex;gap:12px">' +
+        '<div style="width:48px;height:48px;border-radius:50%;background:#EFE4CC;color:#8A7A57;font-family:\'Lora\',serif;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center;flex-shrink:0">' + t.initial + '</div>' +
+        '<div style="display:flex;flex-direction:column;gap:4px;min-width:0">' +
+          '<div style="display:flex;align-items:baseline;gap:6px;flex-wrap:wrap">' +
+            '<span style="font-weight:700;color:#1F4738;font-size:17px">' + t.name + '</span>' +
+            '<span style="font-size:14px;color:#9A9182">' + t.age + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<p style="margin:12px 0 0;font-size:19px;line-height:1.25;letter-spacing:-.2px;color:#4B5A50;font-weight:500">' + t.text + '</p>' +
+    '</div>';
+  }).join('');
+  document.getElementById('va-testimonials').innerHTML = tHtml;
+
+  // FAQs
+  var faqs = [
+    { q:'¿Cómo recibo el recetario y los 3 bonos?', a:'Apenas se confirma tu compra te llega un correo con los enlaces de descarga directa, sin esperas.' },
+    { q:'¿Sirve si nunca probé nada natural antes?', a:'Sí, totalmente. Cada receta y cada hábito está explicado paso a paso, sin tecnicismos.' },
+    { q:'¿En qué formato está y desde qué dispositivo puedo verlo?', a:'Es un libro digital en alta resolución. Puedes abrirlo desde el celular, la tablet o la computadora — y es 100% discreto, nadie tiene por qué saber qué compraste.' },
+    { q:'¿Esto reemplaza el tratamiento de mi médico?', a:'No. Es una guía para sumar hábitos y recetas tradicionales a tu día a día; no diagnostica ni reemplaza a un profesional de la salud. Si tienes síntomas persistentes, te recomendamos consultarlo con tu médico.' },
+    { q:'¿Tiene garantía?', a:'Sí, cuentas con garantía de satisfacción de 7 días para comprar con total tranquilidad.' }
+  ];
+  var fHtml = faqs.map(function(f, i){
+    return '<div style="background:#FFFFFF;border:1px solid #EFE4CC;border-radius:14px;overflow:hidden">' +
+      '<div onclick="vaToggleFaq(' + i + ')" style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px;cursor:pointer">' +
+        '<span style="font-weight:700;font-size:17px;color:#1F4738">' + f.q + '</span>' +
+        '<span id="va-faq-sign-' + i + '" style="font-size:24px;color:#C1592F;flex-shrink:0;line-height:1">+</span>' +
+      '</div>' +
+      '<p id="va-faq-a-' + i + '" style="display:none;margin:0;padding:0 20px 20px;font-size:15.5px;line-height:1.35;color:#4B5A50">' + f.a + '</p>' +
+    '</div>';
+  }).join('');
+  document.getElementById('va-faqs').innerHTML = fHtml;
+
+  window.vaToggleFaq = function(i){
+    var p = document.getElementById('va-faq-a-' + i);
+    var s = document.getElementById('va-faq-sign-' + i);
+    var open = p.style.display !== 'none';
+    p.style.display = open ? 'none' : 'block';
+    s.textContent = open ? '+' : '–';
+  };
+})();
+</script>
+
+<div id="shopify-block-AM05QbkZpaG5MWU93V__18228966181090706294" class="shopify-block shopify-app-block">
+
+
+  <script>
+    window.lbupsellVersion = 2;
+  </script>
+
+
+
+<script>
+
+  
+    window.lbupsellToken = "<SECRETO>"
+  
+  
+</script>
+
+<script>
+
+  window.lbInitMode = "immediate";
+  
+  window.lbComponentSrc = "<URL>";</script>
+
+<script type="text/javascript" src="<URL>" defer="defer"></script>
+
+</div></body>
+</html>
+    </main>
+
+    <!-- BEGIN sections: footer-group -->
+
+<!-- END sections: footer-group -->
+
+    <ul hidden>
+      <li id="a11y-refresh-page-message">Al seleccionar una opción, se actualiza toda la página.</li>
+      <li id="a11y-new-window-message">Se abre en una nueva ventana.</li>
+    </ul>
+
+    <script>
+      window.shopUrl = '<URL>';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        cart_url: '/cart',
+        predictive_search_url: '/search/suggest',
+      };
+
+      window.cartStrings = {
+        error: `Pago seguro y Garantía incluída.`,
+        quantityError: `Solo puedes agregar [quantity] de este artículo a tu carrito.`,
+      };
+
+      window.variantStrings = {
+        addToCart: `Agregar al carrito`,
+        soldOut: `Agotado`,
+        unavailable: `No disponible`,
+        unavailable_with_option: `[value]: no disponible`,
+      };
+
+      window.quickOrderListStrings = {
+        itemsAdded: `[quantity] artículos agregados`,
+        itemAdded: `[quantity] artículo agregado`,
+        itemsRemoved: `[quantity] artículos eliminados`,
+        itemRemoved: `[quantity] artículo eliminado`,
+        viewCart: `Ver carrito`,
+        each: `[money]/unidad`,
+        min_error: `Este artículo tiene un mínimo de [min].`,
+        max_error: `Este artículo tiene un máximo de [max].`,
+        step_error: `Solo puedes agregar este artículo en incrementos de [step]`,
+      };
+
+      window.accessibilityStrings = {
+        imageAvailable: `La imagen [index] ya está disponible en la vista de la galería`,
+        shareSuccess: `Enlace copiado al portapapeles`,
+        pauseSlideshow: `Pausar la presentación`,
+        playSlideshow: `Reproducir la presentación`,
+        recipientFormExpanded: `Formulario del destinatario de la tarjeta de regalo expandido`,
+        recipientFormCollapsed: `Formulario del destinatario de tarjeta de regalo contraído`,
+        countrySelectorSearchCount: `[count] países o regiones encontrados`,
+      };
+    </script><script src="//saludvivaglobal.myshopify.com/cdn/shop/t/2/assets/predictive-search.js?v=35771933781168458101788642666" defer="defer"></script><script src="<URL>" type="module" data-source-attribution="shopify.standard_actions"></script>
+</body>
+</html>

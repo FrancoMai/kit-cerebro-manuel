@@ -1,0 +1,716 @@
+[
+ {
+  "nombre": "S/O ITALIA",
+  "store_id": "b9f25c22-826c-463b-abfe-f332e102f20a",
+  "sub": "saggezzanascosta",
+  "clarity": "zim774z4h0"
+ },
+ {
+  "nombre": "Chequia S/O",
+  "store_id": "6ae77dfa-123d-4e06-9646-d1225262d613",
+  "sub": "skryta-moudrost",
+  "clarity": "zim7ys5wlo"
+ },
+ {
+  "nombre": "S/O DEUTSCHLAND",
+  "store_id": "a23ff29d-0e00-49cc-b0ec-2b1e4050da30",
+  "sub": "verborgeneweisheit",
+  "clarity": "zim82z2a0m"
+ },
+ {
+  "nombre": "Hidden Wisdom Philippines",
+  "store_id": "deadafea-1a79-4b6e-9008-da94c39a9e28",
+  "sub": "hidden-wisdom-ph",
+  "clarity": "zim87f4fge"
+ },
+ {
+  "nombre": "S/O TURKIYE",
+  "store_id": "2b7fe726-ceb1-4ef2-a34c-fa7332ea4582",
+  "sub": "gizlibilgelik",
+  "clarity": "zim8bqyxyl"
+ },
+ {
+  "nombre": "S/O ELLADA",
+  "store_id": "9d109c1f-1992-407c-b0bd-7b3ef9ffca29",
+  "sub": "kryfisofia",
+  "clarity": "zim8fxq0zp"
+ },
+ {
+  "nombre": "S/O MAGYARORSZAG",
+  "store_id": "6d9afb21-ab4f-413f-ace5-58c36d76a929",
+  "sub": "rejtettbolcsesseg",
+  "clarity": "zim8k400pf"
+ },
+ {
+  "nombre": "Lettura Fluida",
+  "store_id": "e46ef207-984c-43ce-b79d-df8090d28e4c",
+  "sub": "lettura-fluida-bambini",
+  "clarity": "zim8oaftbj"
+ },
+ {
+  "nombre": "Protocollo Cortisolo",
+  "store_id": "69657ad8-3a03-4bd9-8c28-3be66a56fc1a",
+  "sub": "protocollo-cortisolo",
+  "clarity": "zim8smad2h"
+ },
+ {
+  "nombre": "Dal Gesto alla Parola",
+  "store_id": "4c6cf779-df8e-4472-af27-f78d9ce0e518",
+  "sub": "dal-gesto-alla-parola",
+  "clarity": "zim8wwx5dp"
+ },
+ {
+  "nombre": "Ginocchio Senza Dolore",
+  "store_id": "43c6afbc-a5df-4b41-bcd2-77f9e5a19fe0",
+  "sub": "ginocchio-senza-dolore",
+  "clarity": "zim913iqe1"
+ },
+ {
+  "nombre": "Fegato Uomini 40",
+  "store_id": "4e8e6b80-594e-4557-aa4b-bb8c6a261bf7",
+  "sub": "fegato-uomini-40",
+  "clarity": "zim95ktqn8"
+ },
+ {
+  "nombre": "Intelepciunea Ascunsa RO",
+  "store_id": "c685d7f4-87bb-4c55-b16d-acc1db0f433f",
+  "sub": "intelepciunea-ascunsa-ro",
+  "clarity": "zim99wegfs"
+ },
+ {
+  "nombre": "Hidden Wisdom India",
+  "store_id": "4b269b74-ac6d-4b93-b1f8-d86509711b4c",
+  "sub": "hidden-wisdom-in",
+  "clarity": "zim9e0csfz"
+ },
+ {
+  "nombre": "Tutta la Notte",
+  "store_id": "438b5669-8fc3-4157-9dbc-661d7e060534",
+  "sub": "tutta-la-notte",
+  "clarity": "zim9ibl16h"
+ },
+ {
+  "nombre": "Notti Fresche",
+  "store_id": "450ee81c-3580-4e62-affa-7e87241e805a",
+  "sub": "notti-fresche",
+  "clarity": "zim9mj0li8"
+ },
+ {
+  "nombre": "Pressione Alta",
+  "store_id": "f970daac-59bf-465d-9f2d-15fff021cb0e",
+  "sub": "pressione-alta-naturale",
+  "clarity": "zim9qn2gpg"
+ },
+ {
+  "nombre": "Sabiduria Oculta NL",
+  "store_id": "bb96a10b-<TELEFONO>-dffedec4469d",
+  "sub": "verborgen-wijsheid-nl",
+  "clarity": "zim9v132fn"
+ },
+ {
+  "nombre": "Sabedoria Oculta PT",
+  "store_id": "7b27d040-0611-421e-8129-7b5b76f41b60",
+  "sub": "sabedoria-oculta-pt",
+  "clarity": "zim9z8a2m2"
+ },
+ {
+  "nombre": "Articolazioni Leggere",
+  "store_id": "b8b0a483-4a28-4716-a557-657da7fa5cc9",
+  "sub": "articolazioni-leggere",
+  "clarity": "zima3v3ryc"
+ },
+ {
+  "nombre": "Fegato Grasso",
+  "store_id": "c6c54044-0e0f-4d88-ba34-fe9bc33c0c40",
+  "sub": "fegato-grasso-senza-fame",
+  "clarity": "zima7xxwyx"
+ },
+ {
+  "nombre": "Kuchnia dla Watroby",
+  "store_id": "8b059c17-516c-4298-8ec5-59601592a8a8",
+  "sub": "kuchnia-dla-watroby",
+  "clarity": "zimac7dimr"
+ },
+ {
+  "nombre": "Chleby bez Glutenu",
+  "store_id": "6b347f1d-0d45-4c55-a183-a991b47a8c4c",
+  "sub": "chleb-bez-glutenu-pl",
+  "clarity": "zimagfoxvi"
+ },
+ {
+  "nombre": "Nuggetsy PL",
+  "store_id": "b2bdc057-5c35-4707-aff6-afdf24176300",
+  "sub": "nuggetsy-pl-2",
+  "clarity": "zimakzpe4a"
+ },
+ {
+  "nombre": "Sabiduria Oculta Japon",
+  "store_id": "9a5c40cc-6141-4161-a159-f0f417c27f73",
+  "sub": "kakusaretachie",
+  "clarity": "zirdplhh31"
+ },
+ {
+  "nombre": "S/O TAIWAN-HK",
+  "store_id": "22229fa8-845b-49ed-8aec-1ee3e4a8d103",
+  "sub": "yincang-zhihui",
+  "clarity": "zirdtkmr1i"
+ },
+ {
+  "nombre": "Francia S/O",
+  "store_id": "08458c40-e84c-4f9c-8b49-6f6c21f38425",
+  "sub": "sagessecachee",
+  "clarity": "zirdy014ym"
+ },
+ {
+  "nombre": "Sabiduria Oculta Suecia",
+  "store_id": "0d39f25d-255a-4aee-9354-e72523c872c7",
+  "sub": "doldvisdom",
+  "clarity": "zj5n5t6iyc"
+ },
+ {
+  "nombre": "Sabiduria Oculta Noruega",
+  "store_id": "3e3b9135-3db8-45de-83ed-bd8ee65fd6e0",
+  "sub": "skjultvisdom-no",
+  "clarity": "zjo1j6ju5g"
+ },
+ {
+  "nombre": "Sabiduria Oculta Finlandia",
+  "store_id": "e004c775-a5f7-406f-8538-51219541fdb9",
+  "sub": "katkettyviisaus",
+  "clarity": "zjo1nav0ik"
+ },
+ {
+  "nombre": "Sabiduria Oculta Dinamarca",
+  "store_id": "deace3ca-210f-40f2-b31d-f8bb03b6edfa",
+  "sub": "skjultvisdom",
+  "clarity": "zjo1rdyxue"
+ },
+ {
+  "nombre": "Manifestazione nascosta IT",
+  "store_id": "eb608eca-7a9b-4531-bd7b-a0a95d34d7e0",
+  "sub": "manifestazione-nascosta",
+  "clarity": "zjo1w0x5sj"
+ },
+ {
+  "nombre": "Ieslea de Craciun RO",
+  "store_id": "a7858255-d5c6-41cc-a70c-85de63232566",
+  "sub": "ieslea-de-craciun",
+  "clarity": "zjta3i5mvj"
+ },
+ {
+  "nombre": "Rugaciuni ortodoxe RO 2026-11-27",
+  "store_id": "2b47820d-e917-425e-9b2f-207c2db11e29",
+  "sub": "rugaciuni-ortodoxe",
+  "clarity": "zjtdw8hloz"
+ },
+ {
+  "nombre": "Tarot RO 2026-11-27",
+  "store_id": "f32da1de-f779-44c7-bf1c-8707b9fc1656",
+  "sub": "tarot-incepatori-ro",
+  "clarity": "zjtfexrcp3"
+ },
+ {
+  "nombre": "Test atasament anxios RO 2026-11-27",
+  "store_id": "190bd49d-1a76-42a3-b220-514fe4fd32ab",
+  "sub": "test-atasament-anxios",
+  "clarity": "zjxpsieovk"
+ },
+ {
+  "nombre": "Tipul de atasament RO 2026-11-27",
+  "store_id": "42612e0a-2c88-4a27-9b14-f3dd280485c1",
+  "sub": "tipul-de-atasament",
+  "clarity": "zjy08xn0nr"
+ },
+ {
+  "nombre": "Test Tipul de atasament RO",
+  "store_id": "b4645baf-eca0-4317-bd72-00bca09df87a",
+  "sub": "test-tipul-de-atasament",
+  "clarity": "zjyf88ik33"
+ },
+ {
+  "nombre": "Sabiduria Oculta Israel 27/11/26",
+  "store_id": "47c862fa-30af-4a29-a451-3e0a554d3487",
+  "sub": "hochma-nisteret",
+  "clarity": "zkhof5j22a"
+ },
+ {
+  "nombre": "Harta Ascunsa RO",
+  "store_id": "5b69f0d5-7b89-456b-8bfb-8b62b2281042",
+  "sub": "harta-ascunsa-corpului",
+  "clarity": "zkisybeuul"
+ },
+ {
+  "nombre": "Este sufletul meu pereche RO",
+  "store_id": "a429704a-fe31-41cd-9cb4-0837bbd13dcc",
+  "sub": "suflet-pereche",
+  "clarity": "zkiz40wm9j"
+ },
+ {
+  "nombre": "Sabiduria Oculta Serbia 28/11/26",
+  "store_id": "6ebde583-abe2-4f05-811c-15cc9171d7bd",
+  "sub": "skrivena-mudrost",
+  "clarity": "zkp5wifhjf"
+ },
+ {
+  "nombre": "Sabiduria Oculta Eslovaquia 29/11/26",
+  "store_id": "1a7ba86e-2a95-4621-ade9-91653e6f1545",
+  "sub": "skryta-mudrost",
+  "clarity": "zkp69uqsvj"
+ },
+ {
+  "nombre": "Sabiduria Oculta Bulgaria 28/11/26",
+  "store_id": "5029f9ea-7ded-4f8a-9c07-f914b8be0f4c",
+  "sub": "skrita-mudrost",
+  "clarity": "zkp5n3vcdh"
+ },
+ {
+  "nombre": "Sabiduria Oculta Argentina 28/11/26",
+  "store_id": "7645a052-63a8-423d-a6fc-c67fdf68765b",
+  "sub": "sabiduriaoculta-ar",
+  "clarity": "zkp7icac6z"
+ },
+ {
+  "nombre": "Biblia in Benzi Desenate RO",
+  "store_id": "bc889783-e9ba-4d86-924b-bdc0e03bc4d7",
+  "sub": "biblia-benzi-desenate",
+  "clarity": "zky0gh7knw"
+ },
+ {
+  "nombre": "Dinamici terapeutice RO 2026-11-30",
+  "store_id": "357e5bc1-a6d3-41b9-b99b-2afcb87577a6",
+  "sub": "dinamici-terapeutice",
+  "clarity": "zldjb5mciw"
+ },
+ {
+  "nombre": "Somn bebe toata noaptea RO 2026-11-30",
+  "store_id": "e391f4d4-4517-4f8c-8bdd-c15f5a0ba576",
+  "sub": "somn-bebe-toata-noaptea",
+  "clarity": "zldqobwilp"
+ },
+ {
+  "nombre": "Sabiduria Oculta Idioma Espanol 30/11/26",
+  "store_id": "95e868b9-e2d6-4bed-9f77-2d94ede63d83",
+  "sub": "sabiduriaoculta-es",
+  "clarity": "zlejkrdybo"
+ },
+ {
+  "nombre": "Sabiduria Oculta Brasil 30/11/26",
+  "store_id": "6c8ac21a-9551-4e83-8410-b9367d1b2e6a",
+  "sub": "sabedoria-oculta-br",
+  "clarity": "zleljnt8xy"
+ },
+ {
+  "nombre": "Sabiduria Oculta Croacia 01/12/26",
+  "store_id": "e52a41dd-cfbe-43f4-9b79-2890ceacf4be",
+  "sub": "skrivena-mudrost-hr",
+  "clarity": "zlqd8n9cx6"
+ },
+ {
+  "nombre": "Sabiduria Oculta Ucrania 01/12/26",
+  "store_id": "cec2dfdf-1237-4a2a-9a82-fe8c8d927beb",
+  "sub": "prykhovana-mudrist",
+  "clarity": "zlqeqn5tzw"
+ },
+ {
+  "nombre": "Sabiduria Oculta Corea del Sur 01/12/26",
+  "store_id": "f55ab62a-c00e-4b99-afa0-d909406e96a0",
+  "sub": "sumgyeojin-jihye",
+  "clarity": "zlqn3b9taa"
+ },
+ {
+  "nombre": "Numerele Ingerilor RO",
+  "store_id": "c5583c9c-825f-42ee-a780-116be95a522f",
+  "sub": "numerele-ingerilor-ro",
+  "clarity": "zlqy55xje8"
+ },
+ {
+  "nombre": "Psihologia intunecata RO",
+  "store_id": "fb7740c0-f8e1-43c7-9124-<ID>",
+  "sub": "psihologia-intunecata",
+  "clarity": "zmr2igwyco"
+ },
+ {
+  "nombre": "Cartea celor 200 de ritualuri RO",
+  "store_id": "6583ca1e-68ab-4057-af46-7a5e45ab3683",
+  "sub": "cartea-200-ritualuri",
+  "clarity": "zmran3oqq5"
+ },
+ {
+  "nombre": "Spiteria uitata a bunicii RO",
+  "store_id": "61ee586c-b162-4d68-8286-23859113d386",
+  "sub": "spiteria-bunicii",
+  "clarity": "zmrh9asmwb"
+ },
+ {
+  "nombre": "Biblia Etiopiana RO",
+  "store_id": "d4d67ab4-ccde-4d20-a0cc-d82c11341f24",
+  "sub": "biblia-etiopiana",
+  "clarity": "zmrjvahcsi"
+ },
+ {
+  "nombre": "Sabiduria Oculta Reino Unido + Canada 03/12/26",
+  "store_id": "ec546065-bdfa-4f5f-8e74-c3ce94854c6b",
+  "sub": "hidden-wisdom-uk",
+  "clarity": "zmxuenxhc7"
+ },
+ {
+  "nombre": "Platouri Sarbatori RO",
+  "store_id": "11904162-8170-4d03-be85-2f04c420a4ab",
+  "sub": "platouri-sarbatori",
+  "clarity": "zmyt0zimka"
+ },
+ {
+  "nombre": "Arabe S/O EG+MA+SA 03/12/26",
+  "store_id": "d142e0f3-a0da-4cc9-8d2b-d5e79446b6de",
+  "sub": "alhikma-alkhafiya",
+  "clarity": "zmyc58d664"
+ },
+ {
+  "nombre": "Lumanari Comestibile Craciun RO",
+  "store_id": "b47f54e6-d930-4cfd-b0ff-2771b8faf236",
+  "sub": "lumanari-comestibile",
+  "clarity": "zmykasdls1"
+ },
+ {
+  "nombre": "Piateles Mezedes Giortes GR",
+  "store_id": "737bc237-89f4-440e-b812-b670e861840f",
+  "sub": "piateles-mezedes-giortes",
+  "clarity": "zmyt7axvr6"
+ },
+ {
+  "nombre": "Sabiduria Oculta Chipre 05/12/26",
+  "store_id": "0ec13885-31e7-4cb7-9f39-3c3e3f21220b",
+  "sub": "kryfisofia-cy",
+  "clarity": "znkwykcp86"
+ },
+ {
+  "nombre": "Sabiduria Oculta Estonia 05/12/26",
+  "store_id": "a8f1c484-404a-492b-8d43-dc7ee935bf2b",
+  "sub": "varjatud-tarkus",
+  "clarity": "znkxvjmjy1"
+ },
+ {
+  "nombre": "Sabiduria Oculta Lituania 05/12/26",
+  "store_id": "e99a69c8-48a3-4eb4-8196-29cfe456836c",
+  "sub": "paslepta-isminitis",
+  "clarity": "znky8pf6ga"
+ },
+ {
+  "nombre": "Sabiduria Oculta Letonia",
+  "store_id": "c366de78-f641-4813-a8d0-6cc8759c466c",
+  "sub": "slepta-gudriba",
+  "clarity": "znl33c8he0"
+ },
+ {
+  "nombre": "Japon La Mente Estoica - 09/12/26",
+  "store_id": "60f6ce71-86b0-4f78-910f-b8ec8cbe188a",
+  "sub": "sutoa-no-kokoro",
+  "clarity": "zpvapm5jec"
+ },
+ {
+  "nombre": "30 Noites de Paz BR",
+  "store_id": "4447499a-3189-4d18-9cbd-3a01e353874a",
+  "sub": "30-noites-de-paz",
+  "clarity": "zpwgr8h3pk"
+ },
+ {
+  "nombre": "Ucrania Tablas y Bocados para las Fiestas - 09/12/26",
+  "store_id": "64870b4d-e5f5-4cbf-8138-0a97e6182270",
+  "sub": "sviatkovi-zakusky-ua",
+  "clarity": "zpwshrwzwv"
+ },
+ {
+  "nombre": "Chequia Pesebre de Navidad a Crochet - 09/12/26",
+  "store_id": "e5aa3c0f-5e56-4396-bba0-aa8495389bbe",
+  "sub": "betlem-hackem",
+  "clarity": "zpxatwqq41"
+ },
+ {
+  "nombre": "Corea Tablas",
+  "store_id": "0ae42c86-2a46-4635-9a5a-9d3cbf40814e",
+  "sub": "myeongjeol-pati-kr",
+  "clarity": "zqkos7f7am"
+ },
+ {
+  "nombre": "Eslovaquia Tablas y Bocados para las Fiestas - 09/12/26",
+  "store_id": "db4d0bfb-a25a-4e19-889c-91756f6b0a09",
+  "sub": "misy-sviatky",
+  "clarity": "zqkkgol7us"
+ },
+ {
+  "nombre": "Chequia Carpeta Emergencia Familiar 2026-12-09",
+  "store_id": "8b6db1b8-4ef8-4f1d-8312-5d64e889b121",
+  "sub": "rodinna-nouzova-slozka",
+  "clarity": "zqlqeurhoj"
+ },
+ {
+  "nombre": "Brasil Biblia Etiope de 88 libros",
+  "store_id": "2558b79f-d2c1-4469-b59b-7b17db9bdb20",
+  "sub": "biblia-etiope-88-livros",
+  "clarity": "zqm8g72ms8"
+ },
+ {
+  "nombre": "Japon Tablas",
+  "store_id": "a0fc0de3-c92b-405b-8a66-c6a74a9ceed8",
+  "sub": "tablas-fiestas-jp",
+  "clarity": "zqvife9a21"
+ },
+ {
+  "nombre": "Brasil Alma Gemela - 11/12/26",
+  "store_id": "d6f9b2e4-c690-49c6-8b3c-fadfb6178431",
+  "sub": "alma-gemea-br",
+  "clarity": "zqw62qc3nf"
+ },
+ {
+  "nombre": "Portugal Alma Gemela - 11/12/26",
+  "store_id": "647e2440-6afd-4542-b29d-2e890160fb48",
+  "sub": "alma-gemea-pt",
+  "clarity": "zqw6fgxssm"
+ },
+ {
+  "nombre": "Portugal Biblia Etiope de 88 libros - 11/12/26",
+  "store_id": "c6d01d3e-fade-46fd-9895-8e1241da1ab2",
+  "sub": "biblia-etiope-88-livros-pt",
+  "clarity": "zqwbwop5pf"
+ },
+ {
+  "nombre": "Ucrania Alma Gemela",
+  "store_id": "758171b6-c9a9-4f5a-979b-8cf748be8803",
+  "sub": "sporidnena-dusha",
+  "clarity": "zr1ar4d09e"
+ },
+ {
+  "nombre": "Corea del Sur Alma Gemela - 11/12/26",
+  "store_id": "fd388608-8706-4af0-8e72-affa156cbd54",
+  "sub": "yeonghon-ui-jjak",
+  "clarity": "zr1ajq2kn9"
+ },
+ {
+  "nombre": "Grecia Biblia Etiope de 88 libros",
+  "store_id": "9e1199f0-fd0a-4174-8853-c18ebcb98ae1",
+  "sub": "vivlos-aithiopias-88",
+  "clarity": "zr41v7oxxy"
+ },
+ {
+  "nombre": "Croacia Tablas y Bocados",
+  "store_id": "2b33030b-a3f6-40ae-b712-e0cc1733b194",
+  "sub": "blagdanske-plate-hr",
+  "clarity": "zr19ltolus"
+ },
+ {
+  "nombre": "Grecia Alma Gemela",
+  "store_id": "37240da4-02f1-4685-a405-9afe71cde464",
+  "sub": "alma-gr",
+  "clarity": "zr1daropqg"
+ },
+ {
+  "nombre": "Brasil Tablas y Bocados - 11/12/26",
+  "store_id": "08719d8c-33ef-4b07-94e3-8d3b513248e1",
+  "sub": "tabuas-petiscos-br",
+  "clarity": "zr1j25ryzm"
+ },
+ {
+  "nombre": "Ucrania Biblia Etiope de 88 libros",
+  "store_id": "ab706d93-878c-48f4-9852-35318b10b8d2",
+  "sub": "biblia-efiopska-88",
+  "clarity": "zr1yyl65rk"
+ },
+ {
+  "nombre": "Suecia Tablas y Bocados",
+  "store_id": "3befa1c2-5f10-4dba-9a49-d0afb4f4b7a3",
+  "sub": "julbord-fest",
+  "clarity": "zr1agkn6zw"
+ },
+ {
+  "nombre": "Corea del Sur Biblia Etiope de 88 libros - 11/12/26",
+  "store_id": "7a709279-f499-4aa9-9e43-9e14e0c8f628",
+  "sub": "ethiopia-bible-88-kr",
+  "clarity": "zr41amxsi9"
+ },
+ {
+  "nombre": "Rumania Dulces de Navidad sin Azucar",
+  "store_id": "2ebc6ff0-8aae-495a-88c5-91c057d40234",
+  "sub": "dulciuri-craciun-fara-zahar",
+  "clarity": "zr5bejz9af"
+ },
+ {
+  "nombre": "Karacsonyi vacsora HU",
+  "store_id": "5726f446-b1c8-48c0-a2dd-21a3fecfb66f",
+  "sub": "karacsonyi-vacsora-olcson",
+  "clarity": "zr5j7c2rym"
+ },
+ {
+  "nombre": "Grecia Dulces Navidad Vender",
+  "store_id": "e4afecdd-cafd-4c2e-b482-a193199ef92c",
+  "sub": "glyka-christougenna-poulisi",
+  "clarity": "zr5k5o5asz"
+ },
+ {
+  "nombre": "Vanocni cukrovi CZ",
+  "store_id": "0d995844-60ff-44c2-8698-59d8c61afc48",
+  "sub": "vanocni-cukrovi-cukrarna",
+  "clarity": "zr5ln6zi85"
+ },
+ {
+  "nombre": "Grecia Munecos de Navidad a Crochet - 12/12/26",
+  "store_id": "3702bfbf-4160-4147-92e5-c6d437dbc6cd",
+  "sub": "grecia-munecos-de-navidad-a-crochet-12-1",
+  "clarity": "zr7adiyai4"
+ },
+ {
+  "nombre": "Rumania Electricista Ilustrado - 13/12/26",
+  "store_id": "7ae09a61-d6ec-4ba0-b499-aaf2fb54b09d",
+  "sub": "electricianul-ilustrat",
+  "clarity": "zs33uafn90"
+ },
+ {
+  "nombre": "Rumania ECG Ilustrado",
+  "store_id": "0f6940e3-c095-4914-9d3c-a60af9656c7b",
+  "sub": "ecg-ilustrat",
+  "clarity": "zs38p7q1fh"
+ },
+ {
+  "nombre": "Rumania Apicultura Ilustrada",
+  "store_id": "ced99f55-b0b6-458b-8f6e-d56d717ae89b",
+  "sub": "apicultura-ilustrata",
+  "clarity": "zs3jchyk3c"
+ },
+ {
+  "nombre": "Croacia Navidad con Jesus",
+  "store_id": "5df30cda-bd1a-4233-b610-d0ba471fa1c9",
+  "sub": "bozic-s-isusom",
+  "clarity": "zs3toa3qef"
+ },
+ {
+  "nombre": "Portugal Carta do Pai Natal - 13/12/26",
+  "store_id": "897088ab-a2e0-4a20-a8d8-4c616e18ac36",
+  "sub": "carta-pai-natal-pt",
+  "clarity": "zs42wrvtcd"
+ },
+ {
+  "nombre": "Ucrania Bola de Navidad Bordada",
+  "store_id": "a4476120-c4ec-4570-ad59-01fadb3d5151",
+  "sub": "kulya-z-imenem",
+  "clarity": "zs46hn84z5"
+ },
+ {
+  "nombre": "Corea Planner 2027",
+  "store_id": "04566dcf-6fba-44d2-924e-97b6765e326f",
+  "sub": "corea-planner-2027-13-12-26",
+  "clarity": "zs58e8sb24"
+ },
+ {
+  "nombre": "Misterio Cena Navidad GR",
+  "store_id": "3b6791e2-947f-4d44-8187-c67280da06d3",
+  "sub": "mystirio-christougenniatiko-deipno",
+  "clarity": "zs90v7epel"
+ },
+ {
+  "nombre": "Ecografia de Garda RO",
+  "store_id": "4453fa23-03e8-456e-9cfb-050735ca7d85",
+  "sub": "ecografie-garda",
+  "clarity": "zsfr21l1t3"
+ },
+ {
+  "nombre": "Rumania Plan HACCP Dibujado",
+  "store_id": "c4133d02-f5e5-43fb-917f-a048ee1e9858",
+  "sub": "planul-haccp-desenat",
+  "clarity": "zsggh0c9qu"
+ },
+ {
+  "nombre": "Romania Excel Informe Mensual - 14/12/26",
+  "store_id": "8a2cd51c-42c0-44a8-a04b-66ae39072342",
+  "sub": "raport-lunar-excel",
+  "clarity": "zsg2o803oa"
+ },
+ {
+  "nombre": "Italia Locale a Prova di Ispezione",
+  "store_id": "4a264ab5-0e12-41a8-8ec3-b45ef56c447a",
+  "sub": "locale-a-prova-di-ispezione",
+  "clarity": "zsgn4wfl60"
+ },
+ {
+  "nombre": "Biblia Etiope FR",
+  "store_id": "8c751115-a231-4603-95ca-6c814a63bf78",
+  "sub": "biblia-etiopiana-fr",
+  "clarity": "zt5smas2jy"
+ },
+ {
+  "nombre": "Bulgaria Biblia Etiope",
+  "store_id": "6033bea3-3787-4536-ab6f-6747d044ae34",
+  "sub": "bibliya-etiopska-88",
+  "clarity": "zt8bnwkbpt"
+ },
+ {
+  "nombre": "Francia Pesebre de Navidad a Crochet",
+  "store_id": "5cc1fe48-75b5-409a-83ad-8729557553a6",
+  "sub": "betlem-hackem-fr",
+  "clarity": "zt8bzu12b9"
+ },
+ {
+  "nombre": "Serbia Biblia Etiope de 88 libros - 16/12/26",
+  "store_id": "884371b5-59d5-48eb-9eae-c2ce71fffdfe",
+  "sub": "etiopska-biblija-88",
+  "clarity": "zt8m35sx8c"
+ },
+ {
+  "nombre": "Belgie Kerststal Haken",
+  "store_id": "1b6500df-2d4f-49a5-870c-a9af042d4f95",
+  "sub": "kerststal-haken",
+  "clarity": "ztb6d46bjt"
+ },
+ {
+  "nombre": "Corea La Mente Estoica - 17/12/26",
+  "store_id": "14c3b7f0-47da-4282-a1f4-ab5bcabe626e",
+  "sub": "seutoa-maeum-kr",
+  "clarity": "zu1uhla70g"
+ },
+ {
+  "nombre": "Brasil A Mente Estoica",
+  "store_id": "6b0dd95c-6ff8-4fe5-b583-f7571bd7be5c",
+  "sub": "mente-estoica-br",
+  "clarity": "zu1uu8p4da"
+ },
+ {
+  "nombre": "Belgie Feestplanken",
+  "store_id": "928c399b-f8e7-4907-892e-21ca5d23e63b",
+  "sub": "feestplanken-hapjes",
+  "clarity": "zu1zhy90ni"
+ },
+ {
+  "nombre": "Portugal La Mente Estoica",
+  "store_id": "81202647-d0f2-436f-bb27-125b169ea817",
+  "sub": "mente-estoica-pt",
+  "clarity": "zu1zv92ino"
+ },
+ {
+  "nombre": "Francia La Mente Estoica",
+  "store_id": "13dfcf03-bf47-4666-8e26-60b650cfbb75",
+  "sub": "esprit-stoicien-fr",
+  "clarity": "zu2bc1hosd"
+ },
+ {
+  "nombre": "Francia Tablas y Bocados para las Fiestas - 17/12/26",
+  "store_id": "2fc3ec7a-5a1e-44b6-9039-9b65c9776972",
+  "sub": "planches-bouchees-fetes",
+  "clarity": "zu3eac9m26"
+ },
+ {
+  "nombre": "Serbia Tablas y Bocados para las Fiestas - 17/12/26",
+  "store_id": "55d3afdf-e02f-4764-90fa-9adcb8d35d35",
+  "sub": "praznicne-plate-rs",
+  "clarity": "zu3fgggs1u"
+ },
+ {
+  "nombre": "Hungria Tablas y Bocados",
+  "store_id": "0a5bdb8d-572d-4eac-bc54-48a008af8927",
+  "sub": "unnepi-talak-hu",
+  "clarity": "zu3gh71bef"
+ },
+ {
+  "nombre": "Israel La Mente Estoica - 16/12/26",
+  "store_id": "2d4daf7b-a926-4b33-b3e4-6e587d8e0873",
+  "sub": "hamoach-hastoi-il",
+  "clarity": "ztdlmfiaha"
+ }
+]

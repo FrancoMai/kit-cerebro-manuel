@@ -1,0 +1,11 @@
+{
+  "_LEEME": "Copia este archivo a ~/herramientas/escala-config.json y completalo con TUS cuentas. Nunca subas el real a GitHub.",
+  "cuentas": [{"nombre": "CP 1", "id": "act_TU_ID", "limite_diario_usd": 500, "activa": true}],
+  "sin_pecado_nuevo": [],
+  "condiciones_escala": {"cpa_min_pct_ticket": 0.45, "cpa_max_pct_ticket": 0.60, "roas_min": 1.8, "dias_min": 4, "ventas_min": 5},
+  "poda": {"roas_campana_min": 1.3, "roas_anuncio_salva": 1.4, "ventana_dias": 3},
+  "bajas": {"roas_lt_1_0": 0.6, "roas_lt_1_15": 0.8, "piso_usd": 20},
+  "cbo_nueva_arranque_usd": [60, 70],
+  "techo_escrituras_hora": 200,
+  "ofertas": [{"nombre": "MiOferta EN", "mercado": "US+GB+CA+AU", "ticket_usd": 19.9, "tienda": "impultienda", "utm": true}]
+}

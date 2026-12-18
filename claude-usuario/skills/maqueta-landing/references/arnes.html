@@ -1,0 +1,405 @@
+<title>Banco de maquetas</title>
+<style>
+  :root{
+    --ground:#e9ecf1; --panel:#fff; --ink:#14171d; --muted:#5d6675;
+    --line:#d5dae3; --mark:#1b4dd8; --mark-soft:#e7ecfb;
+    --bezel:#c9cfd9; --bezel-in:#aeb6c4;
+    --ui: ui-sans-serif,-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;
+    --mono: ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --serif: ui-serif,"New York",Georgia,serif;
+    --r:10px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ground:#0e1014; --panel:#171a20; --ink:#e8eaee; --muted:#8d96a5;
+           --line:#262b34; --mark:#7ea2ff; --mark-soft:#182338;
+           --bezel:#2b313c; --bezel-in:#3a424f; }
+  }
+  :root[data-theme="dark"]{
+    --ground:#0e1014; --panel:#171a20; --ink:#e8eaee; --muted:#8d96a5;
+    --line:#262b34; --mark:#7ea2ff; --mark-soft:#182338;
+    --bezel:#2b313c; --bezel-in:#3a424f;
+  }
+  :root[data-theme="light"]{
+    --ground:#e9ecf1; --panel:#fff; --ink:#14171d; --muted:#5d6675;
+    --line:#d5dae3; --mark:#1b4dd8; --mark-soft:#e7ecfb;
+    --bezel:#c9cfd9; --bezel-in:#aeb6c4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--ui);
+       -webkit-font-smoothing:antialiased;line-height:1.5}
+  button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--mark);outline-offset:2px;border-radius:4px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+  /* ---------- banda demo ---------- */
+  .demo-bar{background:var(--mark);color:#fff;padding:7px 16px;font-size:12px;
+    font-family:var(--mono);letter-spacing:.06em;text-align:center}
+  @media (prefers-color-scheme:dark){.demo-bar{color:#0e1014}}
+  :root[data-theme="dark"] .demo-bar{color:#0e1014}
+
+  /* ---------- barra de control ---------- */
+  .bar{position:sticky;top:0;z-index:40;background:var(--panel);
+    border-bottom:1px solid var(--line);padding:10px 16px;
+    display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+  .grp{display:flex;align-items:center;gap:8px}
+  .grp>span{font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--muted)}
+  .seg{display:flex;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .seg button{background:transparent;border:0;padding:6px 13px;font-size:13px;
+    color:var(--muted);transition:background .12s,color .12s}
+  .seg button+button{border-left:1px solid var(--line)}
+  .seg button[aria-pressed="true"]{background:var(--mark);color:#fff}
+  @media (prefers-color-scheme:dark){.seg button[aria-pressed="true"]{color:#0e1014}}
+  :root[data-theme="dark"] .seg button[aria-pressed="true"]{color:#0e1014}
+  .bar .meta{margin-left:auto;font-family:var(--mono);font-size:11px;color:var(--muted);
+    font-variant-numeric:tabular-nums}
+
+  /* ---------- escena ---------- */
+  .escena{display:grid;grid-template-columns:1fr;gap:28px;padding:28px 16px 70px;
+    justify-items:center}
+  @media (min-width:1180px){
+    .escena{grid-template-columns:1fr minmax(auto,var(--w)) 1fr;align-items:start;
+      justify-items:stretch}
+    .escena .indice{grid-column:1;justify-self:end;position:sticky;top:76px;width:250px}
+    .escena .marco{grid-column:2;justify-self:center}
+    .escena .nota{grid-column:3;justify-self:start;position:sticky;top:76px;width:220px}
+  }
+
+  /* ---------- marco de dispositivo ---------- */
+  .marco{--w:390px;width:var(--w);background:var(--bezel);border-radius:34px;
+    padding:11px;box-shadow:0 1px 2px rgba(0,0,0,.16),0 18px 50px -14px rgba(0,0,0,.4);
+    transition:width .22s ease}
+  body[data-disp="ancho"] .marco{--w:900px;border-radius:16px;padding:8px}
+  .pantalla{background:#fff;border-radius:24px;overflow:hidden;
+    border:1px solid var(--bezel-in)}
+  body[data-disp="ancho"] .pantalla{border-radius:9px}
+  .url{background:#eceff3;border-bottom:1px solid #dfe3e9;padding:7px 12px;
+    font-family:var(--mono);font-size:11px;color:#68707d;display:flex;gap:8px;
+    align-items:center}
+  .url b{font-weight:500;color:#2b323d}
+  .scroll{height:812px;overflow-y:auto;overflow-x:hidden;background:#fff;
+    scroll-behavior:smooth}
+  body[data-disp="ancho"] .scroll{height:700px}
+  @media (prefers-reduced-motion:reduce){.scroll{scroll-behavior:auto}}
+
+  /* ---------- bloques ---------- */
+  .b{position:relative}
+  .b-badge{position:absolute;top:6px;left:6px;z-index:5;font-family:var(--mono);
+    font-size:10px;font-weight:600;letter-spacing:.04em;background:#fff;color:#1b4dd8;
+    border:1px solid #1b4dd8;border-radius:5px;padding:1px 5px;opacity:.5;
+    transition:opacity .12s}
+  .b:hover .b-badge{opacity:1}
+  body[data-marcas="off"] .b-badge{display:none}
+  .b.activo{box-shadow:inset 0 0 0 2px #1b4dd8}
+
+  /* ---------- modo esqueleto ---------- */
+  body[data-modo="esqueleto"] .b-cuerpo{display:none}
+  .b-hueso{display:none;border-bottom:1px dashed #c3cad6;padding:16px 14px;
+    background:repeating-linear-gradient(135deg,#f6f8fa 0 9px,#eef1f5 9px 18px)}
+  body[data-modo="esqueleto"] .b-hueso{display:block}
+  .b-hueso h4{margin:0 0 3px;font-size:13px;font-family:var(--ui);color:#111827}
+  .b-hueso p{margin:0;font-size:11.5px;color:#5d6675;line-height:1.45}
+
+  /* ---------- índice ---------- */
+  .indice,.nota{background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--r);padding:14px;width:100%;max-width:390px}
+  .indice h3,.nota h3{margin:0 0 10px;font-family:var(--mono);font-size:10px;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .indice ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:1px}
+  .indice li button{display:flex;gap:9px;width:100%;text-align:left;background:transparent;
+    border:0;border-radius:6px;padding:5px 7px;font-size:12.5px;line-height:1.35;
+    color:var(--ink);transition:background .12s}
+  .indice li button:hover{background:var(--mark-soft)}
+  .indice li button[aria-current="true"]{background:var(--mark-soft);color:var(--mark);font-weight:500}
+  .indice em{font-family:var(--mono);font-size:10.5px;color:var(--mark);font-style:normal;
+    flex:0 0 20px;padding-top:1px}
+  .nota p{margin:0 0 9px;font-size:12.5px;color:var(--muted);line-height:1.5}
+  .nota p:last-child{margin:0}
+  .nota code{font-family:var(--mono);font-size:11.5px;background:var(--mark-soft);
+    color:var(--mark);padding:1px 4px;border-radius:4px}
+
+  /* ---------- estilos internos de la landing (demo) ---------- */
+  .L{color:#1a1a1a;font-size:15px}
+  .L h1{font-size:27px;line-height:1.15;margin:0 0 10px;text-wrap:balance}
+  .L h2{font-size:20px;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+  .L p{margin:0 0 10px}
+  .L .pad{padding:20px 18px}
+  .L .cta{display:block;width:100%;text-align:center;padding:15px;border-radius:9px;
+    border:0;font-size:16px;font-weight:700;letter-spacing:.01em}
+  .L .ph{background:repeating-linear-gradient(135deg,#eceff3 0 8px,#e3e7ed 8px 16px);
+    border:1px dashed #b9c1cd;border-radius:8px;display:flex;align-items:center;
+    justify-content:center;text-align:center;padding:16px;font-family:var(--mono);
+    font-size:10.5px;color:#5d6675;line-height:1.45}
+  .L ul{margin:0 0 10px;padding-left:18px}
+  .L li{margin-bottom:6px}
+  .L .tachado{text-decoration:line-through;opacity:.55}
+  .L hr{border:0;border-top:1px solid #e6e9ee;margin:0}
+</style>
+
+<div class="demo-bar">MAQUETA DEMO · producto inventado, sin datos reales · el arnés es lo que se prueba acá</div>
+
+<div class="bar">
+  <div class="grp"><span>Estructura</span>
+    <div class="seg" id="seg-var"></div>
+  </div>
+  <div class="grp"><span>Modo</span>
+    <div class="seg">
+      <button data-modo="maqueta" aria-pressed="true">Maqueta</button>
+      <button data-modo="esqueleto" aria-pressed="false">Esqueleto</button>
+    </div>
+  </div>
+  <div class="grp"><span>Pantalla</span>
+    <div class="seg">
+      <button data-disp="celular" aria-pressed="true">Celular</button>
+      <button data-disp="ancho" aria-pressed="false">Ancho</button>
+    </div>
+  </div>
+  <div class="grp"><span>Marcas</span>
+    <div class="seg">
+      <button data-marcas="on" aria-pressed="true">Ver B1…</button>
+      <button data-marcas="off" aria-pressed="false">Limpio</button>
+    </div>
+  </div>
+  <div class="meta" id="meta"></div>
+</div>
+
+<div class="escena">
+  <aside class="indice">
+    <h3>Índice de bloques</h3>
+    <ol id="indice"></ol>
+  </aside>
+
+  <div class="marco">
+    <div class="pantalla">
+      <div class="url">🔒 <b id="url">demo.mitienda.com</b>/products/demo</div>
+      <div class="scroll" id="scroll"></div>
+    </div>
+  </div>
+
+  <aside class="nota">
+    <h3>Cómo se usa</h3>
+    <p>Cada bloque lleva su marca <code>B1</code>, <code>B2</code>… Tu devolución va por número: <em style="font-style:normal;color:var(--ink)">«B4 fuera, B7 antes de B5»</em>.</p>
+    <p><b>Esqueleto</b> esconde el copy y deja el orden y las proporciones: sirve para decidir estructura sin que el texto te tape.</p>
+    <p><b>Limpio</b> saca las marcas para verla como la ve el comprador.</p>
+    <p>Las zonas rayadas son imágenes por producir — cada una lleva el spec de qué tiene que mostrar.</p>
+  </aside>
+</div>
+
+<script>
+// ===================================================================
+// DATOS — esto es lo único que se reemplaza por oferta.
+// Estructuras tomadas de _staging/landing-xray/arquetipos-y-seis-estructuras
+// ===================================================================
+const ph = (t) => `<div class="ph">${t}</div>`;
+
+const VARIANTES = {
+  E1: {
+    nombre:"E1 · PDP express",
+    pie:"Hasta ~20 USD LATAM · compra impulsiva de celular · 1-2 pantallas",
+    url:"demo.mitienda.com",
+    bloques:[
+      {n:"Barra oferta + timer", q:"Instala escasez antes de que lea nada.",
+       html:`<div style="background:#111;color:#fff;padding:9px;text-align:center;font-size:12.5px;font-weight:600">
+         ⚡ 50% OFF · termina en <span style="font-variant-numeric:tabular-nums">03:41:22</span></div>`},
+
+      {n:"Titular resultado + grid de 6 beneficios", q:"Promesa con plazo. Cada beneficio cierra un dolor en una línea.",
+       html:`<div class="pad" style="background:#fffdf7">
+         <h1 style="font-family:var(--serif)">Tratá 30 pacientes por semana sin improvisar una sola sesión</h1>
+         <p style="color:#555;font-size:14px">150 protocolos listos para imprimir. Los abrís, los usás, el paciente se va con su plan en la mano.</p>
+         ${ph("IMAGEN · mockup de 6 volúmenes<br>sobre tablet, fondo crema, luz suave")}
+         <ul style="margin-top:14px;font-size:14px">
+           <li><b>Sin armar la sesión a las 11 de la noche</b></li>
+           <li><b>Sin buscar ejercicios en Google</b> entre paciente y paciente</li>
+           <li><b>Sin explicar dos veces</b> — el paciente se lleva la hoja</li>
+           <li><b>Sin verte improvisado</b> frente a alguien que paga</li>
+           <li><b>Sin repetir</b> el mismo plan con todos</li>
+           <li><b>Sin empezar de cero</b> cada vez que entra uno nuevo</li>
+         </ul></div>`},
+
+      {n:"Prueba social numérica", q:"Número manual, grande, sin logos. Legitima antes del precio.",
+       html:`<div class="pad" style="background:#f4f2ec;text-align:center">
+         <div style="font-size:30px;font-weight:800;font-variant-numeric:tabular-nums">+2.480</div>
+         <div style="font-size:13px;color:#666">profesionales ya lo están usando</div></div>`},
+
+      {n:"Ancla tachada + precio impulso", q:"El salto 2-10x. Regla presente en 12 de 14 ganadoras.",
+       html:`<div class="pad" style="text-align:center">
+         <div class="tachado" style="font-size:19px">$129.000</div>
+         <div style="font-size:40px;font-weight:800;line-height:1;margin:2px 0 4px">$24.999</div>
+         <div style="font-size:12.5px;color:#a3401f;font-weight:600">Precio de lanzamiento · solo hoy</div></div>`},
+
+      {n:"Regalos valorizados UNO A UNO", q:"Cada regalo con su precio y condicionado a HOY. Nunca en bloque.",
+       html:`<div class="pad" style="background:#fafafa">
+         <h2>Además, hoy te llevás:</h2>
+         ${["Guía de Primera Consulta™ — $18.000","Mini Sistema de Seguimiento™ — $15.000","40 fichas para el paciente — $22.000"]
+           .map(r=>`<div style="display:flex;gap:9px;padding:9px 0;border-bottom:1px solid #ececec;font-size:14px">
+             <span style="color:#1a7f45;font-weight:700">✓</span><span>${r}</span></div>`).join("")}
+         <p style="margin-top:12px;font-size:13px;color:#666">Valor total de los regalos: <b>$55.000</b> — incluidos si comprás hoy.</p></div>`},
+
+      {n:"CTA en primera persona + trust local", q:"El botón habla como el comprador y nombra el producto.",
+       html:`<div class="pad">
+         <button class="cta" style="background:#1a7f45;color:#fff">SÍ, QUIERO MIS 150 PROTOCOLOS</button>
+         <div style="display:flex;gap:14px;justify-content:center;margin-top:12px;font-size:11.5px;color:#666">
+           <span>💳 Mercado Pago</span><span>⚡ Entrega en 1 min</span><span>🔒 Compra segura</span></div></div>`},
+
+      {n:"Cross-sell pre-checkout", q:"La palanca de AOV antes del carrito. Un solo clic.",
+       html:`<div class="pad" style="background:#fff7e8;border-top:1px solid #f0e0bf">
+         <div style="display:flex;gap:11px;align-items:center">
+           ${ph("MINI<br>MOCKUP")}
+           <div style="font-size:13px"><b>Sumá los 40 planes editables</b><br>
+           <span class="tachado">$28.000</span> <b style="color:#a3401f">$7.900</b><br>
+           <label style="font-size:12px;color:#555"><input type="checkbox"> Agregar a mi pedido</label></div>
+         </div></div>`},
+
+      {n:"FAQ corta", q:"3-5 preguntas. Mata la fricción sin abrir debate nuevo.",
+       html:`<div class="pad">
+         <h2>Preguntas</h2>
+         ${["¿Cómo lo recibo?","¿Sirve si recién arranco?","¿Lo puedo imprimir?","¿Puedo dárselo a mis pacientes?"]
+           .map(q=>`<div style="border-bottom:1px solid #ececec;padding:11px 0;font-size:14px;display:flex;justify-content:space-between"><span>${q}</span><span style="color:#999">+</span></div>`).join("")}
+         </div>`}
+    ]
+  },
+
+  E6: {
+    nombre:"E6 · Solved (brasilera)",
+    pie:"Práctica profesional · front + backend de upsells · AOV techo +163%",
+    url:"demo.tutienda.com",
+    bloques:[
+      {n:"Barra trust", q:"Antes del hero: pago seguro, entrega inmediata, garantía.",
+       html:`<div style="background:#0f2f2a;color:#cfe8df;padding:7px;text-align:center;font-size:11px;font-family:var(--mono);letter-spacing:.04em">PAGO SEGURO · ACCESO INMEDIATO · GARANTÍA 7 DÍAS</div>`},
+
+      {n:"Hero «Resolvé X en 5 minutos» + CTA + badges", q:"El nombre ES la promesa cumplida. Participio, nunca gerundio.",
+       html:`<div class="pad" style="background:linear-gradient(#f2f8f5,#fff);text-align:center">
+         <div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:#1a7f45;margin-bottom:8px">KINESIOLOGÍA RESUELTA™</div>
+         <h1>Organizá un año entero de tratamientos en apenas 5 minutos</h1>
+         <p style="color:#555;font-size:14px">6 volúmenes · 360+ páginas · listo para usar con el paciente</p>
+         ${ph("HERO · los 6 volúmenes abiertos en abanico,<br>fondo verde salvia, cenital")}
+         <button class="cta" style="background:#1a7f45;color:#fff;margin-top:14px">QUIERO MI SISTEMA COMPLETO</button></div>`},
+
+      {n:"Stats", q:"3-4 números de completitud: volúmenes, páginas, protocolos.",
+       html:`<div style="display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:16px 0;background:#0f2f2a;color:#fff">
+         ${[["6","volúmenes"],["360+","páginas"],["150","protocolos"]].map(s=>
+           `<div><div style="font-size:23px;font-weight:800;font-variant-numeric:tabular-nums">${s[0]}</div>
+            <div style="font-size:10.5px;opacity:.72">${s[1]}</div></div>`).join("")}</div>`},
+
+      {n:"ANTES ✕5 / CON ✓5", q:"Contraste de identidad: de abrumado a profesional. No de features.",
+       html:`<div class="pad"><h2>El cambio real</h2>
+         <div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;font-size:12.5px">
+           <div style="background:#fdf1f0;border-radius:9px;padding:12px">
+             <b style="color:#a12a1f">ANTES</b>
+             ${["Armás cada sesión de cero","Buscás en Google a las 23h","Repetís el mismo plan","Improvisás si preguntan","Trabajás gratis después de hora"].map(x=>`<div style="margin-top:7px">✕ ${x}</div>`).join("")}
+           </div>
+           <div style="background:#eef8f2;border-radius:9px;padding:12px">
+             <b style="color:#1a7f45">CON EL SISTEMA</b>
+             ${["Abrís el volumen que toca","Cerrás la agenda a las 19h","Cada paciente, su protocolo","Respondés con respaldo","Cobrás lo que vale tu hora"].map(x=>`<div style="margin-top:7px">✓ ${x}</div>`).join("")}
+           </div></div></div>`},
+
+      {n:"Escenas espejo BAUTIZADAS", q:"Cada dolor con nombre propio: «El Pánico de la Hoja en Blanco».",
+       html:`<div class="pad" style="background:#faf9f6">
+         ${[["El Pánico de la Hoja en Blanco","Entra un paciente nuevo y no sabés por dónde empezar."],
+            ["La Consulta de las 23:04","Armando el plan de mañana cuando ya deberías estar durmiendo."],
+            ["El Silencio Incómodo","Te preguntan «¿y esto para qué?» y dudás medio segundo."]].map(e=>
+           `<div style="border-left:3px solid #1a7f45;padding:3px 0 3px 11px;margin-bottom:14px">
+             <b style="font-size:14px">${e[0]}</b><div style="font-size:13px;color:#555;margin-top:2px">${e[1]}</div></div>`).join("")}</div>`},
+
+      {n:"Inventario por VOLÚMENES numerados", q:"El volumen es el argumento. Numerados, con nombre propio.",
+       html:`<div class="pad"><h2>Qué hay adentro</h2>
+         ${[1,2,3,4,5,6].map(i=>`<div style="display:flex;gap:11px;padding:10px 0;border-bottom:1px solid #eee;font-size:13.5px">
+           <span style="font-family:var(--mono);color:#1a7f45;font-weight:700">0${i}</span>
+           <span><b>Volumen ${i}</b> — 25 protocolos + fichas de entrega</span></div>`).join("")}</div>`},
+
+      {n:"Preview visual", q:"Que vea páginas reales. Mata el «¿y qué me llega?».",
+       html:`<div class="pad" style="background:#f2f8f5">${ph("CARRUSEL · 4 páginas internas reales<br>en tablet + impresas sobre escritorio")}</div>`},
+
+      {n:"5 bonos valorizados", q:"Con (TM) y precio propio. Subordinados al front, nunca lo canibalizan.",
+       html:`<div class="pad"><h2>5 regalos incluidos</h2>
+         ${[["Guía de Primera Consulta™","$18.000"],["Mini Sistema de Seguimiento™","$15.000"],["40 fichas de paciente","$22.000"],["Plantillas de derivación","$12.000"],["Checklist de alta","$9.000"]].map(b=>
+           `<div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #eee;font-size:13.5px">
+             <span>✓ ${b[0]}</span><span class="tachado">${b[1]}</span></div>`).join("")}</div>`},
+
+      {n:"Ancla → precio + moneda local", q:"El salto grande recién acá, con todo el valor ya apilado.",
+       html:`<div class="pad" style="background:#0f2f2a;color:#fff;text-align:center">
+         <div style="font-size:13px;opacity:.75">Valor total: <span class="tachado">$205.000</span></div>
+         <div style="font-size:42px;font-weight:800;line-height:1.05;margin:6px 0">$27.900</div>
+         <button class="cta" style="background:#fff;color:#0f2f2a">EMPEZAR AHORA</button></div>`},
+
+      {n:"Garantía NOMBRADA", q:"Con nombre propio y atada al resultado, no a la devolución.",
+       html:`<div class="pad" style="text-align:center">
+         <div style="border:2px solid #1a7f45;border-radius:11px;padding:16px">
+           <b style="font-size:15px">Garantía «Primera Consulta Resuelta»</b>
+           <p style="font-size:13px;color:#555;margin:7px 0 0">Usalo con un paciente. Si no saliste de esa consulta más tranquilo, te devolvemos todo.</p></div></div>`},
+
+      {n:"Testimonios por sub-rol", q:"Etiquetados por especialidad: el lector se busca a sí mismo.",
+       html:`<div class="pad" style="background:#faf9f6">
+         ${[["Kinesióloga deportiva","Dejé de llevarme trabajo a casa."],["Kinesiólogo respiratorio","El paciente se va con la hoja y vuelve."]].map(t=>
+           `<div style="background:#fff;border-radius:9px;padding:13px;margin-bottom:9px;font-size:13px">
+             <div style="color:#e8a90a">★★★★★</div><p style="margin:5px 0">"${t[1]}"</p>
+             <div style="font-family:var(--mono);font-size:10.5px;color:#777">${t[0]}</div></div>`).join("")}</div>`},
+
+      {n:"About", q:"Cara y credencial. Corto: legitima, no protagoniza.",
+       html:`<div class="pad" style="display:flex;gap:12px;align-items:center">
+         ${ph("FOTO<br>retrato")}
+         <p style="font-size:13px;color:#555;margin:0">Armado por un equipo de kinesiólogos en ejercicio, sobre 8 años de consultorio.</p></div>`},
+
+      {n:"FAQ + popup de compra", q:"Cierra objeciones y dispara el popup a la salida.",
+       html:`<div class="pad"><h2>Preguntas</h2>
+         ${["¿Cuándo lo recibo?","¿Sirve para mi especialidad?","¿Se puede imprimir?","¿Hay factura?"].map(q=>
+           `<div style="border-bottom:1px solid #eee;padding:11px 0;font-size:14px;display:flex;justify-content:space-between"><span>${q}</span><span style="color:#999">+</span></div>`).join("")}
+         <div style="margin-top:16px;padding:13px;background:#fff7e8;border-radius:9px;font-family:var(--mono);font-size:10.5px;color:#7a5b1a;text-align:center">
+           ↑ ACÁ ENGANCHA EL BACKEND: U1 → U2 → DS2 → U3 → DS3</div></div>`}
+    ]
+  }
+};
+
+// ===================================================================
+// RENDER
+// ===================================================================
+const $scroll=document.getElementById("scroll"), $indice=document.getElementById("indice"),
+      $meta=document.getElementById("meta"), $url=document.getElementById("url"),
+      $segVar=document.getElementById("seg-var");
+let actual=Object.keys(VARIANTES)[0];   // la primera clave, se llame como se llame
+
+Object.keys(VARIANTES).forEach((k,i)=>{
+  const b=document.createElement("button");
+  b.textContent=VARIANTES[k].nombre; b.dataset.var=k;
+  b.setAttribute("aria-pressed", i===0?"true":"false");
+  b.addEventListener("click",()=>pintar(k));
+  $segVar.appendChild(b);
+});
+
+function pintar(k){
+  actual=k;
+  const v=VARIANTES[k];
+  $segVar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.var===k)));
+  $url.textContent=v.url;
+  $meta.textContent=`${v.bloques.length} bloques · ${v.pie}`;
+
+  $scroll.innerHTML=`<div class="L">`+v.bloques.map((b,i)=>`
+    <section class="b" id="blq-${i}">
+      <span class="b-badge">B${i+1}</span>
+      <div class="b-cuerpo">${b.html}</div>
+      <div class="b-hueso"><h4>B${i+1} · ${b.n}</h4><p>${b.q}</p></div>
+    </section>`).join("")+`</div>`;
+
+  $indice.innerHTML=v.bloques.map((b,i)=>`
+    <li><button data-ir="${i}"><em>B${i+1}</em><span>${b.n}</span></button></li>`).join("");
+  $indice.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+    const i=+b.dataset.ir, el=document.getElementById("blq-"+i);
+    el.scrollIntoView({block:"start"});
+    document.querySelectorAll(".b").forEach(x=>x.classList.remove("activo"));
+    el.classList.add("activo");
+    $indice.querySelectorAll("button").forEach(x=>x.setAttribute("aria-current",String(x===b)));
+  }));
+}
+
+document.querySelectorAll(".seg button[data-modo],.seg button[data-disp],.seg button[data-marcas]")
+  .forEach(btn=>btn.addEventListener("click",()=>{
+    const key=Object.keys(btn.dataset)[0];
+    document.body.dataset[key]=btn.dataset[key];
+    btn.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));
+  }));
+
+document.body.dataset.modo="maqueta";
+document.body.dataset.disp="celular";
+document.body.dataset.marcas="on";
+pintar(Object.keys(VARIANTES)[0]);   // no depende de que las claves se llamen E1/E2/E3
+</script>

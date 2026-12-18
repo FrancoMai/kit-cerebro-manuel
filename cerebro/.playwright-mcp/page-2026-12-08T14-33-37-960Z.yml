@@ -1,0 +1,85 @@
+- generic [active] [ref=f100e1]:
+  - generic [ref=f100e3]:
+    - heading "30 Noites de Paz com Deus" [level=1] [ref=f100e6]
+    - paragraph [ref=f100e7]: Solte a ansiedade e durma em paz com Deus em 30 noites, com 10 minutos de oração, salmo e respiração antes de deitar
+    - img "Livro 30 Noites de Paz com Deus" [ref=f100e8]
+  - generic [ref=f100e10]:
+    - heading "Você deita, fecha os olhos… e a cabeça não para" [level=2] [ref=f100e11]
+    - generic [ref=f100e12]: Quase três da manhã e você olha o relógio de novo, com o coração acelerado e o dia seguinte pesando.
+    - generic [ref=f100e15]: Você ora, mas em dois minutos a mente já foi para as contas, os filhos e o trabalho.
+    - generic [ref=f100e18]: Acorda cansada, sem forças, e passa o dia esperando que a próxima noite seja diferente.
+    - generic [ref=f100e21]: "Vem a culpa: \"eu oro e não durmo… será que me falta fé?\""
+    - generic [ref=f100e24]: Deita preocupada com quem você ama e não consegue entregar nada a Deus antes de dormir.
+  - generic [ref=f100e28]:
+    - img "Livro e 3 bônus com 75% de desconto" [ref=f100e29]
+    - paragraph [ref=f100e30]: A ansiedade da noite não é falta de fé. O seu corpo também precisa aprender a descansar.
+  - generic [ref=f100e32]:
+    - heading "Deitar em paz e dormir a noite inteira nos braços de Deus" [level=2] [ref=f100e33]
+    - generic [ref=f100e34]: Você apaga a luz tranquila, com o coração leve, porque já entregou o dia nas mãos de Deus.
+    - generic [ref=f100e37]: A mente desacelera em minutos e você pega no sono sem ficar rolando na cama.
+    - generic [ref=f100e40]: Se acordar de madrugada, você sabe o que fazer e volta a dormir em paz.
+    - generic [ref=f100e43]: Acorda descansada, com disposição para cuidar da sua casa e de quem você ama.
+    - generic [ref=f100e46]: "A culpa vai embora: você sente a sua fé mais firme e a presença de Deus todas as noites."
+  - generic [ref=f100e49]:
+    - generic [ref=f100e50]:
+      - heading "Por dentro do livro" [level=2] [ref=f100e51]
+      - paragraph [ref=f100e52]: "Uma noite de cada vez, em 4 semanas: Soltar, Confiar, Descansar e Permanecer."
+    - generic [ref=f100e55]:
+      - 'img "Página do livro: Semana 1: Soltar" [ref=f100e56]'
+      - 'img "Página do livro: Noite guiada" [ref=f100e57]'
+      - 'img "Página do livro: Semana 2: Confiar" [ref=f100e58]'
+      - 'img "Página do livro: Semana 3: Descansar" [ref=f100e59]'
+      - 'img "Página do livro: Respiração para dormir" [ref=f100e60]'
+      - 'img "Página do livro: Semana 4: Permanecer" [ref=f100e61]'
+  - generic [ref=f100e70]:
+    - heading "30 Noites de Paz com Deus" [level=2] [ref=f100e73]
+    - paragraph [ref=f100e74]: "10 minutos por noite: respire, leia o salmo, ore e ouça o áudio deitada."
+    - img "Livro 30 Noites de Paz com Deus" [ref=f100e75]
+    - list [ref=f100e76]:
+      - listitem [ref=f100e77]: ✓ Livro 30 Noites de Paz com Deus (Método Noites de Paz)
+      - listitem [ref=f100e78]: "✓ Bônus 1: Oração SOS de 3 Minutos para a Madrugada"
+      - listitem [ref=f100e79]: "✓ Bônus 2: Áudios Longos para Dormir"
+      - listitem [ref=f100e80]: "✓ Bônus 3: Diário de Oração de 30 Noites"
+    - generic [ref=f100e81]:
+      - generic [ref=f100e82]: US$ 74
+      - generic [ref=f100e83]: US$ 18.50
+      - generic [ref=f100e84]: "-75%"
+    - generic [ref=f100e85]:
+      - generic [ref=f100e86]: A OFERTA TERMINA EM
+      - text: 14:56
+    - link "QUERO MINHAS 30 NOITES DE PAZ" [ref=f100e87] [cursor=pointer]:
+      - /url: /checkout
+    - paragraph [ref=f100e88]: Acesso imediato no seu e-mail · Pagamento seguro
+  - generic [ref=f100e90]:
+    - generic [ref=f100e91]:
+      - generic [ref=f100e94]: "7"
+      - generic [ref=f100e95]: DIAS
+    - heading "Garantia incondicional de 7 dias" [level=2] [ref=f100e96]
+    - paragraph [ref=f100e97]: Faça as primeiras noites com calma. Se em 7 dias você sentir que não é para você, devolvemos 100% do seu dinheiro, sem perguntas.
+  - generic [ref=f100e99]:
+    - heading "Você também recebe de presente" [level=2] [ref=f100e100]
+    - paragraph [ref=f100e101]: 3 bônus para as noites mais difíceis
+    - generic [ref=f100e102]:
+      - img "Oração SOS de 3 Minutos para a Madrugada" [ref=f100e103]
+      - heading "Oração SOS de 3 Minutos para a Madrugada" [level=3] [ref=f100e104]
+      - paragraph [ref=f100e105]: Para quando você acorda às 3h com a cabeça a mil e quer voltar a dormir em paz.
+      - generic [ref=f100e106]:
+        - text: R$ 47,00
+        - emphasis [ref=f100e107]: GRÁTIS
+    - generic [ref=f100e108]:
+      - img "Áudios Longos para Dormir" [ref=f100e109]
+      - heading "Áudios Longos para Dormir" [level=3] [ref=f100e110]
+      - paragraph [ref=f100e111]: 5 áudios de 30 a 45 minutos de salmos e oração para deixar tocando a noite toda.
+      - generic [ref=f100e112]:
+        - text: R$ 97,00
+        - emphasis [ref=f100e113]: GRÁTIS
+    - generic [ref=f100e114]:
+      - img "Diário de Oração de 30 Noites" [ref=f100e115]
+      - heading "Diário de Oração de 30 Noites" [level=3] [ref=f100e116]
+      - paragraph [ref=f100e117]: Uma página por noite para entregar o que pesa e ver a paz chegando.
+      - generic [ref=f100e118]:
+        - text: R$ 37,00
+        - emphasis [ref=f100e119]: GRÁTIS
+    - link "QUERO MINHAS 30 NOITES DE PAZ" [ref=f100e120] [cursor=pointer]:
+      - /url: /checkout
+  - contentinfo [ref=f100e121]: 30 Noites de Paz com Deus

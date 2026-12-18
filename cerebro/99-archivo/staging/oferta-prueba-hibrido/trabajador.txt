@@ -1,0 +1,6 @@
+﻿sesion=a43ee5e1-9576-4586-85b5-729763e0b4b3
+id=a43ee5e1
+nombre=trab-oferta-prueba-hibrido
+desde=2026-12-02 09:47
+pedido=~\cerebro\_staging\oferta-prueba-hibrido\pedido-trabajador.md
+retomado=2026-12-02 09:49 id=a43ee5e1

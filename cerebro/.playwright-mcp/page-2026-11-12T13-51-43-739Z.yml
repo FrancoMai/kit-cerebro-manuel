@@ -1,0 +1,97 @@
+- generic [active] [ref=e1]:
+  - button [aria-hidden] [ref=e2]: carrito
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Bezpieczna kasa
+      - generic [ref=e15]:
+        - strong [ref=e16]: 6 osób
+        - text: kupuje w tej chwili
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - heading "Dane osobowe" [level=3] [ref=e24]
+            - generic [ref=e27]:
+              - generic [ref=e28]:
+                - generic [ref=e29]: E-mail *
+                - textbox "E-mail *" [ref=e30]
+              - generic [ref=e31]:
+                - generic [ref=e32]:
+                  - generic [ref=e33]: Imię *
+                  - textbox "Twoje imię *" [ref=e34]
+                - generic [ref=e35]:
+                  - generic [ref=e36]: Nazwisko *
+                  - textbox "Twoje nazwisko *" [ref=e37]
+          - generic [ref=e38]:
+            - heading "Metoda płatności" [level=3] [ref=e39]
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - generic [ref=e44] [cursor=pointer]:
+                  - radio "Karta i inne metody płatności Visa Mastercard Amex" [checked] [ref=e46]
+                  - generic [ref=e49]: Karta i inne metody płatności
+                  - generic [ref=e50]:
+                    - img "Visa" [ref=e51]
+                    - img "Mastercard" [ref=e52]
+                    - img "Amex" [ref=e53]
+                - generic [ref=e59]:
+                  - iframe [ref=e60]
+                  - status
+              - generic [ref=e62]:
+                - generic [ref=e63] [cursor=pointer]:
+                  - radio "BLIK" [ref=e65]
+                  - generic [ref=e67]: BLIK
+                - generic [ref=e77]:
+                  - generic [ref=e78]: Kod BLIK (6 cyfr)
+                  - textbox "Kod BLIK (6 cyfr)" [ref=e79]:
+                    - /placeholder: "000000"
+                  - paragraph [ref=e80]: Wygeneruj kod BLIK w aplikacji swojego banku i wpisz go tutaj.
+          - button "Zapłać 59 zł" [ref=e82]
+          - generic [ref=e83]: Bezpieczna płatność
+        - generic [ref=e88]:
+          - generic [ref=e90]:
+            - paragraph [ref=e91]: ⚡ Dodaj do zamówienia
+            - generic [ref=e92]: Oferta wygasa za 11:51
+            - generic [ref=e97]:
+              - generic [ref=e98]: "-75%"
+              - generic [ref=e99]:
+                - paragraph [ref=e100]: Śniadania i przekąski – 20 przepisów
+                - generic [ref=e101]:
+                  - generic [ref=e102]: 76 zł
+                  - generic [ref=e103]: +19 zł
+                - generic [ref=e104]: Ebook z 20 prostymi przepisami na śniadania i przekąski między posiłkami. Gotowe w kilka minut, bez smażenia.
+                - button "+ Dodaj do zakupu" [ref=e105] [cursor=pointer]
+          - generic [ref=e106]:
+            - heading "Podsumowanie zamówienia" [level=3] [ref=e108]
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - img "Kuchnia dla Wątroby po 40-tce" [ref=e112]
+                  - generic [ref=e113]:
+                    - paragraph [ref=e114]: Kuchnia dla Wątroby po 40-tce
+                    - generic [ref=e115]: 🎁 +3 darmowych bonusów
+                  - generic [ref=e116]: 59 zł
+                - generic [ref=e117]:
+                  - generic [ref=e118]:
+                    - generic [ref=e119]: "Bonus #1: Lista zakupów na 7 dni"
+                    - generic [ref=e120]: 39,68 zł
+                    - generic [ref=e121]: GRATIS
+                  - generic [ref=e122]:
+                    - generic [ref=e123]: "Bonus #2: Zamienniki: zamiast tego – gotuj to"
+                    - generic [ref=e124]: 27,77 zł
+                    - generic [ref=e125]: GRATIS
+                  - generic [ref=e126]:
+                    - generic [ref=e127]: "Bonus #3: Lunchbox do pracy – 10 pomysłów"
+                    - generic [ref=e128]: 23,81 zł
+                    - generic [ref=e129]: GRATIS
+              - generic [ref=e130]:
+                - generic [ref=e131]: Cena całkowita
+                - generic [ref=e132]:
+                  - generic [ref=e133]: 327,26 zł
+                  - text: 59 zł
+              - paragraph [ref=e134]: Oszczędzasz 268,26 zł
+            - generic [ref=e135]: Bezpieczna płatność
+      - generic [ref=e140]:
+        - link "Polityka prywatności" [ref=e141] [cursor=pointer]:
+          - /url: https://impultienda.ar/privacidad?lang=pl
+        - link "Regulamin" [ref=e142] [cursor=pointer]:
+          - /url: https://impultienda.ar/terminos?lang=pl

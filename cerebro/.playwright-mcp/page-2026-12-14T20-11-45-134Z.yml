@@ -1,0 +1,58 @@
+- generic [active] [ref=f10e1]:
+  - navigation [ref=f10e2]:
+    - generic [ref=f10e38]:
+      - generic [ref=f10e39]: ▲
+      - text: Torre de control
+    - button "Inicio 2" [ref=f10e40] [cursor=pointer]:
+      - text: Inicio
+      - generic [ref=f10e43]: "2"
+    - button "Ventas" [ref=f10e44] [cursor=pointer]
+    - button "Paises" [ref=f10e47] [cursor=pointer]
+    - button "Ideas" [ref=f10e50] [cursor=pointer]
+    - button "Campanas" [ref=f10e53] [cursor=pointer]
+    - button "Globo" [ref=f10e56] [cursor=pointer]
+    - button "Chats" [ref=f10e59] [cursor=pointer]
+    - generic [ref=f10e62]: Todo pasa por ClaudeLos botones le avisan; Claude decide con las reglas del cerebro.
+  - main [ref=f10e28]:
+    - generic [ref=f10e29]:
+      - heading "Inicio" [level=1] [ref=f10e63]
+      - generic [ref=f10e31]: al dia 17:11
+    - generic [ref=f10e64]:
+      - generic [ref=f10e65]:
+        - generic [ref=f10e66]:
+          - generic [ref=f10e67]: Ganancia del mes
+          - generic [ref=f10e68]: 4.092 USD
+          - generic [ref=f10e69]: 631 ventas · ROAS real 1,32
+          - group [ref=f10e70]:
+            - generic "Como se calcula" [ref=f10e71] [cursor=pointer]
+        - generic [ref=f10e72]:
+          - generic [ref=f10e73]: Ofertas ganadoras
+          - generic [ref=f10e74]: "3"
+          - generic [ref=f10e75]: Sabiduria Oculta · Biblia Etiope de 88 libros · Pesebre de Navidad a Crochet
+        - generic [ref=f10e76]:
+          - generic [ref=f10e77]: Campanas gastando
+          - generic [ref=f10e78]: "92"
+          - generic [ref=f10e79]: Hoy 899 USD de 1.921 USD
+      - heading "Solo vos podes hacer esto 2" [level=2] [ref=f10e80]:
+        - text: Solo vos podes hacer esto
+        - generic [ref=f10e81]: "2"
+      - generic [ref=f10e82]:
+        - generic [ref=f10e83]:
+          - 'heading "Impultienda no deja clonar: faltan tokens, espacio del plan o aceptar la declaracion de derechos" [level=3] [ref=f10e84]'
+          - generic [ref=f10e85]: "Que tenes que hacer: Pagar el plan / cargar tokens de clonado y aceptar la declaracion de derechos en el panel de Impultienda"
+          - group [ref=f10e86]:
+            - generic "Frena 10 ofertas y 12 chats" [ref=f10e87] [cursor=pointer]
+          - textbox "Nota para Claude (opcional)" [ref=f10e88]
+          - 'button "Ya lo solucione: retomar todo" [ref=f10e89] [cursor=pointer]'
+        - generic [ref=f10e90]:
+          - 'heading "Meta: hay que compartir el pixel <ID> con CP CEREBRO 2" [level=3] [ref=f10e91]'
+          - generic [ref=f10e92]: "Que tenes que hacer: En Business Manager: Origenes de datos > Pixeles > <ID> > Asignar cuentas publicitarias > CP CEREBRO 2"
+          - group [ref=f10e93]:
+            - generic "Frena 1 ofertas y 4 chats" [ref=f10e94] [cursor=pointer]
+          - textbox "Nota para Claude (opcional)" [ref=f10e95]
+          - 'button "Ya lo solucione: retomar todo" [ref=f10e96] [cursor=pointer]'
+      - generic [ref=f10e97]: "Aca solo aparece lo que necesita 100% de vos: plata fuera del presupuesto, marca, algo irreversible o un login tuyo. Si el mismo problema frena varios chats u ofertas, va en una sola tarjeta."
+      - heading "Pedile algo a Claude" [level=2] [ref=f10e98]
+      - generic [ref=f10e99]:
+        - textbox "Una orden, una idea o una pregunta. Claude la hace con las reglas del cerebro." [ref=f10e100]
+        - button "Mandar a Claude" [ref=f10e102] [cursor=pointer]

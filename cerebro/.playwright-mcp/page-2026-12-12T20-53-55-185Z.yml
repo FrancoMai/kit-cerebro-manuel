@@ -1,0 +1,132 @@
+- generic [active] [ref=f810e1]:
+  - generic [ref=f810e2]:
+    - generic [ref=f810e3]:
+      - generic [ref=f810e4]: Checkout Seguro
+      - generic [ref=f810e9]: 2 lidí právě nakupuje
+    - generic [ref=f810e20]:
+      - generic [ref=f810e21]:
+        - heading "Datos personales" [level=3] [ref=f810e22]
+        - generic [ref=f810e25]:
+          - generic [ref=f810e26]:
+            - generic [ref=f810e27]: Correo electrónico *
+            - textbox "Correo electrónico *" [ref=f810e28]
+            - paragraph [ref=f810e29]: Aquí recibirás tu producto inmediatamente después de la compra
+          - generic [ref=f810e30]:
+            - generic [ref=f810e31]:
+              - generic [ref=f810e32]: Nombre *
+              - textbox "Tu nombre *" [ref=f810e33]
+            - generic [ref=f810e34]:
+              - generic [ref=f810e35]: Apellido *
+              - textbox "Tu apellido *" [ref=f810e36]
+      - generic [ref=f810e38]:
+        - paragraph [ref=f810e39]: ⚡ Sumá a tu compra
+        - generic [ref=f810e40]: La oferta expira en 12:19
+        - generic [ref=f810e44]:
+          - generic [ref=f810e45]:
+            - generic [ref=f810e46]: "-75%"
+            - generic [ref=f810e47]:
+              - paragraph [ref=f810e48]: 🔥 Prodloužená speciální nabídka 2x1! Kniha moudrosti 3 a 4
+              - generic [ref=f810e49]:
+                - generic [ref=f810e50]: US$ 15.60
+                - generic [ref=f810e51]: +US$ 3.90
+              - generic [ref=f810e52]: "Cesta tady nekončí: svazky III a IV vezmou poznání ještě hlouběji, za cenu jednoho. ✓ III · Enochovo dědictví ✓ IV · Pravda ✓ 2 knihy za cenu 1, ihned ve tvém e-mailu"
+              - button "Přidat do objednávky" [ref=f810e53] [cursor=pointer]
+          - generic [ref=f810e54]:
+            - generic [ref=f810e55]: "-75%"
+            - generic [ref=f810e56]:
+              - paragraph [ref=f810e57]: Tajemství hojné, jasné a šťastné mysli
+              - generic [ref=f810e58]:
+                - generic [ref=f810e59]: US$ 19.60
+                - generic [ref=f810e60]: +US$ 4.90
+              - generic [ref=f810e61]: Pokud se tvá mysl nikdy nezastaví, tento průvodce ti pomůže každý den znovu najít klid a jasnost. ✓ Jednoduchá cvičení na zklidnění myšlenek ✓ Návyky pro jasnou a klidnou mysl ✓ Stačí pár minut denně
+              - button "Přidat do objednávky" [ref=f810e62] [cursor=pointer]
+          - generic [ref=f810e63]:
+            - generic [ref=f810e64]: "-75%"
+            - generic [ref=f810e65]:
+              - paragraph [ref=f810e66]: Jednoduchý průvodce vědomým stravováním
+              - generic [ref=f810e67]:
+                - generic [ref=f810e68]: US$ 21.60
+                - generic [ref=f810e69]: +US$ 5.40
+              - generic [ref=f810e70]: "Jídlo ve spěchu a bez pozornosti zatěžuje náladu: tento průvodce tě naučí jíst vědomě. ✓ Jak poznat skutečný hlad ✓ Klidnější a vědomější jídla ✓ Jednoduché nápady na každý den"
+              - button "Přidat do objednávky" [ref=f810e71] [cursor=pointer]
+          - generic [ref=f810e72]:
+            - generic [ref=f810e73]: "-75%"
+            - generic [ref=f810e74]:
+              - paragraph [ref=f810e75]: Tracker návyků + Deník vděčnosti a manifestace
+              - generic [ref=f810e76]:
+                - generic [ref=f810e77]: US$ 23.60
+                - generic [ref=f810e78]: +US$ 5.90
+              - generic [ref=f810e79]: "Dobré úmysly bez metody dlouho nevydrží: tracker a deník ti pomohou je dodržet každý den. ✓ Tracker návyků připravený k použití ✓ Deník vděčnosti a manifestace ✓ Svůj pokrok vidíš den za dnem"
+              - button "Přidat do objednávky" [ref=f810e80] [cursor=pointer]
+          - generic [ref=f810e81]:
+            - generic [ref=f810e82]: "-75%"
+            - generic [ref=f810e83]:
+              - paragraph [ref=f810e84]: Jednoduchý průvodce, jak se zbavit viny a pocitu nedostatku
+              - generic [ref=f810e85]:
+                - generic [ref=f810e86]: US$ 27.60
+                - generic [ref=f810e87]: +US$ 6.90
+              - generic [ref=f810e88]: Jednoduchý a praktický průvodce, jak pustit vinu a pocit nedostatku a znovu najít klid sám v sobě. ✓ Jak rozpoznat vinu, která tě vyčerpává ✓ Jednoduchá cvičení pro vnitřní klid ✓ Stačí pár minut denně
+              - button "Přidat do objednávky" [ref=f810e89] [cursor=pointer]
+        - checkbox "Agregar todas las ofertas a mi compra" [ref=f810e90] [cursor=pointer]
+      - generic [ref=f810e93]:
+        - heading "Método de pago" [level=3] [ref=f810e94]
+        - generic [ref=f810e100]:
+          - generic [ref=f810e101]:
+            - button "Google Pay" [ref=f810e102] [cursor=pointer]
+            - generic [ref=f810e103]: o pagá con tarjeta
+          - iframe [ref=f810e110]:
+            - /baseURI: <URL>
+            - radiogroup "Métodos de pago" [ref=f814e7]:
+              - radio "Tarjeta" [checked] [ref=f814e10] [cursor=pointer]
+      - generic [ref=f810e111]:
+        - button "Zaplatit 379 Kč" [ref=f810e112]
+        - iframe [ref=f810e115]:
+          - /baseURI: <URL>
+          - generic [ref=f816e5]:
+            - paragraph [ref=f816e6]:
+              - text: Al continuar, aceptas los
+              - link "Términos de servicio para compradores" [ref=f816e7] [cursor=pointer]:
+                - /url: <URL>
+              - text: y la
+              - link "Política de privacidad" [ref=f816e8] [cursor=pointer]:
+                - /url: <URL>
+              - text: de Whop.
+            - link "Con la tecnología de Whop" [ref=f816e9] [cursor=pointer]:
+              - /url: <URL>
+              - generic [ref=f816e10]:
+                - text: Con la tecnología de
+                - generic [ref=f816e11]: Whop
+      - generic [ref=f810e116]:
+        - button "Resumen del pedido US$ 19.99" [ref=f810e117]:
+          - generic [ref=f810e118]: Resumen del pedido
+          - generic [ref=f810e121]: US$ 19.99
+        - generic [ref=f810e122]:
+          - generic [ref=f810e123]:
+            - generic [ref=f810e124]:
+              - 'img "Kniha moudrosti 1 a 2: Klíče k novému lidskému bytí" [ref=f810e125]'
+              - generic [ref=f810e126]:
+                - paragraph [ref=f810e127]: "Kniha moudrosti 1 a 2: Klíče k novému lidskému bytí"
+                - generic [ref=f810e128]: 🎁 +2 bonos gratis
+              - generic [ref=f810e129]: US$ 19.99
+            - generic [ref=f810e130]:
+              - generic [ref=f810e131]:
+                - generic [ref=f810e132]: "Bono #1: 🎁 Minikurz dechu a přítomnosti"
+                - generic [ref=f810e133]: GRATIS
+              - generic [ref=f810e134]:
+                - generic [ref=f810e135]: "Bono #2: 🎁 Frekvence 963 Hz"
+                - generic [ref=f810e136]: GRATIS
+          - generic [ref=f810e137]:
+            - generic [ref=f810e138]: Precio total
+            - generic [ref=f810e139]:
+              - generic [ref=f810e140]: US$ 120
+              - text: US$ 19.99
+          - paragraph [ref=f810e141]: Ahorrás US$ 100.01
+      - generic [ref=f810e143]:
+        - generic [ref=f810e144]: Pago seguro
+        - generic [ref=f810e147]: Garantía 7 días
+  - dialog [aria-hidden]:
+    - iframe [ref=f810e150]:
+      - /baseURI: <URL><JWT>
+      - generic [ref=f819e1]:
+        - dialog [aria-hidden]:
+          - button [disabled]: ×

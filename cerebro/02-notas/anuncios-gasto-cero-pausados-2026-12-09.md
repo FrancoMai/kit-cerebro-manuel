@@ -1,0 +1,286 @@
+---
+type: nota
+created: 2026-12-09
+tags: [meta-ads]
+status: activo
+moc: moc-meta-ads
+source: "Graph API en vivo 2026-12-09, orden de Franco"
+---
+
+# Anuncios con gasto historico 0 pausados (2026-12-09)
+
+## Punto clave
+Orden de Franco 09/12: pausar todo anuncio prendido o programado con gasto 0 en el maximo historico (CP CEREBRO y CP CEREBRO 2) para bajar de 269 anuncios vivos en la pagina (tope 250). Se pauso a nivel ANUNCIO; campanas y conjuntos quedan como estaban. Para revertir: status ACTIVE en los IDs de abajo.
+
+## CP CEREBRO: campanas con gasto 0 historico (28)
+
+- Japón La Mente Estoica - 10/12/26 (<ID>)
+- Brasil 30 Noches de Paz con Dios - 09/12/26 (<ID>)
+- Idioma Rumano S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Idioma Frances S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Idioma Espanol S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Dinamarca S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Taiwan-HK S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Eslovaquia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Letonia Sabiduria Oculta - 09/12/26 (<ID>)
+- Chequia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Portugal S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Bulgaria S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Hungria S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Grecia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- India S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Francia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Ucrania S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Israel S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Corea del Sur S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Croacia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Estonia Sabiduria Oculta - 09/12/26 (<ID>)
+- Rumania S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Idioma Portugues BR S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Serbia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Suecia S/O - RENOVACIONES - 09/12/26 (<ID>)
+- Lituania Sabiduria Oculta - 09/12/26 (<ID>)
+- Chipre Sabiduria Oculta - 09/12/26 (<ID>)
+- Japón S/O - RENOVACIONES - 09/12/26 (<ID>)
+
+## CP CEREBRO: anuncios pausados (211)
+
+- Brasil 30 Noches de Paz con Dios - 09/12/26 / PS - V3 Rezar e nao dormir falta de fe - 30 Noites de Paz com Deus | 09-12 (<ID>)
+- Brasil 30 Noches de Paz con Dios - 09/12/26 / PS - V2 Qual salmo ler - 30 Noites de Paz com Deus | 09-12 (<ID>)
+- Brasil 30 Noches de Paz con Dios - 09/12/26 / PS - V1 Tres coisas as 3h da manha - 30 Noites de Paz com Deus | 09-12 (<ID>)
+- Idioma Espanol S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o idioma espanol 09/12/26 - video fix (<ID>)
+- Idioma Espanol S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o idioma espanol 09/12/26 - video fix (<ID>)
+- Idioma Espanol S/O - RENOVACIONES - 09/12/26 / PS - renov RENOV-1 s/o idioma espanol 09/12/26 - video fix (<ID>)
+- Idioma Espanol S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o idioma espanol 09/12/26 - video fix (<ID>)
+- Idioma Espanol S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o idioma espanol 09/12/26 - video fix (<ID>)
+- Suecia S/O - 26/11/26 / PS - renov POV2-1 s/o suecia 09/12/26 - EN ORIGINAL (<ID>)
+- Suecia S/O - 26/11/26 / PS - renov POV2-3 s/o suecia 09/12/26 - EN ORIGINAL (<ID>)
+- Japon S/O - 25/11/26 / PS - renov 2 読んだら人生が変わる本 - Japon Sabiduria Oculta 09/12/26 - EN ORIGINAL (<ID>)
+- Japon S/O - 25/11/26 / PS - renov 3 読み出したら止まらない本 - Japon Sabiduria Oculta 09/12/26 - EN ORIGINAL (<ID>)
+- Japon S/O - 25/11/26 / PS - renov 1 一生に一度は読むべき本 - Japon Sabiduria Oculta 09/12/26 - EN ORIGINAL (<ID>)
+- Japon S/O - 25/11/26 / PS - renov 4 死ぬまでに読むべき本 - Japon Sabiduria Oculta 09/12/26 - EN ORIGINAL (<ID>)
+- Japon S/O - 25/11/26 / PS - renov 5 自分を変えたい時に読む本 - Japon Sabiduria Oculta 09/12/26 - EN ORIGINAL (<ID>)
+- Suecia S/O - 26/11/26 / PS - renov POV2-4 s/o suecia 09/12/26 - EN ORIGINAL (<ID>)
+- Suecia S/O - 26/11/26 / PS - renov RENOV-1 s/o suecia 09/12/26 - EN ORIGINAL (<ID>)
+- (reintento) <ID>
+- Serbia S/O - 28/11/26 / PS - POV2-1 s/o serbia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Serbia S/O - 28/11/26 / PS - POV2-4 s/o serbia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Serbia S/O - 28/11/26 / PS - POV2-2 s/o serbia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Corea del Sur 01/12/26 / PS - POV2-3 renov KR - Corea del Sur S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Portugues BR - Sabiduria Oculta 30/11/26 / PS - renov 1 POV2-1 IDIOMA PT-BR - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Portugues BR - Sabiduria Oculta 30/11/26 / PS - renov 2 POV2-4 IDIOMA PT-BR - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Portugues BR - Sabiduria Oculta 30/11/26 / PS - renov 3 POV2-2 IDIOMA PT-BR - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Portugues BR - Sabiduria Oculta 30/11/26 / PS - renov 4 POV2-3 IDIOMA PT-BR - 09/12/26 - EN ORIGINAL (<ID>)
+- Serbia S/O - 28/11/26 / PS - IT-4 s/o serbia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Serbia S/O - 28/11/26 / PS - POV2-3 s/o serbia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Hungaro S/O - 28/11/26 / PS - renov 5 IT-4 - Idioma Hungaro S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Hungaro S/O - 28/11/26 / PS - renov 2 POV2-4 - Idioma Hungaro S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Croacia 01/12/26 / PS - POV2-1 s/o croacia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Croacia 01/12/26 / PS - POV2-4 s/o croacia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Croacia 01/12/26 / PS - POV2-2 s/o croacia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Portugues BR - Sabiduria Oculta 30/11/26 / PS - renov 5 IT-4 IDIOMA PT-BR - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Hungaro S/O - 28/11/26 / PS - renov 3 POV2-2 - Idioma Hungaro S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Corea del Sur 01/12/26 / PS - POV2-4 renov KR - Corea del Sur S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Corea del Sur 01/12/26 / PS - IT-4 renov KR - Corea del Sur S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Hungaro S/O - 28/11/26 / PS - renov 4 POV2-3 - Idioma Hungaro S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Israel S/O - 27/11/26 / PS - POV2-1 renov IL - Israel S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Corea del Sur 01/12/26 / PS - POV2-1 renov KR - Corea del Sur S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Israel S/O - 27/11/26 / PS - POV2-2 renov IL - Israel S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Croacia 01/12/26 / PS - POV2-3 s/o croacia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Croacia 01/12/26 / PS - IT-4 s/o croacia renov 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Ucrania 01/12/26 / PS - POV2-1 renov UA - Ucrania S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Corea del Sur 01/12/26 / PS - POV2-2 renov KR - Corea del Sur S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Ucrania 01/12/26 / PS - POV2-3 renov UA - Ucrania S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Israel S/O - 27/11/26 / PS - POV2-4 renov IL - Israel S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Ucrania 01/12/26 / PS - POV2-4 renov UA - Ucrania S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Israel S/O - 27/11/26 / PS - POV2-3 renov IL - Israel S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Israel S/O - 27/11/26 / PS - IT-4 renov IL - Israel S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Ucrania 01/12/26 / PS - IT-4 renov UA - Ucrania S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Ucrania 01/12/26 / PS - POV2-2 renov UA - Ucrania S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Francia S/O - 25/11/26 / PS - renov POV2-1 s/o francia 09/12/26 - EN ORIGINAL (<ID>)
+- Francia S/O - 25/11/26 / PS - renov POV2-2 s/o francia 09/12/26 - EN ORIGINAL (<ID>)
+- Francia S/O - 25/11/26 / PS - renov POV2-3 s/o francia 09/12/26 - EN ORIGINAL (<ID>)
+- Francia S/O - 25/11/26 / PS - renov POV2-4 s/o francia 09/12/26 - EN ORIGINAL (<ID>)
+- Francia S/O - 25/11/26 / PS - renov RENOV-1 s/o francia 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Checo S/O - 29/11/26 / PS - renov POV2-3 s/o idioma checo 09/12/26 - EN ORIGINAL (<ID>)
+- Idioma Checo S/O - 29/11/26 / PS - renov IT-4 s/o idioma checo 09/12/26 - EN ORIGINAL (<ID>)
+- Chequia S/O - 24/11/26 / PS - renov IT-4 s/o chequia 09/12/26 - EN ORIGINAL (<ID>)
+- S/O - India - EN - VARIACIONES POV - 01/12/26 / PS - IT-5 renov IN - India S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- S/O - India - EN - VARIACIONES POV - 01/12/26 / PS - JP-RENOV-1 renov IN - India S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Chequia S/O - 24/11/26 / PS - renov JP-RENOV-1 s/o chequia 09/12/26 - EN ORIGINAL (<ID>)
+- Chequia S/O - 24/11/26 / PS - renov JP-RENOV-2 s/o chequia 09/12/26 - EN ORIGINAL (<ID>)
+- S/O - India - EN - VARIACIONES POV - 01/12/26 / PS - JP-RENOV-2 renov IN - India S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- S/O - India - EN - VARIACIONES POV - 01/12/26 / PS - JP-RENOV-4 renov IN - India S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Grecia S/O - VARIACIONES POV - 01/12/26 / PS - renov 1 IT-4 s/o grecia 09/12/26 - EN ORIGINAL (<ID>)
+- Grecia S/O - VARIACIONES POV - 01/12/26 / PS - renov 2 JP-RENOV-1 s/o grecia 09/12/26 - EN ORIGINAL (<ID>)
+- S/O - India - EN - VARIACIONES POV - 01/12/26 / PS - JP-RENOV-3 renov IN - India S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Hungria S/O - VARIACIONES POV - 01/12/26 / PS - renov 1 IT-4 - Hungria S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Hungria S/O - VARIACIONES POV - 01/12/26 / PS - renov 2 JP-RENOV-1 - Hungria S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Hungria S/O - VARIACIONES POV - 01/12/26 / PS - renov 3 JP-RENOV-2 - Hungria S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Grecia S/O - VARIACIONES POV - 01/12/26 / PS - renov 3 JP-RENOV-2 s/o grecia 09/12/26 - EN ORIGINAL (<ID>)
+- Grecia S/O - VARIACIONES POV - 01/12/26 / PS - renov 4 JP-RENOV-3 s/o grecia 09/12/26 - EN ORIGINAL (<ID>)
+- Grecia S/O - VARIACIONES POV - 01/12/26 / PS - renov 5 JP-RENOV-4 s/o grecia 09/12/26 - EN ORIGINAL (<ID>)
+- Bulgaria S/O - 28/11/26 / PS - renov 1 POV2-1 s/o bulgaria 09/12/26 - EN ORIGINAL (<ID>)
+- Bulgaria S/O - 28/11/26 / PS - renov 2 POV2-4 s/o bulgaria 09/12/26 - EN ORIGINAL (<ID>)
+- Hungria S/O - VARIACIONES POV - 01/12/26 / PS - renov 4 JP-RENOV-3 - Hungria S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Portugal S/O - 18/11/26 / PS - renov 1 POV2-1 PT - 09/12/26 - EN ORIGINAL (<ID>)
+- Hungria S/O - VARIACIONES POV - 01/12/26 / PS - renov 5 JP-RENOV-4 - Hungria S/O - RENOVACIONES - 09/12/26 - EN ORIGINAL (<ID>)
+- Portugal S/O - 18/11/26 / PS - renov 2 POV2-4 PT - 09/12/26 - EN ORIGINAL (<ID>)
+- Portugal S/O - 18/11/26 / PS - renov 5 IT-4 PT - 09/12/26 - EN ORIGINAL (<ID>)
+- Portugal S/O - 18/11/26 / PS - renov 3 POV2-2 PT - 09/12/26 - EN ORIGINAL (<ID>)
+- Bulgaria S/O - 28/11/26 / PS - renov 3 POV2-2 s/o bulgaria 09/12/26 - EN ORIGINAL (<ID>)
+- Bulgaria S/O - 28/11/26 / PS - renov 4 POV2-3 s/o bulgaria 09/12/26 - EN ORIGINAL (<ID>)
+- Bulgaria S/O - 28/11/26 / PS - renov 5 IT-4 s/o bulgaria 09/12/26 - EN ORIGINAL (<ID>)
+- Chequia S/O - 24/11/26 / PS - renov JP-RENOV-4 s/o chequia 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Eslovaquia 29/11/26 / PS - renov POV2-1 s/o eslovaquia 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Eslovaquia 29/11/26 / PS - renov POV2-4 s/o eslovaquia 09/12/26 - EN ORIGINAL (<ID>)
+- Portugal S/O - 18/11/26 / PS - renov 4 POV2-3 PT - 09/12/26 - EN ORIGINAL (<ID>)
+- Chequia S/O - 24/11/26 / PS - renov JP-RENOV-3 s/o chequia 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Eslovaquia 29/11/26 / PS - renov POV2-2 s/o eslovaquia 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Eslovaquia 29/11/26 / PS - renov IT-4 s/o eslovaquia 09/12/26 - EN ORIGINAL (<ID>)
+- Sabiduria Oculta Eslovaquia 29/11/26 / PS - renov POV2-3 s/o eslovaquia 09/12/26 - EN ORIGINAL (<ID>)
+- Taiwan-HK S/O - RENOVACIONES - 09/12/26 / PS - renov RENOV-1 s/o taiwan-hk 09/12/26 (<ID>)
+- Taiwan-HK S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o taiwan-hk 09/12/26 (<ID>)
+- Taiwan-HK S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o taiwan-hk 09/12/26 (<ID>)
+- Taiwan-HK S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o taiwan-hk 09/12/26 (<ID>)
+- Taiwan-HK S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o taiwan-hk 09/12/26 (<ID>)
+- Idioma Rumano S/O - RENOVACIONES - 09/12/26 / PS - renov IT-4 s/o idioma rumano 09/12/26 (<ID>)
+- Idioma Rumano S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o idioma rumano 09/12/26 (<ID>)
+- Idioma Rumano S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o idioma rumano 09/12/26 (<ID>)
+- Idioma Rumano S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o idioma rumano 09/12/26 (<ID>)
+- Idioma Rumano S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o idioma rumano 09/12/26 (<ID>)
+- Idioma Frances S/O - RENOVACIONES - 09/12/26 / PS - renov RENOV-1 s/o idioma frances 09/12/26 (<ID>)
+- Idioma Frances S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o idioma frances 09/12/26 (<ID>)
+- Idioma Frances S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o idioma frances 09/12/26 (<ID>)
+- Idioma Frances S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o idioma frances 09/12/26 (<ID>)
+- Idioma Frances S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o idioma frances 09/12/26 (<ID>)
+- Dinamarca S/O - RENOVACIONES - 09/12/26 / PS - renov RENOV-1 s/o dinamarca 09/12/26 (<ID>)
+- Dinamarca S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o dinamarca 09/12/26 (<ID>)
+- Dinamarca S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o dinamarca 09/12/26 (<ID>)
+- Dinamarca S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o dinamarca 09/12/26 (<ID>)
+- Dinamarca S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o dinamarca 09/12/26 (<ID>)
+- Francia S/O - RENOVACIONES - 09/12/26 / PS - renov RENOV-1 s/o francia 09/12/26 (<ID>)
+- Francia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o francia 09/12/26 (<ID>)
+- Francia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o francia 09/12/26 (<ID>)
+- Francia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o francia 09/12/26 (<ID>)
+- Eslovaquia S/O - RENOVACIONES - 09/12/26 / PS - renov IT-4 s/o eslovaquia 09/12/26 (<ID>)
+- Eslovaquia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o eslovaquia 09/12/26 (<ID>)
+- Francia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o francia 09/12/26 (<ID>)
+- Eslovaquia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o eslovaquia 09/12/26 (<ID>)
+- Eslovaquia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o eslovaquia 09/12/26 (<ID>)
+- Eslovaquia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o eslovaquia 09/12/26 (<ID>)
+- Chequia S/O - RENOVACIONES - 09/12/26 / PS - renov JP-RENOV-4 s/o chequia 09/12/26 (<ID>)
+- Chequia S/O - RENOVACIONES - 09/12/26 / PS - renov JP-RENOV-3 s/o chequia 09/12/26 (<ID>)
+- Chequia S/O - RENOVACIONES - 09/12/26 / PS - renov JP-RENOV-2 s/o chequia 09/12/26 (<ID>)
+- Chequia S/O - RENOVACIONES - 09/12/26 / PS - renov JP-RENOV-1 s/o chequia 09/12/26 (<ID>)
+- Chequia S/O - RENOVACIONES - 09/12/26 / PS - renov IT-4 s/o chequia 09/12/26 (<ID>)
+- Idioma Checo S/O - RENOVACIONES - 09/12/26 / PS - renov IT-4 s/o idioma checo 09/12/26 (<ID>)
+- Suecia S/O - RENOVACIONES - 09/12/26 / PS - renov RENOV-1 s/o suecia 09/12/26 (<ID>)
+- Suecia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-4 s/o suecia 09/12/26 (<ID>)
+- Suecia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-3 s/o suecia 09/12/26 (<ID>)
+- Suecia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-2 s/o suecia 09/12/26 (<ID>)
+- Suecia S/O - RENOVACIONES - 09/12/26 / PS - renov POV2-1 s/o suecia 09/12/26 (<ID>)
+- Bulgaria S/O - RENOVACIONES - 09/12/26 / PS - renov 5 IT-4 s/o bulgaria 09/12/26 (<ID>)
+- Bulgaria S/O - RENOVACIONES - 09/12/26 / PS - renov 4 POV2-3 s/o bulgaria 09/12/26 (<ID>)
+- Portugal S/O - RENOVACIONES - 09/12/26 / PS - renov 5 IT-4 PT - 09/12/26 (<ID>)
+- Bulgaria S/O - RENOVACIONES - 09/12/26 / PS - renov 3 POV2-2 s/o bulgaria 09/12/26 (<ID>)
+- Bulgaria S/O - RENOVACIONES - 09/12/26 / PS - renov 2 POV2-4 s/o bulgaria 09/12/26 (<ID>)
+- Bulgaria S/O - RENOVACIONES - 09/12/26 / PS - renov 1 POV2-1 s/o bulgaria 09/12/26 (<ID>)
+- Portugal S/O - RENOVACIONES - 09/12/26 / PS - renov 4 POV2-3 PT - 09/12/26 (<ID>)
+- Grecia S/O - RENOVACIONES - 09/12/26 / PS - renov 5 JP-RENOV-4 s/o grecia 09/12/26 (<ID>)
+- Grecia S/O - RENOVACIONES - 09/12/26 / PS - renov 4 JP-RENOV-3 s/o grecia 09/12/26 (<ID>)
+- Grecia S/O - RENOVACIONES - 09/12/26 / PS - renov 3 JP-RENOV-2 s/o grecia 09/12/26 (<ID>)
+- Grecia S/O - RENOVACIONES - 09/12/26 / PS - renov 2 JP-RENOV-1 s/o grecia 09/12/26 (<ID>)
+- Grecia S/O - RENOVACIONES - 09/12/26 / PS - renov 1 IT-4 s/o grecia 09/12/26 (<ID>)
+- Portugal S/O - RENOVACIONES - 09/12/26 / PS - renov 3 POV2-2 PT - 09/12/26 (<ID>)
+- Portugal S/O - RENOVACIONES - 09/12/26 / PS - renov 2 POV2-4 PT - 09/12/26 (<ID>)
+- Portugal S/O - RENOVACIONES - 09/12/26 / PS - renov 1 POV2-1 PT - 09/12/26 (<ID>)
+- Idioma Portugues BR S/O - RENOVACIONES - 09/12/26 / PS - renov 5 IT-4 IDIOMA PT-BR - 09/12/26 (<ID>)
+- Idioma Portugues BR S/O - RENOVACIONES - 09/12/26 / PS - renov 4 POV2-3 IDIOMA PT-BR - 09/12/26 (<ID>)
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+
+## CP CEREBRO 2: campanas con gasto 0 historico (5)
+
+- Chequia Pesebre de Navidad a Crochet - 10/12/26 (<ID>)
+- Eslovaquia Tablas y Bocados para las Fiestas - 09/12/26 (<ID>)
+- Portugal Tablas y Bocados para las Fiestas - 09/12/26 (<ID>)
+- Corea del Sur Tablas y Bocados para las Fiestas - 09/12/26 (<ID>)
+- Italia S/O - RENOVACIONES - 09/12/26 (<ID>)
+
+## CP CEREBRO 2: anuncios pausados (17)
+
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>
+- (reintento) <ID>

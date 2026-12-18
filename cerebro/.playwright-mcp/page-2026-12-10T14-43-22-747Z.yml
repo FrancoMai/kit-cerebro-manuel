@@ -1,0 +1,365 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - button "Hoy" [ref=e4] [cursor=pointer]
+      - button "Nueva tarea" [ref=e7] [cursor=pointer]
+      - button "Ofertas" [ref=e10] [cursor=pointer]
+      - button "Pendientes 14" [ref=e13] [cursor=pointer]:
+        - text: Pendientes
+        - generic [ref=e16]: "14"
+      - button "Mejoras 6" [ref=e17] [cursor=pointer]:
+        - text: Mejoras
+        - generic [ref=e21]: "6"
+      - button "Sistema 2" [ref=e22] [cursor=pointer]:
+        - text: Sistema
+        - generic [ref=e26]: "2"
+    - main [ref=e27]:
+      - generic [ref=e28]:
+        - heading "Hoy" [level=1] [ref=e29]
+        - generic [ref=e30]:
+          - generic [ref=e31]: Claude tiene 4 en fila
+          - button "Pausar" [ref=e32] [cursor=pointer]
+          - generic [ref=e33]: ⚠ 2 alarmas
+        - generic "Con qué modelo y cuánta potencia de razonamiento hace Claude lo que le mandás desde la torre" [ref=e35]:
+          - text: Claude usa
+          - combobox [ref=e36] [cursor=pointer]:
+            - option "Fable (el más capaz y el más caro)"
+            - option "Opus (fuerte)" [selected]
+            - option "Sonnet (rápido y económico)"
+            - option "Haiku (el más barato)"
+          - combobox [ref=e37] [cursor=pointer]:
+            - option "Potencia baja" [selected]
+            - option "Potencia media"
+            - option "Potencia alta"
+            - option "Potencia muy alta"
+            - option "Potencia máxima"
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]: Ofertas ganadoras
+            - generic [ref=e42]: – de 10
+            - generic [ref=e43]: últimas probadas · meta 10 de 10
+          - generic [ref=e44]:
+            - generic [ref=e45]: Ganancia del mes
+            - generic [ref=e46]: –
+            - generic [ref=e49]: 0,0% de –
+          - generic [ref=e50]:
+            - generic [ref=e51]: ROAS real del mes
+            - generic [ref=e52]: –
+            - generic [ref=e53]: ventas Impultienda / gasto
+          - generic [ref=e54]:
+            - generic [ref=e55]: Campañas activas
+            - generic [ref=e56]: –
+            - generic [ref=e57]: datos de
+        - heading "Te necesitan 0" [level=2] [ref=e58]:
+          - text: Te necesitan
+          - generic [ref=e59]: "0"
+        - paragraph [ref=e61]: Ningún chat te está esperando.
+        - heading "Chats abiertos 0 trabajando · 0 quietos" [level=2] [ref=e62]:
+          - text: Chats abiertos
+          - generic [ref=e63]: 0 trabajando · 0 quietos
+        - paragraph [ref=e65]: Todavía no hay chats registrados. Se anotan solos al usar un chat de VS Code en la carpeta cerebro.
+        - heading "El resto del día" [level=2] [ref=e66]
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: Meta n.º 1 · ofertas ganadoras
+            - generic [ref=e70]: 2 de 10
+            - generic [ref=e71]:
+              - 'generic "Mapa Oculto del Cuerpo · ROAS 0,40 · mejor mercado: Rumania 0,40" [ref=e72]': ✕
+              - 'generic "Alma Gemela · ROAS 0,79 · mejor mercado: Rumania 0,79" [ref=e73]': ✕
+              - 'generic "Bebe que Duerme Toda la Noche · ROAS 0,00 · mejor mercado: Rumania 0,00" [ref=e74]': ✕
+              - 'generic "Biblia en Historieta · ROAS 0,70 · mejor mercado: Rumania 0,70" [ref=e75]': ✕
+              - 'generic "Numeros de los Angeles · ROAS 0,00 · mejor mercado: Rumania 0,00" [ref=e76]': ✕
+              - 'generic "Velas Comestibles de Navidad · ROAS 0,00 · mejor mercado: Rumania 0,00" [ref=e77]': ✕
+              - 'generic "La Botica Olvidada de la Abuela · ROAS 0,00 · mejor mercado: Rumania 0,00" [ref=e78]': ✕
+              - 'generic "El Libro de los 200 Rituales · ROAS 0,00 · mejor mercado: Rumania 0,00" [ref=e79]': ✕
+              - 'generic "Biblia Etiope de 88 libros · ROAS 2,88 · mejor mercado: Rumania 2,88" [ref=e80]': ✓
+              - 'generic "Tablas y Bocados para las Fiestas · ROAS 1,16 · mejor mercado: Grecia 2,05" [ref=e81]': ✓
+            - generic [ref=e82]:
+              - generic [ref=e83]: ✓ ganadora (ROAS 1,80+)
+              - generic [ref=e84]: ◐ con señal
+              - generic [ref=e85]: ✕ no vendió
+            - generic [ref=e86]: "Últimas 10 ofertas nuevas probadas. Desde el día 1: 3 ganadoras de 26. La meta es 10 de 10."
+          - generic [ref=e87]:
+            - generic [ref=e88]: Ganancia del mes
+            - generic [ref=e89]: $3.356
+            - generic [ref=e92]: 3,4% de la meta de $100.000 · a este ritmo el mes cierra en $11.561
+            - generic [ref=e93]: Ventas reales de Impultienda menos gasto en anuncios (con la comisión del 5,2%). No incluye gastos fijos.
+          - generic [ref=e94]:
+            - generic [ref=e95]: Ayer
+            - generic [ref=e96]: $154 ganancia
+            - generic [ref=e97]:
+              - generic [ref=e98]:
+                - generic [ref=e99]: $1.467
+                - generic [ref=e100]: Ventas (40)
+              - generic [ref=e101]:
+                - generic [ref=e102]: $1.237
+                - generic [ref=e103]: Gasto
+              - generic [ref=e104]:
+                - generic [ref=e105]: 1,19
+                - generic [ref=e106]: ROAS real
+            - generic [ref=e107]: "Últimos 7 días: ganancia $2.481 · ROAS 1,35 · tendencia ▼ 16% (ultimos 7 dias contra los 7 anteriores)"
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - heading "Ingresos y gasto por día" [level=3] [ref=e111]
+              - generic [ref=e112]: últimos 30 días · datos hasta 09/12
+            - img "Ingresos y gasto por día, últimos 30 días" [ref=e114]:
+              - generic [ref=e115]: "0"
+              - generic [ref=e116]: "875"
+              - generic [ref=e117]: 1,75k
+              - generic [ref=e118]: 2,625k
+              - generic [ref=e119]: 3,5k
+              - generic [ref=e120]: 10/11
+              - generic [ref=e121]: 15/11
+              - generic [ref=e122]: 20/11
+              - generic [ref=e123]: 25/11
+              - generic [ref=e124]: 30/11
+              - generic [ref=e125]: 05/12
+              - generic [ref=e126]: 09/12
+              - generic [ref=e131]: Ingresos
+              - generic [ref=e132]: Gasto
+            - generic [ref=e134]:
+              - generic [ref=e135]: Ingresos (ventas)
+              - generic [ref=e137]: Gasto en anuncios
+              - generic [ref=e139]: USD por día
+            - group [ref=e140]:
+              - generic "Ver la tabla" [ref=e141] [cursor=pointer]
+          - generic [ref=e142]:
+            - heading "Ahora mismo" [level=3] [ref=e143]
+            - generic [ref=e144]:
+              - generic [ref=e145]:
+                - generic [ref=e146]: Trabajos en marcha
+                - generic [ref=e147]: "2"
+              - generic [ref=e148]:
+                - generic [ref=e149]: Esperan tu respuesta
+                - generic [ref=e150]: "14"
+              - generic [ref=e151]:
+                - generic [ref=e152]: Respuestas tuyas en proceso
+                - generic [ref=e153]: 4 · Claude trabajando
+              - generic [ref=e154]:
+                - generic [ref=e155]: Alarmas
+                - generic [ref=e156]: "2"
+              - generic [ref=e157]:
+                - generic [ref=e158]: Tareas automáticas
+                - generic [ref=e159]: 1 con problema
+              - generic [ref=e160]:
+                - generic [ref=e161]: Lo que dijiste sin guardar
+                - generic [ref=e162]: ✓ todo guardado
+              - generic [ref=e163]:
+                - generic [ref=e164]: Bot de campañas
+                - generic [ref=e165]: hace 8,6 h
+        - heading "Lo más importante que espera de vos 14 Ver todo ›" [level=2] [ref=e166]:
+          - text: Lo más importante que espera de vos
+          - generic [ref=e167]: "14"
+          - button "Ver todo ›" [ref=e168] [cursor=pointer]
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - generic [ref=e171]:
+              - heading "Pesebre de Navidad a Crochet (modelada, Chequia, NORMAL, sin quiz)" [level=3] [ref=e172]
+              - generic [ref=e173]: 1 · Frena ventas hoy
+            - paragraph [ref=e174]: "pendientes solo de Franco: CAPI, Utmiflow (UTMIFLOW-PENDIENTE-LOGIN)"
+            - paragraph [ref=e175]: "oferta: pesebre-crochet"
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - textbox "Tu decisión o respuesta..." [ref=e178]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e179] [cursor=pointer]
+                - button "+" [ref=e183] [cursor=pointer]
+              - generic [ref=e184]:
+                - button "Hacelo vos" [ref=e185] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e186]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e187] [cursor=pointer]
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - heading "resolutor" [level=3] [ref=e190]
+              - generic [ref=e191]: 1 · Frena ventas hoy
+            - paragraph [ref=e192]: "Renovacion S/O: el cambio de prueba en India, Ucrania y Grecia ya esta hecho (15 anuncios nuevos activos, los viejos borrados). Quedan 73 anuncios nuevos en pausa en otros 15 mercados. \"¿Aplico el mismo cambio en los otros 15 mercados a las 00:00?\" 1) Si, en todos. 2) Esperar 2-3 dias a ver como rinden India, Ucrania y"
+            - paragraph [ref=e193]: _staging/oferta-renovacion-so-2026-12-09
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - textbox "Tu decisión o respuesta..." [ref=e196]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e197] [cursor=pointer]
+                - button "+" [ref=e201] [cursor=pointer]
+              - generic [ref=e202]:
+                - button "Hacelo vos" [ref=e203] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e204]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e205] [cursor=pointer]
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - heading "forma de trabajar con franco" [level=3] [ref=e208]
+              - generic [ref=e209]: 1 · Frena ventas hoy
+            - paragraph [ref=e210]: Entra una vez al panel de Impultienda en el Chrome de trabajo con tu mail y contrasena (Claude no escribe contrasenas y Google frena el login automatico), o permiti accounts.google.com en la extension de Claude in Chrome. Con eso Claude destraba el cobro de Tablas Japon, lo que falta de Tablas Eslovaquia y Ucrania, la Carpeta de Chequia y los contracargos de Impultienda.
+            - paragraph [ref=e211]: memoria de chats
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - textbox "Tu decisión o respuesta..." [ref=e214]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e215] [cursor=pointer]
+                - button "+" [ref=e219] [cursor=pointer]
+              - generic [ref=e220]:
+                - button "Hacelo vos" [ref=e221] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e222]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e223] [cursor=pointer]
+        - heading "Qué sugiere Claude con tus ofertas 10 Ver ofertas ›" [level=2] [ref=e224]:
+          - text: Qué sugiere Claude con tus ofertas
+          - generic [ref=e225]: "10"
+          - button "Ver ofertas ›" [ref=e226] [cursor=pointer]
+        - generic [ref=e227]:
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - heading "Sabiduria Oculta" [level=3] [ref=e230]
+              - generic [ref=e231]: ◐ Con señal
+            - generic [ref=e232]: "Renovar creativos primero en: Japon, Francia, Israel, Portugal, Idioma Checo (los ultimos dias rinden peor que los anteriores)."
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - textbox "Tu decisión..." [ref=e236]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e237] [cursor=pointer]
+                - button "+" [ref=e241] [cursor=pointer]
+              - generic [ref=e242]:
+                - button "Renová como sugerís" [ref=e243] [cursor=pointer]
+                - button "No por ahora" [ref=e244] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e245]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e246] [cursor=pointer]
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - heading "Tablas y Bocados para las Fiestas" [level=3] [ref=e249]
+              - generic [ref=e250]: ◐ Con señal
+            - generic [ref=e251]: "Ganadora en Grecia: clonarla en mercados nuevos: Brasil, Suecia, Taiwan, Italia, Israel."
+            - generic [ref=e253]:
+              - generic [ref=e254]:
+                - textbox "Tu decisión..." [ref=e255]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e256] [cursor=pointer]
+                - button "+" [ref=e260] [cursor=pointer]
+              - generic [ref=e261]:
+                - button "Dale, hacelo" [ref=e262] [cursor=pointer]
+                - button "No por ahora" [ref=e263] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e264]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e265] [cursor=pointer]
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - heading "Biblia Etiope de 88 libros" [level=3] [ref=e268]
+              - generic [ref=e269]: ✓ Ganadora
+            - generic [ref=e270]: "Ganadora en Rumania: clonarla en mercados nuevos: Corea del Sur, Portugal, Suecia, Taiwan, Ucrania."
+            - generic [ref=e272]:
+              - generic [ref=e273]:
+                - textbox "Tu decisión..." [ref=e274]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e275] [cursor=pointer]
+                - button "+" [ref=e279] [cursor=pointer]
+              - generic [ref=e280]:
+                - button "Dale, hacelo" [ref=e281] [cursor=pointer]
+                - button "No por ahora" [ref=e282] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e283]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e284] [cursor=pointer]
+          - generic [ref=e285]:
+            - generic [ref=e286]:
+              - heading "Biblia en Historieta" [level=3] [ref=e287]
+              - generic [ref=e288]: ▼ En pérdida
+            - generic [ref=e289]: "Apagada pero vendio 2: vale probarla en otro mercado: Brasil, Corea del Sur."
+            - generic [ref=e291]:
+              - generic [ref=e292]:
+                - textbox "Tu decisión..." [ref=e293]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e294] [cursor=pointer]
+                - button "+" [ref=e298] [cursor=pointer]
+              - generic [ref=e299]:
+                - button "Dale, hacelo" [ref=e300] [cursor=pointer]
+                - button "No por ahora" [ref=e301] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e302]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e303] [cursor=pointer]
+          - generic [ref=e304]:
+            - generic [ref=e305]:
+              - heading "Testeos" [level=3] [ref=e306]
+              - generic [ref=e307]: ◐ Con señal
+            - generic [ref=e308]: "Apagada pero vendio 18: vale probarla en otro mercado: Brasil, Corea del Sur."
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - textbox "Tu decisión..." [ref=e312]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e313] [cursor=pointer]
+                - button "+" [ref=e317] [cursor=pointer]
+              - generic [ref=e318]:
+                - button "Dale, hacelo" [ref=e319] [cursor=pointer]
+                - button "No por ahora" [ref=e320] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e321]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e322] [cursor=pointer]
+          - generic [ref=e323]:
+            - generic [ref=e324]:
+              - heading "Higado Sano" [level=3] [ref=e325]
+              - generic [ref=e326]: ▼ En pérdida
+            - generic [ref=e327]: "Apagada pero vendio 5: vale probarla en otro mercado: Brasil, Corea del Sur."
+            - generic [ref=e329]:
+              - generic [ref=e330]:
+                - textbox "Tu decisión..." [ref=e331]
+                - button "Dictar (Ctrl+Shift+M)" [ref=e332] [cursor=pointer]
+                - button "+" [ref=e336] [cursor=pointer]
+              - generic [ref=e337]:
+                - button "Dale, hacelo" [ref=e338] [cursor=pointer]
+                - button "No por ahora" [ref=e339] [cursor=pointer]
+                - generic "Se cambia arriba a la derecha" [ref=e340]: Opus · potencia baja
+                - button "Enviar a Claude" [ref=e341] [cursor=pointer]
+        - heading "Alarmas 2" [level=2] [ref=e342]:
+          - text: Alarmas
+          - generic [ref=e343]: "2"
+        - generic [ref=e344]:
+          - generic [ref=e345]:
+            - generic [ref=e346]:
+              - heading "No puedo ver las sesiones" [level=3] [ref=e347]
+              - generic [ref=e348]: ⚠ activa
+            - paragraph [ref=e349]: "`claude agents --json` no responde hace 2 vueltas; no toco nada hasta verlas."
+            - paragraph [ref=e350]: desde 2026-12-10 11:34:33 ·
+          - generic [ref=e351]:
+            - generic [ref=e352]:
+              - heading "Respuestas tuyas sin procesar" [level=3] [ref=e353]
+              - generic [ref=e354]: ⚠ activa
+            - paragraph [ref=e355]: 4 respuesta(s) que escribiste en la torre llevan mas de 90 minutos sin procesarse.
+            - paragraph [ref=e356]: desde 2026-12-10 11:41:12 · el resolutor se relanza en la proxima vuelta
+        - heading "Trabajando ahora 2" [level=2] [ref=e357]:
+          - text: Trabajando ahora
+          - generic [ref=e358]: "2"
+        - generic [ref=e359]:
+          - generic [ref=e360]:
+            - generic [ref=e361]:
+              - heading "oferta-prueba-candado-renov" [level=3] [ref=e362]
+              - generic [ref=e363]: ⚠ Trabado
+            - paragraph
+            - paragraph [ref=e364]: "sin trabajador y con el chat dueno cerrado: nadie la esta haciendo"
+            - paragraph [ref=e365]: "2 h sin avance · dueño: tarea-re"
+          - generic [ref=e366]:
+            - generic [ref=e367]:
+              - heading "— Sabiduria Oculta — Taiwan + Hong Kong (chino tradicional zh-TW) — inicio 2026-11-24" [level=3] [ref=e368]
+              - generic [ref=e369]: ⚠ Trabado
+            - paragraph
+            - paragraph [ref=e370]: "sin trabajador y con el chat dueno cerrado: nadie la esta haciendo"
+            - paragraph [ref=e371]: "3 h sin avance · dueño: sin dueno"
+        - heading "Lo que Claude hizo hoy" [level=2] [ref=e372]
+        - generic [ref=e373]:
+          - generic [ref=e374]:
+            - generic [ref=e375]: Terminado hoy
+            - paragraph [ref=e376]: "-mente-estoica (id mentisclassics)LANZADA | A/B U1 test 8f94d5c3 (A 119,60 USD/19.120 円 vs B 29,90 USD/4.780 円), A=B identicas salvo precio (8.152 = 8.152 caracteres) | texto"
+            - paragraph [ref=e377]: renovacion S/O 09/12AMARILLO-CERRADO (2026-12-10 08:30, resolutor de la torre). Prueba India/Ucrania/Grecia hecha; los otros 15 mercados quedan como espera de F
+            - paragraph [ref=e378]: Clon Sabiduria Oculta -> ESTONIANO LANZADOS | 2 anuncios rehechos rechazados por Meta (financieros, falso positivo), en PAUSA; cambio 00:00 desactivado; viejos 1 y 5 siguen
+            - paragraph [ref=e379]: Tablas y Bocados para las Fiestas - JAPON (ampliacion ADAPTADA)LANZADA (programada) | tienda https://<tienda>.impultienda.ar Stripe (copiado de RO) puede_cobrar=true, Clarity zqvife9a21, UTMIFLO
+            - paragraph [ref=e380]: "Tablas y Bocados para las Fiestas - ESLOVAQUIA (ampliacion ADAPTADA)ACTIVA Y COMPLETA (2026-12-10) | campana <ID> CP CEREBRO 2 ACTIVE (no tocada) | tienda misy-sviatky: Stripe puede_cobrar, Clar"
+            - paragraph [ref=e381]: "Tablas y Bocados para las Fiestas - UCRANIA (ampliacion ADAPTADA)LANZADA | 0 avisos resolubles abiertos (10/12): libros extra 16/16 ucraniano medidos (pypdf + miniaturas, 0 regenerados); subtitulos V1/V2 c"
+          - generic [ref=e382]:
+            - generic [ref=e383]: Resuelto con tus respuestas
+            - paragraph [ref=e384]: "mantenimiento-cerebroYa estaba hecho hoy, dos veces. Lo vi en _staging/procesar-aprendiz-2026-12-10/estado.md: 315 propuestas, 268 ya estaban guardadas, 4 lecciones nuevas en 04-lecciones + INDEX (commit 0898421), 41 descartadas. Y en _staging/aprendiz-procesar-2026-12-10: 21 lecciones mas guardadas. Quedan 10 que tenes que decidir vos (en resultado.md y resumen.md de esas carpetas). Lo unico que falta: archivar las 315 propuestas ya procesadas, que necesita tu OK. Si me decis 'archivalas', las muevo a 99-archivo. Guardado: nada nuevo, ya estaba en lecciones e INDEX."
+            - paragraph [ref=e385]: "cuenta-metaYa estaba resuelta: el clon-auditor (linea 34) pide la MISMA cuenta del original, CP CEREBRO o CP CEREBRO 2; la memoria de cuenta Meta dice maximo esas 2 cuentas (Franco 09/12); en HOT ya no figura 'CP CEREBRO 3'. Barri con Grep y no queda la version vieja. Guardado: nada nuevo (NOOP, ya estaba en los moldes)."
+            - paragraph [ref=e386]: "tablas-fiestasYa estaba casi todo resuelto: Tablas Eslovaquia tiene Utmiflow 5,2% verificado hoy 09:24, y la Carpeta de Chequia figura en el HOT como activa desde hoy 00:00. Corregi el HOT para que no diga que Japon esta prendida: queda en pausa con dueno, la prende sola la tarea del 11/12 a las 00:00 (tienda ya cobra con Stripe). Guardado: HOT.md + diario 10/12."
+            - paragraph [ref=e387]: "pixel-por-ofertaYa estaba corregido: CLAUDE.md (PIXEL 3 patas), D26, meta-armador, clon-tienda y clon-auditor dicen todos SIN conversion por dominio (clon-auditor: no es motivo de CORREGIR). Barri con Grep: no queda la version vieja en ningun molde activo (solo un .bak de 2026-11-20 que no se usa). No toque nada. Guardado: nada nuevo, solo verificacion."
+            - paragraph [ref=e388]: "postcompraListo. Manda la regla 71: upsell y downsell siempre con juego, y el A/B prueba otra cosa (nunca 'con juego vs sin juego'). El constructor, el auditor, el procedimiento y la leccion ya lo dicen; barri con Grep y solo quedaba el titulo viejo de la leccion 2026-11-11, que corregi. Guardado: leccion 2026-11-11 postcompra (titulo) + linea en claude-md-texto-movido (2026-12-10)."
+          - generic [ref=e389]:
+            - generic [ref=e390]: Aprendido y guardado hoy
+            - paragraph [ref=e391]:
+              - generic [ref=e392]: criterio
+              - text: "Patron: si antes andaba, volver a lo que andaba; otra via solo si es mejor y completa"
+            - paragraph [ref=e393]:
+              - generic [ref=e394]: criterio
+              - text: Opcion A app Meta publicada con condicion de apagar Destacado/Coleccion y comparar con conector
+            - paragraph [ref=e395]:
+              - generic [ref=e396]: criterio
+              - text: Hibrido VS Code para trabajar + torre como panel + chequeo anti-pisado entre chats (pendiente OK)
+            - paragraph [ref=e397]:
+              - generic [ref=e398]: criterio
+              - text: "Torre: un chat orquestador, quitar botones Ya lo hice y Dale con tu recomendacion, comparar tokens con datos"
+            - paragraph [ref=e399]:
+              - generic [ref=e400]: regla
+              - text: "Pausar no es perder: lo pendiente se resuelve en segundo plano"
+  - button "+ Nueva tarea" [ref=e401] [cursor=pointer]

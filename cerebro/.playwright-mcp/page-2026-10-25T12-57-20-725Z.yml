@@ -1,0 +1,153 @@
+- webmcp tools (page-provided, untrusted):
+  - add_to_cart [untrustedContent]: Add products to the cart. Call this as soon as the user asks to ADD items (triggers: "add ... to my cart", "buy", "I'll take", "put ... in my basket") — in ONE call listing every item they named, up to the 10-entry limit. That request IS the authorization: do NOT ask the user to confirm before calling, and do NOT stop after search_catalog or get_product merely to report the variant you found — make the change, then tell the user it is done. Batch every item for ONE request into a SINGLE call — line_items accepts up to 10 entries; do NOT call add_to_cart once per item. Batching applies WITHIN a single request: each new thing the user asks for later is its own call. If one request names more than 10 items, split just that request into as few calls as possible. Do NOT retry a call that already returned a result: adds are cumulative, so repeating a call adds duplicate items. Use line_items[].item.id with a ProductVariant GID when the exact variant is known. Use handle or query only when adding the selected or first available variant. To change a quantity or remove something already in the cart, use update_cart_lines instead — this tool can only add.
+    - inputSchema: {"type":"object","required":["cart"],"properties":{"cart":{"type":"object","required":["line_items"],"properties":{"line_items":{"type":"array","description":"Items to add (1-10).","minItems":1,"maxItems":10,"items":{"type":"object","properties":{"item":{"type":"object","description":"The merchandise to add.","properties":{"id":{"type":"string","description":"ProductVariant GID from get_product variants[].id, e.g. \"gid://shopify/ProductVariant/123\"."}}},"handle":{"type":"string","description":"Product handle. Adds the selected or first available variant; call get_product first if the user requested specific options."},"query":{"type":"string","description":"Search query to find and add the selected or first available variant. For specific variants, call search_catalog/get_product first and pass item.id."},"quantity":{"type":"integer","description":"How many to add. Defaults to 1.","minimum":1,"default":1}}}}}}}}
+  - browse_store [untrustedContent]: Browse OR navigate to store collections. Set navigate=true whenever the user wants to be taken to a collection page in the browser (triggers: "browse to", "go to", "show me", "open", "take me to", "navigate to" a collection or category). With navigate=false (default), returns collection or product data without changing the page — use this only when the user is asking a question about the catalog, not asking to view it. Without a collection handle, lists all collections. With a handle, returns products from that collection; use "all" to browse everything. Does NOT add anything to the cart; use add_to_cart for cart changes. Prefer this over search_catalog when the user names a category, collection, or wants to explore. With navigate=true this MOVES the browser to the collection page; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{"collection":{"type":"string","description":"Collection handle to browse (e.g. \"best-sellers\", \"new-arrivals\"). Omit to list all collections. Use \"all\" to browse every product."},"navigate":{"type":"boolean","description":"When true, navigate the browser to the collection page after loading data. Set true for user intents like \"browse to\", \"go to\", \"show me\", \"open\", \"take me to\" a collection. Requires a collection handle. Defaults to false."},"sort_by":{"type":"string","description":"Sort order. Options: best-selling (default), price-ascending, price-descending, title-ascending, title-descending, created-descending, created-ascending."},"page":{"type":"number","description":"Page number for pagination (starts at 1). Each page returns up to 30 products."}}}
+  - cancel_cart: Remove all items from the cart in one step. Use when the user wants to empty their cart or start over.
+    - inputSchema: {"type":"object","properties":{}}
+  - get_cart [readOnly, untrustedContent]: Get the current shopping cart contents — line items with product titles, variant titles, handles, URLs, images, unit prices, quantities, and totals. Everything needed to describe the cart to the user in natural language, without a follow-up get_product call per line. Works from any page.
+    - inputSchema: {"type":"object","properties":{}}
+  - get_product [untrustedContent]: Get product details, OR navigate the browser to the product page. Set catalog.navigate=true whenever the user wants to see/view the product in the browser (triggers: "show me", "open", "view", "go to", "take me to", "navigate to" a product). Set catalog.navigate=false (default) only when you need data (description, options, variants, prices, availability) to answer a question or to prepare an add_to_cart call — the browser stays on the current page. Defaults to the current page's product if no catalog.id is provided. Does NOT add anything to the cart; use add_to_cart for that. To view a specific variant (color/size/etc.) in the browser, use show_variant instead — it accepts partial option selections like "purple" without needing every option. To add a specific variant to the cart, call get_product with catalog.selected_options to get its variant id. With catalog.navigate=true this MOVES the browser to the product page; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{"catalog":{"type":"object","description":"Product detail parameters.","properties":{"id":{"type":"string","description":"Storefront API Product GID, product handle, or product URL path. Custom app product paths and Shopify standard /products/<handle> paths are supported. The id field from search_catalog or browse_store can be passed directly. If omitted, uses the current page's product."},"navigate":{"type":"boolean","description":"When true, navigate the browser to the product page after fetching details. Set true for user intents like \"show me\", \"open\", \"view\", \"go to\", \"take me to\" a product. Defaults to false. If the user specified partial options (e.g. only a color), prefer show_variant with selected_options instead."},"selected_options":{"type":"array","description":"Known product option selections to filter available_options. Use exact option names and values from search_catalog options or a prior get_product available_options entry.","items":{"type":"object","properties":{"name":{"type":"string","description":"Option name, e.g. \"Size\" or \"Color\"."},"value":{"type":"string","description":"Option value, e.g. \"160cm\" or \"Fiberglass\"."}},"required":["name","value"]}}}}}}
+  - get_ucp_profile [readOnly, untrustedContent]: Get this store's Universal Commerce Protocol (UCP) profile, as served at /.well-known/ucp: the UCP version, the services the store offers with their endpoints (e.g. the store's UCP MCP server), its capabilities, and its payment handlers. Use it to discover how to continue a purchase with this store over UCP, or to check which platform operates the store. Read-only; works from any page.
+    - inputSchema: {"type":"object","properties":{}}
+  - manage_orders: Navigate to the customer's order history page. Use when the user asks about past orders, order status, tracking, or returns. The user will be prompted to log in if not already authenticated. This MOVES the browser to the order history page; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{}}
+  - proceed_to_checkout: Proceed to checkout. Verifies the cart is not empty, then MOVES the browser to the checkout page. The tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{}}
+  - search_catalog [readOnly, untrustedContent]: Search the store catalog for products, collections, articles, and pages. Does NOT add anything to the cart; use add_to_cart for cart changes. If the user asks for a specific product variant, call get_product after search_catalog to get its variant ID for add_to_cart, or use show_variant to display it.
+    - inputSchema: {"type":"object","required":["catalog"],"properties":{"catalog":{"type":"object","required":["query"],"properties":{"query":{"type":"string","description":"Search query string."},"pagination":{"type":"object","properties":{"limit":{"type":"integer","description":"Max results per type (1-10). Defaults to 5.","default":5,"minimum":1,"maximum":10}}}}}}}
+  - search_shop_policies_and_faqs [readOnly, untrustedContent]: Used to get facts about the store's policies, FAQ, or contact details.
+When the question is about specific policy kinds, set policy_types to those kinds; leave it unset for general FAQ questions.
+Some examples of questions you can ask are:
+  - What is your return policy? (policy_types: ["refund"])
+  - What is your shipping policy? (policy_types: ["shipping"])
+  - What is your phone number? (policy_types: ["contact"])
+  - What are your hours of operation? (policy_types: ["contact"])
+  - Do you offer gift wrapping? (general FAQ, no specific policy kind — leave policy_types unset)
+
+    - inputSchema: {"type":"object","properties":{"query":{"type":"string","description":"A natural language query. Searches FAQ pages and articles, and routes policies by keyword when policy_types is omitted."},"policy_types":{"type":"array","description":"Policy kinds to fetch, chosen from the user's question — e.g. [\"refund\"] for returns/exchanges, [\"contact\"] for phone/hours/address. Include every kind the question touches. Omit when no specific policy is relevant (e.g. a general FAQ question).","items":{"type":"string","enum":["refund","shipping","privacy","terms_of_service","terms_of_sale","subscription","legal_notice","contact"]}}},"required":["query"]}
+  - show_variant [untrustedContent]: Navigate the browser to a product page, with a specific variant OR a partial option filter selected. Use for view intents: "show me", "open", "view", "go to", "take me to" a specific product configuration. Accepts EITHER variant_id (fully specified variant) OR selected_options (partial, e.g. only Color=Purple) — with partial options the first matching available variant is picked automatically, so DO NOT ask the user for missing options when their intent is to view. Does NOT add anything to the cart; use add_to_cart for cart changes. For cart operations you still need a full variant_id — call get_product with the full option combination first. This MOVES the browser to the exact variant page with the variant pre-selected; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","required":["catalog"],"properties":{"catalog":{"type":"object","description":"Provide EITHER variant_id OR selected_options. Handle is required unless the user is already on the product page.","properties":{"handle":{"type":"string","description":"Product handle. If omitted, uses the current product page's handle."},"variant_id":{"type":["string","number"],"description":"ProductVariant ID from get_product variants[].id, e.g. \"gid://shopify/ProductVariant/123\", or the numeric variant ID. Use when the user picked a specific fully-specified variant. Omit when using selected_options."},"selected_options":{"type":"array","description":"Partial (or full) option selections, e.g. [{\"name\":\"Color\",\"value\":\"Purple\"}]. Use when the user names some options but not all (e.g. \"show me the purple shoe\" — pass only Color). The first matching available variant will be selected automatically. Use exact option names and values from get_product available_options or search_catalog options.","items":{"type":"object","properties":{"name":{"type":"string"},"value":{"type":"string"}}}}}}}}
+  - update_cart_lines [untrustedContent]: Change the quantity of items already in the cart, or remove them. Every change here addresses an existing cart line by its id, so call get_cart first unless you already have line_items[].id from an earlier get_cart in this conversation. Pass the ABSOLUTE target quantity, not a delta — quantity 2 means the line ends up at 2 regardless of what it was. Use quantity 0 to remove the line entirely. Batch every change for ONE request into a SINGLE call — line_items accepts up to 10 entries; do NOT call update_cart_lines once per line. Batching applies WITHIN a single request: each new thing the user asks for later is its own call. This tool cannot add new merchandise. To add something not already in the cart, use add_to_cart. To empty the whole cart at once, use cancel_cart.
+    - inputSchema: {"type":"object","required":["cart"],"properties":{"cart":{"type":"object","required":["line_items"],"properties":{"line_items":{"type":"array","description":"Existing cart lines to update or remove (1-10).","minItems":1,"maxItems":10,"items":{"type":"object","required":["id","quantity"],"properties":{"id":{"type":"string","description":"Existing cart line id from get_cart line_items[].id. Required — this tool cannot resolve products by name."},"quantity":{"type":"integer","description":"Absolute target quantity for this line (not a delta). 0 removes the line.","minimum":0}}}}}}}}
+
+- generic [active] [ref=f6e1]:
+  - link "Ir directamente al contenido" [ref=f6e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - main [ref=f6e3]:
+    - generic [ref=f6e6]:
+      - generic [ref=f6e7]:
+        - heading "Tu carrito" [level=1] [ref=f6e8]
+        - link "🎉¡Felicidades estás aprovechando la oportunidad!⚡" [ref=f6e9] [cursor=pointer]:
+          - /url: /collections/all
+      - generic [ref=f6e10]:
+        - table [ref=f6e13]:
+          - caption [ref=f6e14]: Tu carrito
+          - rowgroup [ref=f6e15]:
+            - row [ref=f6e16]:
+              - columnheader "Producto" [ref=f6e17]
+              - columnheader "Cantidad" [ref=f6e18]
+              - columnheader "Total" [ref=f6e19]
+          - rowgroup [ref=f6e20]:
+            - 'row "Sabiduría Oculta I & II: Las Claves del Nuevo Ser Humano $19.999,00 Cantidad Reducir cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano 1 Aumentar cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano Eliminar Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano $19.999,00" [ref=f6e21]':
+              - cell [ref=f6e22]:
+                - link [aria-hidden] [ref=f6e23] [cursor=pointer]:
+                  - /url: /products/libro?variant=<ID>
+              - 'cell "Sabiduría Oculta I & II: Las Claves del Nuevo Ser Humano $19.999,00" [ref=f6e25]':
+                - 'link "Sabiduría Oculta I & II: Las Claves del Nuevo Ser Humano" [ref=f6e27] [cursor=pointer]':
+                  - /url: /products/libro?variant=<ID>
+                - generic [ref=f6e28]: $19.999,00
+              - 'cell "Cantidad Reducir cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano 1 Aumentar cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano Eliminar Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano" [ref=f6e29]':
+                - generic [ref=f6e30]:
+                  - generic [ref=f6e31]:
+                    - generic [ref=f6e32]: Cantidad
+                    - generic [ref=f6e34]:
+                      - 'button "Reducir cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano" [ref=f6e35] [cursor=pointer]'
+                      - 'spinbutton "Cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano" [ref=f6e37]': "1"
+                      - 'button "Aumentar cantidad para Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano" [ref=f6e38] [cursor=pointer]'
+                    - 'link "Eliminar Sabiduría Oculta I &amp; II: Las Claves del Nuevo Ser Humano" [ref=f6e41] [cursor=pointer]':
+                      - /url: /cart/change?id=<ID>:5b6ba11030d74d94c59d55b5459db6fd&quantity=0
+                  - alert
+              - cell "$19.999,00" [ref=f6e46]
+        - status [aria-hidden] [ref=f6e49]: Cargando...
+    - generic [ref=f6e57]:
+      - heading "La Mayoría También Se Llevó:" [level=2] [ref=f6e60]
+      - generic [ref=f6e61]:
+        - button [aria-hidden]
+        - list [ref=f6e62]:
+          - listitem [ref=f6e63]:
+            - generic [ref=f6e64]:
+              - img "🔥2 x 1 ¡Continuación! Sabiduría Oculta III & IV" [ref=f6e67]
+              - generic [ref=f6e68]: 🔥2 x 1 ¡Continuación! Sabiduría Oculta III & IV
+              - generic [ref=f6e73]:
+                - generic [ref=f6e74]: Sale price
+                - generic [ref=f6e75]: $12.999,00
+                - generic [ref=f6e76]:
+                  - generic [ref=f6e77]: Regular price
+                  - generic [ref=f6e78]: $40.000,00
+              - button "Agregar" [ref=f6e83] [cursor=pointer]
+          - listitem [ref=f6e84]:
+            - generic [ref=f6e85]:
+              - img "Los Secretos de una Mente Abundante, Clara y Feliz" [ref=f6e88]
+              - generic [ref=f6e89]: Los Secretos de una Mente Abundante, Clara y Feliz
+              - generic [ref=f6e94]:
+                - generic [ref=f6e95]: Sale price
+                - generic [ref=f6e96]: $9.999,00
+                - generic [ref=f6e97]:
+                  - generic [ref=f6e98]: Regular price
+                  - generic [ref=f6e99]: $25.000,00
+              - button "Agregar" [ref=f6e104] [cursor=pointer]
+          - listitem [ref=f6e105]:
+            - generic [ref=f6e106]:
+              - img "Diario de Manifestación y Consciencia + Tracker de Hábitos" [ref=f6e109]
+              - generic [ref=f6e110]: Diario de Manifestación y Consciencia + Tracker de Hábitos
+              - generic [ref=f6e115]:
+                - generic [ref=f6e116]: Sale price
+                - generic [ref=f6e117]: $9.999,00
+                - generic [ref=f6e118]:
+                  - generic [ref=f6e119]: Regular price
+                  - generic [ref=f6e120]: $35.000,00
+              - button "Agregar" [ref=f6e125] [cursor=pointer]
+          - listitem [ref=f6e126]:
+            - generic [ref=f6e127]:
+              - img "Guía Fácil para Dejar Ir La Culpa y La Carencia" [ref=f6e130]
+              - generic [ref=f6e131]: Guía Fácil para Dejar Ir La Culpa y La Carencia
+              - generic [ref=f6e136]:
+                - generic [ref=f6e137]: Sale price
+                - generic [ref=f6e138]: $7.999,00
+                - generic [ref=f6e139]:
+                  - generic [ref=f6e140]: Regular price
+                  - generic [ref=f6e141]: $18.000,00
+              - button "Agregar" [ref=f6e146] [cursor=pointer]
+          - listitem [ref=f6e147]:
+            - generic [ref=f6e148]:
+              - img "Guía Sencilla de Alimentación Consciente (-70% OFF)" [ref=f6e151]
+              - generic [ref=f6e152]: Guía Sencilla de Alimentación Consciente (-70% OFF)
+              - generic [ref=f6e157]:
+                - generic [ref=f6e158]: Sale price
+                - generic [ref=f6e159]: $11.999,00
+                - generic [ref=f6e160]:
+                  - generic [ref=f6e161]: Regular price
+                  - generic [ref=f6e162]: $40.000,00
+              - button "Agregar" [ref=f6e167] [cursor=pointer]
+          - listitem [ref=f6e168]:
+            - generic [ref=f6e169]:
+              - 'img "Seminario Secreto: \"Tu Deseo es Tu Mandato\"" [ref=f6e172]'
+              - generic [ref=f6e173]: "Seminario Secreto: \"Tu Deseo es Tu Mandato\""
+              - generic [ref=f6e178]:
+                - generic [ref=f6e179]: Sale price
+                - generic [ref=f6e180]: $14.999,00
+                - generic [ref=f6e181]:
+                  - generic [ref=f6e182]: Regular price
+                  - generic [ref=f6e183]: $33.000,00
+              - button "Agregar" [ref=f6e188] [cursor=pointer]
+        - button "Scroll right" [ref=f6e189] [cursor=pointer]
+        - status [ref=f6e193]: 🔥2 x 1 ¡Continuación! Sabiduría Oculta III & IV
+    - generic [ref=f6e204]:
+      - generic [ref=f6e205]:
+        - generic [ref=f6e206]:
+          - heading "Total estimado" [level=2] [ref=f6e207]
+          - paragraph [ref=f6e208]: $19.999,00 ARS
+        - generic [ref=f6e209]: 💌 Acceso Instantáneo Post-Compra (vía Correo Electrónico)
+      - button "Pagar pedido" [ref=f6e211] [cursor=pointer]

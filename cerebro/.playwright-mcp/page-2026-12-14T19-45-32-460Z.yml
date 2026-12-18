@@ -1,0 +1,15 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - heading "Torre de control cargando..." [level=1] [ref=f3e3]:
+      - text: Torre de control
+      - generic [ref=f3e4]: cargando...
+    - navigation [ref=f3e5]:
+      - button "Inicio" [ref=f3e6] [cursor=pointer]
+      - button "Ofertas y ventas" [ref=f3e7] [cursor=pointer]
+      - button "Paises" [ref=f3e8] [cursor=pointer]
+      - button "Ideas" [ref=f3e9] [cursor=pointer]
+      - button "Campanas" [ref=f3e10] [cursor=pointer]
+      - button "Globo" [ref=f3e11] [cursor=pointer]
+      - button "Chats y tareas" [ref=f3e12] [cursor=pointer]
+  - main [ref=f3e13]:
+    - generic [ref=f3e14]: Cargando ventas...

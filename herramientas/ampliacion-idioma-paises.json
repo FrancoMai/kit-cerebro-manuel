@@ -1,0 +1,169 @@
+{
+ "_nota": "Paises elegidos por idioma (medido 2026-11-27 con delivery_estimate + filtro de idioma, piso 20.000 personas, solo comunidad real de inmigrantes; sin el pais de origen, que se saca en cada campana). Se mide UNA vez por idioma; despues se reusa.",
+ "japones": {
+  "locales": [
+   11,
+   70
+  ],
+  "paises": [
+   "US",
+   "CA",
+   "AU",
+   "GB",
+   "SG",
+   "TH",
+   "DE",
+   "FR"
+  ],
+  "edad_min": 20,
+  "regulado": [
+   "SINGAPORE_UNIVERSAL"
+  ],
+  "descartados": "KR TW ID HK PH: estudiantes del idioma, no japoneses"
+ },
+ "hungaro": {
+  "locales": [
+   30
+  ],
+  "paises": [
+   "RO",
+   "SK",
+   "RS",
+   "UA",
+   "DE",
+   "AT",
+   "GB",
+   "US",
+   "CH",
+   "NL"
+  ]
+ },
+ "griego": {
+  "locales": [
+   39
+  ],
+  "paises": [
+   "CY",
+   "DE",
+   "US",
+   "GB",
+   "AU",
+   "CA",
+   "AL",
+   "NL",
+   "BE",
+   "SE"
+  ]
+ },
+ "rumano": {
+  "locales": [
+   32
+  ],
+  "paises": [
+   "MD",
+   "IT",
+   "ES",
+   "DE",
+   "GB",
+   "FR",
+   "AT",
+   "BE",
+   "PT",
+   "IE",
+   "NL",
+   "US",
+   "CA",
+   "IL"
+  ]
+ },
+ "frances": {
+  "locales": [
+   9,
+   44
+  ],
+  "paises": [
+   "BE",
+   "CA",
+   "RE",
+   "GP",
+   "MQ",
+   "NC",
+   "PF",
+   "MU",
+   "GB",
+   "NL"
+  ],
+  "excluir_regiones": [
+   535
+  ],
+  "descartados": "DE IT ES US PT IL: cifra de estudiantes del idioma; MA TN SN CI: francofonos nativos con poder de compra/cobro dudoso (medido 2026-11-28)"
+ },
+ "checo": {
+  "locales": [
+   2
+  ],
+  "paises": [
+   "SK",
+   "DE",
+   "AT",
+   "GB",
+   "IE",
+   "NL",
+   "CH",
+   "ES",
+   "IT",
+   "US"
+  ],
+  "descartados": "PL FR CA BE AU: menos relevantes o cifra baja (medido 2026-11-28)"
+ },
+ "hebreo": {
+  "locales": [
+   29
+  ],
+  "paises": [
+   "US",
+   "CA",
+   "GB",
+   "FR",
+   "DE"
+  ],
+  "descartados": "TH 22700 (viajeros de paso); resto <20000 (NL 15500, ES 15900, IT 16100, AU 13900); RU error de Meta. Medido 2026-11-30"
+ },
+ "sueco": {
+  "locale": [
+   18
+  ],
+  "paises": [
+   "FI",
+   "NO",
+   "DK",
+   "DE",
+   "ES",
+   "GB",
+   "US",
+   "FR",
+   "NL",
+   "CH"
+  ],
+  "medido": "2026-12-06"
+ },
+ "ingles": {
+  "locale": [
+   6,
+   24
+  ],
+  "paises": [
+   "US",
+   "AU",
+   "NZ",
+   "IE",
+   "AE",
+   "SA",
+   "QA",
+   "KW",
+   "OM"
+  ],
+  "medido": "2026-12-06",
+  "nota": "sin IN (origen) ni GB/CA (ya corren S/O Reino Unido+Canada); MY/PH/NG/KE descartados (segunda lengua)"
+ }
+}

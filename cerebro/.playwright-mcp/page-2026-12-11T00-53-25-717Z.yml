@@ -1,0 +1,115 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]: Plată securizată
+    - generic [ref=f1e14]:
+      - strong [ref=f1e15]: 7 persoane
+      - text: cumpără chiar acum
+  - generic [ref=f1e19]:
+    - generic [ref=f1e21]:
+      - generic [ref=f1e22]:
+        - heading "Date personale" [level=3] [ref=f1e23]
+        - generic [ref=f1e26]:
+          - generic [ref=f1e27]:
+            - generic [ref=f1e28]: Email *
+            - textbox "Email *" [ref=f1e29]
+          - generic [ref=f1e30]:
+            - generic [ref=f1e31]:
+              - generic [ref=f1e32]: Prenume *
+              - textbox "Prenumele tău *" [ref=f1e33]
+            - generic [ref=f1e34]:
+              - generic [ref=f1e35]: Nume *
+              - textbox "Numele tău *" [ref=f1e36]
+      - generic [ref=f1e37]:
+        - heading "Metodă de plată" [level=3] [ref=f1e38]
+        - generic [ref=f1e48]:
+          - iframe [ref=f1e49]
+          - status
+      - generic [ref=f1e51]:
+        - paragraph [ref=f1e52]: ⚡ Adaugă la comanda ta
+        - generic [ref=f1e53]: Oferta expiră în 08:46
+        - generic [ref=f1e57]:
+          - generic [ref=f1e58]:
+            - generic [ref=f1e59]: "-75%"
+            - generic [ref=f1e60]:
+              - paragraph [ref=f1e61]: Compatibilitatea voastră completă
+              - generic [ref=f1e62]:
+                - generic [ref=f1e63]: 220 RON
+                - generic [ref=f1e64]: +55 RON
+              - generic [ref=f1e65]: "Iubire, comunicare, intimitate și bani: cum vă potriviți în fiecare zonă. ✓ Citită din cele două date de naștere ale voastre ✓ Patru zone: iubire, comunicare, intimitate și bani ✓ Primești cartea imediat pe e-mail"
+              - button "+ Adaugă la achiziția ta" [ref=f1e66] [cursor=pointer]
+          - generic [ref=f1e67]:
+            - generic [ref=f1e68]: "-75%"
+            - generic [ref=f1e69]:
+              - paragraph [ref=f1e70]: Calendarul vostru pe 12 luni
+              - generic [ref=f1e71]:
+                - generic [ref=f1e72]: 196 RON
+                - generic [ref=f1e73]: +49 RON
+              - generic [ref=f1e74]: Lunile de apropiere și lunile de distanță dintre voi doi. ✓ Vezi lunile de apropiere și cele de distanță ✓ Știi din timp ce perioadă vine ✓ Primești cartea imediat pe e-mail
+              - button "+ Adaugă la achiziția ta" [ref=f1e75] [cursor=pointer]
+          - generic [ref=f1e76]:
+            - generic [ref=f1e77]: "-75%"
+            - generic [ref=f1e78]:
+              - paragraph [ref=f1e79]: Ritualul de închidere a legăturilor karmice
+              - generic [ref=f1e80]:
+                - generic [ref=f1e81]: 180 RON
+                - generic [ref=f1e82]: +45 RON
+              - generic [ref=f1e83]: Pași simpli ca să închizi în pace un ciclu care te doare. ✓ Pași simpli, unul după altul ✓ Pentru zilele în care nu poți să te desprinzi ✓ Primești cartea imediat pe e-mail
+              - button "+ Adaugă la achiziția ta" [ref=f1e84] [cursor=pointer]
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]: "-75%"
+            - generic [ref=f1e87]:
+              - paragraph [ref=f1e88]: "Jurnalul inimii: 21 de zile"
+              - generic [ref=f1e89]:
+                - generic [ref=f1e90]: 156 RON
+                - generic [ref=f1e91]: +39 RON
+              - generic [ref=f1e92]: O pagină pe seară, cu o întrebare scurtă. ✓ 21 de zile, o pagină pe seară ✓ Îți limpezești gândurile în 5 minute ✓ Primești cartea imediat pe e-mail
+              - button "+ Adaugă la achiziția ta" [ref=f1e93] [cursor=pointer]
+          - generic [ref=f1e94]:
+            - generic [ref=f1e95]: "-75%"
+            - generic [ref=f1e96]:
+              - paragraph [ref=f1e97]: Numerele care se repetă în iubire
+              - generic [ref=f1e98]:
+                - generic [ref=f1e99]: 148 RON
+                - generic [ref=f1e100]: +37 RON
+              - generic [ref=f1e101]: Ce înseamnă 111, 222, 333 și celelalte când te gândești la el. ✓ Dicționar scurt pentru semnele pe care le vezi ✓ 111, 222, 333 și celelalte numere ✓ Primești cartea imediat pe e-mail
+              - button "+ Adaugă la achiziția ta" [ref=f1e102] [cursor=pointer]
+      - button "Plătește 92 RON" [ref=f1e104]
+      - generic [ref=f1e105]:
+        - button "Rezumatul comenzii 92 RON" [ref=f1e106]:
+          - generic [ref=f1e107]: Rezumatul comenzii
+          - generic [ref=f1e110]: 92 RON
+        - generic [ref=f1e111]:
+          - generic [ref=f1e112]:
+            - generic [ref=f1e113]:
+              - img "Este sufletul meu pereche?" [ref=f1e114]
+              - generic [ref=f1e115]:
+                - paragraph [ref=f1e116]: Este sufletul meu pereche?
+                - generic [ref=f1e117]: 🎁 +3 bonusuri gratuite
+              - generic [ref=f1e118]: 92 RON
+            - generic [ref=f1e119]:
+              - generic [ref=f1e120]:
+                - generic [ref=f1e121]: "Bonus #1: Ce simte el: harta emoțiilor din data lui"
+                - generic [ref=f1e122]: 49 RON
+                - generic [ref=f1e123]: GRATUIT
+              - generic [ref=f1e124]:
+                - generic [ref=f1e125]: "Bonus #2: Fișele celor 3 tipuri de legătură"
+                - generic [ref=f1e126]: 34,49 RON
+                - generic [ref=f1e127]: GRATUIT
+              - generic [ref=f1e128]:
+                - generic [ref=f1e129]: "Bonus #3: Ce să-i spui acum: mesaje pentru fiecare tip de legătură"
+                - generic [ref=f1e130]: 339 RON
+                - generic [ref=f1e131]: GRATUIT
+          - generic [ref=f1e132]:
+            - generic [ref=f1e133]: Preț total
+            - generic [ref=f1e134]:
+              - generic [ref=f1e135]: 790,49 RON
+              - text: 92 RON
+          - paragraph [ref=f1e136]: Economisești 698,49 RON
+      - generic [ref=f1e138]:
+        - generic [ref=f1e139]: Plată securizată
+        - generic [ref=f1e142]: Garanție de 7 zile
+    - generic [ref=f1e145]:
+      - link "Politica de confidențialitate" [ref=f1e146] [cursor=pointer]:
+        - /url: https://impultienda.ar/privacidad?lang=ro
+      - link "Termeni și condiții" [ref=f1e147] [cursor=pointer]:
+        - /url: https://impultienda.ar/terminos?lang=ro

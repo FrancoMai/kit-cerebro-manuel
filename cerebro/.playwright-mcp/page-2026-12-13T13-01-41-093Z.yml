@@ -1,0 +1,105 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e7]: Plată securizată
+    - generic [ref=e8]: 1 persoană cumpără acum
+    - main [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e17]:
+            - paragraph [ref=e18]: "Ecografia ilustrată — ecografia la patul bolnavului (POCUS) în desene: sonde, setări, artefacte, FAST, plămân, aortă, vezică și abord venos ecoghidat"
+            - generic [ref=e19]: "Cartea și 2 bonusuri gratuite: fișele POCUS de buzunar și 40 de scheme ecografice de interpretat."
+            - generic [ref=e20]: 269,99 lei89,99 lei
+          - generic [ref=e21]:
+            - heading "1 Date personale" [level=2] [ref=e22]:
+              - generic [ref=e23]: "1"
+              - text: Date personale
+            - generic [ref=e24]: E-mail *
+            - textbox "E-mail *" [required] [ref=e25]
+            - generic [ref=e27]:
+              - generic [ref=e28]: Prenume *
+              - textbox "Prenume *" [required] [ref=e29]
+          - heading "2 Metodă de plată" [level=2] [ref=e31]:
+            - generic [ref=e32]: "2"
+            - text: Metodă de plată
+          - button "Plătește și descarcă" [disabled] [ref=e36]
+          - paragraph [ref=e37]:
+            - generic [ref=e38]: Plată securizată
+            - generic [ref=e42]: "Garanție 30 de zile dacă apare o problemă reală: fișierul nu se deschide sau conținutul nu corespunde descrierii. Răspunde la e-mailul comenzii și rezolvăm, sau îți dăm banii înapoi."
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - paragraph [ref=e47]: ⚡ Adaugă la comandă, doar acum și doar aici
+            - generic [ref=e48]:
+              - 'checkbox "100 de întrebări de ecografie explicate — 100 de întrebări explicate 100 de întrebări grilă de ecografie, fiecare răspuns explicat: fizică și sonde, setări, artefacte, FAST și eFAST, plămân, aortă și vena cavă, vezică și rinichi, vase și puncții ecoghidate. Carte de studiu: nu înlocuiește instruirea practică supravegheată și nici procedurile unității tale și nu oferă drept de practică sau certificare. 34,99 lei 64,99 lei -46% + Adaugă la comandă" [ref=e49] [cursor=pointer]':
+                - generic [ref=e50]:
+                  - paragraph [ref=e51]: 100 de întrebări de ecografie explicate — 100 de întrebări explicate
+                  - generic [ref=e52]: "100 de întrebări grilă de ecografie, fiecare răspuns explicat: fizică și sonde, setări, artefacte, FAST și eFAST, plămân, aortă și vena cavă, vezică și rinichi, vase și puncții ecoghidate. Carte de studiu: nu înlocuiește instruirea practică supravegheată și nici procedurile unității tale și nu oferă drept de practică sau certificare."
+                  - generic [ref=e54]:
+                    - generic [ref=e55]: 34,99 lei
+                    - generic [ref=e56]: 64,99 lei
+                    - generic [ref=e57]: "-46%"
+                - generic [ref=e58]:
+                  - checkbox "+ Adaugă la comandă" [ref=e59]
+                  - generic [ref=e60]: + Adaugă la comandă
+              - 'checkbox "POCUS 30 de cazuri clinice — 30 de cazuri de rezolvat POCUS: 30 de cazuri la patul bolnavului (traumă, dispnee, durere abdominală, retenție de urină, abord venos dificil), fiecare cu întrebarea, ferestrele de examinat, schemele a ceea ce se vede și raționamentul explicat. Carte de studiu: nu înlocuiește instruirea practică supravegheată și nici procedurile unității tale și nu oferă drept de practică sau certificare. 34,99 lei 64,99 lei -46% + Adaugă la comandă" [ref=e61] [cursor=pointer]':
+                - generic [ref=e62]:
+                  - paragraph [ref=e63]: POCUS 30 de cazuri clinice — 30 de cazuri de rezolvat
+                  - generic [ref=e64]: "POCUS: 30 de cazuri la patul bolnavului (traumă, dispnee, durere abdominală, retenție de urină, abord venos dificil), fiecare cu întrebarea, ferestrele de examinat, schemele a ceea ce se vede și raționamentul explicat. Carte de studiu: nu înlocuiește instruirea practică supravegheată și nici procedurile unității tale și nu oferă drept de practică sau certificare."
+                  - generic [ref=e66]:
+                    - generic [ref=e67]: 34,99 lei
+                    - generic [ref=e68]: 64,99 lei
+                    - generic [ref=e69]: "-46%"
+                - generic [ref=e70]:
+                  - checkbox "+ Adaugă la comandă" [ref=e71]
+                  - generic [ref=e72]: + Adaugă la comandă
+              - 'checkbox "Măsurători în ecografie — ghid de măsurători Cum măsori fiecare structură POCUS (aortă, vena cavă, vezică, rinichi, pericard, lichid pleural): unde pui caliperele, formulele și valorile de referință folosite cel mai des, cu sursa. Carte de studiu: nu înlocuiește instruirea practică supravegheată și nici procedurile unității tale și nu oferă drept de practică sau certificare. 34,99 lei 64,99 lei -46% + Adaugă la comandă" [ref=e73] [cursor=pointer]':
+                - generic [ref=e74]:
+                  - paragraph [ref=e75]: Măsurători în ecografie — ghid de măsurători
+                  - generic [ref=e76]: "Cum măsori fiecare structură POCUS (aortă, vena cavă, vezică, rinichi, pericard, lichid pleural): unde pui caliperele, formulele și valorile de referință folosite cel mai des, cu sursa. Carte de studiu: nu înlocuiește instruirea practică supravegheată și nici procedurile unității tale și nu oferă drept de practică sau certificare."
+                  - generic [ref=e78]:
+                    - generic [ref=e79]: 34,99 lei
+                    - generic [ref=e80]: 64,99 lei
+                    - generic [ref=e81]: "-46%"
+                - generic [ref=e82]:
+                  - checkbox "+ Adaugă la comandă" [ref=e83]
+                  - generic [ref=e84]: + Adaugă la comandă
+              - checkbox "Da, vreau pachetul complet Toate cele 3 extra dintr-o singură atingere · +104,97 lei194,97 lei" [ref=e85] [cursor=pointer]:
+                - generic [aria-hidden] [ref=e86]: +
+                - generic [aria-hidden] [ref=e87]: −46%
+                - generic [ref=e88]:
+                  - generic [ref=e89]: Da, vreau pachetul complet
+                  - generic [ref=e90]:
+                    - text: Toate cele 3 extra dintr-o singură atingere ·
+                    - strong [ref=e91]: +104,97 lei
+                    - text: 194,97 lei
+          - generic [ref=e92]:
+            - button "Rezumatul comenzii 407,99 lei89,99 lei":
+              - generic: Rezumatul comenzii
+              - strong: 407,99 lei89,99 lei
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - text: "Ecografia ilustrată — ecografia la patul bolnavului (POCUS) în desene: sonde, setări, artefacte, FAST, plămân, aortă, vezică și abord venos ecoghidat"
+                  - generic [ref=e96]: "Cartea și 2 bonusuri gratuite: fișele POCUS de buzunar și 40 de scheme ecografice de interpretat."
+                - generic [ref=e97]: 269,99 lei89,99 lei
+              - paragraph [ref=e98]: Incluse gratuit
+              - generic [ref=e102]:
+                - generic "Fișele POCUS de buzunar" [ref=e103]
+                - generic [ref=e104]: 79 lei
+                - emphasis [ref=e105]: GRATUIT
+              - generic [ref=e106]:
+                - generic "40 de scheme ecografice de interpretat" [ref=e107]
+                - generic [ref=e108]: 59 lei
+                - emphasis [ref=e109]: GRATUIT
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: Total
+                  - generic [ref=e113]: 407,99 lei
+                - paragraph [ref=e114]: 89,99 lei
+                - paragraph [ref=e115]: Economisești 318 lei
+      - generic [ref=e116]:
+        - link "Politica de confidențialitate" [ref=e117] [cursor=pointer]:
+          - /url: /catalogo/studiofacilebook/privacy?lang=ro
+        - link "Termeni și condiții" [ref=e118] [cursor=pointer]:
+          - /url: /catalogo/studiofacilebook/terms?lang=ro
+  - alert [ref=e119]

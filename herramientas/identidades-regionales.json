@@ -1,0 +1,13 @@
+{
+  "_fuente": "Identidades verificadas de <TU_LLC> para regulacion regional de Meta (beneficiario y pagador). TW leido del conjunto Taiwan-HK <ID> (2026-12-14). SG: misma identidad, aceptada por Meta en <ID> (2026-12-14). SG aceptado por Meta en conjunto <ID> (2026-12-14).",
+  "TW": {
+    "categoria": "TAIWAN_UNIVERSAL",
+    "beneficiary": "<ID>",
+    "payer": "<ID>"
+  },
+  "SG": {
+    "categoria": "SINGAPORE_UNIVERSAL",
+    "beneficiary": "<ID>",
+    "payer": "<ID>"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_ayuda": "Lo que empieza con _ es solo explicación. Después de cambiar algo, reiniciá el globo.",
+  "nombre": "EL GLOBO",
+  "_zona": "Tu huso horario (define qué es 'hoy'). Ej.: America/Argentina/Buenos_Aires, Europe/Madrid, America/Mexico_City",
+  "zona": "America/Argentina/Buenos_Aires",
+  "_pais_casa": "Tu país en 2 letras: la pestaña Horarios compara contra él",
+  "pais_casa": "AR",
+  "_inicio": "Primer día que se puede elegir en las fechas (AAAA-MM-DD). null = hace un año",
+  "inicio": null,
+  "_impultienda_pct": "Comisión de Impultienda sobre cada venta, en %",
+  "impultienda_pct": 2.0,
+  "_contracargo_usd": "Multa de la pasarela por cada contracargo, en dólares",
+  "contracargo_usd": 15.0,
+  "_impuesto_inversion_pct": "IVA o percepciones que tu tarjeta paga sobre lo invertido en Meta, en %",
+  "impuesto_inversion_pct": 0.0,
+  "_pesos_argentinos": "Si vendés o invertís en pesos: 'blue' u 'oficial' (promedio compra/venta del día)",
+  "pesos_argentinos": "blue",
+  "_cuentas_meta": "Vacío = todas las cuentas que ve el token. O una lista: [\"act_123\", \"act_456\"]",
+  "cuentas_meta": ["act_<CUENTA_META>", "act_<CUENTA_META>", "act_<CUENTA_META>"],
+  "chrome_puerto": 9444,
+  "abrir_chrome_solo": true,
+  "_pasarelas": "pct = % por venta · fijo_usd = fijo por venta · internacional_pct = extra si el comprador es de otro país que pais_local · conversion_pct = extra si paga en otra moneda que USD",
+  "pasarelas": {
+    "stripe": {
+      "pct": 2.9,
+      "fijo_usd": 0.3,
+      "internacional_pct": 1.5,
+      "conversion_pct": 1.0,
+      "pais_local": "US"
+    },
+    "whop": {
+      "pct": 2.7,
+      "fijo_usd": 0.3,
+      "internacional_pct": 1.5,
+      "conversion_pct": 1.0,
+      "pais_local": "US"
+    },
+    "mercadopago": {
+      "pct": 6.64,
+      "fijo_usd": 0.0,
+      "internacional_pct": 0.0,
+      "conversion_pct": 0.0,
+      "pais_local": "AR"
+    },
+    "paypal": {
+      "pct": 3.49,
+      "fijo_usd": 0.49,
+      "internacional_pct": 1.5,
+      "conversion_pct": 3.0,
+      "pais_local": "US"
+    },
+    "otra": {
+      "pct": 2.5,
+      "fijo_usd": 0.0,
+      "internacional_pct": 0.0,
+      "conversion_pct": 0.0,
+      "pais_local": "US"
+    }
+  },
+  "_franco": "Adaptado 2026-11-29: zona America/Argentina/Buenos_Aires (Franco 2026-12-01, igual que Impultienda, Meta y el bot); puerto 9444 para no tocar el Chrome de trabajo 9333; token de Meta = META_TOKEN via abrir-globo.cmd; 'otra' = Impul Pay ~2.5%."
+}

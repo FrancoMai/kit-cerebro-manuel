@@ -1,0 +1,405 @@
+{
+  "cuenta": "act_<CUENTA_META>",
+  "modo": "simulacro",
+  "autorizado_por": "Franco",
+  "autorizado_fecha": "2026-10-26",
+  "rendimiento": {
+    "roas_sube": 2.0,
+    "roas_baja": 2.0,
+    "subir": 1.25,
+    "bajar": 0.8,
+    "gasto_min_bajar": 5,
+    "enfriamiento_horas": 3,
+    "freno_cpa_usd": 25,
+    "freno_gasto_usd": 15
+  },
+  "objetos": [
+    {
+      "id": "<ID>",
+      "nombre": "VENECIA 1-1-15 FR",
+      "arranque": 15,
+      "techo": 30,
+      "piso": 6,
+      "ultimo_cambio_utc": "2026-10-25T13:08:00+00:00"
+    },
+    {
+      "id": "<ID>",
+      "nombre": "G4 ES global",
+      "arranque": 2.5,
+      "techo": 6,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-25T13:08:00+00:00",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 8,
+        "max": 20,
+        "gasto_bajo": 0.4,
+        "gasto_min_bajar": 2,
+        "pico_utc": [
+          [
+            15,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "G5 ES global",
+      "arranque": 2.5,
+      "techo": 6,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-25T13:08:00+00:00",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 8,
+        "max": 20,
+        "gasto_bajo": 0.4,
+        "gasto_min_bajar": 2,
+        "pico_utc": [
+          [
+            15,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "VENECIA 1-1-16 ARG",
+      "arranque": 10,
+      "techo": 20,
+      "piso": 4,
+      "solo_bajar": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "COSTCAP FR MADRE 25-10",
+      "arranque": 20,
+      "techo": 40,
+      "piso": 8,
+      "ultimo_cambio_utc": "2026-10-25T13:30:00+00:00",
+      "presupuesto_sube_desde": "2026-10-26",
+      "puja": {
+        "paso_usd": 1,
+        "paso_baja": 0.1,
+        "min": 6,
+        "max": 17,
+        "gasto_min_bajar": 5,
+        "ventas_min_abrir": 2,
+        "canilla": {
+          "primera_min": 60,
+          "repetir_min": 40,
+          "paso_usd": 1
+        }
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "Conjunto 1 - 26/10/26 - Copia 4",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T13:07:12+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "no_bajar": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "Conjunto 1 - 26/10/26 - Copia 3",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T13:07:06+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "no_bajar": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "Conjunto 1 - 26/10/26 - Copia 2",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T13:07:12+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "no_bajar": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "Conjunto 1 - 26/10/26 - Copia",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T13:07:06+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "no_bajar": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "Conjunto 1 - 26/10/26",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T13:07:17+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "no_bajar": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "G4 ADS1c7 bid12 | 24-10 - Copia 3",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T14:06:10+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 7.7,
+        "max": 19.26,
+        "gasto_min_bajar": 3
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "G4 ADS1c7 bid12 | 24-10 - Copia 2",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T14:06:03+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 7.7,
+        "max": 19.26,
+        "gasto_min_bajar": 3
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "G4 ADS1c7 bid12 | 24-10 - Copia",
+      "arranque": 4.0,
+      "techo": 16.0,
+      "piso": 2.0,
+      "ultimo_cambio_utc": "2026-10-26T14:06:03+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 7.7,
+        "max": 19.26,
+        "gasto_min_bajar": 3
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "espiritu - 26/10/26 - Copia 5",
+      "arranque": 0.0,
+      "techo": 6.0,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-26T13:23:11+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 5,
+        "max": 13,
+        "gasto_min_bajar": 3
+      },
+      "solo_puja": true,
+      "rendimiento": {
+        "roas_sube": 3.1,
+        "roas_baja": 3.1,
+        "freno_cpa_usd": 5,
+        "freno_gasto_usd": 10
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "espiritu - 26/10/26 - Copia 4",
+      "arranque": 0.0,
+      "techo": 6.0,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-26T13:23:14+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 7.79,
+        "max": 19.48,
+        "gasto_min_bajar": 3
+      },
+      "solo_puja": true,
+      "rendimiento": {
+        "roas_sube": 3.1,
+        "roas_baja": 3.1,
+        "freno_cpa_usd": 5,
+        "freno_gasto_usd": 10
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "espiritu - 26/10/26 - Copia 3",
+      "arranque": 0.0,
+      "techo": 6.0,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-26T13:23:09+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 7.79,
+        "max": 22,
+        "gasto_min_bajar": 3
+      },
+      "solo_puja": true,
+      "rendimiento": {
+        "roas_sube": 3.1,
+        "roas_baja": 3.1,
+        "freno_cpa_usd": 5,
+        "freno_gasto_usd": 10
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "espiritu - 26/10/26 - Copia 2",
+      "arranque": 0.0,
+      "techo": 6.0,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-26T13:23:04+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 5,
+        "max": 8,
+        "gasto_min_bajar": 3
+      },
+      "solo_puja": true,
+      "rendimiento": {
+        "roas_sube": 3.1,
+        "roas_baja": 3.1,
+        "freno_cpa_usd": 5,
+        "freno_gasto_usd": 10
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "el diablo rojo - 07/10/26 - Copia",
+      "arranque": 0.0,
+      "techo": 6.0,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-26T13:23:04+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 7.8,
+        "max": 19.5,
+        "gasto_min_bajar": 3
+      },
+      "solo_puja": true
+    },
+    {
+      "id": "<ID>",
+      "nombre": "peli - 26/10/26",
+      "arranque": 0.0,
+      "techo": 6.0,
+      "piso": 1,
+      "ultimo_cambio_utc": "2026-10-26T13:23:16+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-27",
+      "puja": {
+        "paso": 0.07,
+        "paso_baja": 0.1,
+        "min": 5,
+        "max": 16.5,
+        "gasto_min_bajar": 3
+      },
+      "solo_puja": true,
+      "rendimiento": {
+        "roas_sube": 3.1,
+        "roas_baja": 3.1,
+        "freno_cpa_usd": 5,
+        "freno_gasto_usd": 10
+      }
+    },
+    {
+      "id": "<ID>",
+      "nombre": "POLONIA S/O - 28/10/26",
+      "arranque": 10.0,
+      "techo": 40.0,
+      "piso": 5.0,
+      "ultimo_cambio_utc": "2026-10-28T15:14:07+00:00",
+      "auto": true,
+      "presupuesto_sube_desde": "2026-10-29"
+    }
+  ],
+  "sin_limite_cuenta": true,
+  "cuentas_vigiladas": {
+    "francia": "<ID>",
+    "2 ESCALA GLOBAL": "<ID>",
+    "CP ESCALA MANUAL": "<ID>"
+  },
+  "mercados": {
+    "<ID>": {
+      "nombre": "Francia (Paris)",
+      "pico": [
+        [
+          2,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "fuente": "Shopify Entreprendre avec sagesse, 26/9-26/10, pedidos por hora"
+    },
+    "<ID>": {
+      "nombre": "2 ESCALA GLOBAL",
+      "zona": "America/Argentina/Buenos_Aires",
+      "pico": [
+        [
+          10,
+          15
+        ]
+      ],
+      "fuente": "Shopify Emprende Global (tienda en hora de Argentina), 26/9-26/10, pedidos por hora"
+    },
+    "<ID>": {
+      "nombre": "CP ESCALA MANUAL (Argentina)",
+      "pico": [
+        [
+          8,
+          13
+        ],
+        [
+          21,
+          22
+        ]
+      ],
+      "fuente": "Shopify Emprende Argentina, 26/9-26/10, pedidos por hora"
+    }
+  }
+}

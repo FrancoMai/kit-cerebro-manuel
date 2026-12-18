@@ -1,0 +1,18 @@
+{
+  "cuentas": {
+    "francia": "<ID>",
+    "2 ESCALA GLOBAL": "<ID>",
+    "CP ESCALA MANUAL": "<ID>"
+  },
+  "reglas": {
+    "roas_apagar": 1.4,
+    "gasto_minimo_ventana": 10,
+    "ventanas_dias": [
+      4,
+      7
+    ],
+    "max_pausas": 8,
+    "roas_no_apagar": 1.5,
+    "corte_sin_venta_usd": 10
+  }
+}

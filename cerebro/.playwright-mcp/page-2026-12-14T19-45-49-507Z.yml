@@ -1,0 +1,1388 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - heading "Torre de control al dia 16:45" [level=1] [ref=f3e16]:
+      - text: Torre de control
+      - generic [ref=f3e4]: al dia 16:45
+    - navigation [ref=f3e5]:
+      - button "Inicio11" [ref=f3e17] [cursor=pointer]
+      - button "Ofertas y ventas" [ref=f3e18] [cursor=pointer]
+      - button "Paises" [ref=f3e19] [cursor=pointer]
+      - button "Ideas" [ref=f3e20] [cursor=pointer]
+      - button "Campanas" [ref=f3e21] [cursor=pointer]
+      - button "Globo" [ref=f3e22] [cursor=pointer]
+      - button "Chats y tareas" [ref=f3e23] [cursor=pointer]
+  - main [ref=f3e13]:
+    - generic [ref=f3e24]:
+      - generic [ref=f3e25]:
+        - heading "Tasa de acierto (ganadoras / lanzadas)" [level=3] [ref=f3e26]
+        - generic [ref=f3e27]:
+          - table [ref=f3e28]:
+            - rowgroup [ref=f3e29]:
+              - row [ref=f3e30]:
+                - columnheader "Por origen" [ref=f3e31]
+                - columnheader [ref=f3e32]
+              - row [ref=f3e33]:
+                - cell "Modelando a nosotros" [ref=f3e34]
+                - cell "0/17 (0%)" [ref=f3e35]
+              - row [ref=f3e36]:
+                - cell "Modelando a otros" [ref=f3e37]
+                - cell "0/24 (0%)" [ref=f3e38]
+              - row [ref=f3e39]:
+                - cell "Mis ideas" [ref=f3e40]
+                - cell "1/4 (25%)" [ref=f3e41]
+          - table [ref=f3e42]:
+            - rowgroup [ref=f3e43]:
+              - row [ref=f3e44]:
+                - columnheader "Por nicho" [ref=f3e45]
+                - columnheader [ref=f3e46]
+              - row [ref=f3e47]:
+                - cell "esoterico / espiritual" [ref=f3e48]
+                - cell "1/1 (100%)" [ref=f3e49]
+              - row [ref=f3e50]:
+                - cell "recetas / Navidad" [ref=f3e51]
+                - cell "0/6 (0%)" [ref=f3e52]
+              - row [ref=f3e53]:
+                - cell "religion / Biblia" [ref=f3e54]
+                - cell "0/2 (0%)" [ref=f3e55]
+              - row [ref=f3e56]:
+                - cell "esoterico / amor" [ref=f3e57]
+                - cell "0/1 (0%)" [ref=f3e58]
+              - row [ref=f3e59]:
+                - cell "manualidades / Navidad" [ref=f3e60]
+                - cell "0/1 (0%)" [ref=f3e61]
+              - row [ref=f3e62]:
+                - cell "sin dato" [ref=f3e63]
+                - cell "0/9 (0%)" [ref=f3e64]
+              - row [ref=f3e65]:
+                - cell "profesional / estudio" [ref=f3e66]
+                - cell "0/3 (0%)" [ref=f3e67]
+              - row [ref=f3e68]:
+                - cell "religion / chicos" [ref=f3e69]
+                - cell "0/1 (0%)" [ref=f3e70]
+              - row [ref=f3e71]:
+                - cell "manualidades / bordado" [ref=f3e72]
+                - cell "0/1 (0%)" [ref=f3e73]
+              - row [ref=f3e74]:
+                - cell "chicos / Navidad" [ref=f3e75]
+                - cell "0/1 (0%)" [ref=f3e76]
+              - row [ref=f3e77]:
+                - cell "productividad / Ano Nuevo" [ref=f3e78]
+                - cell "0/1 (0%)" [ref=f3e79]
+              - row [ref=f3e80]:
+                - cell "profesional / oficina" [ref=f3e81]
+                - cell "0/1 (0%)" [ref=f3e82]
+              - row [ref=f3e83]:
+                - cell "profesional / negocio" [ref=f3e84]
+                - cell "0/1 (0%)" [ref=f3e85]
+              - row [ref=f3e86]:
+                - cell "filosofia / autoayuda" [ref=f3e87]
+                - cell "0/1 (0%)" [ref=f3e88]
+              - row [ref=f3e89]:
+                - cell "fe / ansiedad" [ref=f3e90]
+                - cell "0/1 (0%)" [ref=f3e91]
+              - row [ref=f3e92]:
+                - cell "organizacion familiar" [ref=f3e93]
+                - cell "0/1 (0%)" [ref=f3e94]
+              - row [ref=f3e95]:
+                - cell "esoterico / rituales" [ref=f3e96]
+                - cell "0/1 (0%)" [ref=f3e97]
+              - row [ref=f3e98]:
+                - cell "salud / recetas" [ref=f3e99]
+                - cell "0/1 (0%)" [ref=f3e100]
+              - row [ref=f3e101]:
+                - cell "fe" [ref=f3e102]
+                - cell "0/1 (0%)" [ref=f3e103]
+              - row [ref=f3e104]:
+                - cell "esoterico / tarot" [ref=f3e105]
+                - cell "0/1 (0%)" [ref=f3e106]
+              - row [ref=f3e107]:
+                - cell "esoterico / cuerpo" [ref=f3e108]
+                - cell "0/1 (0%)" [ref=f3e109]
+              - row [ref=f3e110]:
+                - cell "salud / dolor fisico" [ref=f3e111]
+                - cell "0/1 (0%)" [ref=f3e112]
+              - row [ref=f3e113]:
+                - cell "crianza / bebes" [ref=f3e114]
+                - cell "0/1 (0%)" [ref=f3e115]
+              - row [ref=f3e116]:
+                - cell "relaciones" [ref=f3e117]
+                - cell "0/1 (0%)" [ref=f3e118]
+              - row [ref=f3e119]:
+                - cell "salud" [ref=f3e120]
+                - cell "0/1 (0%)" [ref=f3e121]
+              - row [ref=f3e122]:
+                - cell "salud natural" [ref=f3e123]
+                - cell "0/1 (0%)" [ref=f3e124]
+              - row [ref=f3e125]:
+                - cell "esoterico / numerologia" [ref=f3e126]
+                - cell "0/1 (0%)" [ref=f3e127]
+              - row [ref=f3e128]:
+                - cell "profesional" [ref=f3e129]
+                - cell "0/1 (0%)" [ref=f3e130]
+              - row [ref=f3e131]:
+                - cell "psicologia" [ref=f3e132]
+                - cell "0/1 (0%)" [ref=f3e133]
+          - table [ref=f3e134]:
+            - rowgroup [ref=f3e135]:
+              - row [ref=f3e136]:
+                - columnheader "Por mercado" [ref=f3e137]
+                - columnheader [ref=f3e138]
+              - row [ref=f3e139]:
+                - cell "Ucrania" [ref=f3e140]
+                - cell "0/5 (0%)" [ref=f3e141]
+              - row [ref=f3e142]:
+                - cell "Corea del Sur" [ref=f3e143]
+                - cell "0/5 (0%)" [ref=f3e144]
+              - row [ref=f3e145]:
+                - cell "Japon" [ref=f3e146]
+                - cell "0/3 (0%)" [ref=f3e147]
+              - row [ref=f3e148]:
+                - cell "Israel" [ref=f3e149]
+                - cell "0/1 (0%)" [ref=f3e150]
+              - row [ref=f3e151]:
+                - cell "Francia" [ref=f3e152]
+                - cell "0/1 (0%)" [ref=f3e153]
+              - row [ref=f3e154]:
+                - cell "Idioma Portugues" [ref=f3e155]
+                - cell "0/1 (0%)" [ref=f3e156]
+              - row [ref=f3e157]:
+                - cell "Hungria" [ref=f3e158]
+                - cell "0/2 (0%)" [ref=f3e159]
+              - row [ref=f3e160]:
+                - cell "Croacia" [ref=f3e161]
+                - cell "0/3 (0%)" [ref=f3e162]
+              - row [ref=f3e163]:
+                - cell "Chequia" [ref=f3e164]
+                - cell "0/4 (0%)" [ref=f3e165]
+              - row [ref=f3e166]:
+                - cell "Eslovaquia" [ref=f3e167]
+                - cell "0/2 (0%)" [ref=f3e168]
+              - row [ref=f3e169]:
+                - cell "Portugal" [ref=f3e170]
+                - cell "0/5 (0%)" [ref=f3e171]
+              - row [ref=f3e172]:
+                - cell "Pais sin identificar" [ref=f3e173]
+                - cell "0/1 (0%)" [ref=f3e174]
+              - row [ref=f3e175]:
+                - cell "Grecia" [ref=f3e176]
+                - cell "0/7 (0%)" [ref=f3e177]
+              - row [ref=f3e178]:
+                - cell "Suecia" [ref=f3e179]
+                - cell "0/2 (0%)" [ref=f3e180]
+              - row [ref=f3e181]:
+                - cell "Serbia" [ref=f3e182]
+                - cell "0/1 (0%)" [ref=f3e183]
+              - row [ref=f3e184]:
+                - cell "India" [ref=f3e185]
+                - cell "0/1 (0%)" [ref=f3e186]
+              - row [ref=f3e187]:
+                - cell "Italia" [ref=f3e188]
+                - cell "0/12 (0%)" [ref=f3e189]
+              - row [ref=f3e190]:
+                - cell "Taiwan" [ref=f3e191]
+                - cell "0/1 (0%)" [ref=f3e192]
+              - row [ref=f3e193]:
+                - cell "Idioma Rumano" [ref=f3e194]
+                - cell "0/2 (0%)" [ref=f3e195]
+              - row [ref=f3e196]:
+                - cell "Idioma Frances" [ref=f3e197]
+                - cell "0/1 (0%)" [ref=f3e198]
+              - row [ref=f3e199]:
+                - cell "Rumania" [ref=f3e200]
+                - cell "1/23 (4%)" [ref=f3e201]
+              - row [ref=f3e202]:
+                - cell "Lituania" [ref=f3e203]
+                - cell "0/1 (0%)" [ref=f3e204]
+              - row [ref=f3e205]:
+                - cell "Dinamarca" [ref=f3e206]
+                - cell "0/1 (0%)" [ref=f3e207]
+              - row [ref=f3e208]:
+                - cell "Letonia" [ref=f3e209]
+                - cell "0/1 (0%)" [ref=f3e210]
+              - row [ref=f3e211]:
+                - cell "Estonia" [ref=f3e212]
+                - cell "0/1 (0%)" [ref=f3e213]
+              - row [ref=f3e214]:
+                - cell "Paises Bajos" [ref=f3e215]
+                - cell "0/1 (0%)" [ref=f3e216]
+              - row [ref=f3e217]:
+                - cell "Chipre" [ref=f3e218]
+                - cell "0/1 (0%)" [ref=f3e219]
+              - row [ref=f3e220]:
+                - cell "Idioma Espanol" [ref=f3e221]
+                - cell "0/1 (0%)" [ref=f3e222]
+              - row [ref=f3e223]:
+                - cell "Idioma Japones" [ref=f3e224]
+                - cell "0/1 (0%)" [ref=f3e225]
+              - row [ref=f3e226]:
+                - cell "Idioma Hebreo" [ref=f3e227]
+                - cell "0/1 (0%)" [ref=f3e228]
+              - row [ref=f3e229]:
+                - cell "Australia" [ref=f3e230]
+                - cell "0/1 (0%)" [ref=f3e231]
+              - row [ref=f3e232]:
+                - cell "Bulgaria" [ref=f3e233]
+                - cell "0/1 (0%)" [ref=f3e234]
+              - row [ref=f3e235]:
+                - cell "Idioma Checo" [ref=f3e236]
+                - cell "0/1 (0%)" [ref=f3e237]
+              - row [ref=f3e238]:
+                - cell "Idioma Hungaro" [ref=f3e239]
+                - cell "0/1 (0%)" [ref=f3e240]
+              - row [ref=f3e241]:
+                - cell "Idioma Sueco" [ref=f3e242]
+                - cell "0/1 (0%)" [ref=f3e243]
+              - row [ref=f3e244]:
+                - cell "Idioma Ingles" [ref=f3e245]
+                - cell "0/1 (0%)" [ref=f3e246]
+              - row [ref=f3e247]:
+                - cell "Idioma Griego" [ref=f3e248]
+                - cell "0/2 (0%)" [ref=f3e249]
+              - row [ref=f3e250]:
+                - cell "Paises arabes" [ref=f3e251]
+                - cell "0/1 (0%)" [ref=f3e252]
+              - row [ref=f3e253]:
+                - cell "Reino Unido + Canada" [ref=f3e254]
+                - cell "0/1 (0%)" [ref=f3e255]
+              - row [ref=f3e256]:
+                - cell "Argentina" [ref=f3e257]
+                - cell "0/1 (0%)" [ref=f3e258]
+              - row [ref=f3e259]:
+                - cell "Espana" [ref=f3e260]
+                - cell "0/1 (0%)" [ref=f3e261]
+              - row [ref=f3e262]:
+                - cell "Paises Bajos + Belgica" [ref=f3e263]
+                - cell "0/1 (0%)" [ref=f3e264]
+              - row [ref=f3e265]:
+                - cell "Turquia" [ref=f3e266]
+                - cell "0/1 (0%)" [ref=f3e267]
+              - row [ref=f3e268]:
+                - cell "Alemania" [ref=f3e269]
+                - cell "0/1 (0%)" [ref=f3e270]
+              - row [ref=f3e271]:
+                - cell "Noruega" [ref=f3e272]
+                - cell "0/1 (0%)" [ref=f3e273]
+              - row [ref=f3e274]:
+                - cell "Filipinas" [ref=f3e275]
+                - cell "0/1 (0%)" [ref=f3e276]
+              - row [ref=f3e277]:
+                - cell "Idioma S" [ref=f3e278]
+                - cell "0/1 (0%)" [ref=f3e279]
+              - row [ref=f3e280]:
+                - cell "Finlandia" [ref=f3e281]
+                - cell "0/1 (0%)" [ref=f3e282]
+              - row [ref=f3e283]:
+                - cell "Global" [ref=f3e284]
+                - cell "0/1 (0%)" [ref=f3e285]
+              - row [ref=f3e286]:
+                - cell "Polonia" [ref=f3e287]
+                - cell "0/2 (0%)" [ref=f3e288]
+              - row [ref=f3e289]:
+                - cell "Estados Unidos" [ref=f3e290]
+                - cell "0/1 (0%)" [ref=f3e291]
+              - row [ref=f3e292]:
+                - cell "Mexico" [ref=f3e293]
+                - cell "0/1 (0%)" [ref=f3e294]
+              - row [ref=f3e295]:
+                - cell "Brasil" [ref=f3e296]
+                - cell "0/5 (0%)" [ref=f3e297]
+        - generic [ref=f3e298]: "Fuente: ideas.json (2026-12-14T16:42:40-03:00)"
+      - generic [ref=f3e299]:
+        - combobox [ref=f3e300]:
+          - option "Todos los nichos" [selected]
+          - option "belleza / peluqueria"
+          - option "esoterico / espiritual"
+          - option "examenes / transporte"
+          - option "familia / cuidado de mayores"
+          - option "fitness / entrenadores"
+          - option "hobby / carpinteria"
+          - option "hobby / relojeria"
+          - option "oficios / calefaccion"
+          - option "oficios / electricidad"
+          - option "oficios / masaje terapeutico"
+          - option "oficios / seguridad incendio"
+          - option "recetas / fiestas"
+          - option "religion / Biblia"
+          - option "salud / dolor fisico"
+          - option "salud / recetas"
+          - option "salud / suelo pelvico"
+        - combobox [ref=f3e301]:
+          - option "Todos los mercados" [selected]
+          - option "Austria"
+          - option "Brasil"
+          - option "Chequia"
+          - option "Alemania"
+          - option "España"
+          - option "Francia"
+          - option "Grecia"
+          - option "Hungría"
+          - option "Italia"
+          - option "Japón"
+          - option "Corea del Sur"
+          - option "Polonia"
+          - option "Portugal"
+          - option "Rumanía"
+          - option "Eslovaquia"
+          - option "Ucrania"
+        - generic [ref=f3e302]:
+          - checkbox "ver descartadas" [ref=f3e303]
+          - text: ver descartadas
+      - heading "Modelando a nosotros (3)" [level=2] [ref=f3e304]
+      - generic [ref=f3e305]: esoterico / espiritual
+      - generic [ref=f3e306]:
+        - heading "65 Sabiduria Oculta (variantes de subnicho) nueva" [level=3] [ref=f3e307]:
+          - generic [ref=f3e308]: "65"
+          - text: Sabiduria Oculta (variantes de subnicho)
+          - generic [ref=f3e309]: nueva
+        - generic [ref=f3e310]: "Oferta base tal cual la vende propio: Pack de libros de sabiduria antigua"
+        - generic [ref=f3e311]:
+          - text: "- anuncios activos · 93 dias · gasto s/d ·"
+          - link "fuente" [ref=f3e312] [cursor=pointer]:
+            - /url: /_staging/torre/ofertas.json%20(Impultienda):%20Japon%2048%20ventas%20ROAS%201,56;%20Francia%20185%20ventas
+        - generic [ref=f3e313]:
+          - text: "Nicho: esoterico / espiritual · Mercados:"
+          - img "BR" [ref=f3e314]
+          - text: BR
+          - img "PT" [ref=f3e315]
+          - text: PT
+          - img "KR" [ref=f3e316]
+          - text: KR
+          - img "JP" [ref=f3e317]
+          - text: JP
+          - img "HU" [ref=f3e318]
+          - text: HU
+        - generic [ref=f3e319]:
+          - generic [ref=f3e320] [cursor=pointer]:
+            - 'checkbox "Sabiduria Antigua para Duenos de Negocio 55 Decidir con calma bajo presion con 30 lecciones antiguas Angulo: estoicismo para lideres · Subnicho: duenos de negocio · Publico: duenos de negocio y gerentes Evidencia: venta propia 376 ventas S/O (banco #1) + La Mente Estoica JP 0 ventas: probar otro mercado" [ref=f3e321]'
+            - generic [ref=f3e322]:
+              - text: Sabiduria Antigua para Duenos de Negocio
+              - generic [ref=f3e323]: "55"
+              - generic [ref=f3e324]: Decidir con calma bajo presion con 30 lecciones antiguas
+              - generic [ref=f3e325]: "Angulo: estoicismo para lideres · Subnicho: duenos de negocio · Publico: duenos de negocio y gerentes"
+              - generic [ref=f3e326]: "Evidencia: venta propia 376 ventas S/O (banco #1) + La Mente Estoica JP 0 ventas: probar otro mercado"
+          - generic [ref=f3e327] [cursor=pointer]:
+            - 'checkbox "Sabiduria Antigua para el Duelo 48 Atravesar una perdida con textos que consolaron por siglos Angulo: duelo · Subnicho: adultos 50+ en duelo · Publico: jubilados con ahorro Evidencia: sin evidencia externa; derivada de comprador S/O" [ref=f3e328]'
+            - generic [ref=f3e329]:
+              - text: Sabiduria Antigua para el Duelo
+              - generic [ref=f3e330]: "48"
+              - generic [ref=f3e331]: Atravesar una perdida con textos que consolaron por siglos
+              - generic [ref=f3e332]: "Angulo: duelo · Subnicho: adultos 50+ en duelo · Publico: jubilados con ahorro"
+              - generic [ref=f3e333]: "Evidencia: sin evidencia externa; derivada de comprador S/O"
+          - generic [ref=f3e334] [cursor=pointer]:
+            - 'checkbox "Secretos Antiguos del Amor Duradero 50 Lo que las tradiciones antiguas ensenan para que la pareja dure Angulo: pareja · Subnicho: parejas 40+ · Publico: parejas con ingresos Evidencia: Alma Gemela RO 5 ventas (ofertas.json)" [ref=f3e335]'
+            - generic [ref=f3e336]:
+              - text: Secretos Antiguos del Amor Duradero
+              - generic [ref=f3e337]: "50"
+              - generic [ref=f3e338]: Lo que las tradiciones antiguas ensenan para que la pareja dure
+              - generic [ref=f3e339]: "Angulo: pareja · Subnicho: parejas 40+ · Publico: parejas con ingresos"
+              - generic [ref=f3e340]: "Evidencia: Alma Gemela RO 5 ventas (ofertas.json)"
+          - generic [ref=f3e341] [cursor=pointer]:
+            - 'checkbox "Sabiduria Antigua del Dinero 50 Principios de prosperidad de los textos antiguos Angulo: prosperidad · Subnicho: adultos 35-60 · Publico: profesionales Evidencia: sin evidencia directa" [ref=f3e342]'
+            - generic [ref=f3e343]:
+              - text: Sabiduria Antigua del Dinero
+              - generic [ref=f3e344]: "50"
+              - generic [ref=f3e345]: Principios de prosperidad de los textos antiguos
+              - generic [ref=f3e346]: "Angulo: prosperidad · Subnicho: adultos 35-60 · Publico: profesionales"
+              - generic [ref=f3e347]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e348] [cursor=pointer]:
+            - 'checkbox "Remedios de los Monasterios 38 Lo que los monjes usaban para la salud Angulo: salud natural · Subnicho: adultos 50+ · Publico: jubilados Evidencia: Botica de la Abuela RO 0 ventas: riesgo" [ref=f3e349]'
+            - generic [ref=f3e350]:
+              - text: Remedios de los Monasterios
+              - generic [ref=f3e351]: "38"
+              - generic [ref=f3e352]: Lo que los monjes usaban para la salud
+              - generic [ref=f3e353]: "Angulo: salud natural · Subnicho: adultos 50+ · Publico: jubilados"
+              - generic [ref=f3e354]: "Evidencia: Botica de la Abuela RO 0 ventas: riesgo"
+        - generic [ref=f3e355]:
+          - button "Lanzar para manana" [ref=f3e356] [cursor=pointer]
+          - textbox [ref=f3e357]: 2026-12-15
+          - button "Poner en cola" [ref=f3e358] [cursor=pointer]
+          - button "Descartar" [ref=f3e359] [cursor=pointer]
+      - generic [ref=f3e360]: religion / Biblia
+      - generic [ref=f3e361]:
+        - heading "64 Biblia Etiope de 88 libros (variantes) nueva" [level=3] [ref=f3e362]:
+          - generic [ref=f3e363]: "64"
+          - text: Biblia Etiope de 88 libros (variantes)
+          - generic [ref=f3e364]: nueva
+        - generic [ref=f3e365]: "Oferta base tal cual la vende propio: Los libros que quedaron fuera de la Biblia"
+        - generic [ref=f3e366]:
+          - text: "- anuncios activos · 10 dias · gasto s/d ·"
+          - link "fuente" [ref=f3e367] [cursor=pointer]:
+            - /url: /_staging/torre/ofertas.json:%20Rumania%2010%20ventas%20ROAS%201,71;%20Ucrania%204%20ventas%201,87
+        - generic [ref=f3e368]:
+          - text: "Nicho: religion / Biblia · Mercados:"
+          - img "RO" [ref=f3e369]
+          - text: RO
+          - img "UA" [ref=f3e370]
+          - text: UA
+          - img "GR" [ref=f3e371]
+          - text: GR
+          - img "BR" [ref=f3e372]
+          - text: BR
+        - generic [ref=f3e373]:
+          - generic [ref=f3e374] [cursor=pointer]:
+            - 'checkbox "El Libro de Enoc Explicado 62 Leer Enoc entendiendo cada capitulo Angulo: Enoc solo · Subnicho: lectores biblicos 50+ · Publico: jubilados religiosos Evidencia: banco #2: competidor 2.429 anuncios US, otro 380 y 47+ dias" [ref=f3e375]'
+            - generic [ref=f3e376]:
+              - text: El Libro de Enoc Explicado
+              - generic [ref=f3e377]: "62"
+              - generic [ref=f3e378]: Leer Enoc entendiendo cada capitulo
+              - generic [ref=f3e379]: "Angulo: Enoc solo · Subnicho: lectores biblicos 50+ · Publico: jubilados religiosos"
+              - generic [ref=f3e380]: "Evidencia: banco #2: competidor 2.429 anuncios US, otro 380 y 47+ dias"
+          - generic [ref=f3e381] [cursor=pointer]:
+            - 'checkbox "Biblia Etiope con Guia de Estudio 58 Estudiar los 88 libros en 90 dias Angulo: estudio · Subnicho: grupos de estudio · Publico: lideres de grupo Evidencia: banco #4: 5 paginas con 50+ anuncios de estudio biblico" [ref=f3e382]'
+            - generic [ref=f3e383]:
+              - text: Biblia Etiope con Guia de Estudio
+              - generic [ref=f3e384]: "58"
+              - generic [ref=f3e385]: Estudiar los 88 libros en 90 dias
+              - generic [ref=f3e386]: "Angulo: estudio · Subnicho: grupos de estudio · Publico: lideres de grupo"
+              - generic [ref=f3e387]: "Evidencia: banco #4: 5 paginas con 50+ anuncios de estudio biblico"
+          - generic [ref=f3e388] [cursor=pointer]:
+            - 'checkbox "Profecias Olvidadas 50 Las profecias de los libros excluidos Angulo: profecias · Subnicho: interesados en profecia · Publico: adultos 45+ Evidencia: sin evidencia directa" [ref=f3e389]'
+            - generic [ref=f3e390]:
+              - text: Profecias Olvidadas
+              - generic [ref=f3e391]: "50"
+              - generic [ref=f3e392]: Las profecias de los libros excluidos
+              - generic [ref=f3e393]: "Angulo: profecias · Subnicho: interesados en profecia · Publico: adultos 45+"
+              - generic [ref=f3e394]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e395] [cursor=pointer]:
+            - 'checkbox "Mujeres de los Libros Perdidos 48 Historias de mujeres que la Biblia no conto Angulo: mujeres · Subnicho: mujeres cristianas 40+ · Publico: mujeres 40+ Evidencia: sin evidencia directa" [ref=f3e396]'
+            - generic [ref=f3e397]:
+              - text: Mujeres de los Libros Perdidos
+              - generic [ref=f3e398]: "48"
+              - generic [ref=f3e399]: Historias de mujeres que la Biblia no conto
+              - generic [ref=f3e400]: "Angulo: mujeres · Subnicho: mujeres cristianas 40+ · Publico: mujeres 40+"
+              - generic [ref=f3e401]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e402] [cursor=pointer]:
+            - 'checkbox "Historias Biblicas Perdidas para Nietos 46 Contarle a tus nietos las historias olvidadas Angulo: ninos · Subnicho: abuelos · Publico: abuelos con ahorro Evidencia: Croacia Navidad con Jesus para Ninos recien lanzada (ofertas.json)" [ref=f3e403]'
+            - generic [ref=f3e404]:
+              - text: Historias Biblicas Perdidas para Nietos
+              - generic [ref=f3e405]: "46"
+              - generic [ref=f3e406]: Contarle a tus nietos las historias olvidadas
+              - generic [ref=f3e407]: "Angulo: ninos · Subnicho: abuelos · Publico: abuelos con ahorro"
+              - generic [ref=f3e408]: "Evidencia: Croacia Navidad con Jesus para Ninos recien lanzada (ofertas.json)"
+        - generic [ref=f3e409]:
+          - button "Lanzar para manana" [ref=f3e410] [cursor=pointer]
+          - textbox [ref=f3e411]: 2026-12-15
+          - button "Poner en cola" [ref=f3e412] [cursor=pointer]
+          - button "Descartar" [ref=f3e413] [cursor=pointer]
+      - generic [ref=f3e414]: recetas
+      - generic [ref=f3e415]:
+        - heading "57 Tablas y Bocados para las Fiestas (variantes) nueva" [level=3] [ref=f3e416]:
+          - generic [ref=f3e417]: "57"
+          - text: Tablas y Bocados para las Fiestas (variantes)
+          - generic [ref=f3e418]: nueva
+        - generic [ref=f3e419]: "Oferta base tal cual la vende propio: Tablas y bocados faciles para recibir"
+        - generic [ref=f3e420]:
+          - text: "- anuncios activos · 10 dias · gasto s/d ·"
+          - link "fuente" [ref=f3e421] [cursor=pointer]:
+            - /url: /_staging/torre/ofertas.json:%20Grecia%2016%20ventas%20ROAS%201,68;%20Rumania%205%20ventas%201,97
+        - generic [ref=f3e422]:
+          - text: "Nicho: recetas / fiestas · Mercados:"
+          - img "GR" [ref=f3e423]
+          - text: GR
+          - img "RO" [ref=f3e424]
+          - text: RO
+          - img "SK" [ref=f3e425]
+          - text: SK
+          - img "KR" [ref=f3e426]
+          - text: KR
+        - generic [ref=f3e427]:
+          - generic [ref=f3e428] [cursor=pointer]:
+            - 'checkbox "Tablas para Vender desde Casa 58 Armar tablas que se venden a 40 USD con costo de 10 Angulo: vender tablas · Subnicho: emprendedoras de comida · Publico: amas de casa que venden Evidencia: ventas propias GR 16 (ofertas.json)" [ref=f3e429]'
+            - generic [ref=f3e430]:
+              - text: Tablas para Vender desde Casa
+              - generic [ref=f3e431]: "58"
+              - generic [ref=f3e432]: Armar tablas que se venden a 40 USD con costo de 10
+              - generic [ref=f3e433]: "Angulo: vender tablas · Subnicho: emprendedoras de comida · Publico: amas de casa que venden"
+              - generic [ref=f3e434]: "Evidencia: ventas propias GR 16 (ofertas.json)"
+          - generic [ref=f3e435] [cursor=pointer]:
+            - 'checkbox "Tablas para Cumpleanos y Reuniones 55 Recibir 20 personas sin cocinar todo el dia Angulo: cumpleanos · Subnicho: anfitrionas todo el ano · Publico: duenas de casa Evidencia: ventas propias GR/RO" [ref=f3e436]'
+            - generic [ref=f3e437]:
+              - text: Tablas para Cumpleanos y Reuniones
+              - generic [ref=f3e438]: "55"
+              - generic [ref=f3e439]: Recibir 20 personas sin cocinar todo el dia
+              - generic [ref=f3e440]: "Angulo: cumpleanos · Subnicho: anfitrionas todo el ano · Publico: duenas de casa"
+              - generic [ref=f3e441]: "Evidencia: ventas propias GR/RO"
+          - generic [ref=f3e442] [cursor=pointer]:
+            - 'checkbox "Mesa de Pascua sin Estres 52 La mesa de Pascua lista en 2 horas Angulo: pascua ortodoxa · Subnicho: familias ortodoxas · Publico: familias GR/RO Evidencia: temporada: GR/RO compraron en Navidad" [ref=f3e443]'
+            - generic [ref=f3e444]:
+              - text: Mesa de Pascua sin Estres
+              - generic [ref=f3e445]: "52"
+              - generic [ref=f3e446]: La mesa de Pascua lista en 2 horas
+              - generic [ref=f3e447]: "Angulo: pascua ortodoxa · Subnicho: familias ortodoxas · Publico: familias GR/RO"
+              - generic [ref=f3e448]: "Evidencia: temporada: GR/RO compraron en Navidad"
+          - generic [ref=f3e449] [cursor=pointer]:
+            - 'checkbox "Tablas Livianas sin Culpa 54 Picadas ricas con la mitad de calorias Angulo: saludable · Subnicho: mujeres 35+ cuidandose · Publico: mujeres con ingresos Evidencia: Dulces sin Azucar RO 3 ventas ROAS 3,95 (ofertas.json)" [ref=f3e450]'
+            - generic [ref=f3e451]:
+              - text: Tablas Livianas sin Culpa
+              - generic [ref=f3e452]: "54"
+              - generic [ref=f3e453]: Picadas ricas con la mitad de calorias
+              - generic [ref=f3e454]: "Angulo: saludable · Subnicho: mujeres 35+ cuidandose · Publico: mujeres con ingresos"
+              - generic [ref=f3e455]: "Evidencia: Dulces sin Azucar RO 3 ventas ROAS 3,95 (ofertas.json)"
+          - generic [ref=f3e456] [cursor=pointer]:
+            - 'checkbox "Mesa Dulce y Salada para Eventos 46 Catering casero para eventos chicos Angulo: casamientos · Subnicho: organizadores de eventos · Publico: emprendedores de eventos Evidencia: sin evidencia directa" [ref=f3e457]'
+            - generic [ref=f3e458]:
+              - text: Mesa Dulce y Salada para Eventos
+              - generic [ref=f3e459]: "46"
+              - generic [ref=f3e460]: Catering casero para eventos chicos
+              - generic [ref=f3e461]: "Angulo: casamientos · Subnicho: organizadores de eventos · Publico: emprendedores de eventos"
+              - generic [ref=f3e462]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e463]:
+          - button "Lanzar para manana" [ref=f3e464] [cursor=pointer]
+          - textbox [ref=f3e465]: 2026-12-15
+          - button "Poner en cola" [ref=f3e466] [cursor=pointer]
+          - button "Descartar" [ref=f3e467] [cursor=pointer]
+      - heading "Modelando a otros (11)" [level=2] [ref=f3e468]
+      - generic [ref=f3e469]: guias visuales profesionales
+      - generic [ref=f3e470]:
+        - heading "66 Atlas visual de dolor referido para masajistas nueva" [level=3] [ref=f3e471]:
+          - generic [ref=f3e472]: "66"
+          - text: Atlas visual de dolor referido para masajistas
+          - generic [ref=f3e473]: nueva
+        - generic [ref=f3e474]: "Oferta base tal cual la vende Massage Atlas: Saber en 10 segundos donde trabajar segun donde le duele al cliente, con un mapa por pagina"
+        - generic [ref=f3e475]:
+          - text: 30 anuncios activos · 7 dias · gasto s/d ·
+          - link "fuente" [ref=f3e476] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e477]:
+          - text: "Nicho: oficios / masaje terapeutico · Mercados:"
+          - img "RO" [ref=f3e478]
+          - text: RO
+          - img "IT" [ref=f3e479]
+          - text: IT
+          - img "PL" [ref=f3e480]
+          - text: PL
+          - img "HU" [ref=f3e481]
+          - text: HU
+        - generic [ref=f3e482]:
+          - generic [ref=f3e483] [cursor=pointer]:
+            - 'checkbox "Mapa de Dolor del Cliente 68 Encontra el origen del dolor antes de tocar al cliente Angulo: caso clinico del cliente · Subnicho: masajistas recien recibidos · Publico: masajistas con gabinete propio que cobran por sesion Evidencia: Massage Atlas: 30+ anuncios RO con un caso por anuncio (Biblioteca 14/12)" [ref=f3e484]'
+            - generic [ref=f3e485]:
+              - text: Mapa de Dolor del Cliente
+              - generic [ref=f3e486]: "68"
+              - generic [ref=f3e487]: Encontra el origen del dolor antes de tocar al cliente
+              - generic [ref=f3e488]: "Angulo: caso clinico del cliente · Subnicho: masajistas recien recibidos · Publico: masajistas con gabinete propio que cobran por sesion"
+              - generic [ref=f3e489]: "Evidencia: Massage Atlas: 30+ anuncios RO con un caso por anuncio (Biblioteca 14/12)"
+          - generic [ref=f3e490] [cursor=pointer]:
+            - 'checkbox "Masajear o No: la Guia de Contraindicaciones 64 Que hacer con varices, hernia y presion alta sin arriesgar al cliente Angulo: contraindicaciones · Subnicho: masajistas que atienden mayores · Publico: masajistas y kinesiologos en ejercicio Evidencia: anuncios ''Varice: masezi sau nu?'' y ''Hernie de disc'' (Biblioteca 14/12)" [ref=f3e491]'
+            - generic [ref=f3e492]:
+              - text: "Masajear o No: la Guia de Contraindicaciones"
+              - generic [ref=f3e493]: "64"
+              - generic [ref=f3e494]: Que hacer con varices, hernia y presion alta sin arriesgar al cliente
+              - generic [ref=f3e495]: "Angulo: contraindicaciones · Subnicho: masajistas que atienden mayores · Publico: masajistas y kinesiologos en ejercicio"
+              - generic [ref=f3e496]: "Evidencia: anuncios 'Varice: masezi sau nu?' y 'Hernie de disc' (Biblioteca 14/12)"
+          - generic [ref=f3e497] [cursor=pointer]:
+            - 'checkbox "Escala de Presion Profunda 58 Profundidad justa desde la primera sesion sin lastimarte los dedos Angulo: presion correcta · Subnicho: masajistas deportivos · Publico: profesionales con clientela fija Evidencia: anuncios ''Scara presiunii'' y ''Lucrezi totul din degete?'' (Biblioteca 14/12)" [ref=f3e498]'
+            - generic [ref=f3e499]:
+              - text: Escala de Presion Profunda
+              - generic [ref=f3e500]: "58"
+              - generic [ref=f3e501]: Profundidad justa desde la primera sesion sin lastimarte los dedos
+              - generic [ref=f3e502]: "Angulo: presion correcta · Subnicho: masajistas deportivos · Publico: profesionales con clientela fija"
+              - generic [ref=f3e503]: "Evidencia: anuncios 'Scara presiunii' y 'Lucrezi totul din degete?' (Biblioteca 14/12)"
+          - generic [ref=f3e504] [cursor=pointer]:
+            - 'checkbox "Por que Vuelve el Dolor 60 Que el dolor no vuelva a la semana: el punto que todos olvidan Angulo: cliente que vuelve · Subnicho: spa y centros esteticos · Publico: duenos de spa/centro Evidencia: anuncio ''De ce revine durerea dupa masaj?'' (Biblioteca 14/12)" [ref=f3e505]'
+            - generic [ref=f3e506]:
+              - text: Por que Vuelve el Dolor
+              - generic [ref=f3e507]: "60"
+              - generic [ref=f3e508]: "Que el dolor no vuelva a la semana: el punto que todos olvidan"
+              - generic [ref=f3e509]: "Angulo: cliente que vuelve · Subnicho: spa y centros esteticos · Publico: duenos de spa/centro"
+              - generic [ref=f3e510]: "Evidencia: anuncio 'De ce revine durerea dupa masaj?' (Biblioteca 14/12)"
+          - generic [ref=f3e511] [cursor=pointer]:
+            - 'checkbox "Atlas del Dolor para Masajear en Casa 48 Aliviar a tu pareja en 10 minutos sabiendo donde apretar Angulo: autoatencion en casa · Subnicho: parejas 40+ · Publico: duenos de casa 40+ con dolores cronicos Evidencia: misma demanda (30+ anuncios); angulo consumidor sin probar = puntaje bajo" [ref=f3e512]'
+            - generic [ref=f3e513]:
+              - text: Atlas del Dolor para Masajear en Casa
+              - generic [ref=f3e514]: "48"
+              - generic [ref=f3e515]: Aliviar a tu pareja en 10 minutos sabiendo donde apretar
+              - generic [ref=f3e516]: "Angulo: autoatencion en casa · Subnicho: parejas 40+ · Publico: duenos de casa 40+ con dolores cronicos"
+              - generic [ref=f3e517]: "Evidencia: misma demanda (30+ anuncios); angulo consumidor sin probar = puntaje bajo"
+        - generic [ref=f3e518]:
+          - button "Lanzar para manana" [ref=f3e519] [cursor=pointer]
+          - textbox [ref=f3e520]: 2026-12-15
+          - button "Poner en cola" [ref=f3e521] [cursor=pointer]
+          - button "Descartar" [ref=f3e522] [cursor=pointer]
+      - generic [ref=f3e523]:
+        - heading "61 Equilibrado hidraulico de calefaccion en 58 paginas dibujadas nueva" [level=3] [ref=f3e524]:
+          - generic [ref=f3e525]: "61"
+          - text: Equilibrado hidraulico de calefaccion en 58 paginas dibujadas
+          - generic [ref=f3e526]: nueva
+        - generic [ref=f3e527]: "Oferta base tal cual la vende Fenix Library: Calcular y ajustar el equilibrado hidraulico paso a paso con dibujos"
+        - generic [ref=f3e528]:
+          - text: 12 anuncios activos · 0 dias · gasto s/d ·
+          - link "fuente" [ref=f3e529] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e530]:
+          - text: "Nicho: oficios / calefaccion · Mercados:"
+          - img "DE" [ref=f3e531]
+          - text: DE
+          - img "AT" [ref=f3e532]
+          - text: AT
+          - img "PL" [ref=f3e533]
+          - text: PL
+          - img "CZ" [ref=f3e534]
+          - text: CZ
+        - generic [ref=f3e535]:
+          - generic [ref=f3e536] [cursor=pointer]:
+            - 'checkbox "Equilibrado Hidraulico Sin Errores 60 Cumplir la norma del equilibrado sin perder una tarde por cliente Angulo: obligacion legal · Subnicho: instaladores de calefaccion · Publico: instaladores con empresa propia Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search)" [ref=f3e537]'
+            - generic [ref=f3e538]:
+              - text: Equilibrado Hidraulico Sin Errores
+              - generic [ref=f3e539]: "60"
+              - generic [ref=f3e540]: Cumplir la norma del equilibrado sin perder una tarde por cliente
+              - generic [ref=f3e541]: "Angulo: obligacion legal · Subnicho: instaladores de calefaccion · Publico: instaladores con empresa propia"
+              - generic [ref=f3e542]: "Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search)"
+          - generic [ref=f3e543] [cursor=pointer]:
+            - 'checkbox "Bomba de Calor Explicada con Dibujos 62 Dimensionar una bomba de calor sin llamar al fabricante Angulo: bomba de calor · Subnicho: instaladores que pasan a bombas de calor · Publico: duenos de pymes de instalacion Evidencia: Fenix: Heizlast/Ventilziffer DE 14/12" [ref=f3e544]'
+            - generic [ref=f3e545]:
+              - text: Bomba de Calor Explicada con Dibujos
+              - generic [ref=f3e546]: "62"
+              - generic [ref=f3e547]: Dimensionar una bomba de calor sin llamar al fabricante
+              - generic [ref=f3e548]: "Angulo: bomba de calor · Subnicho: instaladores que pasan a bombas de calor · Publico: duenos de pymes de instalacion"
+              - generic [ref=f3e549]: "Evidencia: Fenix: Heizlast/Ventilziffer DE 14/12"
+          - generic [ref=f3e550] [cursor=pointer]:
+            - 'checkbox "Caldera y Circuito Dibujados 58 Diagnosticar una caldera en 15 minutos Angulo: calderas gas · Subnicho: tecnicos de calderas PL (G2) · Publico: tecnicos matriculados Evidencia: Fenix: ''G2: kociol i wezel narysowane'' PL 14/12" [ref=f3e551]'
+            - generic [ref=f3e552]:
+              - text: Caldera y Circuito Dibujados
+              - generic [ref=f3e553]: "58"
+              - generic [ref=f3e554]: Diagnosticar una caldera en 15 minutos
+              - generic [ref=f3e555]: "Angulo: calderas gas · Subnicho: tecnicos de calderas PL (G2) · Publico: tecnicos matriculados"
+              - generic [ref=f3e556]: "Evidencia: Fenix: 'G2: kociol i wezel narysowane' PL 14/12"
+          - generic [ref=f3e557] [cursor=pointer]:
+            - 'checkbox "Tu Calefaccion Gasta de Mas 45 Bajar la factura de calefaccion ajustando tu instalacion Angulo: propietario · Subnicho: duenos de casa · Publico: propietarios con calefaccion central Evidencia: angulo consumidor sin evidencia propia" [ref=f3e558]'
+            - generic [ref=f3e559]:
+              - text: Tu Calefaccion Gasta de Mas
+              - generic [ref=f3e560]: "45"
+              - generic [ref=f3e561]: Bajar la factura de calefaccion ajustando tu instalacion
+              - generic [ref=f3e562]: "Angulo: propietario · Subnicho: duenos de casa · Publico: propietarios con calefaccion central"
+              - generic [ref=f3e563]: "Evidencia: angulo consumidor sin evidencia propia"
+          - generic [ref=f3e564] [cursor=pointer]:
+            - 'checkbox "Examen de Calefaccion en 58 Paginas 55 Aprobar la habilitacion a la primera Angulo: examen · Subnicho: aspirantes a habilitacion · Publico: trabajadores ya en el rubro que suben de categoria Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search)" [ref=f3e565]'
+            - generic [ref=f3e566]:
+              - text: Examen de Calefaccion en 58 Paginas
+              - generic [ref=f3e567]: "55"
+              - generic [ref=f3e568]: Aprobar la habilitacion a la primera
+              - generic [ref=f3e569]: "Angulo: examen · Subnicho: aspirantes a habilitacion · Publico: trabajadores ya en el rubro que suben de categoria"
+              - generic [ref=f3e570]: "Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search)"
+        - generic [ref=f3e571]:
+          - button "Lanzar para manana" [ref=f3e572] [cursor=pointer]
+          - textbox [ref=f3e573]: 2026-12-15
+          - button "Poner en cola" [ref=f3e574] [cursor=pointer]
+          - button "Descartar" [ref=f3e575] [cursor=pointer]
+      - generic [ref=f3e576]:
+        - heading "61 Colorimetria capilar aplicada + 4 ebooks bonus nueva" [level=3] [ref=f3e577]:
+          - generic [ref=f3e578]: "61"
+          - text: Colorimetria capilar aplicada + 4 ebooks bonus
+          - generic [ref=f3e579]: nueva
+        - generic [ref=f3e580]: "Oferta base tal cual la vende Elevify: Lograr el color exacto que pide la clienta sin correcciones"
+        - generic [ref=f3e581]:
+          - text: 7 anuncios activos · 2 dias · gasto s/d ·
+          - link "fuente" [ref=f3e582] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e583]:
+          - text: "Nicho: belleza / peluqueria · Mercados:"
+          - img "RO" [ref=f3e584]
+          - text: RO
+          - img "ES" [ref=f3e585]
+          - text: ES
+          - img "PT" [ref=f3e586]
+          - text: PT
+          - img "IT" [ref=f3e587]
+          - text: IT
+        - generic [ref=f3e588]:
+          - generic [ref=f3e589] [cursor=pointer]:
+            - 'checkbox "Corregir un Color Arruinado 64 Arreglar un tinte fallido sin danar el pelo Angulo: correccion de color · Subnicho: peluqueras · Publico: duenas de peluqueria Evidencia: https://www.facebook.com/ads/library/?id=<ID>; espia 27/11: Elevify colorimetria ES activo" [ref=f3e590]'
+            - generic [ref=f3e591]:
+              - text: Corregir un Color Arruinado
+              - generic [ref=f3e592]: "64"
+              - generic [ref=f3e593]: Arreglar un tinte fallido sin danar el pelo
+              - generic [ref=f3e594]: "Angulo: correccion de color · Subnicho: peluqueras · Publico: duenas de peluqueria"
+              - generic [ref=f3e595]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>; espia 27/11: Elevify colorimetria ES activo"
+          - generic [ref=f3e596] [cursor=pointer]:
+            - 'checkbox "Rubios Perfectos sin Amarillo 62 Matizar rubios sin tono naranja Angulo: rubios · Subnicho: coloristas · Publico: estilistas con agenda llena Evidencia: Elevify RO 14/12" [ref=f3e597]'
+            - generic [ref=f3e598]:
+              - text: Rubios Perfectos sin Amarillo
+              - generic [ref=f3e599]: "62"
+              - generic [ref=f3e600]: Matizar rubios sin tono naranja
+              - generic [ref=f3e601]: "Angulo: rubios · Subnicho: coloristas · Publico: estilistas con agenda llena"
+              - generic [ref=f3e602]: "Evidencia: Elevify RO 14/12"
+          - generic [ref=f3e603] [cursor=pointer]:
+            - 'checkbox "Cubrir Canas al 100% 55 Cobertura total de canas en la primera aplicacion Angulo: canas · Subnicho: peluquerias de barrio · Publico: clientas 45+ y sus peluqueras Evidencia: sin evidencia directa" [ref=f3e604]'
+            - generic [ref=f3e605]:
+              - text: Cubrir Canas al 100%
+              - generic [ref=f3e606]: "55"
+              - generic [ref=f3e607]: Cobertura total de canas en la primera aplicacion
+              - generic [ref=f3e608]: "Angulo: canas · Subnicho: peluquerias de barrio · Publico: clientas 45+ y sus peluqueras"
+              - generic [ref=f3e609]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e610] [cursor=pointer]:
+            - 'checkbox "Balayage Paso a Paso 58 Balayage natural sin cortes marcados Angulo: mechas · Subnicho: estilistas jovenes con salon · Publico: estilistas Evidencia: espia 27/11 (CAP 7 balayage)" [ref=f3e611]'
+            - generic [ref=f3e612]:
+              - text: Balayage Paso a Paso
+              - generic [ref=f3e613]: "58"
+              - generic [ref=f3e614]: Balayage natural sin cortes marcados
+              - generic [ref=f3e615]: "Angulo: mechas · Subnicho: estilistas jovenes con salon · Publico: estilistas"
+              - generic [ref=f3e616]: "Evidencia: espia 27/11 (CAP 7 balayage)"
+          - generic [ref=f3e617] [cursor=pointer]:
+            - 'checkbox "Teñirte en Casa como en la Peluqueria 45 Color de peluqueria en casa sin manchas Angulo: casa · Subnicho: mujeres 40+ · Publico: mujeres que ahorran peluqueria Evidencia: sin evidencia directa" [ref=f3e618]'
+            - generic [ref=f3e619]:
+              - text: Teñirte en Casa como en la Peluqueria
+              - generic [ref=f3e620]: "45"
+              - generic [ref=f3e621]: Color de peluqueria en casa sin manchas
+              - generic [ref=f3e622]: "Angulo: casa · Subnicho: mujeres 40+ · Publico: mujeres que ahorran peluqueria"
+              - generic [ref=f3e623]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e624]:
+          - button "Lanzar para manana" [ref=f3e625] [cursor=pointer]
+          - textbox [ref=f3e626]: 2026-12-15
+          - button "Poner en cola" [ref=f3e627] [cursor=pointer]
+          - button "Descartar" [ref=f3e628] [cursor=pointer]
+      - generic [ref=f3e629]:
+        - heading "57 Anatomia y biomecanica del entrenamiento de fuerza + 4 bonos nueva" [level=3] [ref=f3e630]:
+          - generic [ref=f3e631]: "57"
+          - text: Anatomia y biomecanica del entrenamiento de fuerza + 4 bonos
+          - generic [ref=f3e632]: nueva
+        - generic [ref=f3e633]: "Oferta base tal cual la vende Elevify: Entender que musculo trabaja cada ejercicio y corregir la tecnica"
+        - generic [ref=f3e634]:
+          - text: 2 anuncios activos · 15 dias · gasto s/d ·
+          - link "fuente" [ref=f3e635] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e636]:
+          - text: "Nicho: fitness / entrenadores · Mercados:"
+          - img "RO" [ref=f3e637]
+          - text: RO
+          - img "ES" [ref=f3e638]
+          - text: ES
+          - img "IT" [ref=f3e639]
+          - text: IT
+          - img "PT" [ref=f3e640]
+          - text: PT
+        - generic [ref=f3e641]:
+          - generic [ref=f3e642] [cursor=pointer]:
+            - 'checkbox "Biomecanica para Entrenadores Personales 62 Corregir la tecnica del alumno en 1 sesion Angulo: entrenador personal · Subnicho: personal trainers · Publico: entrenadores con alumnos pagos Evidencia: https://www.facebook.com/ads/library/?id=<ID> (15 dias)" [ref=f3e643]'
+            - generic [ref=f3e644]:
+              - text: Biomecanica para Entrenadores Personales
+              - generic [ref=f3e645]: "62"
+              - generic [ref=f3e646]: Corregir la tecnica del alumno en 1 sesion
+              - generic [ref=f3e647]: "Angulo: entrenador personal · Subnicho: personal trainers · Publico: entrenadores con alumnos pagos"
+              - generic [ref=f3e648]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID> (15 dias)"
+          - generic [ref=f3e649] [cursor=pointer]:
+            - 'checkbox "Fuerza Despues de los 40 sin Lesiones 58 Entrenar fuerte cuidando rodillas y espalda Angulo: 40+ · Subnicho: adultos 40+ de gimnasio · Publico: profesionales 40+ con cuota de gimnasio Evidencia: Elevify RO 14/12" [ref=f3e650]'
+            - generic [ref=f3e651]:
+              - text: Fuerza Despues de los 40 sin Lesiones
+              - generic [ref=f3e652]: "58"
+              - generic [ref=f3e653]: Entrenar fuerte cuidando rodillas y espalda
+              - generic [ref=f3e654]: "Angulo: 40+ · Subnicho: adultos 40+ de gimnasio · Publico: profesionales 40+ con cuota de gimnasio"
+              - generic [ref=f3e655]: "Evidencia: Elevify RO 14/12"
+          - generic [ref=f3e656] [cursor=pointer]:
+            - 'checkbox "Gluteos y Piernas: la Anatomia 50 Saber que ejercicio da forma a cada zona Angulo: mujeres · Subnicho: mujeres de gimnasio · Publico: mujeres 30-50 con ingresos Evidencia: sin evidencia directa" [ref=f3e657]'
+            - generic [ref=f3e658]:
+              - text: "Gluteos y Piernas: la Anatomia"
+              - generic [ref=f3e659]: "50"
+              - generic [ref=f3e660]: Saber que ejercicio da forma a cada zona
+              - generic [ref=f3e661]: "Angulo: mujeres · Subnicho: mujeres de gimnasio · Publico: mujeres 30-50 con ingresos"
+              - generic [ref=f3e662]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e663] [cursor=pointer]:
+            - 'checkbox "Volver a Entrenar tras una Lesion 45 El plan visual para volver sin recaer Angulo: rehabilitacion · Subnicho: lesionados · Publico: adultos con obra social/plata Evidencia: sin evidencia directa" [ref=f3e664]'
+            - generic [ref=f3e665]:
+              - text: Volver a Entrenar tras una Lesion
+              - generic [ref=f3e666]: "45"
+              - generic [ref=f3e667]: El plan visual para volver sin recaer
+              - generic [ref=f3e668]: "Angulo: rehabilitacion · Subnicho: lesionados · Publico: adultos con obra social/plata"
+              - generic [ref=f3e669]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e670] [cursor=pointer]:
+            - 'checkbox "Fuerza en Casa con Mancuernas 44 Rutinas dibujadas para entrenar en casa Angulo: casa · Subnicho: duenos de casa · Publico: adultos 35+ Evidencia: sin evidencia directa" [ref=f3e671]'
+            - generic [ref=f3e672]:
+              - text: Fuerza en Casa con Mancuernas
+              - generic [ref=f3e673]: "44"
+              - generic [ref=f3e674]: Rutinas dibujadas para entrenar en casa
+              - generic [ref=f3e675]: "Angulo: casa · Subnicho: duenos de casa · Publico: adultos 35+"
+              - generic [ref=f3e676]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e677]:
+          - button "Lanzar para manana" [ref=f3e678] [cursor=pointer]
+          - textbox [ref=f3e679]: 2026-12-15
+          - button "Poner en cola" [ref=f3e680] [cursor=pointer]
+          - button "Descartar" [ref=f3e681] [cursor=pointer]
+      - generic [ref=f3e682]:
+        - heading "54 PES PAV PEI ilustrado en 48 laminas nueva" [level=3] [ref=f3e683]:
+          - generic [ref=f3e684]: "54"
+          - text: PES PAV PEI ilustrado en 48 laminas
+          - generic [ref=f3e685]: nueva
+        - generic [ref=f3e686]: "Oferta base tal cual la vende Studio Facile: Entender las habilitaciones de seguridad electrica con laminas"
+        - generic [ref=f3e687]:
+          - text: 5 anuncios activos · 3 dias · gasto s/d ·
+          - link "fuente" [ref=f3e688] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e689]:
+          - text: "Nicho: oficios / electricidad · Mercados:"
+          - img "IT" [ref=f3e690]
+          - text: IT
+          - img "ES" [ref=f3e691]
+          - text: ES
+          - img "FR" [ref=f3e692]
+          - text: FR
+        - generic [ref=f3e693]:
+          - generic [ref=f3e694] [cursor=pointer]:
+            - 'checkbox "Seguridad Electrica sin Siglas 55 Que significa cada habilitacion y que podes hacer con ella Angulo: siglas · Subnicho: electricistas recien formados · Publico: electricistas en relacion de dependencia Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e695]'
+            - generic [ref=f3e696]:
+              - text: Seguridad Electrica sin Siglas
+              - generic [ref=f3e697]: "55"
+              - generic [ref=f3e698]: Que significa cada habilitacion y que podes hacer con ella
+              - generic [ref=f3e699]: "Angulo: siglas · Subnicho: electricistas recien formados · Publico: electricistas en relacion de dependencia"
+              - generic [ref=f3e700]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e701] [cursor=pointer]:
+            - 'checkbox "Despues del Curso de Seguridad 55 Lo que el curso no te explico, en laminas Angulo: post-curso · Subnicho: tecnicos de mantenimiento · Publico: tecnicos industriales Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e702]'
+            - generic [ref=f3e703]:
+              - text: Despues del Curso de Seguridad
+              - generic [ref=f3e704]: "55"
+              - generic [ref=f3e705]: Lo que el curso no te explico, en laminas
+              - generic [ref=f3e706]: "Angulo: post-curso · Subnicho: tecnicos de mantenimiento · Publico: tecnicos industriales"
+              - generic [ref=f3e707]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e708] [cursor=pointer]:
+            - 'checkbox "Plan de Seguridad Electrica para tu Empresa 50 Cumplir la norma en tu taller sin consultor Angulo: empresa · Subnicho: duenos de pymes industriales · Publico: duenos de negocio Evidencia: sin evidencia directa" [ref=f3e709]'
+            - generic [ref=f3e710]:
+              - text: Plan de Seguridad Electrica para tu Empresa
+              - generic [ref=f3e711]: "50"
+              - generic [ref=f3e712]: Cumplir la norma en tu taller sin consultor
+              - generic [ref=f3e713]: "Angulo: empresa · Subnicho: duenos de pymes industriales · Publico: duenos de negocio"
+              - generic [ref=f3e714]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e715] [cursor=pointer]:
+            - 'checkbox "Electricista Ilustrado Avanzado 48 Tableros y protecciones dibujados Angulo: instalaciones · Subnicho: electricistas independientes · Publico: independientes con clientes Evidencia: nuestra Rumania Electricista Ilustrado en testeo (ofertas.json)" [ref=f3e716]'
+            - generic [ref=f3e717]:
+              - text: Electricista Ilustrado Avanzado
+              - generic [ref=f3e718]: "48"
+              - generic [ref=f3e719]: Tableros y protecciones dibujados
+              - generic [ref=f3e720]: "Angulo: instalaciones · Subnicho: electricistas independientes · Publico: independientes con clientes"
+              - generic [ref=f3e721]: "Evidencia: nuestra Rumania Electricista Ilustrado en testeo (ofertas.json)"
+          - generic [ref=f3e722] [cursor=pointer]:
+            - 'checkbox "Examen de Seguridad Electrica 50 Aprobar la habilitacion a la primera Angulo: examen · Subnicho: aspirantes · Publico: trabajadores que suben de categoria Evidencia: Studio Facile 14/12" [ref=f3e723]'
+            - generic [ref=f3e724]:
+              - text: Examen de Seguridad Electrica
+              - generic [ref=f3e725]: "50"
+              - generic [ref=f3e726]: Aprobar la habilitacion a la primera
+              - generic [ref=f3e727]: "Angulo: examen · Subnicho: aspirantes · Publico: trabajadores que suben de categoria"
+              - generic [ref=f3e728]: "Evidencia: Studio Facile 14/12"
+        - generic [ref=f3e729]:
+          - button "Lanzar para manana" [ref=f3e730] [cursor=pointer]
+          - textbox [ref=f3e731]: 2026-12-15
+          - button "Poner en cola" [ref=f3e732] [cursor=pointer]
+          - button "Descartar" [ref=f3e733] [cursor=pointer]
+      - generic [ref=f3e734]:
+        - heading "51 Mantenimiento de alarmas de incendio en 58 paginas nueva" [level=3] [ref=f3e735]:
+          - generic [ref=f3e736]: "51"
+          - text: Mantenimiento de alarmas de incendio en 58 paginas
+          - generic [ref=f3e737]: nueva
+        - generic [ref=f3e738]: "Oferta base tal cual la vende Fenix Library: Hacer el mantenimiento de la central de alarma segun la norma"
+        - generic [ref=f3e739]:
+          - text: 3 anuncios activos · 0 dias · gasto s/d ·
+          - link "fuente" [ref=f3e740] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e741]:
+          - text: "Nicho: oficios / seguridad incendio · Mercados:"
+          - img "IT" [ref=f3e742]
+          - text: IT
+          - img "ES" [ref=f3e743]
+          - text: ES
+          - img "FR" [ref=f3e744]
+          - text: FR
+        - generic [ref=f3e745]:
+          - generic [ref=f3e746] [cursor=pointer]:
+            - 'checkbox "Alarmas de Incendio desde Cero 52 Tu primer mantenimiento de alarma sin dudas Angulo: tecnico que empieza · Subnicho: tecnicos nuevos · Publico: tecnicos de seguridad Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e747]'
+            - generic [ref=f3e748]:
+              - text: Alarmas de Incendio desde Cero
+              - generic [ref=f3e749]: "52"
+              - generic [ref=f3e750]: Tu primer mantenimiento de alarma sin dudas
+              - generic [ref=f3e751]: "Angulo: tecnico que empieza · Subnicho: tecnicos nuevos · Publico: tecnicos de seguridad"
+              - generic [ref=f3e752]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e753] [cursor=pointer]:
+            - 'checkbox "Norma de Alarmas 2026 Explicada 55 Lo que cambia en la norma y como cumplirla Angulo: norma 2026 · Subnicho: empresas instaladoras · Publico: duenos de empresas de seguridad Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e754]'
+            - generic [ref=f3e755]:
+              - text: Norma de Alarmas 2026 Explicada
+              - generic [ref=f3e756]: "55"
+              - generic [ref=f3e757]: Lo que cambia en la norma y como cumplirla
+              - generic [ref=f3e758]: "Angulo: norma 2026 · Subnicho: empresas instaladoras · Publico: duenos de empresas de seguridad"
+              - generic [ref=f3e759]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e760] [cursor=pointer]:
+            - 'checkbox "Tu Local a Prueba de Inspeccion 50 Pasar la inspeccion de incendio sin multas Angulo: dueno de local · Subnicho: duenos de comercios · Publico: duenos de negocio Evidencia: nuestra Italia Tu Local a Prueba de Inspeccion en testeo (no repetir mercado IT)" [ref=f3e761]'
+            - generic [ref=f3e762]:
+              - text: Tu Local a Prueba de Inspeccion
+              - generic [ref=f3e763]: "50"
+              - generic [ref=f3e764]: Pasar la inspeccion de incendio sin multas
+              - generic [ref=f3e765]: "Angulo: dueno de local · Subnicho: duenos de comercios · Publico: duenos de negocio"
+              - generic [ref=f3e766]: "Evidencia: nuestra Italia Tu Local a Prueba de Inspeccion en testeo (no repetir mercado IT)"
+          - generic [ref=f3e767] [cursor=pointer]:
+            - 'checkbox "Seguridad de Incendio en tu Edificio 45 Lo que el administrador debe revisar cada mes Angulo: consorcios · Subnicho: administradores de consorcio · Publico: administradores Evidencia: sin evidencia directa" [ref=f3e768]'
+            - generic [ref=f3e769]:
+              - text: Seguridad de Incendio en tu Edificio
+              - generic [ref=f3e770]: "45"
+              - generic [ref=f3e771]: Lo que el administrador debe revisar cada mes
+              - generic [ref=f3e772]: "Angulo: consorcios · Subnicho: administradores de consorcio · Publico: administradores"
+              - generic [ref=f3e773]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e774] [cursor=pointer]:
+            - 'checkbox "Construir en Zona Sismica Dibujado 50 La norma sismica en dibujos Angulo: sismica · Subnicho: ingenieros y tecnicos · Publico: profesionales de obra Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e775]'
+            - generic [ref=f3e776]:
+              - text: Construir en Zona Sismica Dibujado
+              - generic [ref=f3e777]: "50"
+              - generic [ref=f3e778]: La norma sismica en dibujos
+              - generic [ref=f3e779]: "Angulo: sismica · Subnicho: ingenieros y tecnicos · Publico: profesionales de obra"
+              - generic [ref=f3e780]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+        - generic [ref=f3e781]:
+          - button "Lanzar para manana" [ref=f3e782] [cursor=pointer]
+          - textbox [ref=f3e783]: 2026-12-15
+          - button "Poner en cola" [ref=f3e784] [cursor=pointer]
+          - button "Descartar" [ref=f3e785] [cursor=pointer]
+      - generic [ref=f3e786]: guias visuales examenes
+      - generic [ref=f3e787]:
+        - heading "59 Examen de competencia profesional en transporte de mercancias en 59 paginas nueva" [level=3] [ref=f3e788]:
+          - generic [ref=f3e789]: "59"
+          - text: Examen de competencia profesional en transporte de mercancias en 59 paginas
+          - generic [ref=f3e790]: nueva
+        - generic [ref=f3e791]: "Oferta base tal cual la vende Fenix Library: Aprobar el examen de transportista con un tema por pagina dibujado"
+        - generic [ref=f3e792]:
+          - text: 14 anuncios activos · 0 dias · gasto s/d ·
+          - link "fuente" [ref=f3e793] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e794]:
+          - text: "Nicho: examenes / transporte · Mercados:"
+          - img "DE" [ref=f3e795]
+          - text: DE
+          - img "AT" [ref=f3e796]
+          - text: AT
+          - img "PL" [ref=f3e797]
+          - text: PL
+          - img "RO" [ref=f3e798]
+          - text: RO
+        - generic [ref=f3e799]:
+          - generic [ref=f3e800] [cursor=pointer]:
+            - 'checkbox "Tu Empresa de Transporte Habilitada 62 El examen que te deja abrir tu empresa de camiones, en 59 paginas Angulo: abrir empresa · Subnicho: camioneros que se independizan · Publico: choferes con ahorro para comprar camion Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search)" [ref=f3e801]'
+            - generic [ref=f3e802]:
+              - text: Tu Empresa de Transporte Habilitada
+              - generic [ref=f3e803]: "62"
+              - generic [ref=f3e804]: El examen que te deja abrir tu empresa de camiones, en 59 paginas
+              - generic [ref=f3e805]: "Angulo: abrir empresa · Subnicho: camioneros que se independizan · Publico: choferes con ahorro para comprar camion"
+              - generic [ref=f3e806]: "Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search)"
+          - generic [ref=f3e807] [cursor=pointer]:
+            - 'checkbox "Examen de Transportista sin Curso de 2.000 58 Prepararte solo con dibujos en lugar de pagar un curso caro Angulo: ahorro vs curso · Subnicho: autodidactas · Publico: duenos de pyme de logistica Evidencia: Fenix: ''Erst reinschauen: 59 Seiten'' DE 14/12" [ref=f3e808]'
+            - generic [ref=f3e809]:
+              - text: Examen de Transportista sin Curso de 2.000
+              - generic [ref=f3e810]: "58"
+              - generic [ref=f3e811]: Prepararte solo con dibujos en lugar de pagar un curso caro
+              - generic [ref=f3e812]: "Angulo: ahorro vs curso · Subnicho: autodidactas · Publico: duenos de pyme de logistica"
+              - generic [ref=f3e813]: "Evidencia: Fenix: 'Erst reinschauen: 59 Seiten' DE 14/12"
+          - generic [ref=f3e814] [cursor=pointer]:
+            - 'checkbox "Costos del Camion Dibujados 52 Calcular el costo por km sin errores Angulo: calculos de costos · Subnicho: pymes de transporte · Publico: duenos de flota chica Evidencia: Fenix DE 14/12" [ref=f3e815]'
+            - generic [ref=f3e816]:
+              - text: Costos del Camion Dibujados
+              - generic [ref=f3e817]: "52"
+              - generic [ref=f3e818]: Calcular el costo por km sin errores
+              - generic [ref=f3e819]: "Angulo: calculos de costos · Subnicho: pymes de transporte · Publico: duenos de flota chica"
+              - generic [ref=f3e820]: "Evidencia: Fenix DE 14/12"
+          - generic [ref=f3e821] [cursor=pointer]:
+            - 'checkbox "Examen de Transporte de Pasajeros 45 Aprobar el examen de pasajeros con 1 tema por pagina Angulo: pasajeros · Subnicho: combis y turismo · Publico: duenos de empresas de traslados Evidencia: variante sin evidencia directa" [ref=f3e822]'
+            - generic [ref=f3e823]:
+              - text: Examen de Transporte de Pasajeros
+              - generic [ref=f3e824]: "45"
+              - generic [ref=f3e825]: Aprobar el examen de pasajeros con 1 tema por pagina
+              - generic [ref=f3e826]: "Angulo: pasajeros · Subnicho: combis y turismo · Publico: duenos de empresas de traslados"
+              - generic [ref=f3e827]: "Evidencia: variante sin evidencia directa"
+          - generic [ref=f3e828] [cursor=pointer]:
+            - 'checkbox "El Tacografo Explicado con Dibujos 50 Evitar multas de tacografo en cada control Angulo: normativa tacografo · Subnicho: choferes profesionales · Publico: camioneros asalariados con buen sueldo Evidencia: sin evidencia directa; derivada del mismo comprador" [ref=f3e829]'
+            - generic [ref=f3e830]:
+              - text: El Tacografo Explicado con Dibujos
+              - generic [ref=f3e831]: "50"
+              - generic [ref=f3e832]: Evitar multas de tacografo en cada control
+              - generic [ref=f3e833]: "Angulo: normativa tacografo · Subnicho: choferes profesionales · Publico: camioneros asalariados con buen sueldo"
+              - generic [ref=f3e834]: "Evidencia: sin evidencia directa; derivada del mismo comprador"
+        - generic [ref=f3e835]:
+          - button "Lanzar para manana" [ref=f3e836] [cursor=pointer]
+          - textbox [ref=f3e837]: 2026-12-15
+          - button "Poner en cola" [ref=f3e838] [cursor=pointer]
+          - button "Descartar" [ref=f3e839] [cursor=pointer]
+      - generic [ref=f3e840]: guias visuales salud
+      - generic [ref=f3e841]:
+        - heading "58 Entrenamiento del suelo pelvico en 58 paginas nueva" [level=3] [ref=f3e842]:
+          - generic [ref=f3e843]: "58"
+          - text: Entrenamiento del suelo pelvico en 58 paginas
+          - generic [ref=f3e844]: nueva
+        - generic [ref=f3e845]: "Oferta base tal cual la vende Fenix Library: Fortalecer el suelo pelvico con ejercicios dibujados paso a paso"
+        - generic [ref=f3e846]:
+          - text: 10 anuncios activos · 0 dias · gasto s/d ·
+          - link "fuente" [ref=f3e847] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e848]:
+          - text: "Nicho: salud / suelo pelvico · Mercados:"
+          - img "DE" [ref=f3e849]
+          - text: DE
+          - img "IT" [ref=f3e850]
+          - text: IT
+          - img "FR" [ref=f3e851]
+          - text: FR
+          - img "PL" [ref=f3e852]
+          - text: PL
+        - generic [ref=f3e853]:
+          - generic [ref=f3e854] [cursor=pointer]:
+            - 'checkbox "Suelo Pelvico para Hombres 60 Recuperar el control despues de los 50 con 10 minutos por dia Angulo: hombres · Subnicho: hombres 50+ post prostata · Publico: jubilados y profesionales 50+ Evidencia: Fenix: ''Beckenboden fur Manner'' DE 14/12" [ref=f3e855]'
+            - generic [ref=f3e856]:
+              - text: Suelo Pelvico para Hombres
+              - generic [ref=f3e857]: "60"
+              - generic [ref=f3e858]: Recuperar el control despues de los 50 con 10 minutos por dia
+              - generic [ref=f3e859]: "Angulo: hombres · Subnicho: hombres 50+ post prostata · Publico: jubilados y profesionales 50+"
+              - generic [ref=f3e860]: "Evidencia: Fenix: 'Beckenboden fur Manner' DE 14/12"
+          - generic [ref=f3e861] [cursor=pointer]:
+            - 'checkbox "Suelo Pelvico Despues del Parto 62 Volver a reir y saltar sin perdidas en 6 semanas Angulo: posparto · Subnicho: madres recientes · Publico: madres con pareja que trabaja Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search); Perifit (dispositivo) anuncia ''Meno perdite'' IT 14/12" [ref=f3e862]'
+            - generic [ref=f3e863]:
+              - text: Suelo Pelvico Despues del Parto
+              - generic [ref=f3e864]: "62"
+              - generic [ref=f3e865]: Volver a reir y saltar sin perdidas en 6 semanas
+              - generic [ref=f3e866]: "Angulo: posparto · Subnicho: madres recientes · Publico: madres con pareja que trabaja"
+              - generic [ref=f3e867]: "Evidencia: Biblioteca Meta 14/12: pagina Fenix Library ~4.392 anuncios activos en FR/DE/ES/PT/RO/PL (ads_library_search); Perifit (dispositivo) anuncia 'Meno perdite' IT 14/12"
+          - generic [ref=f3e868] [cursor=pointer]:
+            - 'checkbox "Suelo Pelvico en la Menopausia 60 Cortar las perdidas al toser en 30 dias Angulo: menopausia · Subnicho: mujeres 50+ · Publico: mujeres 50+ con ingresos Evidencia: Perifit IT 14/12 + Fenix DE" [ref=f3e869]'
+            - generic [ref=f3e870]:
+              - text: Suelo Pelvico en la Menopausia
+              - generic [ref=f3e871]: "60"
+              - generic [ref=f3e872]: Cortar las perdidas al toser en 30 dias
+              - generic [ref=f3e873]: "Angulo: menopausia · Subnicho: mujeres 50+ · Publico: mujeres 50+ con ingresos"
+              - generic [ref=f3e874]: "Evidencia: Perifit IT 14/12 + Fenix DE"
+          - generic [ref=f3e875] [cursor=pointer]:
+            - 'checkbox "Suelo Pelvico para Correr 44 Correr sin miedo a perdidas Angulo: corredoras · Subnicho: mujeres deportistas 35+ · Publico: mujeres activas de clase media Evidencia: sin evidencia directa" [ref=f3e876]'
+            - generic [ref=f3e877]:
+              - text: Suelo Pelvico para Correr
+              - generic [ref=f3e878]: "44"
+              - generic [ref=f3e879]: Correr sin miedo a perdidas
+              - generic [ref=f3e880]: "Angulo: corredoras · Subnicho: mujeres deportistas 35+ · Publico: mujeres activas de clase media"
+              - generic [ref=f3e881]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e882] [cursor=pointer]:
+            - 'checkbox "Guia de Suelo Pelvico para Instructoras de Pilates 50 Armar clases de suelo pelvico seguras Angulo: profesional · Subnicho: instructoras de pilates · Publico: instructoras con alumnas pagas Evidencia: Fenix DE + pilates pro FR 14/12" [ref=f3e883]'
+            - generic [ref=f3e884]:
+              - text: Guia de Suelo Pelvico para Instructoras de Pilates
+              - generic [ref=f3e885]: "50"
+              - generic [ref=f3e886]: Armar clases de suelo pelvico seguras
+              - generic [ref=f3e887]: "Angulo: profesional · Subnicho: instructoras de pilates · Publico: instructoras con alumnas pagas"
+              - generic [ref=f3e888]: "Evidencia: Fenix DE + pilates pro FR 14/12"
+        - generic [ref=f3e889]:
+          - button "Lanzar para manana" [ref=f3e890] [cursor=pointer]
+          - textbox [ref=f3e891]: 2026-12-15
+          - button "Poner en cola" [ref=f3e892] [cursor=pointer]
+          - button "Descartar" [ref=f3e893] [cursor=pointer]
+      - generic [ref=f3e894]: guias visuales hobby
+      - generic [ref=f3e895]:
+        - heading "55 Carpinteria en 54 paginas dibujadas nueva" [level=3] [ref=f3e896]:
+          - generic [ref=f3e897]: "55"
+          - text: Carpinteria en 54 paginas dibujadas
+          - generic [ref=f3e898]: nueva
+        - generic [ref=f3e899]: "Oferta base tal cual la vende Fenix Library: Hacer tus primeros muebles de madera con un paso por pagina"
+        - generic [ref=f3e900]:
+          - text: 3 anuncios activos · 9 dias · gasto s/d ·
+          - link "fuente" [ref=f3e901] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e902]:
+          - text: "Nicho: hobby / carpinteria · Mercados:"
+          - img "IT" [ref=f3e903]
+          - text: IT
+          - img "FR" [ref=f3e904]
+          - text: FR
+          - img "DE" [ref=f3e905]
+          - text: DE
+          - img "PL" [ref=f3e906]
+          - text: PL
+        - generic [ref=f3e907]:
+          - generic [ref=f3e908] [cursor=pointer]:
+            - 'checkbox "Tus Primeros Muebles de Madera 58 Tu primer mueble terminado en un fin de semana Angulo: muebles para la casa · Subnicho: duenos de casa 40+ · Publico: propietarios con taller en garage Evidencia: https://www.facebook.com/ads/library/?id=<ID> (9 dias activo)" [ref=f3e909]'
+            - generic [ref=f3e910]:
+              - text: Tus Primeros Muebles de Madera
+              - generic [ref=f3e911]: "58"
+              - generic [ref=f3e912]: Tu primer mueble terminado en un fin de semana
+              - generic [ref=f3e913]: "Angulo: muebles para la casa · Subnicho: duenos de casa 40+ · Publico: propietarios con taller en garage"
+              - generic [ref=f3e914]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID> (9 dias activo)"
+          - generic [ref=f3e915] [cursor=pointer]:
+            - 'checkbox "Carpinteria para el Jubilado 56 Un hobby que llena la casa de muebles propios Angulo: jubilado · Subnicho: jubilados · Publico: jubilados con ahorro Evidencia: misma demanda; publico con plata" [ref=f3e916]'
+            - generic [ref=f3e917]:
+              - text: Carpinteria para el Jubilado
+              - generic [ref=f3e918]: "56"
+              - generic [ref=f3e919]: Un hobby que llena la casa de muebles propios
+              - generic [ref=f3e920]: "Angulo: jubilado · Subnicho: jubilados · Publico: jubilados con ahorro"
+              - generic [ref=f3e921]: "Evidencia: misma demanda; publico con plata"
+          - generic [ref=f3e922] [cursor=pointer]:
+            - 'checkbox "Uniones de Madera Dibujadas 52 Uniones que no se aflojan sin tornillos Angulo: uniones · Subnicho: aficionados intermedios · Publico: hobbistas con herramientas caras Evidencia: Fenix IT 14/12" [ref=f3e923]'
+            - generic [ref=f3e924]:
+              - text: Uniones de Madera Dibujadas
+              - generic [ref=f3e925]: "52"
+              - generic [ref=f3e926]: Uniones que no se aflojan sin tornillos
+              - generic [ref=f3e927]: "Angulo: uniones · Subnicho: aficionados intermedios · Publico: hobbistas con herramientas caras"
+              - generic [ref=f3e928]: "Evidencia: Fenix IT 14/12"
+          - generic [ref=f3e929] [cursor=pointer]:
+            - 'checkbox "Restaurar Muebles Viejos 48 Devolverle la vida a un mueble de la abuela en 3 tardes Angulo: restaurar · Subnicho: amantes de lo antiguo · Publico: duenos de casa Evidencia: sin evidencia directa" [ref=f3e930]'
+            - generic [ref=f3e931]:
+              - text: Restaurar Muebles Viejos
+              - generic [ref=f3e932]: "48"
+              - generic [ref=f3e933]: Devolverle la vida a un mueble de la abuela en 3 tardes
+              - generic [ref=f3e934]: "Angulo: restaurar · Subnicho: amantes de lo antiguo · Publico: duenos de casa"
+              - generic [ref=f3e935]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e936] [cursor=pointer]:
+            - 'checkbox "Carpinteria para Vender 45 Hacer piezas chicas que se venden en ferias Angulo: vender · Subnicho: emprendedores · Publico: artesanos con ventas Evidencia: sin evidencia directa" [ref=f3e937]'
+            - generic [ref=f3e938]:
+              - text: Carpinteria para Vender
+              - generic [ref=f3e939]: "45"
+              - generic [ref=f3e940]: Hacer piezas chicas que se venden en ferias
+              - generic [ref=f3e941]: "Angulo: vender · Subnicho: emprendedores · Publico: artesanos con ventas"
+              - generic [ref=f3e942]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e943]:
+          - button "Lanzar para manana" [ref=f3e944] [cursor=pointer]
+          - textbox [ref=f3e945]: 2026-12-15
+          - button "Poner en cola" [ref=f3e946] [cursor=pointer]
+          - button "Descartar" [ref=f3e947] [cursor=pointer]
+      - generic [ref=f3e948]:
+        - 'heading "53 Relojeria: ancora, rubies y puentes en 56 paginas nueva" [level=3] [ref=f3e949]':
+          - generic [ref=f3e950]: "53"
+          - text: "Relojeria: ancora, rubies y puentes en 56 paginas"
+          - generic [ref=f3e951]: nueva
+        - generic [ref=f3e952]: "Oferta base tal cual la vende Fenix Library: Entender y reparar un reloj mecanico con dibujos"
+        - generic [ref=f3e953]:
+          - text: 2 anuncios activos · 8 dias · gasto s/d ·
+          - link "fuente" [ref=f3e954] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e955]:
+          - text: "Nicho: hobby / relojeria · Mercados:"
+          - img "IT" [ref=f3e956]
+          - text: IT
+          - img "DE" [ref=f3e957]
+          - text: DE
+          - img "FR" [ref=f3e958]
+          - text: FR
+        - generic [ref=f3e959]:
+          - generic [ref=f3e960] [cursor=pointer]:
+            - 'checkbox "El Reloj Mecanico por Dentro 60 Saber si tu reloj necesita service sin pagar un tasador Angulo: coleccionista · Subnicho: coleccionistas · Publico: coleccionistas de relojes (alto poder) Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e961]'
+            - generic [ref=f3e962]:
+              - text: El Reloj Mecanico por Dentro
+              - generic [ref=f3e963]: "60"
+              - generic [ref=f3e964]: Saber si tu reloj necesita service sin pagar un tasador
+              - generic [ref=f3e965]: "Angulo: coleccionista · Subnicho: coleccionistas · Publico: coleccionistas de relojes (alto poder)"
+              - generic [ref=f3e966]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e967] [cursor=pointer]:
+            - 'checkbox "Tu Primer Service de Reloj 55 Desarmar y limpiar un reloj mecanico sin romperlo Angulo: primer service · Subnicho: hobbistas · Publico: profesionales 40+ Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e968]'
+            - generic [ref=f3e969]:
+              - text: Tu Primer Service de Reloj
+              - generic [ref=f3e970]: "55"
+              - generic [ref=f3e971]: Desarmar y limpiar un reloj mecanico sin romperlo
+              - generic [ref=f3e972]: "Angulo: primer service · Subnicho: hobbistas · Publico: profesionales 40+"
+              - generic [ref=f3e973]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e974] [cursor=pointer]:
+            - 'checkbox "Comprar un Reloj Usado sin que te Estafen 50 Detectar un reloj trucho en 5 minutos Angulo: comprar usado · Subnicho: compradores de usados · Publico: compradores de relojes caros Evidencia: sin evidencia directa" [ref=f3e975]'
+            - generic [ref=f3e976]:
+              - text: Comprar un Reloj Usado sin que te Estafen
+              - generic [ref=f3e977]: "50"
+              - generic [ref=f3e978]: Detectar un reloj trucho en 5 minutos
+              - generic [ref=f3e979]: "Angulo: comprar usado · Subnicho: compradores de usados · Publico: compradores de relojes caros"
+              - generic [ref=f3e980]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e981] [cursor=pointer]:
+            - 'checkbox "Relojero desde Casa 42 Empezar a cobrar reparaciones simples Angulo: oficio · Subnicho: jubilados · Publico: jubilados habilidosos Evidencia: sin evidencia directa" [ref=f3e982]'
+            - generic [ref=f3e983]:
+              - text: Relojero desde Casa
+              - generic [ref=f3e984]: "42"
+              - generic [ref=f3e985]: Empezar a cobrar reparaciones simples
+              - generic [ref=f3e986]: "Angulo: oficio · Subnicho: jubilados · Publico: jubilados habilidosos"
+              - generic [ref=f3e987]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e988] [cursor=pointer]:
+            - 'checkbox "El Reloj del Abuelo 42 Restaurar el reloj heredado Angulo: regalo · Subnicho: herederos · Publico: adultos 40+ Evidencia: sin evidencia directa" [ref=f3e989]'
+            - generic [ref=f3e990]:
+              - text: El Reloj del Abuelo
+              - generic [ref=f3e991]: "42"
+              - generic [ref=f3e992]: Restaurar el reloj heredado
+              - generic [ref=f3e993]: "Angulo: regalo · Subnicho: herederos · Publico: adultos 40+"
+              - generic [ref=f3e994]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e995]:
+          - button "Lanzar para manana" [ref=f3e996] [cursor=pointer]
+          - textbox [ref=f3e997]: 2026-12-15
+          - button "Poner en cola" [ref=f3e998] [cursor=pointer]
+          - button "Descartar" [ref=f3e999] [cursor=pointer]
+      - generic [ref=f3e1000]: ebook familia
+      - generic [ref=f3e1001]:
+        - 'heading "47 Cuando la memoria se apaga: libro digital para familias nueva" [level=3] [ref=f3e1002]':
+          - generic [ref=f3e1003]: "47"
+          - text: "Cuando la memoria se apaga: libro digital para familias"
+          - generic [ref=f3e1004]: nueva
+        - generic [ref=f3e1005]: "Oferta base tal cual la vende pagina pequena RO: Acompanar a un familiar con perdida de memoria sin agotarte"
+        - generic [ref=f3e1006]:
+          - text: 3 anuncios activos · 0 dias · gasto s/d ·
+          - link "fuente" [ref=f3e1007] [cursor=pointer]:
+            - /url: https://www.facebook.com/ads/library/?id=<ID>
+        - generic [ref=f3e1008]:
+          - text: "Nicho: familia / cuidado de mayores · Mercados:"
+          - img "RO" [ref=f3e1009]
+          - text: RO
+          - img "IT" [ref=f3e1010]
+          - text: IT
+          - img "ES" [ref=f3e1011]
+          - text: ES
+          - img "PT" [ref=f3e1012]
+          - text: PT
+        - generic [ref=f3e1013]:
+          - generic [ref=f3e1014] [cursor=pointer]:
+            - 'checkbox "Cuidar a Mama con Alzheimer sin Quemarte 50 Rutinas para el dia que bajan las discusiones Angulo: hijo cuidador · Subnicho: hijos 45-60 · Publico: hijos adultos con trabajo Evidencia: https://www.facebook.com/ads/library/?id=<ID>" [ref=f3e1015]'
+            - generic [ref=f3e1016]:
+              - text: Cuidar a Mama con Alzheimer sin Quemarte
+              - generic [ref=f3e1017]: "50"
+              - generic [ref=f3e1018]: Rutinas para el dia que bajan las discusiones
+              - generic [ref=f3e1019]: "Angulo: hijo cuidador · Subnicho: hijos 45-60 · Publico: hijos adultos con trabajo"
+              - generic [ref=f3e1020]: "Evidencia: https://www.facebook.com/ads/library/?id=<ID>"
+          - generic [ref=f3e1021] [cursor=pointer]:
+            - 'checkbox "Ejercicios para la Memoria del Abuelo 48 10 minutos diarios de juegos que lo mantienen activo Angulo: estimulacion · Subnicho: familias · Publico: hijos con ingresos Evidencia: sin evidencia directa" [ref=f3e1022]'
+            - generic [ref=f3e1023]:
+              - text: Ejercicios para la Memoria del Abuelo
+              - generic [ref=f3e1024]: "48"
+              - generic [ref=f3e1025]: 10 minutos diarios de juegos que lo mantienen activo
+              - generic [ref=f3e1026]: "Angulo: estimulacion · Subnicho: familias · Publico: hijos con ingresos"
+              - generic [ref=f3e1027]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e1028] [cursor=pointer]:
+            - 'checkbox "Carpeta del Cuidador 40 Todo lo legal y medico en un solo lugar Angulo: papeleo · Subnicho: hijos organizadores · Publico: hijos 45+ Evidencia: nuestra Carpeta de Emergencia CZ 1 venta (ofertas.json): senal debil" [ref=f3e1029]'
+            - generic [ref=f3e1030]:
+              - text: Carpeta del Cuidador
+              - generic [ref=f3e1031]: "40"
+              - generic [ref=f3e1032]: Todo lo legal y medico en un solo lugar
+              - generic [ref=f3e1033]: "Angulo: papeleo · Subnicho: hijos organizadores · Publico: hijos 45+"
+              - generic [ref=f3e1034]: "Evidencia: nuestra Carpeta de Emergencia CZ 1 venta (ofertas.json): senal debil"
+          - generic [ref=f3e1035] [cursor=pointer]:
+            - 'checkbox "Casa Segura para el Abuelo 42 Adaptar la casa en un fin de semana Angulo: casa segura · Subnicho: familias · Publico: propietarios Evidencia: sin evidencia directa" [ref=f3e1036]'
+            - generic [ref=f3e1037]:
+              - text: Casa Segura para el Abuelo
+              - generic [ref=f3e1038]: "42"
+              - generic [ref=f3e1039]: Adaptar la casa en un fin de semana
+              - generic [ref=f3e1040]: "Angulo: casa segura · Subnicho: familias · Publico: propietarios"
+              - generic [ref=f3e1041]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e1042] [cursor=pointer]:
+            - 'checkbox "Que Decirle Cuando No te Reconoce 46 Frases que calman en lugar de discutir Angulo: comunicacion · Subnicho: hijos y parejas · Publico: adultos 45+ Evidencia: sin evidencia directa" [ref=f3e1043]'
+            - generic [ref=f3e1044]:
+              - text: Que Decirle Cuando No te Reconoce
+              - generic [ref=f3e1045]: "46"
+              - generic [ref=f3e1046]: Frases que calman en lugar de discutir
+              - generic [ref=f3e1047]: "Angulo: comunicacion · Subnicho: hijos y parejas · Publico: adultos 45+"
+              - generic [ref=f3e1048]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e1049]:
+          - button "Lanzar para manana" [ref=f3e1050] [cursor=pointer]
+          - textbox [ref=f3e1051]: 2026-12-15
+          - button "Poner en cola" [ref=f3e1052] [cursor=pointer]
+          - button "Descartar" [ref=f3e1053] [cursor=pointer]
+      - heading "Mis ideas (2)" [level=2] [ref=f3e1054]
+      - generic [ref=f3e1055]: salud / recetas
+      - generic [ref=f3e1056]:
+        - heading "56 Recetario para diabeticos tipo 2 (diabetes 60+ en 3 libros) nueva" [level=3] [ref=f3e1057]:
+          - generic [ref=f3e1058]: "56"
+          - text: Recetario para diabeticos tipo 2 (diabetes 60+ en 3 libros)
+          - generic [ref=f3e1059]: nueva
+        - generic [ref=f3e1060]: "Oferta base tal cual la vende banco #50: Comer rico controlando el azucar"
+        - generic [ref=f3e1061]:
+          - text: "- anuncios activos · - dias · gasto s/d ·"
+          - link "fuente" [ref=f3e1062] [cursor=pointer]:
+            - /url: /02-notas/banco-de-ideas-de-ofertas.md%20fila%2050
+        - generic [ref=f3e1063]:
+          - text: "Nicho: salud / recetas · Mercados:"
+          - img "IT" [ref=f3e1064]
+          - text: IT
+          - img "ES" [ref=f3e1065]
+          - text: ES
+          - img "PT" [ref=f3e1066]
+          - text: PT
+        - generic [ref=f3e1067]:
+          - generic [ref=f3e1068] [cursor=pointer]:
+            - 'checkbox "Postres para Diabeticos 58 Postres que no suben el azucar Angulo: postres · Subnicho: diabeticos 60+ · Publico: jubilados Evidencia: Dulces sin Azucar RO 3 ventas ROAS 3,95 (ofertas.json)" [ref=f3e1069]'
+            - generic [ref=f3e1070]:
+              - text: Postres para Diabeticos
+              - generic [ref=f3e1071]: "58"
+              - generic [ref=f3e1072]: Postres que no suben el azucar
+              - generic [ref=f3e1073]: "Angulo: postres · Subnicho: diabeticos 60+ · Publico: jubilados"
+              - generic [ref=f3e1074]: "Evidencia: Dulces sin Azucar RO 3 ventas ROAS 3,95 (ofertas.json)"
+          - generic [ref=f3e1075] [cursor=pointer]:
+            - 'checkbox "Fiestas sin Picos de Azucar 52 Navidad y cumpleanos sin descontrol Angulo: fiestas · Subnicho: diabeticos y familias · Publico: familias 50+ Evidencia: misma evidencia" [ref=f3e1076]'
+            - generic [ref=f3e1077]:
+              - text: Fiestas sin Picos de Azucar
+              - generic [ref=f3e1078]: "52"
+              - generic [ref=f3e1079]: Navidad y cumpleanos sin descontrol
+              - generic [ref=f3e1080]: "Angulo: fiestas · Subnicho: diabeticos y familias · Publico: familias 50+"
+              - generic [ref=f3e1081]: "Evidencia: misma evidencia"
+          - generic [ref=f3e1082] [cursor=pointer]:
+            - 'checkbox "30 Desayunos para Diabeticos 50 Empezar el dia con el azucar estable Angulo: desayunos · Subnicho: diabeticos tipo 2 · Publico: adultos 50+ Evidencia: banco #50 investigada" [ref=f3e1083]'
+            - generic [ref=f3e1084]:
+              - text: 30 Desayunos para Diabeticos
+              - generic [ref=f3e1085]: "50"
+              - generic [ref=f3e1086]: Empezar el dia con el azucar estable
+              - generic [ref=f3e1087]: "Angulo: desayunos · Subnicho: diabeticos tipo 2 · Publico: adultos 50+"
+              - generic [ref=f3e1088]: "Evidencia: banco #50 investigada"
+          - generic [ref=f3e1089] [cursor=pointer]:
+            - 'checkbox "Cocinar para tu Pareja Diabetica 50 Un menu que come toda la familia Angulo: pareja · Subnicho: esposas de diabeticos · Publico: duenas de casa 55+ Evidencia: sin evidencia directa" [ref=f3e1090]'
+            - generic [ref=f3e1091]:
+              - text: Cocinar para tu Pareja Diabetica
+              - generic [ref=f3e1092]: "50"
+              - generic [ref=f3e1093]: Un menu que come toda la familia
+              - generic [ref=f3e1094]: "Angulo: pareja · Subnicho: esposas de diabeticos · Publico: duenas de casa 55+"
+              - generic [ref=f3e1095]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e1096] [cursor=pointer]:
+            - 'checkbox "Prediabetes: 21 Dias de Recetas 44 Bajar el azucar antes de que sea diabetes Angulo: prediabetes · Subnicho: prediabeticos 45+ · Publico: profesionales 45+ Evidencia: sin evidencia directa; riesgo Meta salud" [ref=f3e1097]'
+            - generic [ref=f3e1098]:
+              - text: "Prediabetes: 21 Dias de Recetas"
+              - generic [ref=f3e1099]: "44"
+              - generic [ref=f3e1100]: Bajar el azucar antes de que sea diabetes
+              - generic [ref=f3e1101]: "Angulo: prediabetes · Subnicho: prediabeticos 45+ · Publico: profesionales 45+"
+              - generic [ref=f3e1102]: "Evidencia: sin evidencia directa; riesgo Meta salud"
+        - generic [ref=f3e1103]:
+          - button "Lanzar para manana" [ref=f3e1104] [cursor=pointer]
+          - textbox [ref=f3e1105]: 2026-12-15
+          - button "Poner en cola" [ref=f3e1106] [cursor=pointer]
+          - button "Descartar" [ref=f3e1107] [cursor=pointer]
+      - generic [ref=f3e1108]: salud / dolor fisico
+      - generic [ref=f3e1109]:
+        - heading "49 Psoas tenso / espalda baja nueva" [level=3] [ref=f3e1110]:
+          - generic [ref=f3e1111]: "49"
+          - text: Psoas tenso / espalda baja
+          - generic [ref=f3e1112]: nueva
+        - generic [ref=f3e1113]: "Oferta base tal cual la vende banco #93: Soltar el psoas y aliviar la espalda baja"
+        - generic [ref=f3e1114]:
+          - text: "- anuncios activos · - dias · gasto s/d ·"
+          - link "fuente" [ref=f3e1115] [cursor=pointer]:
+            - /url: /02-notas/banco-de-ideas-de-ofertas.md%20fila%2093
+        - generic [ref=f3e1116]:
+          - text: "Nicho: salud / dolor fisico · Mercados:"
+          - img "IT" [ref=f3e1117]
+          - text: IT
+          - img "BR" [ref=f3e1118]
+          - text: BR
+        - generic [ref=f3e1119]:
+          - generic [ref=f3e1120] [cursor=pointer]:
+            - 'checkbox "Psoas de Oficina 48 10 minutos para soltar la espalda despues de 8 horas sentado Angulo: oficina · Subnicho: oficinistas 35+ · Publico: profesionales de escritorio Evidencia: banco #93 investigada" [ref=f3e1121]'
+            - generic [ref=f3e1122]:
+              - text: Psoas de Oficina
+              - generic [ref=f3e1123]: "48"
+              - generic [ref=f3e1124]: 10 minutos para soltar la espalda despues de 8 horas sentado
+              - generic [ref=f3e1125]: "Angulo: oficina · Subnicho: oficinistas 35+ · Publico: profesionales de escritorio"
+              - generic [ref=f3e1126]: "Evidencia: banco #93 investigada"
+          - generic [ref=f3e1127] [cursor=pointer]:
+            - 'checkbox "Espalda Baja despues de los 60 42 Levantarte sin dolor cada manana Angulo: mayores · Subnicho: jubilados · Publico: jubilados Evidencia: Rodilla IT 2 ventas (ofertas.json): senal baja en salud" [ref=f3e1128]'
+            - generic [ref=f3e1129]:
+              - text: Espalda Baja despues de los 60
+              - generic [ref=f3e1130]: "42"
+              - generic [ref=f3e1131]: Levantarte sin dolor cada manana
+              - generic [ref=f3e1132]: "Angulo: mayores · Subnicho: jubilados · Publico: jubilados"
+              - generic [ref=f3e1133]: "Evidencia: Rodilla IT 2 ventas (ofertas.json): senal baja en salud"
+          - generic [ref=f3e1134] [cursor=pointer]:
+            - 'checkbox "Espalda del Conductor 44 Manejar horas sin dolor Angulo: conductores · Subnicho: choferes · Publico: camioneros/taxistas Evidencia: sin evidencia directa" [ref=f3e1135]'
+            - generic [ref=f3e1136]:
+              - text: Espalda del Conductor
+              - generic [ref=f3e1137]: "44"
+              - generic [ref=f3e1138]: Manejar horas sin dolor
+              - generic [ref=f3e1139]: "Angulo: conductores · Subnicho: choferes · Publico: camioneros/taxistas"
+              - generic [ref=f3e1140]: "Evidencia: sin evidencia directa"
+          - generic [ref=f3e1141] [cursor=pointer]:
+            - 'checkbox "Mapa del Dolor de Espalda 50 Saber de donde viene tu dolor de espalda Angulo: mapa dolor · Subnicho: adultos 40+ · Publico: adultos con ingresos Evidencia: Massage Atlas RO 30+ anuncios (Biblioteca 14/12)" [ref=f3e1142]'
+            - generic [ref=f3e1143]:
+              - text: Mapa del Dolor de Espalda
+              - generic [ref=f3e1144]: "50"
+              - generic [ref=f3e1145]: Saber de donde viene tu dolor de espalda
+              - generic [ref=f3e1146]: "Angulo: mapa dolor · Subnicho: adultos 40+ · Publico: adultos con ingresos"
+              - generic [ref=f3e1147]: "Evidencia: Massage Atlas RO 30+ anuncios (Biblioteca 14/12)"
+          - generic [ref=f3e1148] [cursor=pointer]:
+            - 'checkbox "Psoas del Corredor 42 Correr sin tirones en la cadera Angulo: deportistas · Subnicho: corredores 35+ · Publico: deportistas amateurs Evidencia: sin evidencia directa" [ref=f3e1149]'
+            - generic [ref=f3e1150]:
+              - text: Psoas del Corredor
+              - generic [ref=f3e1151]: "42"
+              - generic [ref=f3e1152]: Correr sin tirones en la cadera
+              - generic [ref=f3e1153]: "Angulo: deportistas · Subnicho: corredores 35+ · Publico: deportistas amateurs"
+              - generic [ref=f3e1154]: "Evidencia: sin evidencia directa"
+        - generic [ref=f3e1155]:
+          - button "Lanzar para manana" [ref=f3e1156] [cursor=pointer]
+          - textbox [ref=f3e1157]: 2026-12-15
+          - button "Poner en cola" [ref=f3e1158] [cursor=pointer]
+          - button "Descartar" [ref=f3e1159] [cursor=pointer]

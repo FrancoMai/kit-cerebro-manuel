@@ -1,0 +1,102 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e3]:
+    - heading [level=1] [ref=f2e4]:
+      - text: Chleb bez glutenu,
+      - emphasis [ref=f2e5]: nabiału i cukru
+      - text: – 10 minut przygotowania
+    - paragraph [ref=f2e6]: 50 prostych przepisów z jednej miski, bez wyrabiania
+    - img "E-book Chleby bez Glutenu, Nabiału i Cukru" [ref=f2e7]
+  - generic [ref=f2e9]:
+    - heading [level=2] [ref=f2e10]:
+      - text: Znasz to?
+      - emphasis [ref=f2e11]: Chleb ze sklepu
+      - text: znowu zawodzi
+    - list [ref=f2e12]:
+      - listitem [ref=f2e13]: Suchy, kruszący się chleb bez glutenu, za który płacisz krocie.
+      - listitem [ref=f2e14]: Długie listy składników, których nie da się przeczytać.
+      - listitem [ref=f2e15]: Domowy bochenek, który wychodzi zakalcowaty w środku.
+      - listitem [ref=f2e16]: Pytanie „czym zastąpić zwykły chleb?” każdego dnia od nowa.
+  - generic [ref=f2e18]:
+    - heading [level=2] [ref=f2e19]:
+      - text: Co zmienia
+      - emphasis [ref=f2e20]: ta książka
+    - generic [ref=f2e21]:
+      - generic [ref=f2e22]:
+        - generic [ref=f2e23]: "1"
+        - heading "10 minut i jedna miska" [level=3] [ref=f2e24]
+        - paragraph [ref=f2e25]: Mieszasz, wlewasz do formy, pieczesz. Bez wyrabiania i bez specjalnego sprzętu.
+      - generic [ref=f2e26]:
+        - generic [ref=f2e27]: "2"
+        - heading "Zwykłe składniki ze sklepu" [level=3] [ref=f2e28]
+        - paragraph [ref=f2e29]: Nic, czego nie kupisz w osiedlowym markecie.
+      - generic [ref=f2e30]:
+        - generic [ref=f2e31]: "3"
+        - heading "Bez glutenu, nabiału i cukru" [level=3] [ref=f2e32]
+        - paragraph [ref=f2e33]: Każdy z 50 przepisów jest taki od początku do końca.
+      - generic [ref=f2e34]:
+        - generic [ref=f2e35]: "4"
+        - heading "Chleb, bułki, placki i grzanki" [level=3] [ref=f2e36]
+        - paragraph [ref=f2e37]: Jedna książka na śniadania, kolacje i do pracy.
+  - generic [ref=f2e38]:
+    - generic [ref=f2e39]:
+      - heading [level=2] [ref=f2e40]:
+        - text: Zajrzyj
+        - emphasis [ref=f2e41]: do środka
+      - paragraph [ref=f2e42]: Tak wyglądają strony e-booka
+    - generic [ref=f2e45]:
+      - generic [ref=f2e46]:
+        - img "Strona e-booka 1"
+      - generic [ref=f2e47]:
+        - img "Strona e-booka 2"
+      - generic [ref=f2e48]:
+        - img "Strona e-booka 3"
+      - generic [ref=f2e49]:
+        - img "Strona e-booka 4"
+      - generic [ref=f2e50]:
+        - img "Strona e-booka 5"
+      - generic [ref=f2e51]:
+        - img "Strona e-booka 6"
+      - generic [ref=f2e52]:
+        - img "Strona e-booka 7"
+      - generic [ref=f2e53]:
+        - img "Strona e-booka 8"
+  - generic [ref=f2e65]:
+    - heading "Chleby bez Glutenu, Nabiału i Cukru" [level=2] [ref=f2e66]
+    - list [ref=f2e67]:
+      - listitem [ref=f2e68]: ✓ 50 prostych przepisów po polsku
+      - listitem [ref=f2e69]: ✓ Metoda jednej miski, 10 minut
+      - listitem [ref=f2e70]: ✓ 3 bonusy GRATIS
+      - listitem [ref=f2e71]: ✓ E-book na Twój e-mail od razu po zakupie
+    - generic [ref=f2e72]: US$ 14.99
+    - paragraph [ref=f2e73]: "Oferta dostępna jeszcze: 15:00"
+    - link "Zamawiam e-booka" [ref=f2e74] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=f2e77]:
+    - heading [level=2] [ref=f2e78]:
+      - text: Dostęp
+      - emphasis [ref=f2e79]: od razu
+    - paragraph [ref=f2e80]: Po zakupie e-book trafia na Twój e-mail w kilka chwil. Bez czekania na przesyłkę, bez wysyłki i bez dodatkowych opłat. Pobierasz i pieczesz jeszcze dziś.
+  - generic [ref=f2e82]:
+    - heading [level=2] [ref=f2e83]:
+      - text: Dostajesz też
+      - emphasis [ref=f2e84]: 3 bonusy GRATIS
+    - generic [ref=f2e85]:
+      - generic [ref=f2e86]:
+        - generic [ref=f2e87]: GRATIS
+        - heading "Ściąga z zamienników" [level=3] [ref=f2e88]
+        - paragraph [ref=f2e89]: Czym zastąpić mąkę pszenną, mleko krowie i cukier. Tabele pod ręką w kuchni.
+      - generic [ref=f2e90]:
+        - generic [ref=f2e91]: GRATIS
+        - heading "Ratunek na zakalec" [level=3] [ref=f2e92]
+        - paragraph [ref=f2e93]: Najczęstsze przyczyny i poprawki krok po kroku.
+      - generic [ref=f2e94]:
+        - generic [ref=f2e95]: GRATIS
+        - heading "Plan tygodnia z chlebem" [level=3] [ref=f2e96]
+        - paragraph [ref=f2e97]: "7 dni: śniadanie i kolacja na każdy dzień, bez zastanawiania się."
+    - paragraph [ref=f2e98]: E-book nie jest poradą medyczną. Przy chorobach i alergiach skonsultuj dietę z lekarzem.
+  - contentinfo [ref=f2e99]
+  - generic [aria-hidden] [ref=f2e100]:
+    - generic [ref=f2e101]: US$ 14.99
+    - link [ref=f2e102] [cursor=pointer]:
+      - /url: /checkout
+      - text: Zamawiam

@@ -1,0 +1,17 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - heading "Torre en vivo" [level=1] [ref=f1e4]
+    - generic [ref=f1e5]: conectando…
+    - link "Torre clásica" [ref=f1e6] [cursor=pointer]:
+      - /url: /
+  - main [ref=f1e7]:
+    - heading "Necesitan de vos" [level=2] [ref=f1e8]
+    - heading "Ofertasen cola → creándose → programadas → lanzadas" [level=2] [ref=f1e9]
+    - heading "Claude ahora" [level=2] [ref=f1e11]
+    - heading "Invirtiendo" [level=2] [ref=f1e13]
+    - generic [ref=f1e14]:
+      - table
+    - heading "Tareas automáticascon error y próximas" [level=2] [ref=f1e15]
+    - generic [ref=f1e16]:
+      - table
+    - paragraph [ref=f1e17]: "Se actualiza sola cada 4 segundos. No usa IA ni gasta tokens: lee los chats de Claude, las carpetas de ofertas, la cola y las tareas de esta PC.Lo que escribís en un casillero va directo al mismo chat que hace esa tarea."

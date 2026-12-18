@@ -1,0 +1,113 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "Etiópska Biblia s 88 knihami" [level=1] [ref=e6]
+    - paragraph [ref=e7]: 88 kníh Etiópskej Biblie s Knihou Henochovou a Knihou obrov v ilustrovanom vydaní, ktoré si môžete čítať ešte dnes
+    - img "Etiópska Biblia s 88 knihami" [ref=e8]
+    - generic [ref=e9]:
+      - generic [ref=e10]: 18,90 €
+      - generic [ref=e11]: 75,60 €
+      - generic [ref=e12]: "-75%"
+    - paragraph [ref=e13]:
+      - generic [ref=e14]: Ponuka končí o
+      - generic [ref=e15]: 15:00
+  - generic [ref=e20]:
+    - heading "Možno sa to stalo aj vám" [level=2] [ref=e21]
+    - generic [ref=e27]:
+      - heading "Čítate Júdu 1:14 a zostane vám otázka" [level=3] [ref=e28]
+      - paragraph [ref=e29]: Biblia spomína Henocha, ale jeho kniha vo vašej Biblii nie je. A nikto vám nevysvetlí prečo.
+    - generic [ref=e35]:
+      - heading "Bojíte sa, že by bolo hriechom ich čítať" [level=3] [ref=e36]
+      - paragraph [ref=e37]: Chcete sa dozvedieť viac, ale nechcete opustiť svoju vieru ani čítať niečo pochybné z internetu.
+    - generic [ref=e43]:
+      - heading "Drobné písmená vás unavujú" [level=3] [ref=e44]
+      - paragraph [ref=e45]: Niekoľkokrát ste začali, ale drobný text bez akéhokoľvek vysvetlenia vás prinúti knihu odložiť.
+    - generic [ref=e51]:
+      - heading "Cítite, že vám chýbajú kúsky príbehu" [level=3] [ref=e52]
+      - paragraph [ref=e53]: Genezis 6:4 hovorí o obroch, potom Noe, potom patriarchovia... a neviete, kde hľadať zvyšok.
+  - img "Etiópska Biblia s 88 knihami a 3 bonusy" [ref=e56]
+  - generic [ref=e58]:
+    - heading "Čo to zmení vo vašom živote viery" [level=2] [ref=e59]
+    - generic [ref=e60]:
+      - img "Čítate Písmo s pokojným srdcom" [ref=e61]
+      - generic [ref=e65]:
+        - heading "Čítate celé Písmo s pokojným srdcom" [level=3] [ref=e66]
+        - paragraph [ref=e67]: Knihy, ktoré uchovala Etiópska cirkev, jedna z najstarších apoštolských cirkví na svete.
+    - generic [ref=e68]:
+      - img "Rozumiete každej knihe" [ref=e69]
+      - generic [ref=e74]:
+        - heading "Rozumiete bez toho, aby ste boli teológ" [level=3] [ref=e75]
+        - paragraph [ref=e76]: Viete, kto napísal každú knihu, kedy a o čom je, a na vlastné oči vidíte, kde ju Biblia spomína.
+    - generic [ref=e77]:
+      - img "Čítate večer bez únavy očí" [ref=e78]
+      - generic [ref=e82]:
+        - heading "Čítate večer bez toho, aby vás boleli oči" [level=3] [ref=e83]
+        - paragraph [ref=e84]: Veľké písmená v telefóne alebo tablete, bez trápenia pri každom riadku.
+    - generic [ref=e85]:
+      - img "Nájdete odpovede" [ref=e86]
+      - generic [ref=e90]:
+        - heading "Nájdete odpovede na otázky, ktoré vás trápia" [level=3] [ref=e91]
+        - paragraph [ref=e92]: Kto boli obri z Genezis 6? Čo napísal Henoch? Celý príbeh prepojený s vašou Bibliou.
+    - generic [ref=e93]:
+      - img "Rozprávate vnúčatám" [ref=e94]
+      - generic [ref=e98]:
+        - heading "Môžete s istotou rozprávať vnúčatám" [level=3] [ref=e99]
+        - paragraph [ref=e100]: Keď sa vás opýtajú na Noeho, Henocha alebo obrov, viete, čo im povedať.
+  - generic [ref=e102]:
+    - heading "Pozrite sa dovnútra" [level=2] [ref=e103]
+    - paragraph [ref=e104]: Ilustrované strany s veľkými písmenami pre každú z 88 kníh.
+    - generic [ref=e107]:
+      - img "Strana 1 vydania" [ref=e108]
+      - img "Strana 2 vydania" [ref=e109]
+      - img "Strana 3 vydania" [ref=e110]
+      - img "Strana 4 vydania" [ref=e111]
+      - img "Strana 5 vydania" [ref=e112]
+      - img "Strana 6 vydania" [ref=e113]
+  - generic [ref=e123]:
+    - heading "Etiópska Biblia s 88 knihami" [level=2] [ref=e126]
+    - img "Etiópska Biblia s 88 knihami" [ref=e127]
+    - list [ref=e128]:
+      - listitem [ref=e129]: 88 kníh v 7 častiach, ilustrované vydanie
+      - listitem [ref=e130]: Kniha Henochova a Kniha obrov
+      - listitem [ref=e131]: Ilustrovaná strana na začiatku každej knihy
+      - listitem [ref=e132]: Veľké písmená v telefóne, tablete alebo počítači
+      - listitem [ref=e133]: 3 bonusy v cene
+    - generic [ref=e134]:
+      - generic [ref=e135]: 18,90 €
+      - generic [ref=e136]: 75,60 €
+      - generic [ref=e137]: "-75%"
+    - paragraph [ref=e138]:
+      - generic [ref=e139]: Ponuka končí o
+      - generic [ref=e140]: 15:00
+    - link "Chcem vydanie teraz" [ref=e141] [cursor=pointer]:
+      - /url: /checkout?country=SK
+  - generic [ref=e144]:
+    - generic [ref=e145]:
+      - generic [ref=e146]: "7"
+      - generic [ref=e147]: dní
+    - heading "7-dňová záruka" [level=2] [ref=e148]
+    - paragraph [ref=e149]: "7-dňová záruka: ak nebudete spokojní, vrátime vám peniaze. Napíšte nám počas prvých 7 dní a dostanete späť celú sumu, bez otázok."
+  - generic [ref=e154]:
+    - heading "Dostanete aj 3 bonusy" [level=2] [ref=e155]
+    - generic [ref=e156]:
+      - img "Bonus 1" [ref=e157]
+      - generic [ref=e158]: BONUS 1
+      - heading "Mapa 88 kníh" [level=3] [ref=e159]
+      - paragraph [ref=e160]: "Na prvý pohľad uvidíte, ktorá kniha je v ktorej Biblii: katolíckej, evanjelickej, pravoslávnej a etiópskej."
+      - generic [ref=e161]: 17 €ZADARMO
+    - generic [ref=e162]:
+      - img "Bonus 2" [ref=e163]
+      - generic [ref=e164]: BONUS 2
+      - heading "Kniha obrov vysvetlená" [level=3] [ref=e165]
+      - paragraph [ref=e166]: Zlomky z Kumránu, vyrozprávané zrozumiteľne a ilustrované.
+      - generic [ref=e167]: 15 €ZADARMO
+    - generic [ref=e168]:
+      - img "Bonus 3" [ref=e169]
+      - generic [ref=e170]: BONUS 3
+      - 'heading "Prvé kroky: ktorou knihou začať" [level=3] [ref=e171]'
+      - paragraph [ref=e172]: "7-dňový plán: presne viete, čo čítať každý deň."
+      - generic [ref=e173]: 10 €ZADARMO
+  - contentinfo [ref=e174]: Etiópska Biblia s 88 knihami · Ilustrované digitálne vydanie
+  - generic [ref=e175]:
+    - generic [ref=e176]: 18,90 €75,60 €
+    - link "Chcem vydanie" [ref=e177] [cursor=pointer]:
+      - /url: /checkout?country=SK

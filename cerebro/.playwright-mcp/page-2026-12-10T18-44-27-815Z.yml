@@ -1,0 +1,70 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: ▲
+      - text: Torre de control
+    - button "Hoy" [ref=e6] [cursor=pointer]
+    - button "Nueva tarea" [ref=e9] [cursor=pointer]
+    - button "Ofertas" [ref=e12] [cursor=pointer]
+    - button "Pendientes 14" [ref=e15] [cursor=pointer]:
+      - text: Pendientes
+      - generic [ref=e18]: "14"
+    - button "Mejoras 6" [ref=e19] [cursor=pointer]:
+      - text: Mejoras
+      - generic [ref=e23]: "6"
+    - button "Sistema 1" [ref=e24] [cursor=pointer]:
+      - text: Sistema
+      - generic [ref=e28]: "1"
+    - generic [ref=e29]:
+      - generic [ref=e30]: Actualizado 15:39
+      - text: hace 5 min · se actualiza sola
+  - main [ref=e31]:
+    - generic [ref=e32]:
+      - heading "Nueva tarea" [level=1] [ref=e33]
+      - generic [ref=e34]:
+        - generic [ref=e35]: Claude tiene 2 en fila
+        - button "Pausar" [ref=e36] [cursor=pointer]
+        - generic [ref=e37]: ⚠ 1 alarma
+      - generic "Con qué modelo y cuánta potencia de razonamiento hace Claude lo que le mandás desde la torre" [ref=e39]:
+        - text: Claude usa
+        - combobox [ref=e40] [cursor=pointer]:
+          - option "Fable (el más capaz y el más caro)"
+          - option "Opus (fuerte)" [selected]
+          - option "Sonnet (rápido y económico)"
+          - option "Haiku (el más barato)"
+        - combobox [ref=e41] [cursor=pointer]:
+          - option "Potencia baja" [selected]
+          - option "Potencia media"
+          - option "Potencia alta"
+          - option "Potencia muy alta"
+          - option "Potencia máxima"
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - heading "Nueva tarea" [level=3] [ref=e44]
+        - paragraph [ref=e45]: "Dictá o escribí la tarea (podés pegar capturas). El botón abre un chat nuevo de VS Code con el texto ya escrito: lo revisás y apretás Enter."
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - 'textbox "Ej.: cloná Biblia Etíope en México." [ref=e48]'
+            - button "Dictar (Ctrl+Shift+M)" [ref=e49] [cursor=pointer]
+            - button "+" [ref=e53] [cursor=pointer]
+          - button "Abrir en VS Code" [ref=e55] [cursor=pointer]
+      - heading "Conversaciones viejas de la torre 0 sin terminar" [level=2] [ref=e56]:
+        - text: Conversaciones viejas de la torre
+        - generic [ref=e57]: 0 sin terminar
+      - paragraph [ref=e58]: Solo lectura. Las que quedaron en fila Claude las termina igual.
+      - group [ref=e59]:
+        - 'generic "en nuestro chat de creación de esta misma torre me dijiste esto: Excep · Hecho · 10/12 11:40" [ref=e60] [cursor=pointer]':
+          - text: "en nuestro chat de creación de esta misma torre me dijiste esto: Excep"
+          - generic [ref=e62]: · Hecho · 10/12 11:40
+      - group [ref=e63]:
+        - generic "cada vez que haya un ads que se rechaza si o si cada chat o trabajo qu · Hecho · 10/12 11:40" [ref=e64] [cursor=pointer]:
+          - text: cada vez que haya un ads que se rechaza si o si cada chat o trabajo qu
+          - generic [ref=e66]: · Hecho · 10/12 11:40
+      - group [ref=e67]:
+        - generic "PRUEBA TECNICA de la seccion Conversaciones (la escribio Claude en el · Hecho · 10/12 09:14" [ref=e68] [cursor=pointer]:
+          - text: PRUEBA TECNICA de la seccion Conversaciones (la escribio Claude en el
+          - generic [ref=e70]: · Hecho · 10/12 09:14
+      - group [ref=e71]:
+        - generic "PRUEBA TECNICA DEL SISTEMA (la escribio Claude para probar la torre, N · Hecho · 10/12 08:02" [ref=e72] [cursor=pointer]:
+          - text: PRUEBA TECNICA DEL SISTEMA (la escribio Claude para probar la torre, N
+          - generic [ref=e74]: · Hecho · 10/12 08:02

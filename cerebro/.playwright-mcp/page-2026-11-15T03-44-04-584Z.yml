@@ -1,0 +1,147 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Per le donne dopo i 45 anni
+    - heading "Articolazioni Leggere in 21 Giorni" [level=1] [ref=e5]
+    - paragraph [ref=e6]: 47 rimedi naturali, tisane e preparazioni da 5 minuti per ginocchia, mani e anche dopo i 45 anni. Con Il Rituale delle 3 Tazze, a casa tua.
+    - generic [ref=e7]:
+      - img "Articolazioni Leggere in 21 Giorni – guida digitale" [ref=e8]
+      - generic [ref=e9]: 21 giorni
+    - generic [ref=e15]:
+      - generic [ref=e16]: 47 rimedi naturali
+      - generic [ref=e17]: 5 minuti al giorno
+      - generic [ref=e18]: Ingredienti del supermercato
+    - link "Voglio le mie 3 tazze" [ref=e19] [cursor=pointer]:
+      - /url: "#offerta"
+  - generic [ref=e21]:
+    - generic [ref=e22]: Ti riconosci?
+    - heading "“È l'età”, ti dicono. Ma tu vuoi muoverti leggera." [level=2] [ref=e24]
+    - paragraph [ref=e25]: "La rigidità del mattino non è un dettaglio: decide come va tutta la tua giornata."
+    - paragraph [ref=e30]:
+      - strong [ref=e31]: Le ginocchia scricchiolano sulle scale
+      - text: e ogni gradino è un pensiero.
+    - paragraph [ref=e36]:
+      - strong [ref=e37]: Mani rigide al risveglio
+      - text: ": aprire un barattolo o girare una chiave diventa fatica."
+    - paragraph [ref=e42]:
+      - strong [ref=e43]: L'anca tira quando ti alzi dalla sedia
+      - text: e i primi passi sono i più pesanti.
+    - paragraph [ref=e48]:
+      - strong [ref=e49]: Hai già provato di tutto
+      - text: ": collagene, curcuma in compresse, creme… e non basta mai."
+    - paragraph [ref=e54]:
+      - strong [ref=e55]: Non vuoi dipendere dalle pastiglie
+      - text: ": cerchi qualcosa di naturale da fare da sola, a casa."
+  - generic [ref=e57]:
+    - generic [ref=e58]: La soluzione
+    - heading "Non togliere il gusto. Aggiungi 3 tazze." [level=2] [ref=e59]
+    - paragraph [ref=e60]: "Il Rituale delle 3 Tazze: al mattino una tisana sciogli-rigidità, a pranzo un brodo o un condimento caldo, la sera un impacco o una bevanda per la notte. 5 minuti per volta, per 21 giorni."
+    - generic [ref=e61]:
+      - img "Guida Articolazioni Leggere in 21 Giorni" [ref=e62]
+      - generic [ref=e63]:
+        - img "Lista della Spesa Anti-Rigidità" [ref=e64]
+        - img "Mani Sciolte al Risveglio" [ref=e65]
+        - img "Calendario 21 Giorni" [ref=e66]
+        - img "10 Movimenti dolci da seduta" [ref=e67]
+      - paragraph [ref=e72]: La guida + 4 bonus, subito nella tua email
+  - generic [ref=e74]:
+    - generic [ref=e75]: Cosa cambia
+    - heading "Più leggera, giorno dopo giorno" [level=2] [ref=e77]
+    - paragraph [ref=e78]: Un percorso semplice, pensato per la donna dopo i 45, con la tua cucina.
+    - generic [ref=e79]:
+      - img "Scale di casa con piante e una tazza calda" [ref=e80]
+      - generic [ref=e81]:
+        - generic [ref=e82]: "1"
+        - generic [ref=e84]:
+          - heading "Le scale fanno meno paura" [level=3] [ref=e85]
+          - paragraph [ref=e86]: Ginocchia più sciolte per fare i gradini con più tranquillità, dal primo all'ultimo.
+    - generic [ref=e87]:
+      - img "Mani che tengono una tazza di tisana alla curcuma" [ref=e88]
+      - generic [ref=e89]:
+        - generic [ref=e90]: "2"
+        - generic [ref=e92]:
+          - heading "Mani più sciolte al mattino" [level=3] [ref=e93]
+          - paragraph [ref=e94]: "Impacchi e oli fatti in casa per ritrovare la presa: il barattolo, la chiave, l'uncinetto."
+    - generic [ref=e95]:
+      - 'img "Tre tazze: tisana, brodo e camomilla" [ref=e96]'
+      - generic [ref=e97]:
+        - generic [ref=e98]: "3"
+        - generic [ref=e100]:
+          - heading "Un rituale che ti piace" [level=3] [ref=e101]
+          - paragraph [ref=e102]: "Non rinunci a niente: aggiungi tre tazze buone e calde alla tua giornata. Facile da ricordare."
+    - generic [ref=e103]:
+      - img "Cesto con zenzero, curcuma, limoni e rosmarino" [ref=e104]
+      - generic [ref=e105]:
+        - generic [ref=e106]: "4"
+        - generic [ref=e108]:
+          - heading "5 minuti, ingredienti di casa" [level=3] [ref=e109]
+          - paragraph [ref=e110]: "Zenzero, curcuma, limone, rosmarino: trovi tutto al supermercato sotto casa, senza integratori costosi."
+  - generic [ref=e111]:
+    - generic [ref=e112]:
+      - generic [ref=e113]: Sfoglia la guida
+      - heading "Guarda cosa c'è dentro" [level=2] [ref=e114]
+      - paragraph [ref=e115]: Pagine illustrate, ricette passo passo e il calendario dei 21 giorni.
+    - generic [ref=e118]:
+      - img "Pagina del libro" [ref=e119]
+      - img "Pagina del libro" [ref=e120]
+      - img "Pagina del libro" [ref=e121]
+      - img "Pagina del libro" [ref=e122]
+      - img "Pagina del libro" [ref=e123]
+      - img "Pagina del libro" [ref=e124]
+  - generic [ref=e134]:
+    - generic [ref=e135]: Offerta di oggi
+    - heading "Articolazioni Leggere in 21 Giorni" [level=2] [ref=e136]
+    - img "Articolazioni Leggere in 21 Giorni" [ref=e137]
+    - list [ref=e138]:
+      - listitem [ref=e139]: "Guida digitale: Il Rituale delle 3 Tazze in 21 giorni"
+      - listitem [ref=e142]: 47 rimedi naturali, tisane e preparazioni da 5 minuti
+      - listitem [ref=e145]: "Bonus: Lista della Spesa Anti-Rigidità"
+      - listitem [ref=e148]: "Bonus: Mani Sciolte al Risveglio"
+      - listitem [ref=e151]: "Bonus: Calendario 21 Giorni da stampare"
+      - listitem [ref=e154]: "Bonus: 10 Movimenti dolci da seduta"
+    - generic [ref=e157]:
+      - generic [ref=e158]: US$ 21.99
+      - generic [ref=e159]: US$ 87.96
+      - generic [ref=e160]: "-75%"
+    - generic [ref=e161]:
+      - text: L'offerta scade tra
+      - generic [ref=e163]: 14:57
+    - link "Sì, voglio Articolazioni Leggere" [ref=e164] [cursor=pointer]:
+      - /url: https://<tienda>.impultienda.ar/checkout?utm_source=capitest
+    - paragraph [ref=e165]: Pagamento sicuro · Accesso immediato via email
+  - generic [ref=e168]:
+    - generic [ref=e169]: 7giorni
+    - generic [ref=e171]:
+      - heading "Garanzia di 7 giorni" [level=3] [ref=e172]
+      - paragraph [ref=e173]: Se la guida non fa per te, scrivici entro 7 giorni e ti rimborsiamo.
+  - generic [ref=e175]:
+    - heading "I tuoi 4 bonus in regalo" [level=2] [ref=e176]
+    - paragraph [ref=e177]: Inclusi oggi insieme alla guida.
+    - generic [ref=e178]:
+      - img "Lista della Spesa Anti-Rigidità" [ref=e179]
+      - generic [ref=e180]:
+        - generic [ref=e181]: GRATIS
+        - heading "Lista della Spesa Anti-Rigidità" [level=3] [ref=e182]
+        - paragraph [ref=e183]: Cosa comprare per i 21 giorni, con alternative se lo zenzero non fa per te.
+    - generic [ref=e184]:
+      - img "Mani Sciolte al Risveglio" [ref=e185]
+      - generic [ref=e186]:
+        - generic [ref=e187]: GRATIS
+        - heading "Mani Sciolte al Risveglio" [level=3] [ref=e188]
+        - paragraph [ref=e189]: 12 impacchi e oli fatti in casa per le mani rigide del mattino.
+    - generic [ref=e190]:
+      - img "Calendario 21 Giorni" [ref=e191]
+      - generic [ref=e192]:
+        - generic [ref=e193]: GRATIS
+        - heading "Calendario 21 Giorni" [level=3] [ref=e194]
+        - paragraph [ref=e195]: "Da stampare e appendere in cucina: una tazza alla volta, senza dimenticare niente."
+    - generic [ref=e196]:
+      - img "10 Movimenti dolci da seduta" [ref=e197]
+      - generic [ref=e198]:
+        - generic [ref=e199]: GRATIS
+        - heading "10 Movimenti dolci da seduta" [level=3] [ref=e200]
+        - paragraph [ref=e201]: Per ginocchia e anche, comodamente seduta, anche se fai fatica ad abbassarti.
+    - link "Prendi la guida + 4 bonus" [ref=e203] [cursor=pointer]:
+      - /url: "#offerta"
+  - contentinfo [ref=e204]: © Articolazioni Leggere in 21 Giorni
+  - link "Sì, la voglio · US$ 21.99" [ref=e206] [cursor=pointer]:
+    - /url: https://<tienda>.impultienda.ar/checkout?utm_source=capitest

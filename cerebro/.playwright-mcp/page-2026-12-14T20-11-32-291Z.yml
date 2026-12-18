@@ -1,0 +1,1256 @@
+- generic [active] [ref=f10e1]:
+  - navigation [ref=f10e2]:
+    - generic [ref=f10e3]:
+      - generic [ref=f10e4]: ▲
+      - text: Torre de control
+    - button "Inicio 2" [ref=f10e5] [cursor=pointer]:
+      - text: Inicio
+      - generic [ref=f10e8]: "2"
+    - button "Ventas" [ref=f10e9] [cursor=pointer]
+    - button "Paises" [ref=f10e12] [cursor=pointer]
+    - button "Ideas" [ref=f10e15] [cursor=pointer]
+    - button "Campanas" [ref=f10e18] [cursor=pointer]
+    - button "Globo" [ref=f10e21] [cursor=pointer]
+    - button "Chats" [ref=f10e24] [cursor=pointer]
+    - generic [ref=f10e27]: Todo pasa por ClaudeLos botones le avisan; Claude decide con las reglas del cerebro.
+  - main [ref=f10e28]:
+    - generic [ref=f10e29]:
+      - heading "Globo" [level=1] [ref=f10e30]
+      - generic [ref=f10e31]: al dia 17:11
+    - generic [ref=f10e32]:
+      - generic [ref=f10e33]:
+        - generic [ref=f10e34]: Tus tiendas en vivo sobre el mundo. Solo mira, no cambia nada.
+        - link "Abrir aparte" [ref=f10e35] [cursor=pointer]:
+          - /url: /globo/
+      - iframe [ref=f10e37]:
+        - /baseURI: http://127.0.0.1:8787/globo/
+        - generic [ref=f11e1]:
+          - generic [ref=f11e2]: 🇷🇴 Rumanía · Entró a la página
+          - generic:
+            - banner [ref=f11e7]:
+              - generic [ref=f11e8]:
+                - generic [ref=f11e9]: EL GLOBO
+                - generic [ref=f11e10]: Todas tus tiendas en vivo · Impultienda + Meta
+              - generic [ref=f11e11]: EN VIVO
+              - generic [ref=f11e14]: 17:11:32GMT-3
+              - button "Sonido" [ref=f11e15] [cursor=pointer]
+              - button "Seguir" [ref=f11e20] [cursor=pointer]
+              - button "Pantalla" [ref=f11e25] [cursor=pointer]
+            - navigation [ref=f11e29]:
+              - button "Hoy" [ref=f11e30] [cursor=pointer]
+              - button "Ayer" [ref=f11e32] [cursor=pointer]
+              - button "7 días" [ref=f11e33] [cursor=pointer]
+              - button "30 días" [ref=f11e34] [cursor=pointer]
+              - button "Este mes" [ref=f11e35] [cursor=pointer]
+              - button "Elegir fechas" [ref=f11e36] [cursor=pointer]
+            - generic [ref=f11e37]:
+              - generic [ref=f11e38]:
+                - generic [ref=f11e39]: En la página
+                - generic [ref=f11e40]: "8"
+                - generic [ref=f11e41]: últimos 2 min
+              - generic [ref=f11e42]:
+                - generic [ref=f11e43]: En checkout
+                - generic [ref=f11e44]: "1"
+                - generic [ref=f11e45]: por pagar
+              - generic [ref=f11e46]:
+                - generic [ref=f11e47]: Compras
+                - generic [ref=f11e48]: "41"
+                - generic [ref=f11e49]: hoy
+              - generic [ref=f11e50]:
+                - generic [ref=f11e51]: Upsells
+                - generic [ref=f11e52]: "10"
+                - generic [ref=f11e53]: US$ 319
+              - generic [ref=f11e54]:
+                - generic [ref=f11e55]: Facturación
+                - generic [ref=f11e56]: US$ 1.465
+                - generic [ref=f11e57]: con upsells
+              - generic [ref=f11e58]:
+                - generic [ref=f11e59]: Invertido
+                - generic [ref=f11e60]: US$ 1.153
+                - generic [ref=f11e61]: Meta · 17:10
+              - generic [ref=f11e62]:
+                - generic [ref=f11e63]: Ganancia
+                - generic [ref=f11e64]: US$ 198
+                - generic [ref=f11e65]: margen 13,5 %
+              - generic [ref=f11e66]:
+                - generic [ref=f11e67]: ROAS
+                - generic [ref=f11e68]: 1,27
+                - generic [ref=f11e69]: fact. ÷ inversión
+            - generic [ref=f11e70]:
+              - heading [level=2] [ref=f11e71]:
+                - generic [ref=f11e72]:
+                  - button "Países" [ref=f11e73] [cursor=pointer]
+                  - button "Tiendas" [ref=f11e74] [cursor=pointer]
+                  - button "Horarios" [ref=f11e75] [cursor=pointer]
+                - emphasis [ref=f11e76]: 7 en vivo · 69 hoy
+              - generic [ref=f11e77]:
+                - generic [ref=f11e78]: en la página
+                - generic [ref=f11e80]: en checkout
+                - generic [ref=f11e82]: compras
+                - generic [ref=f11e84]: upsells
+              - generic [ref=f11e86]:
+                - generic [ref=f11e87] [cursor=pointer]:
+                  - generic [ref=f11e88]: 🇷🇴
+                  - generic [ref=f11e89]: Rumanía
+                  - generic [ref=f11e90]:
+                    - generic [ref=f11e91]: 22:11 +5 h
+                    - generic [ref=f11e92]: "3"
+                  - generic [ref=f11e94]:
+                    - generic [ref=f11e95]: 235 visitas
+                    - generic [ref=f11e96]: 24 checkout
+                    - generic [ref=f11e97]: 3 compras
+                    - generic [ref=f11e98]: US$ 93,07 fact.
+                    - generic [ref=f11e99]: US$ 98,20 inv.
+                    - generic [ref=f11e100]: ganancia −US$ 12,92
+                    - generic [ref=f11e101]: ROAS 0,95
+                - generic [ref=f11e102] [cursor=pointer]:
+                  - generic [ref=f11e103]: 🇹🇼
+                  - generic [ref=f11e104]: Taiwán
+                  - generic [ref=f11e105]:
+                    - generic [ref=f11e106]: 04:11 +11 h
+                    - generic [ref=f11e107]: "1"
+                  - generic [ref=f11e109]:
+                    - generic [ref=f11e110]: 28 visitas
+                    - generic [ref=f11e111]: 3 checkout
+                    - generic [ref=f11e112]: 1 compra
+                    - generic [ref=f11e113]: US$ 32,91 fact.
+                    - generic [ref=f11e114]: US$ 8,42 inv.
+                    - generic [ref=f11e115]: ganancia US$ 23,01
+                    - generic [ref=f11e116]: ROAS 3,91
+                - generic [ref=f11e117] [cursor=pointer]:
+                  - generic [ref=f11e118]: 🇩🇪
+                  - generic [ref=f11e119]: Alemania
+                  - generic [ref=f11e120]:
+                    - generic [ref=f11e121]: 21:11 +4 h
+                    - generic [ref=f11e122]: "1"
+                  - generic [ref=f11e124]:
+                    - generic [ref=f11e125]: 20 visitas
+                    - generic [ref=f11e126]: 3 checkout
+                    - generic [ref=f11e127]: 1 compra
+                    - generic [ref=f11e128]: US$ 22,00 fact.
+                    - generic [ref=f11e129]: US$ 8,86 inv.
+                    - generic [ref=f11e130]: ganancia US$ 11,21
+                    - generic [ref=f11e131]: ROAS 2,48
+                - generic [ref=f11e132] [cursor=pointer]:
+                  - generic [ref=f11e133]: 🇬🇷
+                  - generic [ref=f11e134]: Grecia
+                  - generic [ref=f11e135]:
+                    - generic [ref=f11e136]: 22:11 +5 h
+                    - generic [ref=f11e137]: "1"
+                  - generic [ref=f11e139]:
+                    - generic [ref=f11e140]: 264 visitas
+                    - generic [ref=f11e141]: 6 checkout
+                    - generic [ref=f11e142]: 0 compras
+                    - generic [ref=f11e143]: US$ 0,00 fact.
+                    - generic [ref=f11e144]: US$ 36,72 inv.
+                    - generic [ref=f11e145]: ganancia −US$ 36,72
+                    - generic [ref=f11e146]: ROAS 0,00
+                - generic [ref=f11e147] [cursor=pointer]:
+                  - generic [ref=f11e148]: 🇾🇹
+                  - generic [ref=f11e149]: Mayotte
+                  - generic [ref=f11e150]:
+                    - generic [ref=f11e151]: 23:11 +6 h
+                    - generic [ref=f11e152]: "1"
+                  - generic [ref=f11e154]:
+                    - generic [ref=f11e155]: 32 visitas
+                    - generic [ref=f11e156]: 3 checkout
+                    - generic [ref=f11e157]: 0 compras
+                    - generic [ref=f11e158]: US$ 0,00 fact.
+                    - generic [ref=f11e159]: US$ 7,00 inv.
+                    - generic [ref=f11e160]: ganancia −US$ 7,00
+                    - generic [ref=f11e161]: ROAS 0,00
+                - generic [ref=f11e162] [cursor=pointer]:
+                  - generic [ref=f11e163]: 🇧🇦
+                  - generic [ref=f11e164]: Bosnia y Herzegovina
+                  - generic [ref=f11e165]:
+                    - generic [ref=f11e166]: 21:11 +4 h
+                    - generic [ref=f11e167]: "1"
+                  - generic [ref=f11e169]:
+                    - generic [ref=f11e170]: 31 visitas
+                    - generic [ref=f11e171]: 2 checkout
+                    - generic [ref=f11e172]: 0 compras
+                    - generic [ref=f11e173]: US$ 0,00 fact.
+                    - generic [ref=f11e174]: US$ 5,39 inv.
+                    - generic [ref=f11e175]: ganancia −US$ 5,39
+                    - generic [ref=f11e176]: ROAS 0,00
+                - generic [ref=f11e177] [cursor=pointer]:
+                  - generic [ref=f11e178]: 🇨🇱
+                  - generic [ref=f11e179]: Chile
+                  - generic [ref=f11e180]:
+                    - generic [ref=f11e181]: 17:11 igual
+                    - generic [ref=f11e182]: "1"
+                  - generic [ref=f11e184]:
+                    - generic [ref=f11e185]: 4 visitas
+                    - generic [ref=f11e186]: 2 checkout
+                    - generic [ref=f11e187]: 0 compras
+                    - generic [ref=f11e188]: US$ 0,00 fact.
+                    - generic [ref=f11e189]: US$ 0,57 inv.
+                    - generic [ref=f11e190]: ganancia −US$ 0,57
+                    - generic [ref=f11e191]: ROAS 0,00
+                - generic [ref=f11e192] [cursor=pointer]:
+                  - generic [ref=f11e193]: 🇨🇿
+                  - generic [ref=f11e194]: Chequia
+                  - generic [ref=f11e195]: 21:11 +4 h
+                  - generic [ref=f11e197]:
+                    - generic [ref=f11e198]: 61 visitas
+                    - generic [ref=f11e199]: 19 checkout
+                    - generic [ref=f11e200]: 5 compras
+                    - generic [ref=f11e201]: 4 upsells
+                    - generic [ref=f11e202]: US$ 288,86 fact.
+                    - generic [ref=f11e203]: US$ 30,47 inv.
+                    - generic [ref=f11e204]: ganancia US$ 235,33
+                    - generic [ref=f11e205]: ROAS 9,48
+                - generic [ref=f11e206] [cursor=pointer]:
+                  - generic [ref=f11e207]: 🇯🇵
+                  - generic [ref=f11e208]: Japón
+                  - generic [ref=f11e209]: 05:11 +12 h
+                  - generic [ref=f11e211]:
+                    - generic [ref=f11e212]: 181 visitas
+                    - generic [ref=f11e213]: 17 checkout
+                    - generic [ref=f11e214]: 5 compras
+                    - generic [ref=f11e215]: 1 upsell
+                    - generic [ref=f11e216]: US$ 190,98 fact.
+                    - generic [ref=f11e217]: US$ 137,13 inv.
+                    - generic [ref=f11e218]: ganancia US$ 37,92
+                    - generic [ref=f11e219]: ROAS 1,39
+                - generic [ref=f11e220] [cursor=pointer]:
+                  - generic [ref=f11e221]: 🇮🇱
+                  - generic [ref=f11e222]: Israel
+                  - generic [ref=f11e223]: 22:11 +5 h
+                  - generic [ref=f11e225]:
+                    - generic [ref=f11e226]: 63 visitas
+                    - generic [ref=f11e227]: 11 checkout
+                    - generic [ref=f11e228]: 4 compras
+                    - generic [ref=f11e229]: US$ 150,36 fact.
+                    - generic [ref=f11e230]: US$ 71,75 inv.
+                    - generic [ref=f11e231]: ganancia US$ 66,28
+                    - generic [ref=f11e232]: ROAS 2,10
+                - generic [ref=f11e233] [cursor=pointer]:
+                  - generic [ref=f11e234]: 🇰🇷
+                  - generic [ref=f11e235]: Corea del Sur
+                  - generic [ref=f11e236]: 05:11 +12 h
+                  - generic [ref=f11e238]:
+                    - generic [ref=f11e239]: 80 visitas
+                    - generic [ref=f11e240]: 14 checkout
+                    - generic [ref=f11e241]: 2 compras
+                    - generic [ref=f11e242]: 1 upsell
+                    - generic [ref=f11e243]: US$ 148,35 fact.
+                    - generic [ref=f11e244]: US$ 39,54 inv.
+                    - generic [ref=f11e245]: ganancia US$ 96,93
+                    - generic [ref=f11e246]: ROAS 3,75
+                - generic [ref=f11e247] [cursor=pointer]:
+                  - generic [ref=f11e248]: 🇸🇪
+                  - generic [ref=f11e249]: Suecia
+                  - generic [ref=f11e250]: 21:11 +4 h
+                  - generic [ref=f11e252]:
+                    - generic [ref=f11e253]: 51 visitas
+                    - generic [ref=f11e254]: 6 checkout
+                    - generic [ref=f11e255]: 3 compras
+                    - generic [ref=f11e256]: US$ 73,35 fact.
+                    - generic [ref=f11e257]: US$ 28,69 inv.
+                    - generic [ref=f11e258]: ganancia US$ 38,33
+                    - generic [ref=f11e259]: ROAS 2,56
+                - generic [ref=f11e260] [cursor=pointer]:
+                  - generic [ref=f11e261]: 🇵🇫
+                  - generic [ref=f11e262]: Polinesia Francesa
+                  - generic [ref=f11e263]: 10:11 −7 h
+                  - generic [ref=f11e265]:
+                    - generic [ref=f11e266]: 18 visitas
+                    - generic [ref=f11e267]: 2 checkout
+                    - generic [ref=f11e268]: 1 compra
+                    - generic [ref=f11e269]: 1 upsell
+                    - generic [ref=f11e270]: US$ 69,62 fact.
+                    - generic [ref=f11e271]: US$ 5,53 inv.
+                    - generic [ref=f11e272]: ganancia US$ 58,34
+                    - generic [ref=f11e273]: ROAS 12,59
+                - generic [ref=f11e274] [cursor=pointer]:
+                  - generic [ref=f11e275]: 🇮🇹
+                  - generic [ref=f11e276]: Italia
+                  - generic [ref=f11e277]: 21:11 +4 h
+                  - generic [ref=f11e279]:
+                    - generic [ref=f11e280]: 27 visitas
+                    - generic [ref=f11e281]: 7 checkout
+                    - generic [ref=f11e282]: 2 compras
+                    - generic [ref=f11e283]: 1 upsell
+                    - generic [ref=f11e284]: US$ 55,89 fact.
+                    - generic [ref=f11e285]: US$ 30,63 inv.
+                    - generic [ref=f11e286]: ganancia US$ 22,74
+                    - generic [ref=f11e287]: ROAS 1,82
+                - generic [ref=f11e288] [cursor=pointer]:
+                  - generic [ref=f11e289]: 🇱🇻
+                  - generic [ref=f11e290]: Letonia
+                  - generic [ref=f11e291]: 22:11 +5 h
+                  - generic [ref=f11e293]:
+                    - generic [ref=f11e294]: 32 visitas
+                    - generic [ref=f11e295]: 4 checkout
+                    - generic [ref=f11e296]: 2 compras
+                    - generic [ref=f11e297]: US$ 42,94 fact.
+                    - generic [ref=f11e298]: US$ 19,09 inv.
+                    - generic [ref=f11e299]: ganancia US$ 20,07
+                    - generic [ref=f11e300]: ROAS 2,25
+                - generic [ref=f11e301] [cursor=pointer]:
+                  - generic [ref=f11e302]: 🇦🇺
+                  - generic [ref=f11e303]: Australia
+                  - generic "Sídney 07:11 · Perth 04:11" [ref=f11e305]: 04:11–07:11
+                  - generic [ref=f11e306]:
+                    - generic [ref=f11e307]: 13 visitas
+                    - generic [ref=f11e308]: 2 checkout
+                    - generic [ref=f11e309]: 2 compras
+                    - generic [ref=f11e310]: US$ 40,44 fact.
+                    - generic [ref=f11e311]: US$ 17,83 inv.
+                    - generic [ref=f11e312]: ganancia US$ 20,79
+                    - generic [ref=f11e313]: ROAS 2,27
+                - generic [ref=f11e314] [cursor=pointer]:
+                  - generic [ref=f11e315]: 🇧🇪
+                  - generic [ref=f11e316]: Bélgica
+                  - generic [ref=f11e317]: 21:11 +4 h
+                  - generic [ref=f11e319]:
+                    - generic [ref=f11e320]: 31 visitas
+                    - generic [ref=f11e321]: 4 checkout
+                    - generic [ref=f11e322]: 1 compra
+                    - generic [ref=f11e323]: US$ 34,31 fact.
+                    - generic [ref=f11e324]: US$ 28,09 inv.
+                    - generic [ref=f11e325]: ganancia US$ 4,68
+                    - generic [ref=f11e326]: ROAS 1,22
+                - generic [ref=f11e327] [cursor=pointer]:
+                  - generic [ref=f11e328]: 🇺🇦
+                  - generic [ref=f11e329]: Ucrania
+                  - generic [ref=f11e330]: 22:11 +5 h
+                  - generic [ref=f11e332]:
+                    - generic [ref=f11e333]: 176 visitas
+                    - generic [ref=f11e334]: 14 checkout
+                    - generic [ref=f11e335]: 1 compra
+                    - generic [ref=f11e336]: 1 upsell
+                    - generic [ref=f11e337]: US$ 32,79 fact.
+                    - generic [ref=f11e338]: US$ 41,21 inv.
+                    - generic [ref=f11e339]: ganancia −US$ 11,45
+                    - generic [ref=f11e340]: ROAS 0,80
+                - generic [ref=f11e341] [cursor=pointer]:
+                  - generic [ref=f11e342]: 🇲🇩
+                  - generic [ref=f11e343]: Moldavia
+                  - generic [ref=f11e344]: 22:11 +5 h
+                  - generic [ref=f11e346]:
+                    - generic [ref=f11e347]: 25 visitas
+                    - generic [ref=f11e348]: 5 checkout
+                    - generic [ref=f11e349]: 1 compra
+                    - generic [ref=f11e350]: US$ 32,28 fact.
+                    - generic [ref=f11e351]: US$ 6,51 inv.
+                    - generic [ref=f11e352]: ganancia US$ 23,08
+                    - generic [ref=f11e353]: ROAS 4,96
+                - generic [ref=f11e354] [cursor=pointer]:
+                  - generic [ref=f11e355]: 🇫🇷
+                  - generic [ref=f11e356]: Francia
+                  - generic [ref=f11e357]: 21:11 +4 h
+                  - generic [ref=f11e359]:
+                    - generic [ref=f11e360]: 41 visitas
+                    - generic [ref=f11e361]: 5 checkout
+                    - generic [ref=f11e362]: 1 compra
+                    - generic [ref=f11e363]: US$ 29,99 fact.
+                    - generic [ref=f11e364]: US$ 36,62 inv.
+                    - generic [ref=f11e365]: ganancia −US$ 9,15
+                    - generic [ref=f11e366]: ROAS 0,82
+                - generic [ref=f11e367] [cursor=pointer]:
+                  - generic [ref=f11e368]: 🇮🇪
+                  - generic [ref=f11e369]: Irlanda
+                  - generic [ref=f11e370]: 20:11 +3 h
+                  - generic [ref=f11e372]:
+                    - generic [ref=f11e373]: 28 visitas
+                    - generic [ref=f11e374]: 6 checkout
+                    - generic [ref=f11e375]: 1 compra
+                    - generic [ref=f11e376]: 1 upsell
+                    - generic [ref=f11e377]: US$ 27,22 fact.
+                    - generic [ref=f11e378]: US$ 3,98 inv.
+                    - generic [ref=f11e379]: ganancia US$ 20,63
+                    - generic [ref=f11e380]: ROAS 6,84
+                - generic [ref=f11e381] [cursor=pointer]:
+                  - generic [ref=f11e382]: 🇱🇹
+                  - generic [ref=f11e383]: Lituania
+                  - generic [ref=f11e384]: 22:11 +5 h
+                  - generic [ref=f11e386]:
+                    - generic [ref=f11e387]: 44 visitas
+                    - generic [ref=f11e388]: 10 checkout
+                    - generic [ref=f11e389]: 1 compra
+                    - generic [ref=f11e390]: US$ 25,68 fact.
+                    - generic [ref=f11e391]: US$ 21,09 inv.
+                    - generic [ref=f11e392]: ganancia US$ 3,43
+                    - generic [ref=f11e393]: ROAS 1,22
+                - generic [ref=f11e394] [cursor=pointer]:
+                  - generic [ref=f11e395]: 🇬🇧
+                  - generic [ref=f11e396]: Reino Unido
+                  - generic [ref=f11e397]: 20:11 +3 h
+                  - generic [ref=f11e399]:
+                    - generic [ref=f11e400]: 26 visitas
+                    - generic [ref=f11e401]: 5 checkout
+                    - generic [ref=f11e402]: 1 compra
+                    - generic [ref=f11e403]: US$ 20,54 fact.
+                    - generic [ref=f11e404]: US$ 17,45 inv.
+                    - generic [ref=f11e405]: ganancia US$ 2,17
+                    - generic [ref=f11e406]: ROAS 1,18
+                - generic [ref=f11e407] [cursor=pointer]:
+                  - generic [ref=f11e408]: 🇷🇸
+                  - generic [ref=f11e409]: Serbia
+                  - generic [ref=f11e410]: 21:11 +4 h
+                  - generic [ref=f11e412]:
+                    - generic [ref=f11e413]: 50 visitas
+                    - generic [ref=f11e414]: 6 checkout
+                    - generic [ref=f11e415]: 1 compra
+                    - generic [ref=f11e416]: US$ 20,10 fact.
+                    - generic [ref=f11e417]: US$ 10,74 inv.
+                    - generic [ref=f11e418]: ganancia US$ 7,57
+                    - generic [ref=f11e419]: ROAS 1,87
+                - generic [ref=f11e420] [cursor=pointer]:
+                  - generic [ref=f11e421]: 🇬🇵
+                  - generic [ref=f11e422]: Guadalupe
+                  - generic [ref=f11e423]: 16:11 −1 h
+                  - generic [ref=f11e425]:
+                    - generic [ref=f11e426]: 32 visitas
+                    - generic [ref=f11e427]: 3 checkout
+                    - generic [ref=f11e428]: 1 compra
+                    - generic [ref=f11e429]: US$ 19,99 fact.
+                    - generic [ref=f11e430]: US$ 8,97 inv.
+                    - generic [ref=f11e431]: ganancia US$ 9,44
+                    - generic [ref=f11e432]: ROAS 2,23
+                - generic [ref=f11e433] [cursor=pointer]:
+                  - generic [ref=f11e434]: 🇮🇳
+                  - generic [ref=f11e435]: India
+                  - generic [ref=f11e436]: 01:41 +8:30 h
+                  - generic [ref=f11e438]:
+                    - generic [ref=f11e439]: 22 visitas
+                    - generic [ref=f11e440]: 5 checkout
+                    - generic [ref=f11e441]: 1 compra
+                    - generic [ref=f11e442]: US$ 12,95 fact.
+                    - generic [ref=f11e443]: US$ 7,47 inv.
+                    - generic [ref=f11e444]: ganancia US$ 4,90
+                    - generic [ref=f11e445]: ROAS 1,73
+                - generic [ref=f11e446] [cursor=pointer]:
+                  - generic [ref=f11e447]: 🇵🇹
+                  - generic [ref=f11e448]: Portugal
+                  - generic [ref=f11e449]: 20:11 +3 h
+                  - generic [ref=f11e451]:
+                    - generic [ref=f11e452]: 90 visitas
+                    - generic [ref=f11e453]: 10 checkout
+                    - generic [ref=f11e454]: 0 compras
+                    - generic [ref=f11e455]: US$ 0,00 fact.
+                    - generic [ref=f11e456]: US$ 72,72 inv.
+                    - generic [ref=f11e457]: ganancia −US$ 72,72
+                    - generic [ref=f11e458]: ROAS 0,00
+                - generic [ref=f11e459] [cursor=pointer]:
+                  - generic [ref=f11e460]: 🇸🇰
+                  - generic [ref=f11e461]: Eslovaquia
+                  - generic [ref=f11e462]: 21:11 +4 h
+                  - generic [ref=f11e464]:
+                    - generic [ref=f11e465]: 89 visitas
+                    - generic [ref=f11e466]: 6 checkout
+                    - generic [ref=f11e467]: 0 compras
+                    - generic [ref=f11e468]: US$ 0,00 fact.
+                    - generic [ref=f11e469]: US$ 37,23 inv.
+                    - generic [ref=f11e470]: ganancia −US$ 37,23
+                    - generic [ref=f11e471]: ROAS 0,00
+                - generic [ref=f11e472] [cursor=pointer]:
+                  - generic [ref=f11e473]: 🇭🇷
+                  - generic [ref=f11e474]: Croacia
+                  - generic [ref=f11e475]: 21:11 +4 h
+                  - generic [ref=f11e477]:
+                    - generic [ref=f11e478]: 66 visitas
+                    - generic [ref=f11e479]: 5 checkout
+                    - generic [ref=f11e480]: 0 compras
+                    - generic [ref=f11e481]: US$ 0,00 fact.
+                    - generic [ref=f11e482]: US$ 29,32 inv.
+                    - generic [ref=f11e483]: ganancia −US$ 29,32
+                    - generic [ref=f11e484]: ROAS 0,00
+                - generic [ref=f11e485] [cursor=pointer]:
+                  - generic [ref=f11e486]: 🇺🇸
+                  - generic [ref=f11e487]: Estados Unidos
+                  - generic "Nueva York 15:11 · Chicago 14:11 · Denver 13:11 · Los Ángeles 12:11" [ref=f11e489]: 12:11–15:11
+                  - generic [ref=f11e490]:
+                    - generic [ref=f11e491]: 58 visitas
+                    - generic [ref=f11e492]: 7 checkout
+                    - generic [ref=f11e493]: 0 compras
+                    - generic [ref=f11e494]: US$ 0,00 fact.
+                    - generic [ref=f11e495]: US$ 25,48 inv.
+                    - generic [ref=f11e496]: ganancia −US$ 25,48
+                    - generic [ref=f11e497]: ROAS 0,00
+                - generic [ref=f11e498] [cursor=pointer]:
+                  - generic [ref=f11e499]: 🇭🇺
+                  - generic [ref=f11e500]: Hungría
+                  - generic [ref=f11e501]: 21:11 +4 h
+                  - generic [ref=f11e503]:
+                    - generic [ref=f11e504]: 41 visitas
+                    - generic [ref=f11e505]: 7 checkout
+                    - generic [ref=f11e506]: 0 compras
+                    - generic [ref=f11e507]: US$ 0,00 fact.
+                    - generic [ref=f11e508]: US$ 17,60 inv.
+                    - generic [ref=f11e509]: ganancia −US$ 17,60
+                    - generic [ref=f11e510]: ROAS 0,00
+                - generic [ref=f11e511] [cursor=pointer]:
+                  - generic [ref=f11e512]: 🇧🇷
+                  - generic [ref=f11e513]: Brasil
+                  - generic "São Paulo 17:11 · Manaos 16:11" [ref=f11e515]: 16:11–17:11
+                  - generic [ref=f11e516]:
+                    - generic [ref=f11e517]: 38 visitas
+                    - generic [ref=f11e518]: 8 checkout
+                    - generic [ref=f11e519]: 0 compras
+                    - generic [ref=f11e520]: US$ 0,00 fact.
+                    - generic [ref=f11e521]: US$ 65,91 inv.
+                    - generic [ref=f11e522]: ganancia −US$ 65,91
+                    - generic [ref=f11e523]: ROAS 0,00
+                - generic [ref=f11e524] [cursor=pointer]:
+                  - generic [ref=f11e525]: 🇦🇴
+                  - generic [ref=f11e526]: Angola
+                  - generic [ref=f11e527]: 21:11 +4 h
+                  - generic [ref=f11e529]:
+                    - generic [ref=f11e530]: 33 visitas
+                    - generic [ref=f11e531]: 6 checkout
+                    - generic [ref=f11e532]: 0 compras
+                    - generic [ref=f11e533]: US$ 0,00 fact.
+                    - generic [ref=f11e534]: US$ 7,52 inv.
+                    - generic [ref=f11e535]: ganancia −US$ 7,52
+                    - generic [ref=f11e536]: ROAS 0,00
+                - generic [ref=f11e537] [cursor=pointer]:
+                  - generic [ref=f11e538]: 🇲🇪
+                  - generic [ref=f11e539]: Montenegro
+                  - generic [ref=f11e540]: 21:11 +4 h
+                  - generic [ref=f11e542]:
+                    - generic [ref=f11e543]: 31 visitas
+                    - generic [ref=f11e544]: 2 checkout
+                    - generic [ref=f11e545]: 0 compras
+                    - generic [ref=f11e546]: US$ 0,00 fact.
+                    - generic [ref=f11e547]: US$ 5,95 inv.
+                    - generic [ref=f11e548]: ganancia −US$ 5,95
+                    - generic [ref=f11e549]: ROAS 0,00
+                - generic [ref=f11e550] [cursor=pointer]:
+                  - generic [ref=f11e551]: 🇨🇾
+                  - generic [ref=f11e552]: Chipre
+                  - generic [ref=f11e553]: 22:11 +5 h
+                  - generic [ref=f11e555]:
+                    - generic [ref=f11e556]: 31 visitas
+                    - generic [ref=f11e557]: 1 checkout
+                    - generic [ref=f11e558]: 0 compras
+                    - generic [ref=f11e559]: US$ 0,00 fact.
+                    - generic [ref=f11e560]: US$ 13,50 inv.
+                    - generic [ref=f11e561]: ganancia −US$ 13,50
+                    - generic [ref=f11e562]: ROAS 0,00
+                - generic [ref=f11e563] [cursor=pointer]:
+                  - generic [ref=f11e564]: 🇷🇪
+                  - generic [ref=f11e565]: Reunión
+                  - generic [ref=f11e566]: 00:11 +7 h
+                  - generic [ref=f11e568]:
+                    - generic [ref=f11e569]: 27 visitas
+                    - generic [ref=f11e570]: 2 checkout
+                    - generic [ref=f11e571]: 0 compras
+                    - generic [ref=f11e572]: US$ 0,00 fact.
+                    - generic [ref=f11e573]: US$ 6,46 inv.
+                    - generic [ref=f11e574]: ganancia −US$ 6,46
+                    - generic [ref=f11e575]: ROAS 0,00
+                - generic [ref=f11e576] [cursor=pointer]:
+                  - generic [ref=f11e577]: 🇳🇨
+                  - generic [ref=f11e578]: Nueva Caledonia
+                  - generic [ref=f11e579]: 07:11 +14 h
+                  - generic [ref=f11e581]:
+                    - generic [ref=f11e582]: 22 visitas
+                    - generic [ref=f11e583]: 2 checkout
+                    - generic [ref=f11e584]: 0 compras
+                    - generic [ref=f11e585]: US$ 0,00 fact.
+                    - generic [ref=f11e586]: US$ 5,05 inv.
+                    - generic [ref=f11e587]: ganancia −US$ 5,05
+                    - generic [ref=f11e588]: ROAS 0,00
+                - generic [ref=f11e589] [cursor=pointer]:
+                  - generic [ref=f11e590]: 🇩🇰
+                  - generic [ref=f11e591]: Dinamarca
+                  - generic [ref=f11e592]: 21:11 +4 h
+                  - generic [ref=f11e594]:
+                    - generic [ref=f11e595]: 17 visitas
+                    - generic [ref=f11e596]: 4 checkout
+                    - generic [ref=f11e597]: 0 compras
+                    - generic [ref=f11e598]: US$ 0,00 fact.
+                    - generic [ref=f11e599]: US$ 14,82 inv.
+                    - generic [ref=f11e600]: ganancia −US$ 14,82
+                    - generic [ref=f11e601]: ROAS 0,00
+                - generic [ref=f11e602] [cursor=pointer]:
+                  - generic [ref=f11e603]: 🇲🇶
+                  - generic [ref=f11e604]: Martinica
+                  - generic [ref=f11e605]: 16:11 −1 h
+                  - generic [ref=f11e607]:
+                    - generic [ref=f11e608]: 17 visitas
+                    - generic [ref=f11e609]: 2 checkout
+                    - generic [ref=f11e610]: 0 compras
+                    - generic [ref=f11e611]: US$ 0,00 fact.
+                    - generic [ref=f11e612]: US$ 7,14 inv.
+                    - generic [ref=f11e613]: ganancia −US$ 7,14
+                    - generic [ref=f11e614]: ROAS 0,00
+                - generic [ref=f11e615] [cursor=pointer]:
+                  - generic [ref=f11e616]: 🇪🇪
+                  - generic [ref=f11e617]: Estonia
+                  - generic [ref=f11e618]: 22:11 +5 h
+                  - generic [ref=f11e620]:
+                    - generic [ref=f11e621]: 16 visitas
+                    - generic [ref=f11e622]: 4 checkout
+                    - generic [ref=f11e623]: 0 compras
+                    - generic [ref=f11e624]: US$ 0,00 fact.
+                    - generic [ref=f11e625]: US$ 22,68 inv.
+                    - generic [ref=f11e626]: ganancia −US$ 22,68
+                    - generic [ref=f11e627]: ROAS 0,00
+                - generic [ref=f11e628] [cursor=pointer]:
+                  - generic [ref=f11e629]: 🇳🇱
+                  - generic [ref=f11e630]: Países Bajos
+                  - generic [ref=f11e631]: 21:11 +4 h
+                  - generic [ref=f11e633]:
+                    - generic [ref=f11e634]: 14 visitas
+                    - generic [ref=f11e635]: 1 checkout
+                    - generic [ref=f11e636]: 0 compras
+                    - generic [ref=f11e637]: US$ 0,00 fact.
+                    - generic [ref=f11e638]: US$ 10,80 inv.
+                    - generic [ref=f11e639]: ganancia −US$ 10,80
+                    - generic [ref=f11e640]: ROAS 0,00
+                - generic [ref=f11e641] [cursor=pointer]:
+                  - generic [ref=f11e642]: 🇲🇿
+                  - generic [ref=f11e643]: Mozambique
+                  - generic [ref=f11e644]: 22:11 +5 h
+                  - generic [ref=f11e646]:
+                    - generic [ref=f11e647]: 14 visitas
+                    - generic [ref=f11e648]: 3 checkout
+                    - generic [ref=f11e649]: 0 compras
+                    - generic [ref=f11e650]: US$ 0,00 fact.
+                    - generic [ref=f11e651]: US$ 3,53 inv.
+                    - generic [ref=f11e652]: ganancia −US$ 3,53
+                    - generic [ref=f11e653]: ROAS 0,00
+                - generic [ref=f11e654] [cursor=pointer]:
+                  - generic [ref=f11e655]: 🇨🇻
+                  - generic [ref=f11e656]: Cabo Verde
+                  - generic [ref=f11e657]: 19:11 +2 h
+                  - generic [ref=f11e659]:
+                    - generic [ref=f11e660]: 14 visitas
+                    - generic [ref=f11e661]: 3 checkout
+                    - generic [ref=f11e662]: 0 compras
+                    - generic [ref=f11e663]: US$ 0,00 fact.
+                    - generic [ref=f11e664]: US$ 3,57 inv.
+                    - generic [ref=f11e665]: ganancia −US$ 3,57
+                    - generic [ref=f11e666]: ROAS 0,00
+                - generic [ref=f11e667] [cursor=pointer]:
+                  - generic [ref=f11e668]: 🇫🇮
+                  - generic [ref=f11e669]: Finlandia
+                  - generic [ref=f11e670]: 22:11 +5 h
+                  - generic [ref=f11e672]:
+                    - generic [ref=f11e673]: 13 visitas
+                    - generic [ref=f11e674]: 1 checkout
+                    - generic [ref=f11e675]: 0 compras
+                    - generic [ref=f11e676]: US$ 0,00 fact.
+                    - generic [ref=f11e677]: US$ 0,00 inv.
+                    - generic [ref=f11e678]: ganancia US$ 0,00
+                - generic [ref=f11e679] [cursor=pointer]:
+                  - generic [ref=f11e680]: 🇨🇦
+                  - generic [ref=f11e681]: Canadá
+                  - generic "Toronto 15:11 · Vancouver 13:11" [ref=f11e683]: 13:11–15:11
+                  - generic [ref=f11e684]:
+                    - generic [ref=f11e685]: 12 visitas
+                    - generic [ref=f11e686]: 1 checkout
+                    - generic [ref=f11e687]: 0 compras
+                    - generic [ref=f11e688]: US$ 0,00 fact.
+                    - generic [ref=f11e689]: US$ 5,91 inv.
+                    - generic [ref=f11e690]: ganancia −US$ 5,91
+                    - generic [ref=f11e691]: ROAS 0,00
+                - generic [ref=f11e692] [cursor=pointer]:
+                  - generic [ref=f11e693]: 🇨🇭
+                  - generic [ref=f11e694]: Suiza
+                  - generic [ref=f11e695]: 21:11 +4 h
+                  - generic [ref=f11e697]:
+                    - generic [ref=f11e698]: 11 visitas
+                    - generic [ref=f11e699]: 2 checkout
+                    - generic [ref=f11e700]: 0 compras
+                    - generic [ref=f11e701]: US$ 0,00 fact.
+                    - generic [ref=f11e702]: US$ 20,43 inv.
+                    - generic [ref=f11e703]: ganancia −US$ 20,43
+                    - generic [ref=f11e704]: ROAS 0,00
+                - generic [ref=f11e705] [cursor=pointer]:
+                  - generic [ref=f11e706]: 🇲🇰
+                  - generic [ref=f11e707]: Macedonia del Norte
+                  - generic [ref=f11e708]: 21:11 +4 h
+                  - generic [ref=f11e710]:
+                    - generic [ref=f11e711]: 10 visitas
+                    - generic [ref=f11e712]: 0 checkout
+                    - generic [ref=f11e713]: 0 compras
+                    - generic [ref=f11e714]: US$ 0,00 fact.
+                    - generic [ref=f11e715]: US$ 4,97 inv.
+                    - generic [ref=f11e716]: ganancia −US$ 4,97
+                    - generic [ref=f11e717]: ROAS 0,00
+                - generic [ref=f11e718] [cursor=pointer]:
+                  - generic [ref=f11e719]: 🇦🇷
+                  - generic [ref=f11e720]: Argentina
+                  - generic [ref=f11e721]: 17:11 tu hora
+                  - generic [ref=f11e723]:
+                    - generic [ref=f11e724]: 7 visitas
+                    - generic [ref=f11e725]: 1 checkout
+                    - generic [ref=f11e726]: 0 compras
+                    - generic [ref=f11e727]: US$ 0,00 fact.
+                    - generic [ref=f11e728]: US$ 0,00 inv.
+                    - generic [ref=f11e729]: ganancia US$ 0,00
+                - generic [ref=f11e730] [cursor=pointer]:
+                  - generic [ref=f11e731]: 🇳🇴
+                  - generic [ref=f11e732]: Noruega
+                  - generic [ref=f11e733]: 21:11 +4 h
+                  - generic [ref=f11e735]:
+                    - generic [ref=f11e736]: 6 visitas
+                    - generic [ref=f11e737]: 1 checkout
+                    - generic [ref=f11e738]: 0 compras
+                    - generic [ref=f11e739]: US$ 0,00 fact.
+                    - generic [ref=f11e740]: US$ 1,90 inv.
+                    - generic [ref=f11e741]: ganancia −US$ 1,90
+                    - generic [ref=f11e742]: ROAS 0,00
+                - generic [ref=f11e743] [cursor=pointer]:
+                  - generic [ref=f11e744]: 🇬🇫
+                  - generic [ref=f11e745]: Guayana Francesa
+                  - generic [ref=f11e746]: 17:11 igual
+                  - generic [ref=f11e748]:
+                    - generic [ref=f11e749]: 6 visitas
+                    - generic [ref=f11e750]: 1 checkout
+                    - generic [ref=f11e751]: 0 compras
+                    - generic [ref=f11e752]: US$ 0,00 fact.
+                    - generic [ref=f11e753]: US$ 9,27 inv.
+                    - generic [ref=f11e754]: ganancia −US$ 9,27
+                    - generic [ref=f11e755]: ROAS 0,00
+                - generic [ref=f11e756] [cursor=pointer]:
+                  - generic [ref=f11e757]: 🇪🇸
+                  - generic [ref=f11e758]: España
+                  - generic [ref=f11e759]: 21:11 +4 h
+                  - generic [ref=f11e761]:
+                    - generic [ref=f11e762]: 4 visitas
+                    - generic [ref=f11e763]: 1 checkout
+                    - generic [ref=f11e764]: 0 compras
+                    - generic [ref=f11e765]: US$ 0,00 fact.
+                    - generic [ref=f11e766]: US$ 9,94 inv.
+                    - generic [ref=f11e767]: ganancia −US$ 9,94
+                    - generic [ref=f11e768]: ROAS 0,00
+                - generic [ref=f11e769] [cursor=pointer]:
+                  - generic [ref=f11e770]: 🇵🇷
+                  - generic [ref=f11e771]: Puerto Rico
+                  - generic [ref=f11e772]: 16:11 −1 h
+                  - generic [ref=f11e774]:
+                    - generic [ref=f11e775]: 4 visitas
+                    - generic [ref=f11e776]: 0 checkout
+                    - generic [ref=f11e777]: 0 compras
+                    - generic [ref=f11e778]: US$ 0,00 fact.
+                    - generic [ref=f11e779]: US$ 1,82 inv.
+                    - generic [ref=f11e780]: ganancia −US$ 1,82
+                    - generic [ref=f11e781]: ROAS 0,00
+                - generic [ref=f11e782] [cursor=pointer]:
+                  - generic [ref=f11e783]: 🇭🇰
+                  - generic [ref=f11e784]: Hong Kong
+                  - generic [ref=f11e785]: 04:11 +11 h
+                  - generic [ref=f11e787]:
+                    - generic [ref=f11e788]: 4 visitas
+                    - generic [ref=f11e789]: 1 checkout
+                    - generic [ref=f11e790]: 0 compras
+                    - generic [ref=f11e791]: US$ 0,00 fact.
+                    - generic [ref=f11e792]: US$ 4,52 inv.
+                    - generic [ref=f11e793]: ganancia −US$ 4,52
+                    - generic [ref=f11e794]: ROAS 0,00
+                - generic [ref=f11e795] [cursor=pointer]:
+                  - generic [ref=f11e796]: 🇦🇹
+                  - generic [ref=f11e797]: Austria
+                  - generic [ref=f11e798]: 21:11 +4 h
+                  - generic [ref=f11e800]:
+                    - generic [ref=f11e801]: 3 visitas
+                    - generic [ref=f11e802]: 1 checkout
+                    - generic [ref=f11e803]: 0 compras
+                    - generic [ref=f11e804]: US$ 0,00 fact.
+                    - generic [ref=f11e805]: US$ 3,90 inv.
+                    - generic [ref=f11e806]: ganancia −US$ 3,90
+                    - generic [ref=f11e807]: ROAS 0,00
+                - generic [ref=f11e808] [cursor=pointer]:
+                  - generic [ref=f11e809]: 🇪🇨
+                  - generic [ref=f11e810]: Ecuador
+                  - generic [ref=f11e811]: 15:11 −2 h
+                  - generic [ref=f11e813]:
+                    - generic [ref=f11e814]: 3 visitas
+                    - generic [ref=f11e815]: 0 checkout
+                    - generic [ref=f11e816]: 0 compras
+                    - generic [ref=f11e817]: US$ 0,00 fact.
+                    - generic [ref=f11e818]: US$ 0,55 inv.
+                    - generic [ref=f11e819]: ganancia −US$ 0,55
+                    - generic [ref=f11e820]: ROAS 0,00
+                - generic [ref=f11e821] [cursor=pointer]:
+                  - generic [ref=f11e822]: 🇲🇽
+                  - generic [ref=f11e823]: México
+                  - generic "Ciudad de México 14:11 · Cancún 15:11 · Tijuana 12:11" [ref=f11e825]: 12:11–15:11
+                  - generic [ref=f11e826]:
+                    - generic [ref=f11e827]: 3 visitas
+                    - generic [ref=f11e828]: 0 checkout
+                    - generic [ref=f11e829]: 0 compras
+                    - generic [ref=f11e830]: US$ 0,00 fact.
+                    - generic [ref=f11e831]: US$ 3,05 inv.
+                    - generic [ref=f11e832]: ganancia −US$ 3,05
+                    - generic [ref=f11e833]: ROAS 0,00
+                - generic [ref=f11e834] [cursor=pointer]:
+                  - generic [ref=f11e835]: 🇲🇺
+                  - generic [ref=f11e836]: Mauricio
+                  - generic [ref=f11e837]: 00:11 +7 h
+                  - generic [ref=f11e839]:
+                    - generic [ref=f11e840]: 3 visitas
+                    - generic [ref=f11e841]: 0 checkout
+                    - generic [ref=f11e842]: 0 compras
+                    - generic [ref=f11e843]: US$ 0,00 fact.
+                    - generic [ref=f11e844]: US$ 1,35 inv.
+                    - generic [ref=f11e845]: ganancia −US$ 1,35
+                    - generic [ref=f11e846]: ROAS 0,00
+                - generic [ref=f11e847] [cursor=pointer]:
+                  - generic [ref=f11e848]: 🇻🇪
+                  - generic [ref=f11e849]: Venezuela
+                  - generic [ref=f11e850]: 16:11 −1 h
+                  - generic [ref=f11e852]:
+                    - generic [ref=f11e853]: 2 visitas
+                    - generic [ref=f11e854]: 0 checkout
+                    - generic [ref=f11e855]: 0 compras
+                    - generic [ref=f11e856]: US$ 0,00 fact.
+                    - generic [ref=f11e857]: US$ 0,30 inv.
+                    - generic [ref=f11e858]: ganancia −US$ 0,30
+                    - generic [ref=f11e859]: ROAS 0,00
+                - generic [ref=f11e860] [cursor=pointer]:
+                  - generic [ref=f11e861]: 🇸🇻
+                  - generic [ref=f11e862]: El Salvador
+                  - generic [ref=f11e863]: 14:11 −3 h
+                  - generic [ref=f11e865]:
+                    - generic [ref=f11e866]: 2 visitas
+                    - generic [ref=f11e867]: 0 checkout
+                    - generic [ref=f11e868]: 0 compras
+                    - generic [ref=f11e869]: US$ 0,00 fact.
+                    - generic [ref=f11e870]: US$ 0,07 inv.
+                    - generic [ref=f11e871]: ganancia −US$ 0,07
+                    - generic [ref=f11e872]: ROAS 0,00
+                - generic [ref=f11e873] [cursor=pointer]:
+                  - generic [ref=f11e874]: 🇵🇾
+                  - generic [ref=f11e875]: Paraguay
+                  - generic [ref=f11e876]: 17:11 igual
+                  - generic [ref=f11e878]:
+                    - generic [ref=f11e879]: 2 visitas
+                    - generic [ref=f11e880]: 0 checkout
+                    - generic [ref=f11e881]: 0 compras
+                    - generic [ref=f11e882]: US$ 0,00 fact.
+                    - generic [ref=f11e883]: US$ 0,88 inv.
+                    - generic [ref=f11e884]: ganancia −US$ 0,88
+                    - generic [ref=f11e885]: ROAS 0,00
+                - generic [ref=f11e886] [cursor=pointer]:
+                  - generic [ref=f11e887]: 🇧🇬
+                  - generic [ref=f11e888]: Bulgaria
+                  - generic [ref=f11e889]: 22:11 +5 h
+                  - generic [ref=f11e891]:
+                    - generic [ref=f11e892]: 2 visitas
+                    - generic [ref=f11e893]: 0 checkout
+                    - generic [ref=f11e894]: 0 compras
+                    - generic [ref=f11e895]: US$ 0,00 fact.
+                    - generic [ref=f11e896]: US$ 0,01 inv.
+                    - generic [ref=f11e897]: ganancia −US$ 0,01
+                    - generic [ref=f11e898]: ROAS 0,00
+                - generic [ref=f11e899] [cursor=pointer]:
+                  - generic [ref=f11e900]: 🇨🇴
+                  - generic [ref=f11e901]: Colombia
+                  - generic [ref=f11e902]: 15:11 −2 h
+                  - generic [ref=f11e904]:
+                    - generic [ref=f11e905]: 1 visitas
+                    - generic [ref=f11e906]: 0 checkout
+                    - generic [ref=f11e907]: 0 compras
+                    - generic [ref=f11e908]: US$ 0,00 fact.
+                    - generic [ref=f11e909]: US$ 0,98 inv.
+                    - generic [ref=f11e910]: ganancia −US$ 0,98
+                    - generic [ref=f11e911]: ROAS 0,00
+                - generic [ref=f11e912] [cursor=pointer]:
+                  - generic [ref=f11e913]: 🇺🇾
+                  - generic [ref=f11e914]: Uruguay
+                  - generic [ref=f11e915]: 17:11 igual
+                  - generic [ref=f11e917]:
+                    - generic [ref=f11e918]: 1 visitas
+                    - generic [ref=f11e919]: 0 checkout
+                    - generic [ref=f11e920]: 0 compras
+                    - generic [ref=f11e921]: US$ 0,00 fact.
+                    - generic [ref=f11e922]: US$ 0,23 inv.
+                    - generic [ref=f11e923]: ganancia −US$ 0,23
+                    - generic [ref=f11e924]: ROAS 0,00
+                - generic [ref=f11e925] [cursor=pointer]:
+                  - generic [ref=f11e926]: 🇪🇬
+                  - generic [ref=f11e927]: Egipto
+                  - generic [ref=f11e928]: 22:11 +5 h
+                  - generic [ref=f11e930]:
+                    - generic [ref=f11e931]: 1 visitas
+                    - generic [ref=f11e932]: 0 checkout
+                    - generic [ref=f11e933]: 0 compras
+                    - generic [ref=f11e934]: US$ 0,00 fact.
+                    - generic [ref=f11e935]: US$ 0,00 inv.
+                    - generic [ref=f11e936]: ganancia US$ 0,00
+                - generic [ref=f11e937] [cursor=pointer]:
+                  - generic [ref=f11e938]: 🇱🇺
+                  - generic [ref=f11e939]: Luxemburgo
+                  - generic [ref=f11e940]: 21:11 +4 h
+                  - generic [ref=f11e942]:
+                    - generic [ref=f11e943]: 1 visitas
+                    - generic [ref=f11e944]: 0 checkout
+                    - generic [ref=f11e945]: 0 compras
+                    - generic [ref=f11e946]: US$ 0,00 fact.
+                    - generic [ref=f11e947]: US$ 2,16 inv.
+                    - generic [ref=f11e948]: ganancia −US$ 2,16
+                    - generic [ref=f11e949]: ROAS 0,00
+                - generic [ref=f11e950] [cursor=pointer]:
+                  - generic [ref=f11e951]: 🇦🇩
+                  - generic [ref=f11e952]: Andorra
+                  - generic [ref=f11e953]: 21:11 +4 h
+                  - generic [ref=f11e955]:
+                    - generic [ref=f11e956]: 1 visitas
+                    - generic [ref=f11e957]: 0 checkout
+                    - generic [ref=f11e958]: 0 compras
+                    - generic [ref=f11e959]: US$ 0,00 fact.
+                    - generic [ref=f11e960]: US$ 0,21 inv.
+                    - generic [ref=f11e961]: ganancia −US$ 0,21
+                    - generic [ref=f11e962]: ROAS 0,00
+                - generic [ref=f11e963] [cursor=pointer]:
+                  - generic [ref=f11e964]: 🇰🇲
+                  - generic [ref=f11e965]: Comoras
+                  - generic [ref=f11e966]: 23:11 +6 h
+                  - generic [ref=f11e968]:
+                    - generic [ref=f11e969]: 1 visitas
+                    - generic [ref=f11e970]: 0 checkout
+                    - generic [ref=f11e971]: 0 compras
+                    - generic [ref=f11e972]: US$ 0,00 fact.
+                    - generic [ref=f11e973]: US$ 0,00 inv.
+                    - generic [ref=f11e974]: ganancia US$ 0,00
+                - generic [ref=f11e975] [cursor=pointer]:
+                  - generic [ref=f11e976]: 🇹🇭
+                  - generic [ref=f11e977]: Tailandia
+                  - generic [ref=f11e978]: 03:11 +10 h
+                  - generic [ref=f11e980]:
+                    - generic [ref=f11e981]: 1 visitas
+                    - generic [ref=f11e982]: 0 checkout
+                    - generic [ref=f11e983]: 0 compras
+                    - generic [ref=f11e984]: US$ 0,00 fact.
+                    - generic [ref=f11e985]: US$ 0,37 inv.
+                    - generic [ref=f11e986]: ganancia −US$ 0,37
+                    - generic [ref=f11e987]: ROAS 0,00
+                - generic [ref=f11e988] [cursor=pointer]:
+                  - generic [ref=f11e989]: 🇦🇪
+                  - generic [ref=f11e990]: Emiratos Árabes Unidos
+                  - generic [ref=f11e991]: 00:11 +7 h
+                  - generic [ref=f11e993]:
+                    - generic [ref=f11e994]: 1 visitas
+                    - generic [ref=f11e995]: 0 checkout
+                    - generic [ref=f11e996]: 0 compras
+                    - generic [ref=f11e997]: US$ 0,00 fact.
+                    - generic [ref=f11e998]: US$ 0,10 inv.
+                    - generic [ref=f11e999]: ganancia −US$ 0,10
+                    - generic [ref=f11e1000]: ROAS 0,00
+            - generic [ref=f11e1001]:
+              - heading "Actividad en tiempo real" [level=2] [ref=f11e1002]:
+                - generic [ref=f11e1003]: Actividad
+                - emphasis [ref=f11e1004]: en tiempo real
+              - generic [ref=f11e1005]:
+                - generic [ref=f11e1006]:
+                  - generic [ref=f11e1008]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1009]: 🇷🇴 Rumanía · Rumania Dulces de Navidad sin Azucar - 12/12/26
+                  - generic [ref=f11e1010]: hace 4 s
+                - generic [ref=f11e1011]:
+                  - generic [ref=f11e1013]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1014]: 🇩🇪 Alemania · Biblia Etiopiana RO 2026-12-03
+                  - generic [ref=f11e1015]: hace 34 s
+                - generic [ref=f11e1016]:
+                  - generic [ref=f11e1018]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1019]: 🇷🇴 Rumanía · Rumania Apicultura Ilustrada - 13/12/26
+                  - generic [ref=f11e1020]: hace 1 min
+                - generic [ref=f11e1021]:
+                  - generic [ref=f11e1023]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1024]: 🇧🇦 Bosnia y Herzegovina · Sabiduria Oculta Croacia 01/12/26
+                  - generic [ref=f11e1025]: hace 1 min
+                - generic [ref=f11e1026]:
+                  - generic [ref=f11e1028]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1029]: 🇾🇹 Mayotte · Francia S/O - 25/11/26
+                  - generic [ref=f11e1030]: hace 1 min
+                - generic [ref=f11e1031]:
+                  - generic [ref=f11e1033]:
+                    - text: Pasó al checkout
+                    - generic [ref=f11e1034]: 🇨🇱 Chile · S/O ITALIA
+                  - generic [ref=f11e1035]: hace 1 min
+                - generic [ref=f11e1036]:
+                  - generic [ref=f11e1038]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1039]: 🇬🇷 Grecia · Grecia Misterio en la Cena de Navidad - 14/12/26
+                  - generic [ref=f11e1040]: hace 2 min
+                - generic [ref=f11e1041]:
+                  - generic [ref=f11e1043]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1044]: 🇬🇷 Grecia · Grecia Muñecos de Navidad a Crochet - 12/12/26
+                  - generic [ref=f11e1045]: hace 2 min
+                - generic [ref=f11e1046]:
+                  - generic [ref=f11e1048]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1049]: 🇬🇷 Grecia · Grecia Muñecos de Navidad a Crochet - 12/12/26
+                  - generic [ref=f11e1050]: hace 2 min
+                - generic [ref=f11e1051]:
+                  - generic [ref=f11e1053]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1054]: 🇬🇷 Grecia · Grecia Muñecos de Navidad a Crochet - 12/12/26
+                  - generic [ref=f11e1055]: hace 2 min
+                - generic [ref=f11e1056]:
+                  - generic [ref=f11e1058]:
+                    - text: Pasó al checkout
+                    - generic [ref=f11e1059]: 🇨🇱 Chile · S/O ΕΛΛΑΔΑ
+                  - generic [ref=f11e1060]: hace 2 min
+                - generic [ref=f11e1061]:
+                  - generic [ref=f11e1063]:
+                    - text: Compra · US$ 32,91
+                    - generic [ref=f11e1064]: 🇹🇼 Tainan · S/O TAIWAN-HK
+                  - generic [ref=f11e1065]: hace 3 min
+                - generic [ref=f11e1066]:
+                  - generic [ref=f11e1068]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1069]: 🇺🇦 Ucrania · Ucrania Bola de Navidad Bordada - 13/12/26
+                  - generic [ref=f11e1070]: hace 3 min
+                - generic [ref=f11e1071]:
+                  - generic [ref=f11e1073]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1074]: 🇷🇴 Rumanía · Biblia Etiopiana RO 2026-12-03
+                  - generic [ref=f11e1075]: hace 3 min
+                - generic [ref=f11e1076]:
+                  - generic [ref=f11e1078]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1079]: 🇩🇪 Alemania · Biblia Etiopiana RO 2026-12-03
+                  - generic [ref=f11e1080]: hace 3 min
+                - generic [ref=f11e1081]:
+                  - generic [ref=f11e1083]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1084]: 🇭🇷 Croacia · Sabiduria Oculta Croacia 01/12/26
+                  - generic [ref=f11e1085]: hace 4 min
+                - generic [ref=f11e1086]:
+                  - generic [ref=f11e1088]:
+                    - text: Upsell · US$ NaN
+                    - generic [ref=f11e1089]: 🇹🇼 Taiwán · S/O TAIWAN-HK
+                  - generic [ref=f11e1090]: hace 5 min
+                - generic [ref=f11e1091]:
+                  - generic [ref=f11e1093]:
+                    - text: Está pagando…
+                    - generic [ref=f11e1094]: 🇧🇪 Bruselas · Biblia Etiopiana RO 2026-12-03
+                  - generic [ref=f11e1095]: hace 5 min
+                - generic [ref=f11e1096]:
+                  - generic [ref=f11e1098]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1099]: 🇸🇰 Eslovaquia · Eslovaquia Tablas y Bocados - 08/12/26
+                  - generic [ref=f11e1100]: hace 5 min
+                - generic [ref=f11e1101]:
+                  - generic [ref=f11e1103]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1104]: 🇸🇰 Eslovaquia · Eslovaquia Tablas y Bocados - 08/12/26
+                  - generic [ref=f11e1105]: hace 5 min
+                - generic [ref=f11e1106]:
+                  - generic [ref=f11e1108]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1109]: 🇸🇰 Eslovaquia · Eslovaquia Tablas y Bocados - 08/12/26
+                  - generic [ref=f11e1110]: hace 5 min
+                - generic [ref=f11e1111]:
+                  - generic [ref=f11e1113]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1114]: 🇹🇼 Taiwán · S/O TAIWAN-HK
+                  - generic [ref=f11e1115]: hace 5 min
+                - generic [ref=f11e1116]:
+                  - generic [ref=f11e1118]:
+                    - text: Pasó al checkout
+                    - generic [ref=f11e1119]: 🇧🇪 Bélgica · Biblia Etiopiana RO 2026-12-03
+                  - generic [ref=f11e1120]: hace 6 min
+                - generic [ref=f11e1121]:
+                  - generic [ref=f11e1123]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1124]: 🇬🇷 Grecia · Grecia Misterio en la Cena de Navidad - 14/12/26
+                  - generic [ref=f11e1125]: hace 6 min
+                - generic [ref=f11e1126]:
+                  - generic [ref=f11e1128]:
+                    - text: Upsell · US$ NaN
+                    - generic [ref=f11e1129]: 🇱🇻 Letonia · Sabiduria Oculta Letonia 05/12/26
+                  - generic [ref=f11e1130]: hace 6 min
+                - generic [ref=f11e1131]:
+                  - generic [ref=f11e1133]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1134]: 🇺🇦 Ucrania · Sabiduria Oculta Ucrania 01/12/26
+                  - generic [ref=f11e1135]: hace 7 min
+                - generic [ref=f11e1136]:
+                  - generic [ref=f11e1138]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1139]: 🇧🇪 Bélgica · Biblia Etiopiana RO 2026-12-03
+                  - generic [ref=f11e1140]: hace 7 min
+                - generic [ref=f11e1141]:
+                  - generic [ref=f11e1143]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1144]: 🇸🇰 Eslovaquia · Eslovaquia Tablas y Bocados - 08/12/26
+                  - generic [ref=f11e1145]: hace 7 min
+                - generic [ref=f11e1146]:
+                  - generic [ref=f11e1148]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1149]: 🇸🇰 Eslovaquia · Eslovaquia Tablas y Bocados - 08/12/26
+                  - generic [ref=f11e1150]: hace 7 min
+                - generic [ref=f11e1151]:
+                  - generic [ref=f11e1153]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1154]: 🇸🇰 Eslovaquia · Eslovaquia Tablas y Bocados - 08/12/26
+                  - generic [ref=f11e1155]: hace 7 min
+                - generic [ref=f11e1156]:
+                  - generic [ref=f11e1158]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1159]: 🇭🇺 Hungría · Hungria Cena de Navidad Poca Plata - 12/12/26
+                  - generic [ref=f11e1160]: hace 7 min
+                - generic [ref=f11e1161]:
+                  - generic [ref=f11e1163]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1164]: 🇬🇷 Grecia · Grecia Dulces de Navidad para Vender - 12/12/26
+                  - generic [ref=f11e1165]: hace 8 min
+                - generic [ref=f11e1166]:
+                  - generic [ref=f11e1168]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1169]: 🇸🇪 Suecia · Sabiduria Oculta Suecia 26/11/26
+                  - generic [ref=f11e1170]: hace 9 min
+                - generic [ref=f11e1171]:
+                  - generic [ref=f11e1173]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1174]: 🇷🇴 Rumanía · Rumania Plan HACCP Dibujado - 14/12/26
+                  - generic [ref=f11e1175]: hace 11 min
+                - generic [ref=f11e1176]:
+                  - generic [ref=f11e1178]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1179]: 🇨🇾 Chipre · Πιατέλες και Μεζέδες για τις Γιορτές GR 2026-12-03
+                  - generic [ref=f11e1180]: hace 11 min
+                - generic [ref=f11e1181]:
+                  - generic [ref=f11e1183]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1184]: 🇺🇦 Ucrania · Sabiduria Oculta Ucrania 01/12/26
+                  - generic [ref=f11e1185]: hace 11 min
+                - generic [ref=f11e1186]:
+                  - generic [ref=f11e1188]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1189]: 🇹🇼 Taiwán · S/O TAIWAN-HK
+                  - generic [ref=f11e1190]: hace 14 min
+                - generic [ref=f11e1191]:
+                  - generic [ref=f11e1193]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1194]: 🇭🇷 Croacia · Sabiduria Oculta Croacia 01/12/26
+                  - generic [ref=f11e1195]: hace 14 min
+                - generic [ref=f11e1196]:
+                  - generic [ref=f11e1198]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1199]: 🇷🇴 Rumanía · Platouri și Aperitive pentru Sărbători RO 2026-12-03
+                  - generic [ref=f11e1200]: hace 14 min
+                - generic [ref=f11e1201]:
+                  - generic [ref=f11e1203]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1204]: 🇬🇵 Guadalupe · Francia S/O - 25/11/26
+                  - generic [ref=f11e1205]: hace 14 min
+                - generic [ref=f11e1206]:
+                  - generic [ref=f11e1208]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1209]: 🇵🇫 Polinesia Francesa · Francia S/O - 25/11/26
+                  - generic [ref=f11e1210]: hace 15 min
+                - generic [ref=f11e1211]:
+                  - generic [ref=f11e1213]:
+                    - text: Pasó al checkout
+                    - generic [ref=f11e1214]: 🇮🇱 Israel · Sabiduria Oculta Israel 27/11/26
+                  - generic [ref=f11e1215]: hace 15 min
+                - generic [ref=f11e1216]:
+                  - generic [ref=f11e1218]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1219]: 🇬🇷 Grecia · Πιατέλες και Μεζέδες για τις Γιορτές GR 2026-12-03
+                  - generic [ref=f11e1220]: hace 15 min
+                - generic [ref=f11e1221]:
+                  - generic [ref=f11e1223]:
+                    - text: Pasó al checkout
+                    - generic [ref=f11e1224]: 🇨🇱 Chile · S/O ΕΛΛΑΔΑ
+                  - generic [ref=f11e1225]: hace 16 min
+                - generic [ref=f11e1226]:
+                  - generic [ref=f11e1228]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1229]: 🇷🇴 Rumanía · Rumania Apicultura Ilustrada - 13/12/26
+                  - generic [ref=f11e1230]: hace 16 min
+                - generic [ref=f11e1231]:
+                  - generic [ref=f11e1233]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1234]: 🇵🇹 Portugal · Sabedoria Oculta
+                  - generic [ref=f11e1235]: hace 16 min
+                - generic [ref=f11e1236]:
+                  - generic [ref=f11e1238]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1239]: 🇷🇴 Rumanía · Rumania Apicultura Ilustrada - 13/12/26
+                  - generic [ref=f11e1240]: hace 16 min
+                - generic [ref=f11e1241]:
+                  - generic [ref=f11e1243]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1244]: 🇺🇦 Ucrania · Ucrania Bola de Navidad Bordada - 13/12/26
+                  - generic [ref=f11e1245]: hace 16 min
+                - generic [ref=f11e1246]:
+                  - generic [ref=f11e1248]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1249]: 🇳🇨 Nueva Caledonia · Francia S/O - 25/11/26
+                  - generic [ref=f11e1250]: hace 16 min
+                - generic [ref=f11e1251]:
+                  - generic [ref=f11e1253]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1254]: 🇳🇨 Nueva Caledonia · Francia S/O - 25/11/26
+                  - generic [ref=f11e1255]: hace 16 min
+                - generic [ref=f11e1256]:
+                  - generic [ref=f11e1258]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1259]: 🇺🇦 Ucrania · Sabiduria Oculta Ucrania 01/12/26
+                  - generic [ref=f11e1260]: hace 17 min
+                - generic [ref=f11e1261]:
+                  - generic [ref=f11e1263]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1264]: 🇮🇱 Israel · Sabiduria Oculta Israel 27/11/26
+                  - generic [ref=f11e1265]: hace 17 min
+                - generic [ref=f11e1266]:
+                  - generic [ref=f11e1268]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1269]: 🇮🇱 Israel · Sabiduria Oculta Israel 27/11/26
+                  - generic [ref=f11e1270]: hace 17 min
+                - generic [ref=f11e1271]:
+                  - generic [ref=f11e1273]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1274]: 🇵🇹 Portugal · Sabedoria Oculta
+                  - generic [ref=f11e1275]: hace 17 min
+                - generic [ref=f11e1276]:
+                  - generic [ref=f11e1278]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1279]: 🇺🇦 Ucrania · Ucrania Bola de Navidad Bordada - 13/12/26
+                  - generic [ref=f11e1280]: hace 17 min
+                - generic [ref=f11e1281]:
+                  - generic [ref=f11e1283]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1284]: 🇭🇷 Croacia · Sabiduria Oculta Croacia 01/12/26
+                  - generic [ref=f11e1285]: hace 18 min
+                - generic [ref=f11e1286]:
+                  - generic [ref=f11e1288]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1289]: 🇫🇮 Finlandia · Ucrania Bola de Navidad Bordada - 13/12/26
+                  - generic [ref=f11e1290]: hace 18 min
+                - generic [ref=f11e1291]:
+                  - generic [ref=f11e1293]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1294]: 🇺🇦 Ucrania · Ucrania Bola de Navidad Bordada - 13/12/26
+                  - generic [ref=f11e1295]: hace 18 min
+                - generic [ref=f11e1296]:
+                  - generic [ref=f11e1298]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1299]: 🇲🇪 Montenegro · Sabiduria Oculta Croacia 01/12/26
+                  - generic [ref=f11e1300]: hace 18 min
+                - generic [ref=f11e1301]:
+                  - generic [ref=f11e1303]:
+                    - text: Entró a la página
+                    - generic [ref=f11e1304]: 🇭🇺 Hungría · S/O MAGYARORSZÁG
+                  - generic [ref=f11e1305]: hace 19 min
+            - generic [ref=f11e1307]:
+              - generic [ref=f11e1308]:
+                - generic [ref=f11e1309]: Visitas
+                - generic [ref=f11e1310]: "2.340"
+              - generic [ref=f11e1313]:
+                - generic [ref=f11e1314]: Checkout
+                - generic [ref=f11e1315]: 27011,5 %
+              - generic [ref=f11e1318]:
+                - generic [ref=f11e1319]: Compras
+                - generic [ref=f11e1320]: 4115,2 %
+              - generic [ref=f11e1323]:
+                - generic [ref=f11e1324]: Conversión
+                - generic [ref=f11e1325]: 1,8 %
+          - generic: NUEVA COMPRA
+          - generic [ref=f11e1326] [cursor=pointer]: 🔊 Tocá la pantalla una vez para que suene la caja

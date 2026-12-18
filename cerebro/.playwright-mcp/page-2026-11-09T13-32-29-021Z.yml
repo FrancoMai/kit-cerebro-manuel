@@ -1,0 +1,141 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - generic [ref=f2e3]: Chleby bez glutenu
+  - generic [ref=f2e10]:
+    - generic [ref=f2e11]: Bez glutenu · nabiału · cukru
+    - heading [level=1] [ref=f2e12]:
+      - text: Chleb
+      - emphasis [ref=f2e13]: w 10 minut
+      - text: ", z jednej miski, bez wyrabiania"
+    - paragraph [ref=f2e14]: 50 prostych przepisów na chleb, bułki, placki i grzanki. Zwykłe składniki z osiedlowego sklepu.
+    - 'img "Okładka e-booka: Chleby bez glutenu, nabiału i cukru" [ref=f2e16]'
+    - generic [ref=f2e17]:
+      - generic [ref=f2e18]: 10 minut
+      - generic [ref=f2e22]: Jedna miska
+      - generic [ref=f2e26]: 50 przepisów
+  - generic [ref=f2e33]:
+    - generic [ref=f2e34]: Znasz to?
+    - heading [level=2] [ref=f2e35]:
+      - text: Chleb ze sklepu
+      - emphasis [ref=f2e36]: znowu zawodzi
+    - list [ref=f2e37]:
+      - listitem [ref=f2e38]:
+        - generic [ref=f2e39]: "!"
+        - generic [ref=f2e40]: Suchy, kruszący się chleb bez glutenu, za który płacisz krocie.
+      - listitem [ref=f2e41]:
+        - generic [ref=f2e42]: "!"
+        - generic [ref=f2e43]: Długie listy składników, których nie da się przeczytać.
+      - listitem [ref=f2e44]:
+        - generic [ref=f2e45]: "!"
+        - generic [ref=f2e46]: Domowy bochenek, który wychodzi zakalcowaty w środku.
+      - listitem [ref=f2e47]:
+        - generic [ref=f2e48]: "!"
+        - generic [ref=f2e49]: Pytanie „czym zastąpić zwykły chleb?” każdego dnia od nowa.
+  - generic [ref=f2e51]:
+    - img "Chleby, bułki i grzanki z e-booka" [ref=f2e52]
+    - generic [ref=f2e53]: Chleb, bułki, placki i grzanki, wszystko z jednej książki
+  - generic [ref=f2e57]:
+    - generic [ref=f2e58]: Co zmienia ta książka
+    - heading [level=2] [ref=f2e59]:
+      - text: Jedna miska,
+      - emphasis [ref=f2e60]: zero stresu
+    - generic [ref=f2e61]:
+      - generic [ref=f2e62]:
+        - generic [ref=f2e63]: "1"
+        - img "Mieszanie składników w misce" [ref=f2e64]
+        - heading "10 minut i jedna miska" [level=3] [ref=f2e65]
+        - paragraph [ref=f2e66]: Mieszasz, wlewasz do formy, pieczesz. Bez wyrabiania i bez specjalnego sprzętu.
+      - generic [ref=f2e67]:
+        - generic [ref=f2e68]: "2"
+        - img "Zwykłe składniki ze sklepu" [ref=f2e69]
+        - heading "Zwykłe składniki ze sklepu" [level=3] [ref=f2e70]
+        - paragraph [ref=f2e71]: Nic, czego nie kupisz w osiedlowym markecie.
+      - generic [ref=f2e72]:
+        - generic [ref=f2e73]: "3"
+        - img "Pieczywo bez glutenu, nabiału i cukru" [ref=f2e74]
+        - heading "Bez glutenu, nabiału i cukru" [level=3] [ref=f2e75]
+        - paragraph [ref=f2e76]: Każdy z 50 przepisów jest taki od początku do końca.
+      - generic [ref=f2e77]:
+        - generic [ref=f2e78]: "4"
+        - img "Bułki i placki z e-booka" [ref=f2e79]
+        - heading "Chleb, bułki, placki i grzanki" [level=3] [ref=f2e80]
+        - paragraph [ref=f2e81]: Jedna książka na śniadania, kolacje i do pracy.
+  - generic [ref=f2e82]:
+    - generic [ref=f2e83]:
+      - generic [ref=f2e84]: Zajrzyj do środka
+      - heading [level=2] [ref=f2e85]:
+        - text: Tak wyglądają
+        - emphasis [ref=f2e86]: strony e-booka
+    - generic [ref=f2e89]:
+      - generic [ref=f2e90]:
+        - img "Strona e-booka 1"
+      - generic [ref=f2e91]:
+        - img "Strona e-booka 2"
+      - generic [ref=f2e92]:
+        - img "Strona e-booka 3"
+      - generic [ref=f2e93]:
+        - img "Strona e-booka 4"
+      - generic [ref=f2e94]:
+        - img "Strona e-booka 5"
+      - generic [ref=f2e95]:
+        - img "Strona e-booka 6"
+      - generic [ref=f2e96]:
+        - img "Strona e-booka 7"
+      - generic [ref=f2e97]:
+        - img "Strona e-booka 8"
+  - generic [ref=f2e111]:
+    - img "Okładka e-booka Chleby bez glutenu, nabiału i cukru" [ref=f2e112]
+    - heading [level=2] [ref=f2e113]:
+      - text: Chleby bez
+      - emphasis [ref=f2e114]: glutenu, nabiału i cukru
+    - list [ref=f2e115]:
+      - listitem [ref=f2e116]: 50 prostych przepisów po polsku
+      - listitem [ref=f2e120]: Metoda jednej miski, 10 minut
+      - listitem [ref=f2e124]: 3 bonusy GRATIS
+      - listitem [ref=f2e128]: E-book na Twój e-mail od razu po zakupie
+    - generic [ref=f2e132]: "{{price}}"
+    - generic [ref=f2e133]:
+      - generic [ref=f2e134]: Ta cena jest dostępna jeszcze przez
+      - text: 13:14
+    - link "Zamawiam e-booka" [ref=f2e135] [cursor=pointer]:
+      - /url: /checkout
+    - paragraph [ref=f2e136]: Zakup bezpieczny · dostęp od razu
+  - generic [ref=f2e144]:
+    - heading [level=3] [ref=f2e145]:
+      - text: Dostęp
+      - emphasis [ref=f2e146]: od razu
+    - paragraph [ref=f2e147]: Po zakupie e-book trafia na Twój e-mail w kilka chwil. Pobierasz i pieczesz jeszcze dziś.
+  - generic [ref=f2e149]:
+    - generic [ref=f2e150]: Gratis przy zakupie
+    - heading [level=2] [ref=f2e151]:
+      - text: Dostajesz też
+      - emphasis [ref=f2e152]: 3 bonusy
+    - generic [ref=f2e153]:
+      - generic [ref=f2e154]:
+        - 'img "Bonus: ściąga z zamienników" [ref=f2e155]'
+        - generic [ref=f2e156]:
+          - heading "Ściąga z zamienników" [level=3] [ref=f2e157]
+          - paragraph [ref=f2e158]: Czym zastąpić mąkę pszenną, mleko krowie i cukier. Tabele pod ręką w kuchni.
+          - generic [ref=f2e159]: GRATIS
+      - generic [ref=f2e160]:
+        - 'img "Bonus: ratunek na zakalec" [ref=f2e161]'
+        - generic [ref=f2e162]:
+          - heading "Ratunek na zakalec" [level=3] [ref=f2e163]
+          - paragraph [ref=f2e164]: Najczęstsze przyczyny i poprawki krok po kroku.
+          - generic [ref=f2e165]: GRATIS
+      - generic [ref=f2e166]:
+        - 'img "Bonus: plan tygodnia z chlebem" [ref=f2e167]'
+        - generic [ref=f2e168]:
+          - heading "Plan tygodnia z chlebem" [level=3] [ref=f2e169]
+          - paragraph [ref=f2e170]: "7 dni: śniadanie i kolacja na każdy dzień, bez zastanawiania się."
+          - generic [ref=f2e171]: GRATIS
+    - paragraph [ref=f2e172]: E-book nie jest poradą medyczną. Przy chorobach i alergiach skonsultuj dietę z lekarzem.
+  - contentinfo [ref=f2e173]:
+    - generic [ref=f2e174]:
+      - generic [ref=f2e175]: Chleby bez glutenu
+      - generic [ref=f2e176]: "{{legal_footer}}"
+  - generic [aria-hidden] [ref=f2e177]:
+    - generic [ref=f2e178]: "{{price}}"
+    - link [ref=f2e179] [cursor=pointer]:
+      - /url: /checkout
+      - text: Zamawiam

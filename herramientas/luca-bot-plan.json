@@ -1,0 +1,45 @@
+{
+ "reinicios": {
+  "<ID>": "2026-11-24"
+ },
+ "ordenes": [
+  {
+   "fecha": "2026-12-03",
+   "nombre": "Taiwan-HK S/O",
+   "accion": "x2"
+  },
+  {
+   "fecha": "2026-12-03",
+   "nombre": "Grecia S/O - VARIACIONES POV",
+   "accion": "x2"
+  },
+  {
+   "fecha": "2026-12-03",
+   "nombre": "Sabiduria Oculta Ucrania",
+   "accion": "x2"
+  },
+  {
+   "fecha": "2026-12-03",
+   "nombre": "Sabiduria Oculta Eslovaquia",
+   "accion": "x2"
+  },
+  {
+   "fecha": "2026-12-03",
+   "nombre": "Japon S/O",
+   "accion": "fijar_usd",
+   "usd": 150
+  }
+ ],
+ "sin_subir_presupuesto": "2026-12-13",
+ "sin_subir_ofertas": [
+  {
+   "fecha": "2026-12-12",
+   "patrones": [
+    "S/O",
+    "Sabiduria Oculta",
+    "Sabiduría Oculta"
+   ],
+   "motivo": "Franco 2026-12-11: no subir presupuesto a Sabiduria Oculta"
+  }
+ ]
+}

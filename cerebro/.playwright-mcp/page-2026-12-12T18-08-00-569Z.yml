@@ -1,0 +1,100 @@
+- generic [ref=e2]:
+  - generic [ref=e3]: Checkout Seguro
+  - generic [ref=e11]:
+    - generic [ref=e12]:
+      - heading "Datos personales" [level=3] [ref=e13]
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Correo electrónico *
+          - textbox "Correo electrónico *" [ref=e19]
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e22]: Nombre *
+            - textbox "Tu nombre *" [ref=e23]
+          - generic [ref=e24]:
+            - generic [ref=e25]: Apellido *
+            - textbox "Tu apellido *" [ref=e26]
+    - generic [ref=e28]:
+      - paragraph [ref=e29]: ⚡ Sumá a tu compra
+      - generic [ref=e30]: La oferta expira en 12:17
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - generic [ref=e36]: "-75%"
+          - generic [ref=e37]:
+            - paragraph [ref=e38]: "Menus da Consoada: 3 mesas completas"
+            - generic [ref=e39]:
+              - generic [ref=e40]: US$ 15.60
+              - generic [ref=e41]: +US$ 3.90
+            - generic [ref=e42]: Não sabes o que servir na Consoada? Aqui tens 3 mesas completas, já pensadas. ✓ Entrada, prato principal e sobremesa ✓ Ordem de preparação passo a passo ✓ Sem stress na noite de festa
+            - button "+ Agregar a tu compra" [ref=e43] [cursor=pointer]
+        - generic [ref=e44]:
+          - generic [ref=e45]: "-75%"
+          - generic [ref=e46]:
+            - paragraph [ref=e47]: Tábuas doces das festas
+            - generic [ref=e48]:
+              - generic [ref=e49]: US$ 19.60
+              - generic [ref=e50]: +US$ 4.90
+            - generic [ref=e51]: "A sobremesa é o que os convidados lembram: fecha a mesa com um \"uau\". ✓ Bolo-rei, rabanadas e filhós arrumados ✓ Fruta montada como numa pastelaria ✓ Pronto em poucos minutos"
+            - button "+ Agregar a tu compra" [ref=e52] [cursor=pointer]
+        - generic [ref=e53]:
+          - generic [ref=e54]: "-75%"
+          - generic [ref=e55]:
+            - paragraph [ref=e56]: Petiscos sem forno
+            - generic [ref=e57]:
+              - generic [ref=e58]: US$ 21.60
+              - generic [ref=e59]: +US$ 5.40
+            - generic [ref=e60]: O forno está ocupado com o bacalhau ou o peru? Estes petiscos não precisam dele. ✓ 40 petiscos frios ✓ Prontos sem ligar o fogão ✓ O forno fica livre para o prato principal
+            - button "+ Agregar a tu compra" [ref=e61] [cursor=pointer]
+        - generic [ref=e62]:
+          - generic [ref=e63]: "-75%"
+          - generic [ref=e64]:
+            - paragraph [ref=e65]: Mesa de festa com pouco orçamento
+            - generic [ref=e66]:
+              - generic [ref=e67]: US$ 23.60
+              - generic [ref=e68]: +US$ 5.90
+            - generic [ref=e69]: Receber 10 pessoas sem gastar uma fortuna, e a mesa continua a parecer farta. ✓ Mesa para 10 convidados com pouco dinheiro ✓ Listas com preço por produto ✓ Ninguém nota que poupaste
+            - button "+ Agregar a tu compra" [ref=e70] [cursor=pointer]
+        - generic [ref=e71]:
+          - generic [ref=e72]: "-75%"
+          - generic [ref=e73]:
+            - paragraph [ref=e74]: Bebidas que acompanham as tábuas
+            - generic [ref=e75]:
+              - generic [ref=e76]: US$ 27.60
+              - generic [ref=e77]: +US$ 6.90
+            - generic [ref=e78]: A tábua está pronta e falta a bebida certa? Aqui está a que combina com cada uma. ✓ Vinho quente e coquetéis de Porto ✓ Opções sem álcool para todos ✓ Receitas para um jarro inteiro
+            - button "+ Agregar a tu compra" [ref=e79] [cursor=pointer]
+      - checkbox "Agregar todas las ofertas a mi compra" [ref=e80] [cursor=pointer]
+    - heading "Método de pago" [level=3] [ref=e84]
+    - button "Pagar US$ 19.99" [ref=e99]
+    - generic [ref=e100]:
+      - button "Resumen del pedido US$ 19.99" [ref=e101]:
+        - generic [ref=e102]: Resumen del pedido
+        - generic [ref=e105]: US$ 19.99
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - img "Tábuas e Petiscos para as Festas" [ref=e109]
+            - generic [ref=e110]:
+              - paragraph [ref=e111]: Tábuas e Petiscos para as Festas
+              - generic [ref=e112]: 🎁 +3 bonos gratis
+            - generic [ref=e113]: US$ 19.99
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - generic [ref=e116]: "Bono #1: Tábuas para crianças"
+              - generic [ref=e117]: US$ 10
+              - generic [ref=e118]: GRATIS
+            - generic [ref=e119]:
+              - generic [ref=e120]: "Bono #2: O plano da véspera"
+              - generic [ref=e121]: US$ 7
+              - generic [ref=e122]: GRATIS
+            - generic [ref=e123]:
+              - generic [ref=e124]: "Bono #3: Etiquetas para imprimir"
+              - generic [ref=e125]: US$ 5
+              - generic [ref=e126]: GRATIS
+        - generic [ref=e127]:
+          - generic [ref=e128]: Precio total
+          - generic [ref=e129]:
+            - generic [ref=e130]: US$ 101.96
+            - text: US$ 19.99
+        - paragraph [ref=e131]: Ahorrás US$ 81.97
+    - generic [ref=e132]: Pago seguro

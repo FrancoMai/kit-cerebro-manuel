@@ -1,0 +1,105 @@
+- generic [active] [ref=f40e1]:
+  - generic [ref=f40e3]:
+    - generic [ref=f40e4]: A1 ƒx =RAPORT_LUNAR()
+    - heading "Raportul de final de lună în 10 minute cu Metoda Copiază-Niciodată-Mai-Mult" [level=1] [ref=f40e5]
+    - paragraph [ref=f40e6]: Primești ghidul ilustrat și fișierele Excel gata făcute, ca să-ți pornești primul raport automat în următoarele 15 minute.
+    - 'img "Excel în imagini: Raportul lunar se face singur" [ref=f40e8]'
+  - generic [ref=f40e10]:
+    - heading "Îți sună cunoscut?" [level=2] [ref=f40e11]
+    - generic [ref=f40e12]:
+      - generic [ref=f40e13]:
+        - text: "#REF!"
+        - heading "Pe 1 ale lunii stai până seara" [level=3] [ref=f40e14]
+        - paragraph [ref=f40e15]: Exporți din program, copiezi, lipești, refaci graficele. Aceleași ore pierdute, în fiecare lună.
+      - generic [ref=f40e16]:
+        - text: "#N/A"
+        - heading "Îți e frică de VLOOKUP" [level=3] [ref=f40e17]
+        - paragraph [ref=f40e18]: Uiți formula de fiecare dată și cauți tutoriale la ultimul moment, cu șeful așteptând.
+      - generic [ref=f40e19]:
+        - text: "#VALUE!"
+        - heading "O greșeală pe care n-o vezi" [level=3] [ref=f40e20]
+        - paragraph [ref=f40e21]: Un rând lipit greșit și tot raportul minte. Afli abia când întreabă cineva de cifre.
+      - generic [ref=f40e22]:
+        - text: "#DIV/0!"
+        - heading "Mereu o iei de la zero" [level=3] [ref=f40e23]
+        - paragraph [ref=f40e24]: "Fișierul de luna trecută nu te ajută: îl copiezi, schimbi datele și speri să meargă."
+  - generic [ref=f40e26]:
+    - heading "Ghidul + 3 bonusuri, astăzi cu -75%" [level=2] [ref=f40e27]
+    - img "Ghidul Excel în imagini și cele 3 bonusuri" [ref=f40e28]
+  - generic [ref=f40e30]:
+    - heading "Ce vei obține" [level=2] [ref=f40e31]
+    - generic [ref=f40e32]:
+      - generic [ref=f40e33]:
+        - img "Raportul lunii, gata în 10 minute" [ref=f40e34]
+        - heading "✓ Raportul lunii, gata în 10 minute" [level=3] [ref=f40e35]
+        - paragraph [ref=f40e36]: Pui exporturile în dosar, apeși „Actualizare” și ai totalurile și graficele noi.
+      - generic [ref=f40e37]:
+        - img "Gata cu copy-paste" [ref=f40e38]
+        - heading "✓ Gata cu copy-paste" [level=3] [ref=f40e39]
+        - paragraph [ref=f40e40]: Exporturile se unesc singure într-un tabel. Nu mai lipești nimic de mână.
+      - generic [ref=f40e41]:
+        - img "Cifre în care ai încredere" [ref=f40e42]
+        - heading "✓ Cifre în care ai încredere" [level=3] [ref=f40e43]
+        - paragraph [ref=f40e44]: Totalurile se calculează la fel în fiecare lună. Răspunzi sigur pe tine la întrebările șefului.
+      - generic [ref=f40e45]:
+        - img "Pleci acasă la ora ta" [ref=f40e46]
+        - heading "✓ Pleci acasă la ora ta" [level=3] [ref=f40e47]
+        - paragraph [ref=f40e48]: Prima zi a lunii devine o zi normală. Timpul câștigat e al tău.
+  - generic [ref=f40e49]:
+    - heading "Răsfoiește ghidul" [level=2] [ref=f40e51]
+    - generic [ref=f40e54]:
+      - img "Pagina 1 din ghid" [ref=f40e55]
+      - img "Pagina 2 din ghid" [ref=f40e56]
+      - img "Pagina 3 din ghid" [ref=f40e57]
+      - img "Pagina 4 din ghid" [ref=f40e58]
+      - img "Pagina 5 din ghid" [ref=f40e59]
+      - img "Pagina 6 din ghid" [ref=f40e60]
+  - generic [ref=f40e70]:
+    - 'img "Excel în imagini: Raportul lunar se face singur" [ref=f40e71]'
+    - 'heading "Excel în imagini: Raportul lunar se face singur" [level=3] [ref=f40e72]'
+    - list [ref=f40e73]:
+      - listitem [ref=f40e74]: ✓ Ghid ilustrat de 70+ pagini, un desen pentru fiecare pas
+      - listitem [ref=f40e75]: ✓ Fișierele Excel gata făcute, pentru fiecare capitol
+      - listitem [ref=f40e76]: "✓ Metoda Copiază-Niciodată-Mai-Mult în 3 pași: Conectezi, Rezumi, Arăți"
+      - listitem [ref=f40e77]: ✓ Merge cu Excel din Microsoft 365 / 2021, pe Windows și Mac
+      - listitem [ref=f40e78]: ✓ + 3 bonusuri GRATUITE
+    - generic [ref=f40e79]:
+      - generic [ref=f40e80]: 99 RON
+      - generic [ref=f40e81]: 396 RON
+      - generic [ref=f40e82]: "-75%"
+    - paragraph [ref=f40e83]:
+      - generic [ref=f40e84]: ⏰ Oferta expiră în
+      - generic [ref=f40e85]: 13:26
+    - link "Vreau raportul în 10 minute" [ref=f40e86] [cursor=pointer]:
+      - /url: /checkout?country=RO
+  - generic [ref=f40e89]:
+    - generic [ref=f40e90]:
+      - generic [ref=f40e91]: "7"
+      - text: zile
+    - heading "Garanție 7 zile" [level=2] [ref=f40e92]
+    - paragraph [ref=f40e93]: Dacă ghidul nu te ajută, scrie-ne în 7 zile și îți dăm banii înapoi.
+  - generic [ref=f40e95]:
+    - heading "Primești și 3 bonusuri gratuite" [level=2] [ref=f40e96]
+    - generic [ref=f40e97]:
+      - generic [ref=f40e98]:
+        - 'img "Bonus 1: Șablonul de Raport Lunar Automat" [ref=f40e99]'
+        - generic [ref=f40e100]:
+          - text: BONUS 1
+          - heading "Șablonul de Raport Lunar Automat" [level=3] [ref=f40e101]
+          - paragraph [ref=f40e102]: Pui exporturile lunii în dosar, apeși „Actualizare” și raportul e gata.
+          - paragraph [ref=f40e103]: 149 lei GRATUIT
+      - generic [ref=f40e104]:
+        - 'img "Bonus 2: 50 de Formule de Copiat" [ref=f40e105]'
+        - generic [ref=f40e106]:
+          - text: BONUS 2
+          - heading "50 de Formule de Copiat" [level=3] [ref=f40e107]
+          - paragraph [ref=f40e108]: Formulele de la birou, fiecare cu exemplu gata de lipit.
+          - paragraph [ref=f40e109]: 99 lei GRATUIT
+      - generic [ref=f40e110]:
+        - 'img "Bonus 3: Scurtăturile pe o Singură Foaie" [ref=f40e111]'
+        - generic [ref=f40e112]:
+          - text: BONUS 3
+          - heading "Scurtăturile pe o Singură Foaie" [level=3] [ref=f40e113]
+          - paragraph [ref=f40e114]: Scurtăturile utile pentru Windows și Mac, pe o foaie lângă monitor.
+          - paragraph [ref=f40e115]: 79 lei GRATUIT
+  - contentinfo [ref=f40e116]: © 2026 Excel în imagini

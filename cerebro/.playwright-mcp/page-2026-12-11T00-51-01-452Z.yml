@@ -1,0 +1,87 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "ストア派の心 1日わずか10分で、心の平静と規律を" [level=1] [ref=e7]: ストア派の心1日わずか10分で、心の平静と規律を
+    - paragraph [ref=e8]: 6冊の本：マルクス・アウレリウス、セネカ、エピクテトスをやさしく解説、さらに1日わずか10分で心の平静と規律を手に入れる3つの実践ガイド
+    - img "ストア派の心" [ref=e10]
+  - generic [ref=e12]:
+    - generic [ref=e13]: こんな毎日ではありませんか
+    - heading "外では平気な顔。 でも心の中は、ずっと休まらない。" [level=2] [ref=e14]: 外では平気な顔。でも心の中は、ずっと休まらない。
+    - generic [ref=e15]:
+      - generic [ref=e16]: 上司のひと言が頭から離れず、帰りの電車でも、布団に入ってからも同じ場面を何度も思い返してしまう。
+      - generic [ref=e20]: つい感情的に言い返してしまい、あとで「なぜあんな言い方をしたんだろう」と一人で落ち込む。
+      - generic [ref=e24]: 人にどう思われるかが気になって、言いたいことも言えず、休日まで疲れが抜けない。
+      - generic [ref=e28]: 自己啓発の本も瞑想アプリも試したけれど、三日坊主で終わり、「自分は意志が弱い」と責めてしまう。
+      - generic [ref=e32]: 家に帰っても仕事のイライラを引きずり、家族にきつく当たってしまう自分が嫌になる。
+  - generic [ref=e37]:
+    - img "ストア派の心 6冊の本と特典" [ref=e38]
+    - paragraph [ref=e39]: 2000年前の皇帝や哲学者が、心を乱さないために毎日続けていた習慣を、今の日本の毎日で使える形にしました。
+  - generic [ref=e41]:
+    - generic [ref=e45]: あなたが手に入れるもの
+    - heading "1日10分で、何があっても 揺るがない自分へ" [level=2] [ref=e46]: 1日10分で、何があっても揺るがない自分へ
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - img "夜、ぐっすり眠る" [ref=e49]
+        - generic [ref=e50]: 夜、仕事のことを考えずに眠れる
+        - text: 帰りの電車で頭の中を整理し、その日の出来事を家まで持ち帰らなくなります。
+      - generic [ref=e51]:
+        - img "落ち着いて話を聞く" [ref=e52]
+        - generic [ref=e53]: 上司に何を言われても、落ち着いて返せる
+        - text: カッとなる前に一呼吸おけるようになり、後悔するひと言が減ります。
+      - generic [ref=e54]:
+        - img "家族との穏やかな夕食" [ref=e55]
+        - generic [ref=e56]: 家族に優しく向き合える
+        - text: 仕事のイライラを家に持ち込まず、パートナーや子どもと穏やかな時間を過ごせます。
+      - generic [ref=e57]:
+        - img "人混みでも落ち着いて歩く" [ref=e58]
+        - generic [ref=e59]: 人の目が気にならなくなる
+        - text: 自分で変えられることだけに力を使い、周りの評価に振り回されなくなります。
+      - generic [ref=e60]:
+        - img "朝10分の習慣" [ref=e61]
+        - generic [ref=e62]: 三日坊主の自分を卒業できる
+        - text: 1日10分の小さな習慣が30日続き、「やればできる」という自信が戻ってきます。
+  - generic [ref=e63]:
+    - generic [ref=e64]:
+      - generic [ref=e65]: 中身を少しだけ
+      - heading "1ページにひとつの教え。 電車の中でもスマホで読みやすく" [level=2] [ref=e66]: 1ページにひとつの教え。電車の中でもスマホで読みやすく
+    - generic [ref=e69]:
+      - img "ページ 2" [ref=e70]
+      - img "ページ 3" [ref=e71]
+      - img "ページ 4" [ref=e72]
+      - img "ページ 5" [ref=e73]
+      - img "ページ 6" [ref=e74]
+      - img "ページ 7" [ref=e75]
+  - generic [ref=e85]:
+    - img "ストア派の心" [ref=e86]
+    - heading "ストア派の心" [level=3] [ref=e87]
+    - list [ref=e88]:
+      - listitem [ref=e89]: マルクス・アウレリウス：揺るがない規律
+      - listitem [ref=e90]: セネカ：時間と心の使い方
+      - listitem [ref=e91]: エピクテトス：自分次第のこと、そうでないこと
+      - listitem [ref=e92]: 実践ガイド1：仕事のストレスに効くストア派
+      - listitem [ref=e93]: 実践ガイド2：怒りと不安を静める10分習慣
+      - listitem [ref=e94]: 実践ガイド3：30日ストア派チャレンジ
+      - listitem [ref=e95]: 特典：宮本武蔵と五輪書：侍の心の鍛え方
+    - generic [ref=e96]:
+      - generic [ref=e97]: US$ 19.90
+      - generic [ref=e98]: US$ 79.60
+      - generic [ref=e99]: "-75%"
+    - generic [ref=e100]:
+      - generic [ref=e101]: この特別価格の残り時間
+      - text: 14:59
+    - link "今すぐ手に入れる" [ref=e102] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=e104]:
+    - img [aria-hidden] [ref=e105]:
+      - generic [ref=e109]: 7日間
+      - generic [ref=e110]: 返金保証
+    - heading "7日間返金保証" [level=2] [ref=e111]
+    - paragraph [ref=e112]: 実際に読んで、毎日の10分を試してみてください。7日以内に「自分には合わない」と感じたら、メールを1通送るだけで代金を全額お返しします。理由は聞きません。
+  - generic [ref=e114]:
+    - generic [ref=e115]: 今だけの特典
+    - heading "今日のご購入で、こちらも無料" [level=2] [ref=e116]
+    - generic [ref=e117]:
+      - img "宮本武蔵と五輪書：侍の心の鍛え方" [ref=e118]
+      - heading "宮本武蔵と五輪書：侍の心の鍛え方" [level=3] [ref=e119]
+      - paragraph [ref=e120]: 武蔵の教えをストア派と並べて解説。毎日の決断に使える5つの原則。
+      - generic [ref=e121]: 2,980円無料
+  - contentinfo [ref=e122]: © ストア派の心

@@ -1,0 +1,589 @@
+- generic [active] [ref=f12e1]:
+  - navigation [ref=f12e2]:
+    - generic [ref=f12e3]:
+      - generic [ref=f12e4]: ▲
+      - text: Torre de control
+    - button "Inicio 2" [ref=f12e5] [cursor=pointer]:
+      - text: Inicio
+      - generic [ref=f12e8]: "2"
+    - button "Ventas" [ref=f12e9] [cursor=pointer]
+    - button "Paises" [ref=f12e12] [cursor=pointer]
+    - button "Ideas" [ref=f12e15] [cursor=pointer]
+    - button "Campanas" [ref=f12e18] [cursor=pointer]
+    - button "Globo" [ref=f12e21] [cursor=pointer]
+    - button "Chats" [ref=f12e24] [cursor=pointer]
+    - generic [ref=f12e27]:
+      - generic [ref=f12e28]: Todo pasa por Claude
+      - text: Los botones le avisan; Claude decide con las reglas del cerebro.
+  - main [ref=f12e29]:
+    - generic [ref=f12e30]:
+      - heading "Ofertas y ventas" [level=1] [ref=f12e31]
+      - generic [ref=f12e32]: al dia 17:55
+    - generic [ref=f12e33]:
+      - generic [ref=f12e34]:
+        - button "Hoy" [ref=f12e35] [cursor=pointer]
+        - button "Ayer" [ref=f12e36] [cursor=pointer]
+        - button "7 dias" [ref=f12e37] [cursor=pointer]
+        - button "30 dias" [ref=f12e38] [cursor=pointer]
+        - button "Este mes" [ref=f12e39] [cursor=pointer]
+        - button "Mes pasado" [ref=f12e40] [cursor=pointer]
+        - button "Todo" [ref=f12e41] [cursor=pointer]
+        - button "Elegir" [ref=f12e42] [cursor=pointer]
+      - generic [ref=f12e43]: Toda la historia
+      - generic [ref=f12e44]:
+        - generic [ref=f12e45]:
+          - generic [ref=f12e46]: Ventas totales
+          - generic [ref=f12e47]: "952"
+          - generic [ref=f12e48]: Impultienda, todas las tiendas
+        - generic [ref=f12e49]:
+          - generic [ref=f12e50]: Gasto Meta
+          - generic [ref=f12e51]: 27.341 USD
+          - generic [ref=f12e52]: toda la vida
+        - generic [ref=f12e53]:
+          - generic [ref=f12e54]: ROAS real
+          - generic [ref=f12e55]: 1,16
+          - generic [ref=f12e56]: equilibrio 1,06
+        - generic [ref=f12e57]:
+          - generic [ref=f12e58]: Ganancia
+          - generic [ref=f12e59]: 2.750 USD
+          - generic [ref=f12e60]: ventas x 0,948 - gasto
+      - generic [ref=f12e61]:
+        - textbox "Buscar oferta" [ref=f12e62]
+        - button "Ver todas" [ref=f12e63] [cursor=pointer]
+      - generic [ref=f12e64]: 1,8 o mas 1,06 a 1,8 pierde o sin ventas
+      - generic [ref=f12e68]:
+        - generic [ref=f12e69]:
+          - generic [ref=f12e70]:
+            - heading "Sabiduria Oculta" [level=3] [ref=f12e71]
+            - generic [ref=f12e72]: Ganadora
+          - generic [ref=f12e73]:
+            - generic [ref=f12e74]:
+              - generic [ref=f12e75]: "845"
+              - generic [ref=f12e76]: ventas
+            - generic [ref=f12e77]:
+              - generic [ref=f12e78]: 1,54
+              - generic [ref=f12e79]: ROAS real
+            - generic [ref=f12e80]:
+              - generic [ref=f12e81]: 8.367 USD
+              - generic [ref=f12e82]: ganancia · gasto 18.100 USD
+          - generic [ref=f12e83]:
+            - generic [ref=f12e84]: Hungría
+            - generic [ref=f12e87]:
+              - text: 80 ·
+              - generic [ref=f12e88]: 1,4
+          - generic [ref=f12e89]:
+            - generic [ref=f12e90]: Japón
+            - generic [ref=f12e93]:
+              - text: 75 ·
+              - generic [ref=f12e94]: 2,25
+          - generic [ref=f12e95]:
+            - generic [ref=f12e96]: Ucrania
+            - generic [ref=f12e99]:
+              - text: 65 ·
+              - generic [ref=f12e100]: 1,45
+          - generic [ref=f12e101]:
+            - generic [ref=f12e102]: Chequia
+            - generic [ref=f12e105]:
+              - text: 59 ·
+              - generic [ref=f12e106]: 1,29
+          - generic [ref=f12e107]:
+            - generic [ref=f12e108]: Israel
+            - generic [ref=f12e111]:
+              - text: 56 ·
+              - generic [ref=f12e112]: 1,8
+          - group [ref=f12e113]:
+            - generic "Ver los 48 paises" [ref=f12e114] [cursor=pointer]
+        - generic [ref=f12e115]:
+          - generic [ref=f12e116]:
+            - heading "Biblia Etiope de 88 libros" [level=3] [ref=f12e117]
+            - generic [ref=f12e118]: Ganadora
+          - generic [ref=f12e119]:
+            - generic [ref=f12e120]:
+              - generic [ref=f12e121]: "23"
+              - generic [ref=f12e122]: ventas
+            - generic [ref=f12e123]:
+              - generic [ref=f12e124]: 1,41
+              - generic [ref=f12e125]: ROAS real
+            - generic [ref=f12e126]:
+              - generic [ref=f12e127]: 177 USD
+              - generic [ref=f12e128]: ganancia · gasto 530 USD
+          - generic [ref=f12e129]:
+            - generic [ref=f12e130]: Rumanía
+            - generic [ref=f12e133]:
+              - text: 14 ·
+              - generic [ref=f12e134]: 2,13
+          - generic [ref=f12e135]:
+            - generic [ref=f12e136]: Ucrania
+            - generic [ref=f12e139]:
+              - text: 5 ·
+              - generic [ref=f12e140]: 2,38
+          - generic [ref=f12e141]:
+            - generic [ref=f12e142]: Brasil
+            - generic [ref=f12e145]:
+              - text: 2 ·
+              - generic [ref=f12e146]: 0,63
+          - generic [ref=f12e147]:
+            - generic [ref=f12e148]: Portugal
+            - generic [ref=f12e151]:
+              - text: 2 ·
+              - generic [ref=f12e152]: 0,67
+          - generic [ref=f12e153]:
+            - generic [ref=f12e154]: Grecia
+            - generic [ref=f12e156]:
+              - text: 0 ·
+              - generic [ref=f12e157]: "0"
+          - group [ref=f12e158]:
+            - generic "Ver los 6 paises" [ref=f12e159] [cursor=pointer]
+        - generic [ref=f12e160]:
+          - generic [ref=f12e161]:
+            - heading "Pesebre de Navidad a Crochet" [level=3] [ref=f12e162]
+            - generic [ref=f12e163]: Ganadora
+          - generic [ref=f12e164]:
+            - generic [ref=f12e165]:
+              - generic [ref=f12e166]: "9"
+              - generic [ref=f12e167]: ventas
+            - generic [ref=f12e168]:
+              - generic [ref=f12e169]: 2,18
+              - generic [ref=f12e170]: ROAS real
+            - generic [ref=f12e171]:
+              - generic [ref=f12e172]: 232 USD
+              - generic [ref=f12e173]: ganancia · gasto 217 USD
+          - generic [ref=f12e174]:
+            - generic [ref=f12e175]: Chequia
+            - generic [ref=f12e178]:
+              - text: 8 ·
+              - generic [ref=f12e179]: 3,72
+          - generic [ref=f12e180]:
+            - generic [ref=f12e181]: Rumanía
+            - generic [ref=f12e184]:
+              - text: 1 ·
+              - generic [ref=f12e185]: 0,19
+        - generic [ref=f12e186]:
+          - heading "Tablas y Bocados para las Fiestas" [level=3] [ref=f12e188]
+          - generic [ref=f12e189]:
+            - generic [ref=f12e190]:
+              - generic [ref=f12e191]: "29"
+              - generic [ref=f12e192]: ventas
+            - generic [ref=f12e193]:
+              - generic [ref=f12e194]: 1,14
+              - generic [ref=f12e195]: ROAS real
+            - generic [ref=f12e196]:
+              - generic [ref=f12e197]: 70 USD
+              - generic [ref=f12e198]: ganancia · gasto 909 USD
+          - generic [ref=f12e199]:
+            - generic [ref=f12e200]: Grecia
+            - generic [ref=f12e203]:
+              - text: 16 ·
+              - generic [ref=f12e204]: 1,56
+          - generic [ref=f12e205]:
+            - generic [ref=f12e206]: Rumanía
+            - generic [ref=f12e209]:
+              - text: 5 ·
+              - generic [ref=f12e210]: 1,87
+          - generic [ref=f12e211]:
+            - generic [ref=f12e212]: Eslovaquia
+            - generic [ref=f12e215]:
+              - text: 2 ·
+              - generic [ref=f12e216]: 2,23
+          - generic [ref=f12e217]:
+            - generic [ref=f12e218]: Corea del Sur
+            - generic [ref=f12e221]:
+              - text: 2 ·
+              - generic [ref=f12e222]: 2,77
+          - generic [ref=f12e223]:
+            - generic [ref=f12e224]: Ucrania
+            - generic [ref=f12e227]:
+              - text: 1 ·
+              - generic [ref=f12e228]: 0,36
+          - group [ref=f12e229]:
+            - generic "Ver los 10 paises" [ref=f12e230] [cursor=pointer]
+        - generic [ref=f12e231]:
+          - heading "Alma Gemela" [level=3] [ref=f12e233]
+          - generic [ref=f12e234]:
+            - generic [ref=f12e235]:
+              - generic [ref=f12e236]: "7"
+              - generic [ref=f12e237]: ventas
+            - generic [ref=f12e238]:
+              - generic [ref=f12e239]: 0,39
+              - generic [ref=f12e240]: ROAS real
+            - generic [ref=f12e241]:
+              - generic [ref=f12e242]: "-374 USD"
+              - generic [ref=f12e243]: ganancia · gasto 596 USD
+          - generic [ref=f12e244]:
+            - generic [ref=f12e245]: Pais sin identificar
+            - generic [ref=f12e248]:
+              - text: 5 ·
+              - generic [ref=f12e249]: 0,58
+          - generic [ref=f12e250]:
+            - generic [ref=f12e251]: Portugal
+            - generic [ref=f12e254]:
+              - text: 1 ·
+              - generic [ref=f12e255]: 0,32
+          - generic [ref=f12e256]:
+            - generic [ref=f12e257]: Grecia
+            - generic [ref=f12e260]:
+              - text: 1 ·
+              - generic [ref=f12e261]: 0,42
+          - generic [ref=f12e262]:
+            - generic [ref=f12e263]: Brasil
+            - generic [ref=f12e265]:
+              - text: 0 ·
+              - generic [ref=f12e266]: "0"
+          - generic [ref=f12e267]:
+            - generic [ref=f12e268]: Ucrania
+            - generic [ref=f12e270]:
+              - text: 0 ·
+              - generic [ref=f12e271]: "0"
+          - group [ref=f12e272]:
+            - generic "Ver los 6 paises" [ref=f12e273] [cursor=pointer]
+        - generic [ref=f12e274]:
+          - heading "Higado Sano" [level=3] [ref=f12e276]
+          - generic [ref=f12e277]:
+            - generic [ref=f12e278]:
+              - generic [ref=f12e279]: "5"
+              - generic [ref=f12e280]: ventas
+            - generic [ref=f12e281]:
+              - generic [ref=f12e282]: 0,47
+              - generic [ref=f12e283]: ROAS real
+            - generic [ref=f12e284]:
+              - generic [ref=f12e285]: "-129 USD"
+              - generic [ref=f12e286]: ganancia · gasto 232 USD
+          - generic [ref=f12e287]:
+            - generic [ref=f12e288]: Pais sin identificar
+            - generic [ref=f12e291]:
+              - text: 5 ·
+              - generic [ref=f12e292]: 0,57
+          - generic [ref=f12e293]:
+            - generic [ref=f12e294]: Italia
+            - generic [ref=f12e296]:
+              - text: 0 ·
+              - generic [ref=f12e297]: "0"
+        - generic [ref=f12e298]:
+          - heading "La mente estoica" [level=3] [ref=f12e300]
+          - generic [ref=f12e301]:
+            - generic [ref=f12e302]:
+              - generic [ref=f12e303]: "5"
+              - generic [ref=f12e304]: ventas
+            - generic [ref=f12e305]:
+              - generic [ref=f12e306]: 2,64
+              - generic [ref=f12e307]: ROAS real
+            - generic [ref=f12e308]:
+              - generic [ref=f12e309]: 185 USD
+              - generic [ref=f12e310]: ganancia · gasto 123 USD
+          - generic [ref=f12e311]:
+            - generic [ref=f12e312]: Japón
+            - generic [ref=f12e315]:
+              - text: 5 ·
+              - generic [ref=f12e316]: 2,64
+        - generic [ref=f12e317]:
+          - heading "Jp" [level=3] [ref=f12e319]
+          - generic [ref=f12e320]:
+            - generic [ref=f12e321]:
+              - generic [ref=f12e322]: "4"
+              - generic [ref=f12e323]: ventas
+            - generic [ref=f12e324]:
+              - generic [ref=f12e325]: "-"
+              - generic [ref=f12e326]: ROAS real
+            - generic [ref=f12e327]:
+              - generic [ref=f12e328]: 141 USD
+              - generic [ref=f12e329]: ganancia · gasto 0 USD
+          - generic [ref=f12e330]:
+            - generic [ref=f12e331]: Pais sin identificar
+            - generic [ref=f12e334]:
+              - text: 4 ·
+              - generic [ref=f12e335]: "-"
+        - generic [ref=f12e336]:
+          - heading "Pan-pl-test-" [level=3] [ref=f12e338]
+          - generic [ref=f12e339]:
+            - generic [ref=f12e340]:
+              - generic [ref=f12e341]: "3"
+              - generic [ref=f12e342]: ventas
+            - generic [ref=f12e343]:
+              - generic [ref=f12e344]: 0,9
+              - generic [ref=f12e345]: ROAS real
+            - generic [ref=f12e346]:
+              - generic [ref=f12e347]: "-10 USD"
+              - generic [ref=f12e348]: ganancia · gasto 71 USD
+          - generic [ref=f12e349]:
+            - generic [ref=f12e350]: Pais sin identificar
+            - generic [ref=f12e353]:
+              - text: 3 ·
+              - generic [ref=f12e354]: 0,9
+        - generic [ref=f12e355]:
+          - heading "Dulces de navidad sin azucar" [level=3] [ref=f12e357]
+          - generic [ref=f12e358]:
+            - generic [ref=f12e359]:
+              - generic [ref=f12e360]: "3"
+              - generic [ref=f12e361]: ventas
+            - generic [ref=f12e362]:
+              - generic [ref=f12e363]: 3,67
+              - generic [ref=f12e364]: ROAS real
+            - generic [ref=f12e365]:
+              - generic [ref=f12e366]: 94 USD
+              - generic [ref=f12e367]: ganancia · gasto 38 USD
+          - generic [ref=f12e368]:
+            - generic [ref=f12e369]: Rumanía
+            - generic [ref=f12e372]:
+              - text: 3 ·
+              - generic [ref=f12e373]: 3,67
+        - generic [ref=f12e374]:
+          - heading "Biblia in benzi desenate" [level=3] [ref=f12e376]
+          - generic [ref=f12e377]:
+            - generic [ref=f12e378]:
+              - generic [ref=f12e379]: "2"
+              - generic [ref=f12e380]: ventas
+            - generic [ref=f12e381]:
+              - generic [ref=f12e382]: 0,7
+              - generic [ref=f12e383]: ROAS real
+            - generic [ref=f12e384]:
+              - generic [ref=f12e385]: "-34 USD"
+              - generic [ref=f12e386]: ganancia · gasto 102 USD
+          - generic [ref=f12e387]:
+            - generic [ref=f12e388]: Rumanía
+            - generic [ref=f12e391]:
+              - text: 2 ·
+              - generic [ref=f12e392]: 0,7
+        - generic [ref=f12e393]:
+          - heading "Tarot" [level=3] [ref=f12e395]
+          - generic [ref=f12e396]:
+            - generic [ref=f12e397]:
+              - generic [ref=f12e398]: "2"
+              - generic [ref=f12e399]: ventas
+            - generic [ref=f12e400]:
+              - generic [ref=f12e401]: 0,9
+              - generic [ref=f12e402]: ROAS real
+            - generic [ref=f12e403]:
+              - generic [ref=f12e404]: "-15 USD"
+              - generic [ref=f12e405]: ganancia · gasto 101 USD
+          - generic [ref=f12e406]:
+            - generic [ref=f12e407]: Rumanía
+            - generic [ref=f12e410]:
+              - text: 2 ·
+              - generic [ref=f12e411]: 0,9
+        - generic [ref=f12e412]:
+          - heading "Metodo pratico perche i bambini da 4 a 8 anni leggano con fluidita in 3 settimane (10 minuti al giorno, senza frustrazione ne battaglie)" [level=3] [ref=f12e414]
+          - generic [ref=f12e415]:
+            - generic [ref=f12e416]:
+              - generic [ref=f12e417]: "2"
+              - generic [ref=f12e418]: ventas
+            - generic [ref=f12e419]:
+              - generic [ref=f12e420]: 0,74
+              - generic [ref=f12e421]: ROAS real
+            - generic [ref=f12e422]:
+              - generic [ref=f12e423]: "-26 USD"
+              - generic [ref=f12e424]: ganancia · gasto 87 USD
+          - generic [ref=f12e425]:
+            - generic [ref=f12e426]: Italia
+            - generic [ref=f12e429]:
+              - text: 2 ·
+              - generic [ref=f12e430]: 0,74
+        - generic [ref=f12e431]:
+          - heading "Rodilla it ginocchio" [level=3] [ref=f12e433]
+          - generic [ref=f12e434]:
+            - generic [ref=f12e435]:
+              - generic [ref=f12e436]: "2"
+              - generic [ref=f12e437]: ventas
+            - generic [ref=f12e438]:
+              - generic [ref=f12e439]: 0,96
+              - generic [ref=f12e440]: ROAS real
+            - generic [ref=f12e441]:
+              - generic [ref=f12e442]: "-7 USD"
+              - generic [ref=f12e443]: ganancia · gasto 73 USD
+          - generic [ref=f12e444]:
+            - generic [ref=f12e445]: Italia
+            - generic [ref=f12e448]:
+              - text: 2 ·
+              - generic [ref=f12e449]: 0,96
+        - generic [ref=f12e450]:
+          - heading "Rugaciuni ortodoxe" [level=3] [ref=f12e452]
+          - generic [ref=f12e453]:
+            - generic [ref=f12e454]:
+              - generic [ref=f12e455]: "1"
+              - generic [ref=f12e456]: ventas
+            - generic [ref=f12e457]:
+              - generic [ref=f12e458]: 0,13
+              - generic [ref=f12e459]: ROAS real
+            - generic [ref=f12e460]:
+              - generic [ref=f12e461]: "-105 USD"
+              - generic [ref=f12e462]: ganancia · gasto 120 USD
+          - generic [ref=f12e463]:
+            - generic [ref=f12e464]: Rumanía
+            - generic [ref=f12e467]:
+              - text: 1 ·
+              - generic [ref=f12e468]: 0,13
+        - generic [ref=f12e469]:
+          - heading "Mapa oculto del cuerpo" [level=3] [ref=f12e471]
+          - generic [ref=f12e472]:
+            - generic [ref=f12e473]:
+              - generic [ref=f12e474]: "1"
+              - generic [ref=f12e475]: ventas
+            - generic [ref=f12e476]:
+              - generic [ref=f12e477]: 0,4
+              - generic [ref=f12e478]: ROAS real
+            - generic [ref=f12e479]:
+              - generic [ref=f12e480]: "-59 USD"
+              - generic [ref=f12e481]: ganancia · gasto 95 USD
+          - generic [ref=f12e482]:
+            - generic [ref=f12e483]: Rumanía
+            - generic [ref=f12e486]:
+              - text: 1 ·
+              - generic [ref=f12e487]: 0,4
+        - generic [ref=f12e488]:
+          - heading "Guida passo dopo passo perche il tuo bebe da 0 a 2 anni dorma tutta la notte senza lasciarlo piangere da solo" [level=3] [ref=f12e490]
+          - generic [ref=f12e491]:
+            - generic [ref=f12e492]:
+              - generic [ref=f12e493]: "1"
+              - generic [ref=f12e494]: ventas
+            - generic [ref=f12e495]:
+              - generic [ref=f12e496]: 0,34
+              - generic [ref=f12e497]: ROAS real
+            - generic [ref=f12e498]:
+              - generic [ref=f12e499]: "-44 USD"
+              - generic [ref=f12e500]: ganancia · gasto 65 USD
+          - generic [ref=f12e501]:
+            - generic [ref=f12e502]: Italia
+            - generic [ref=f12e505]:
+              - text: 1 ·
+              - generic [ref=f12e506]: 0,34
+        - generic [ref=f12e507]:
+          - heading "Pressione alta" [level=3] [ref=f12e509]
+          - generic [ref=f12e510]:
+            - generic [ref=f12e511]:
+              - generic [ref=f12e512]: "1"
+              - generic [ref=f12e513]: ventas
+            - generic [ref=f12e514]:
+              - generic [ref=f12e515]: 0,43
+              - generic [ref=f12e516]: ROAS real
+            - generic [ref=f12e517]:
+              - generic [ref=f12e518]: "-30 USD"
+              - generic [ref=f12e519]: ganancia · gasto 51 USD
+          - generic [ref=f12e520]:
+            - generic [ref=f12e521]: Italia
+            - generic [ref=f12e524]:
+              - text: 1 ·
+              - generic [ref=f12e525]: 0,43
+          - generic [ref=f12e526]:
+            - generic [ref=f12e527]: Pais sin identificar
+            - generic [ref=f12e529]:
+              - text: 0 ·
+              - generic [ref=f12e530]: "0"
+        - generic [ref=f12e531]:
+          - heading "Nuggetsy-pl-test-" [level=3] [ref=f12e533]
+          - generic [ref=f12e534]:
+            - generic [ref=f12e535]:
+              - generic [ref=f12e536]: "1"
+              - generic [ref=f12e537]: ventas
+            - generic [ref=f12e538]:
+              - generic [ref=f12e539]: 0,31
+              - generic [ref=f12e540]: ROAS real
+            - generic [ref=f12e541]:
+              - generic [ref=f12e542]: "-34 USD"
+              - generic [ref=f12e543]: ganancia · gasto 48 USD
+          - generic [ref=f12e544]:
+            - generic [ref=f12e545]: Polonia
+            - generic [ref=f12e548]:
+              - text: 1 ·
+              - generic [ref=f12e549]: 0,31
+        - generic [ref=f12e550]:
+          - heading "Carpeta de emergencia familiar" [level=3] [ref=f12e552]
+          - generic [ref=f12e553]:
+            - generic [ref=f12e554]:
+              - generic [ref=f12e555]: "1"
+              - generic [ref=f12e556]: ventas
+            - generic [ref=f12e557]:
+              - generic [ref=f12e558]: 0,43
+              - generic [ref=f12e559]: ROAS real
+            - generic [ref=f12e560]:
+              - generic [ref=f12e561]: "-28 USD"
+              - generic [ref=f12e562]: ganancia · gasto 46 USD
+          - generic [ref=f12e563]:
+            - generic [ref=f12e564]: Chequia
+            - generic [ref=f12e567]:
+              - text: 1 ·
+              - generic [ref=f12e568]: 0,43
+        - generic [ref=f12e569]:
+          - heading "Cena de navidad poca plata" [level=3] [ref=f12e571]
+          - generic [ref=f12e572]:
+            - generic [ref=f12e573]:
+              - generic [ref=f12e574]: "1"
+              - generic [ref=f12e575]: ventas
+            - generic [ref=f12e576]:
+              - generic [ref=f12e577]: 0,76
+              - generic [ref=f12e578]: ROAS real
+            - generic [ref=f12e579]:
+              - generic [ref=f12e580]: "-11 USD"
+              - generic [ref=f12e581]: ganancia · gasto 40 USD
+          - generic [ref=f12e582]:
+            - generic [ref=f12e583]: Hungría
+            - generic [ref=f12e586]:
+              - text: 1 ·
+              - generic [ref=f12e587]: 0,76
+        - generic [ref=f12e588]:
+          - heading "Munecos de navidad a crochet" [level=3] [ref=f12e590]
+          - generic [ref=f12e591]:
+            - generic [ref=f12e592]:
+              - generic [ref=f12e593]: "1"
+              - generic [ref=f12e594]: ventas
+            - generic [ref=f12e595]:
+              - generic [ref=f12e596]: 0,57
+              - generic [ref=f12e597]: ROAS real
+            - generic [ref=f12e598]:
+              - generic [ref=f12e599]: "-17 USD"
+              - generic [ref=f12e600]: ganancia · gasto 36 USD
+          - generic [ref=f12e601]:
+            - generic [ref=f12e602]: Grecia
+            - generic [ref=f12e605]:
+              - text: 1 ·
+              - generic [ref=f12e606]: 0,57
+        - generic [ref=f12e607]:
+          - heading "Dulces de navidad para vender" [level=3] [ref=f12e609]
+          - generic [ref=f12e610]:
+            - generic [ref=f12e611]:
+              - generic [ref=f12e612]: "1"
+              - generic [ref=f12e613]: ventas
+            - generic [ref=f12e614]:
+              - generic [ref=f12e615]: 0,67
+              - generic [ref=f12e616]: ROAS real
+            - generic [ref=f12e617]:
+              - generic [ref=f12e618]: "-12 USD"
+              - generic [ref=f12e619]: ganancia · gasto 32 USD
+          - generic [ref=f12e620]:
+            - generic [ref=f12e621]: Grecia
+            - generic [ref=f12e624]:
+              - text: 1 ·
+              - generic [ref=f12e625]: 0,67
+        - generic [ref=f12e626]:
+          - heading "Ecg ilustrado" [level=3] [ref=f12e628]
+          - generic [ref=f12e629]:
+            - generic [ref=f12e630]:
+              - generic [ref=f12e631]: "1"
+              - generic [ref=f12e632]: ventas
+            - generic [ref=f12e633]:
+              - generic [ref=f12e634]: 1,41
+              - generic [ref=f12e635]: ROAS real
+            - generic [ref=f12e636]:
+              - generic [ref=f12e637]: 7 USD
+              - generic [ref=f12e638]: ganancia · gasto 21 USD
+          - generic [ref=f12e639]:
+            - generic [ref=f12e640]: Rumanía
+            - generic [ref=f12e643]:
+              - text: 1 ·
+              - generic [ref=f12e644]: 1,41
+        - generic [ref=f12e645]:
+          - heading "Apicultura ilustrada" [level=3] [ref=f12e647]
+          - generic [ref=f12e648]:
+            - generic [ref=f12e649]:
+              - generic [ref=f12e650]: "1"
+              - generic [ref=f12e651]: ventas
+            - generic [ref=f12e652]:
+              - generic [ref=f12e653]: 1,12
+              - generic [ref=f12e654]: ROAS real
+            - generic [ref=f12e655]:
+              - generic [ref=f12e656]: 1 USD
+              - generic [ref=f12e657]: ganancia · gasto 18 USD
+          - generic [ref=f12e658]:
+            - generic [ref=f12e659]: Rumanía
+            - generic [ref=f12e662]:
+              - text: 1 ·
+              - generic [ref=f12e663]: 1,12
+      - generic [ref=f12e664]: "De donde sale cada numero. Ventas: Impultienda: total por tienda desde 2026-09-01 (impul-vida-tiendas.json, 2026-12-14) + noches siguientes (ventas-tienda-historico.json). Gasto: Meta API, toda la vida, CP CEREBRO + CP CEREBRO 2 + francia (meta-vida-campanas.json, foto de replica_auto.py) (foto 2026-12-14 15:01). Cruce: tienda <-> campana por subdominio de la URL del anuncio (replica_auto.analizar). solo los cobrados en USD (las tiendas en ARS no suman al ROAS) Ganadora: un mercado con 8+ ventas Impultienda y ROAS real >= 1,8 (CLAUDE.md)."

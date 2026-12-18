@@ -1,0 +1,9 @@
+- main [ref=e33]:
+  - generic [ref=e34]:
+    - generic [ref=e38]:
+      - button "Populares" [ref=e41] [cursor=pointer]
+      - button "Usuarios" [ref=e47] [cursor=pointer]
+      - button "Vídeos" [ref=e53] [cursor=pointer]
+      - button "LIVE" [ref=e59] [cursor=pointer]
+      - button "Foto" [ref=e65] [cursor=pointer]
+    - complementary [ref=e168]

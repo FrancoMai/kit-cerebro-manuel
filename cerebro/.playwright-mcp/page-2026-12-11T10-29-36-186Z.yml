@@ -1,0 +1,81 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - heading "Dulciuri de Crăciun fără Zahăr" [level=1] [ref=f1e4]
+    - paragraph [ref=f1e5]: 100 de dulciuri de Crăciun de altădată fără zahăr adăugat, cu înlocuirea exactă a fiecărui ingredient, care au același gust și se prepară în doar 30 de minute
+    - img "Dulciuri de Crăciun fără Zahăr" [ref=f1e7]
+  - generic [ref=f1e9]:
+    - heading "Îți sună cunoscut?" [level=2] [ref=f1e10]
+    - generic [ref=f1e11]:
+      - paragraph [ref=f1e16]: Cozonacul fără zahăr nu crește și iese uscat, după ce ai stricat ingrediente scumpe.
+      - paragraph [ref=f1e21]: Nu știi cât eritritol sau stevia pui în loc de zahăr și ghicești la fiecare rețetă.
+      - paragraph [ref=f1e26]: Toată familia mănâncă dulce de sărbători, iar tu doar te uiți.
+      - paragraph [ref=f1e31]: Rețetele de pe internet cu făină de migdale nu seamănă deloc cu cele ale bunicii.
+      - paragraph [ref=f1e36]: Copiii simt imediat diferența și lasă prăjitura în farfurie.
+  - img "Cartea și cele 3 cărți bonus la -75%" [ref=f1e40]
+  - generic [ref=f1e43]:
+    - heading "Ce vei obține" [level=2] [ref=f1e44]
+    - generic [ref=f1e45]:
+      - generic [ref=f1e46]:
+        - img "Cozonac pufos" [ref=f1e47]
+        - paragraph [ref=f1e52]: Pui pe masă cozonacul bunicii, înalt și pufos, fără zahăr adăugat.
+      - generic [ref=f1e53]:
+        - img "Cornulețe pe farfurie" [ref=f1e54]
+        - paragraph [ref=f1e59]: Familia îl mănâncă și nimeni nu observă diferența.
+      - generic [ref=f1e60]:
+        - img "Lumânare de Crăciun" [ref=f1e61]
+        - paragraph [ref=f1e66]: Te bucuri de fiecare dulce de Crăciun fără vinovăție.
+      - generic [ref=f1e67]:
+        - img "Salam de biscuiți" [ref=f1e68]
+        - paragraph [ref=f1e73]: Ai totul gata în 30 de minute, fără să calculezi nimic.
+      - generic [ref=f1e74]:
+        - img "Ingrediente de sărbători" [ref=f1e75]
+        - paragraph [ref=f1e80]: Știi exact cât pui din fiecare ingredient, din prima.
+  - generic [ref=f1e81]:
+    - heading "Răsfoiește cartea" [level=2] [ref=f1e83]
+    - generic [ref=f1e86]:
+      - img "Pagina 1" [ref=f1e87]
+      - img "Pagina 2" [ref=f1e88]
+      - img "Pagina 3" [ref=f1e89]
+      - img "Pagina 4" [ref=f1e90]
+      - img "Pagina 5" [ref=f1e91]
+      - img "Pagina 6" [ref=f1e92]
+  - generic [ref=f1e102]:
+    - heading "Dulciuri de Crăciun fără Zahăr" [level=2] [ref=f1e103]
+    - img "Dulciuri de Crăciun fără Zahăr" [ref=f1e104]
+    - list [ref=f1e105]:
+      - listitem [ref=f1e106]: ✓ 100 de rețete de Crăciun de altădată
+      - listitem [ref=f1e107]: ✓ Înlocuirea exactă a fiecărui ingredient
+      - listitem [ref=f1e108]: ✓ 3 cărți bonus GRATUIT
+    - generic [ref=f1e109]:
+      - generic [ref=f1e110]: US$ 77.40
+      - generic [ref=f1e111]: US$ 19.35
+      - generic [ref=f1e112]: "-75%"
+    - generic [ref=f1e113]:
+      - generic [ref=f1e114]: Oferta expiră în
+      - text: 13:58
+    - link "Vreau rețetele acum" [ref=f1e115] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=f1e118]:
+    - heading "Garanție 7 zile" [level=2] [ref=f1e122]
+    - paragraph [ref=f1e123]: Dacă în 7 zile nu ești mulțumită, îți returnăm banii. Fără întrebări.
+  - generic [ref=f1e125]:
+    - heading "3 cărți bonus GRATUIT" [level=2] [ref=f1e127]
+    - generic [ref=f1e128]:
+      - generic [ref=f1e129]: BONUS 1
+      - img "Băuturi de Crăciun fără Zahăr" [ref=f1e130]
+      - heading "Băuturi de Crăciun fără Zahăr" [level=3] [ref=f1e131]
+      - paragraph [ref=f1e132]: Vin fiert, ciocolată caldă, punch și limonade de iarnă.
+      - generic [ref=f1e133]: 49 lei GRATUIT
+    - generic [ref=f1e134]:
+      - generic [ref=f1e135]: BONUS 2
+      - img "Dulciuri fără Zahăr pentru Copii" [ref=f1e136]
+      - heading "Dulciuri fără Zahăr pentru Copii" [level=3] [ref=f1e137]
+      - paragraph [ref=f1e138]: Biscuiți, bomboane și deserturi pe care copiii le cer.
+      - generic [ref=f1e139]: 49 lei GRATUIT
+    - generic [ref=f1e140]:
+      - generic [ref=f1e141]: BONUS 3
+      - img "Masa de Revelion fără Zahăr" [ref=f1e142]
+      - heading "Masa de Revelion fără Zahăr" [level=3] [ref=f1e143]
+      - paragraph [ref=f1e144]: Deserturi și masa dulce de Anul Nou, gata de servit.
+      - generic [ref=f1e145]: 49 lei GRATUIT
+  - contentinfo [ref=f1e146]: Dulciuri de Crăciun fără Zahăr · Carte digitală

@@ -1,0 +1,88 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]: 45 prostych przepisów · 20 minut
+    - heading "Kuchnia dla Wątroby po 40-tce" [level=1] [ref=e4]
+    - paragraph [ref=e5]: Lekka, domowa kuchnia ułożona w talerz 3x3. Bez dziwnych składników, bez smażenia.
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: "20"
+        - text: minut
+      - img "Okładka ebooka Kuchnia dla Wątroby po 40-tce" [ref=e9]
+  - generic [ref=e11]:
+    - heading "Znasz to?" [level=2] [ref=e12]
+    - generic [ref=e13]:
+      - generic [ref=e14]: "1"
+      - generic [ref=e15]:
+        - generic [ref=e16]: „Nie wiem, co ugotować na cały dzień.”
+        - text: Dostajesz radę „jedz lżej”, ale nikt nie daje Ci gotowego menu.
+    - generic [ref=e17]:
+      - generic [ref=e18]: "2"
+      - generic [ref=e19]:
+        - generic [ref=e20]: „Dieta do końca życia?”
+        - text: Obawiasz się, że lekka kuchnia oznacza nudne, gotowane jedzenie.
+    - generic [ref=e21]:
+      - generic [ref=e22]: "3"
+      - generic [ref=e23]:
+        - generic [ref=e24]: „Składniki, których nie kupię w sklepie.”
+        - text: Wiele książek wymaga produktów trudnych do zdobycia.
+    - 'img "Talerz 3x3: warzywa, białko i zboża" [ref=e25]'
+  - generic [ref=e26]:
+    - heading "Co zyskasz" [level=2] [ref=e27]
+    - generic [ref=e28]:
+      - img "Łosoś z brokułami" [ref=e29]
+      - generic [ref=e30]:
+        - generic [ref=e31]: Wiesz, co ugotować.
+        - text: "45 gotowych przepisów: śniadanie, obiad, kolacja, lunchbox, przekąski."
+    - generic [ref=e32]:
+      - img "Kurczak z cukinią" [ref=e33]
+      - generic [ref=e34]:
+        - generic [ref=e35]: Gotujesz w 20 minut.
+        - text: Czas przygotowania każdego przepisu to maksymalnie 20 minut.
+    - generic [ref=e36]:
+      - img "Spiżarnia ze zwykłymi produktami" [ref=e37]
+      - generic [ref=e38]:
+        - generic [ref=e39]: Zwykłe produkty.
+        - text: Wszystko kupisz w każdym polskim sklepie, do tego tabela „zamiast tego – gotuj to”.
+  - generic [ref=e41]:
+    - heading "Ebook „Kuchnia dla Wątroby po 40-tce”" [level=2] [ref=e42]
+    - img "Okładka ebooka Kuchnia dla Wątroby po 40-tce" [ref=e44]
+    - generic [ref=e45]:
+      - generic [ref=e46]: 60 stron
+      - generic [ref=e47]: 45 przepisów
+      - generic [ref=e48]: lista zakupów
+      - generic [ref=e49]: tabela zamienników
+    - generic [ref=e50]:
+      - text: Oferta kończy się za
+      - generic [ref=e51]: 01:38
+    - paragraph [ref=e52]:
+      - text: 236 zł59 zł
+      - emphasis [ref=e53]: "-75%"
+    - link "Chcę ebook + 3 bonusy" [ref=e54] [cursor=pointer]:
+      - /url: /checkout
+  - generic [ref=e56]:
+    - generic [ref=e57]: 7 dni
+    - heading "Gwarancja" [level=2] [ref=e58]
+    - paragraph [ref=e59]: Jeśli książka nie jest dla Ciebie, napisz w ciągu 7 dni, a zwrócimy pieniądze.
+  - generic [ref=e61]:
+    - heading "3 bonusy GRATIS" [level=2] [ref=e62]
+    - generic [ref=e63]:
+      - img "Warzywa na liście zakupów" [ref=e64]
+      - generic [ref=e65]: GRATIS
+      - generic [ref=e66]:
+        - generic [ref=e67]: Lista zakupów na 7 dni
+        - text: Wiesz dokładnie, co kupić.
+    - generic [ref=e68]:
+      - img "Makaron z cukinii zamiast makaronu" [ref=e69]
+      - generic [ref=e70]: GRATIS
+      - generic [ref=e71]:
+        - generic [ref=e72]: "Zamienniki: zamiast tego – gotuj to"
+        - text: Lekkie wersje ulubionych dań.
+    - generic [ref=e73]:
+      - img "Słoik z ryżem i brokułami" [ref=e74]
+      - generic [ref=e75]: GRATIS
+      - generic [ref=e76]:
+        - generic [ref=e77]: Lunchbox do pracy – 10 pomysłów
+        - text: Lekki posiłek, który zabierzesz do pracy.
+    - paragraph [ref=e78]: Informacje kulinarne, nie zastępują porady lekarza.
+  - link "Kupuję ebook" [ref=e79] [cursor=pointer]:
+    - /url: /checkout

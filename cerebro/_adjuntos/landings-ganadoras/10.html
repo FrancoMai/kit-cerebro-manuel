@@ -1,0 +1,2144 @@
+<!DOCTYPE html><html lang="pt" dir="ltr" data-astro-cid-jfvjk4zr="" style="--storePrimary: #1e293b;--storeSecondary: #f8fafc;--storeAccent: #3b82f6;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+
+</style><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+
+
+:root { --store-primary: var(--storePrimary); --store-secondary: var(--storeSecondary); --store-accent: var(--storeAccent); }
+
+
+
+html[dir="rtl"] body { font-family: Cairo, "Noto Sans Hebrew", Inter, sans-serif; }
+
+
+
+html[dir="rtl"] .text-left[data-astro-cid-jfvjk4zr] { text-align: right; }
+
+
+
+html[dir="rtl"] .text-right[data-astro-cid-jfvjk4zr] { text-align: left; }</style><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+
+
+.impu-legal-overlay { position: fixed; inset: 0px; background: rgba(0, 0, 0, 0.7); display: none; z-index: 2147483000; padding: 26px 14px; overflow-y: auto; }
+
+
+
+.impu-legal-overlay:target { display: block; }
+
+
+
+.impu-legal-box { background: rgb(255, 255, 255); color: rgb(31, 41, 55); max-width: 640px; margin: 24px auto; border-radius: 16px; padding: 34px 28px 30px; box-shadow: rgba(0, 0, 0, 0.45) 0px 24px 70px; position: relative; text-align: left; }
+
+
+
+.impu-legal-box h2 { font-size: 22px; font-weight: 900; text-align: center; margin: 0px 0px 20px; color: rgb(17, 24, 39); }
+
+
+
+.impu-legal-box p { font-size: 13.5px; line-height: 1.7; margin: 0px 0px 12px; color: rgb(55, 65, 81); }
+
+
+
+.impu-legal-box strong { color: rgb(17, 24, 39); }
+
+
+
+.impu-legal-box a { color: rgb(37, 99, 235); font-weight: 700; text-decoration: none; }
+
+
+
+.impu-legal-close { position: absolute; top: 10px; right: 16px; font-size: 30px; line-height: 1; color: rgb(156, 163, 175); text-decoration: none; font-weight: 700; }</style><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+
+
+:root { --rojo: #8E1C1F; --rojo-osc: #5E1013; --rojo-claro: #B8322F; --dorado: #C9A24A; --dorado-claro: #E8CF8A; --crema: #FBF6EC; --crema-2: #F4EADA; --verde: #1F4A36; --tinta: #2B1A14; --gris: #6E5D55; --blanco: #FFFFFF; --radio: 18px; --sombra: 0 10px 30px rgba(94,16,19,.12); }
+
+
+
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+
+
+
+html { scroll-behavior: smooth; }
+
+
+
+body { font-family: Inter, system-ui, sans-serif; background: var(--crema); color: var(--tinta); line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+
+
+img, video { max-width: 100%; display: block; }
+
+
+
+a { color: inherit; }
+
+
+
+.wrap { max-width: 1080px; margin: 0px auto; padding: 0px 16px; }
+
+
+
+.narrow { max-width: 760px; margin: 0px auto; padding: 0px 16px; }
+
+
+
+h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.15; color: var(--rojo-osc); }
+
+
+
+h1 { font-size: clamp(32px, 6vw, 54px); font-weight: 800; }
+
+
+
+h2 { font-size: clamp(26px, 4.4vw, 40px); font-weight: 700; text-align: center; margin-bottom: 14px; }
+
+
+
+h3 { font-size: 20px; font-weight: 700; }
+
+
+
+h1 em, h2 em { font-style: italic; color: var(--rojo-claro); background: linear-gradient(transparent 62%, rgba(201, 162, 74, 0.35) 62%); padding: 0px 4px; }
+
+
+
+section { padding: 64px 0px; }
+
+
+
+.kicker { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dorado); margin-bottom: 10px; }
+
+
+
+.center { text-align: center; }
+
+
+
+.sub { color: var(--gris); font-size: 17px; max-width: 620px; margin: 0px auto 28px; text-align: center; }
+
+
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(180deg,var(--rojo-claro),var(--rojo)); color: rgb(255, 255, 255); text-decoration: none; font-weight: 800; font-size: 18px; padding: 18px 30px; border-radius: 999px; box-shadow: 0 8px 0 var(--rojo-osc),0 14px 30px rgba(142,28,31,.35); transition: transform 0.15s, box-shadow 0.15s; border: 2px solid var(--dorado); width: 100%; max-width: 440px; text-align: center; }
+
+
+
+.btn:hover { transform: translateY(-2px); }
+
+
+
+.btn:active { transform: translateY(4px); box-shadow: 0 3px 0 var(--rojo-osc); }
+
+
+
+.btn.pulse { animation: 2.2s ease 0s infinite normal none running pulse; }
+
+
+
+@keyframes pulse { 
+
+  0%, 100% { transform: scale(1); }
+
+  50% { transform: scale(1.03); }
+
+}
+
+
+
+.micro { font-size: 13px; color: var(--gris); margin-top: 14px; text-align: center; }
+
+
+
+.topbar { background: var(--rojo-osc); color: var(--dorado-claro); text-align: center; font-size: 14px; padding: 10px 12px; font-weight: 600; }
+
+
+
+.topbar a { color: rgb(255, 255, 255); font-weight: 800; text-decoration: none; margin-left: 6px; }
+
+
+
+.snow { position: absolute; inset: 0px; pointer-events: none; overflow: hidden; }
+
+
+
+.snow span { position: absolute; top: -20px; color: rgba(201, 162, 74, 0.55); animation: auto linear 0s infinite normal none running fall; font-size: 14px; }
+
+
+
+@keyframes fall { 
+
+  100% { transform: translateY(110vh) rotate(360deg); }
+
+}
+
+
+
+.hero { position: relative; background: radial-gradient(ellipse at top,#FFF8EA 0%,var(--crema) 60%); padding: 40px 0px 56px; overflow: hidden; }
+
+
+
+.hero-grid { display: grid; gap: 32px; align-items: center; }
+
+
+
+@media (min-width: 900px) {
+
+  .hero-grid { grid-template-columns: 1.05fr 0.95fr; }
+
+}
+
+
+
+.hero .pre { display: inline-block; background: var(--verde); color: rgb(255, 255, 255); font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
+
+
+
+.hero p.lead { font-size: 18px; color: var(--gris); margin: 18px 0px 22px; }
+
+
+
+.hero p.lead b { color: var(--tinta); }
+
+
+
+.proof { display: flex; align-items: center; gap: 12px; margin: 18px 0px 24px; flex-wrap: wrap; }
+
+
+
+.avatars { display: flex; }
+
+
+
+.avatars img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 2px solid var(--crema); margin-left: -10px; }
+
+
+
+.avatars img:first-child { margin-left: 0px; }
+
+
+
+.avatars .more { width: 38px; height: 38px; border-radius: 50%; background: var(--rojo); color: rgb(255, 255, 255); font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-left: -10px; border: 2px solid var(--crema); }
+
+
+
+.stars { color: var(--dorado); letter-spacing: 2px; }
+
+
+
+.proof small { display: block; color: var(--gris); font-size: 13px; }
+
+
+
+.mock { position: relative; aspect-ratio: 4 / 5; border-radius: 24px; background: linear-gradient(160deg,var(--rojo) 0%,var(--rojo-osc) 100%); box-shadow: var(--sombra); overflow: hidden; border: 3px solid var(--dorado); }
+
+
+
+.mock img { width: 100%; height: 100%; object-fit: cover; }
+
+
+
+.mock .ph { position: absolute; inset: 0px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--dorado-claro); text-align: center; padding: 24px; }
+
+
+
+.mock .ph .big { font-size: 84px; line-height: 1; }
+
+
+
+.mock .ph .t { font-family: "Playfair Display", serif; font-size: 30px; font-weight: 700; color: rgb(255, 255, 255); margin-top: 10px; }
+
+
+
+.mock .ph .s { font-size: 14px; opacity: 0.85; margin-top: 6px; }
+
+
+
+.badge-off { position: absolute; top: 16px; right: 16px; background: var(--dorado); color: var(--rojo-osc); font-weight: 800; font-size: 15px; padding: 10px 14px; border-radius: 14px; transform: rotate(6deg); box-shadow: rgba(0, 0, 0, 0.2) 0px 6px 16px; }
+
+
+
+.hero-one { text-align: center; position: relative; }
+
+
+
+.hero-one .proof { justify-content: center; margin: 14px 0px 4px; }
+
+
+
+.hero-one .mock { aspect-ratio: auto; max-width: 280px; margin: 6px auto 24px; background: none; border-radius: 18px; }
+
+
+
+.hero-one .mock img { height: auto; }
+
+
+
+.hero-one .badge-off { top: auto; bottom: 12px; right: 12px; font-size: 14px; padding: 8px 12px; }
+
+
+
+.pain { background: var(--blanco); }
+
+
+
+.pain ul { list-style: none; display: grid; gap: 12px; max-width: 640px; margin: 26px auto 18px; }
+
+
+
+.pain li { background: var(--crema); border-left: 4px solid var(--rojo-claro); padding: 16px 18px; border-radius: 12px; font-size: 16.5px; }
+
+
+
+.pain li::before { content: "❄️ "; }
+
+
+
+.pain .after { text-align: center; font-weight: 700; color: var(--rojo); }
+
+
+
+.chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; }
+
+
+
+.chip { background: var(--blanco); border: 1.5px solid var(--dorado); color: var(--rojo-osc); padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15px; }
+
+
+
+.reviews { background: var(--rojo-osc); color: rgb(255, 255, 255); }
+
+
+
+.reviews h2 { color: rgb(255, 255, 255); }
+
+
+
+.reviews .kicker { color: var(--dorado-claro); }
+
+
+
+.track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 10px 4px 18px; }
+
+
+
+.track img { flex: 0 0 260px; width: 260px; border-radius: 16px; scroll-snap-align: center; box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 24px; background: rgb(255, 255, 255); }
+
+
+
+.hint { text-align: center; font-size: 13px; opacity: 0.75; }
+
+
+
+.proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 28px; }
+
+
+
+@media (min-width: 760px) {
+
+  .proj-grid { grid-template-columns: repeat(5, 1fr); }
+
+}
+
+
+
+.proj { background: var(--blanco); border-radius: 16px; padding: 18px 12px; text-align: center; box-shadow: rgba(94, 16, 19, 0.07) 0px 4px 14px; border-top: 4px solid var(--dorado); }
+
+
+
+.proj .ico { font-size: 34px; }
+
+
+
+.proj b { display: block; font-size: 14.5px; margin-top: 8px; color: var(--rojo-osc); }
+
+
+
+.proj span { font-size: 12px; color: var(--gris); }
+
+
+
+.lvl { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; margin-top: 6px; }
+
+
+
+.lvl.f { background: rgb(227, 240, 232); color: var(--verde); }
+
+
+
+.lvl.m { background: rgb(251, 235, 208); color: rgb(138, 90, 18); }
+
+
+
+.cat-grid { display: grid; gap: 16px; margin-top: 28px; text-align: left; }
+
+
+
+@media (min-width: 760px) {
+
+  .cat-grid { grid-template-columns: repeat(3, 1fr); }
+
+}
+
+
+
+.cat { background: var(--blanco); border-radius: var(--radio); box-shadow: var(--sombra); overflow: hidden; border-top: 4px solid var(--dorado); }
+
+
+
+.cat-h { display: flex; align-items: center; gap: 10px; background: var(--rojo); color: rgb(255, 255, 255); padding: 14px 18px; }
+
+
+
+.cat-h span { font-size: 24px; }
+
+
+
+.cat-h b { font-family: "Playfair Display", serif; font-size: 19px; flex: 1 1 0%; }
+
+
+
+.cat-h small { font-size: 12px; color: var(--dorado-claro); font-weight: 700; }
+
+
+
+.cat ul { list-style: none; padding: 8px 18px 14px; }
+
+
+
+.cat li { display: flex; align-items: center; gap: 10px; padding: 9px 0px; border-bottom: 1px dashed rgb(234, 220, 196); font-size: 15px; }
+
+
+
+.cat li:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+
+
+.cat li i { font-style: normal; font-weight: 800; color: var(--dorado); font-size: 13px; width: 22px; }
+
+
+
+.cat li .lvl { margin: 0px 0px 0px auto; flex-shrink: 0; }
+
+
+
+.big-num { font-family: "Playfair Display", serif; font-size: clamp(60px, 12vw, 96px); font-weight: 800; color: var(--rojo); line-height: 1; margin: 6px 0px; }
+
+
+
+.steps { display: grid; gap: 16px; margin-top: 28px; }
+
+
+
+@media (min-width: 760px) {
+
+  .steps { grid-template-columns: repeat(4, 1fr); }
+
+}
+
+
+
+.step { background: var(--blanco); border-radius: var(--radio); padding: 24px 20px; box-shadow: var(--sombra); }
+
+
+
+.step .n { font-size: 30px; }
+
+
+
+.step h3 { margin: 10px 0px 6px; font-size: 19px; }
+
+
+
+.step p { font-size: 15px; color: var(--gris); }
+
+
+
+.offer { background: linear-gradient(180deg,var(--crema-2),var(--crema)); }
+
+
+
+.offer-card { max-width: 520px; margin: 0px auto; background: var(--blanco); border-radius: 26px; box-shadow: rgba(94, 16, 19, 0.18) 0px 20px 50px; overflow: hidden; border: 3px solid var(--dorado); }
+
+
+
+.offer-card .head { background: var(--rojo); color: rgb(255, 255, 255); text-align: center; padding: 14px; font-weight: 800; letter-spacing: 0.03em; }
+
+
+
+.offer-card .body { padding: 24px 22px; text-align: center; }
+
+
+
+.offer-card .img { border-radius: 16px; overflow: hidden; margin-bottom: 18px; aspect-ratio: 1 / 1; background: linear-gradient(160deg,var(--rojo),var(--rojo-osc)); display: flex; align-items: center; justify-content: center; color: var(--dorado-claro); font-size: 72px; }
+
+
+
+.offer-card .img img { width: 100%; height: 100%; object-fit: cover; }
+
+
+
+.offer-card h3 { font-size: 24px; }
+
+
+
+.offer-card .fmt { font-size: 14px; color: var(--gris); margin: 6px 0px 14px; }
+
+
+
+.price-old { color: var(--gris); text-decoration: line-through; font-size: 18px; }
+
+
+
+.price { font-family: "Playfair Display", serif; font-size: 58px; font-weight: 800; color: var(--rojo); line-height: 1; }
+
+
+
+.cuotas { font-size: 14px; color: var(--verde); font-weight: 600; margin: 6px 0px 16px; }
+
+
+
+.timer { background: var(--crema); border-radius: 14px; padding: 12px; margin: 0px 0px 18px; }
+
+
+
+.timer small { display: block; font-size: 13px; color: var(--gris); margin-bottom: 4px; }
+
+
+
+.timer .clock { font-family: "Playfair Display", serif; font-size: 34px; font-weight: 800; color: var(--rojo-osc); }
+
+
+
+.trust { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--gris); margin-top: 16px; }
+
+
+
+.pays { display: flex; justify-content: center; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+
+
+
+.pays span { font-size: 11px; font-weight: 800; border: 1px solid rgb(221, 221, 221); border-radius: 6px; padding: 4px 8px; color: rgb(85, 85, 85); }
+
+
+
+.deadline { margin-top: 14px; font-size: 14px; font-weight: 700; color: var(--rojo); }
+
+
+
+.bonos-grid { display: grid; gap: 18px; margin-top: 28px; }
+
+
+
+@media (min-width: 760px) {
+
+  .bonos-grid { grid-template-columns: repeat(2, 1fr); }
+
+}
+
+
+
+.bono { background: var(--blanco); border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); display: flex; flex-direction: column; position: relative; border: 1.5px solid rgba(201, 162, 74, 0.5); }
+
+
+
+.bono .tag { position: absolute; top: 12px; left: 12px; background: var(--verde); color: rgb(255, 255, 255); font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; z-index: 2; }
+
+
+
+.bono img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--crema-2); }
+
+
+
+.bono .txt { padding: 18px 20px 20px; }
+
+
+
+.bono h3 { font-size: 18.5px; margin-bottom: 6px; }
+
+
+
+.bono p { font-size: 15px; color: var(--gris); }
+
+
+
+.bono .was { margin-top: 10px; font-size: 14px; color: var(--gris); }
+
+
+
+.bono .was s { margin-right: 6px; }
+
+
+
+.bono .was b { color: var(--verde); }
+
+
+
+.mods { display: grid; gap: 14px; margin-top: 26px; }
+
+
+
+.mod { display: flex; gap: 16px; background: var(--blanco); border-radius: 16px; padding: 18px; box-shadow: rgba(94, 16, 19, 0.07) 0px 4px 14px; align-items: flex-start; }
+
+
+
+.mod .num { flex: 0 0 54px; height: 54px; border-radius: 14px; background: var(--rojo); color: var(--dorado-claro); font-family: "Playfair Display", serif; font-weight: 800; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+
+
+
+.mod h3 { font-size: 18px; margin-bottom: 4px; }
+
+
+
+.mod p { font-size: 15px; color: var(--gris); }
+
+
+
+.mod.star .num { background: var(--dorado); color: var(--rojo-osc); }
+
+
+
+.author { background: var(--blanco); }
+
+
+
+.author-grid { display: grid; gap: 26px; align-items: center; }
+
+
+
+@media (min-width: 760px) {
+
+  .author-grid { grid-template-columns: 220px 1fr; }
+
+}
+
+
+
+.author img { border-radius: 22px; border: 3px solid var(--dorado); box-shadow: var(--sombra); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; max-width: 200px; margin: 0px auto; }
+
+
+
+.author h2 { text-align: left; }
+
+
+
+.author p { color: var(--gris); font-size: 16.5px; margin-top: 10px; }
+
+
+
+.author .sign { font-family: "Playfair Display", serif; font-style: italic; font-size: 20px; color: var(--rojo); margin-top: 14px; }
+
+
+
+.testi-grid { display: grid; gap: 16px; margin-top: 26px; }
+
+
+
+@media (min-width: 760px) {
+
+  .testi-grid { grid-template-columns: repeat(3, 1fr); }
+
+}
+
+
+
+.testi { background: var(--blanco); border-radius: var(--radio); padding: 20px; box-shadow: var(--sombra); }
+
+
+
+.testi .who { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+
+
+
+.testi .who img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--dorado); }
+
+
+
+.testi .who b { display: block; font-size: 15px; }
+
+
+
+.testi .who small { font-size: 12px; color: var(--verde); font-weight: 600; }
+
+
+
+.testi p { font-size: 15px; color: var(--gris); }
+
+
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; text-align: center; }
+
+
+
+.stats div { background: var(--rojo); color: rgb(255, 255, 255); border-radius: 16px; padding: 16px 8px; }
+
+
+
+.stats b { display: block; font-family: "Playfair Display", serif; font-size: 30px; color: var(--dorado-claro); }
+
+
+
+.stats span { font-size: 13px; }
+
+
+
+.chats { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 18px; margin-bottom: 10px; }
+
+
+
+.chats img { flex: 0 0 260px; width: 260px; border-radius: 16px; scroll-snap-align: center; box-shadow: var(--sombra); background: rgb(255, 255, 255); border: 1px solid rgb(234, 220, 196); }
+
+
+
+@media (min-width: 900px) {
+
+  .chats { justify-content: center; overflow: visible; }
+
+  .chats img { flex-basis: 300px; width: 300px; }
+
+}
+
+
+
+.stack { max-width: 600px; margin: 26px auto 0px; background: var(--blanco); border-radius: 22px; padding: 8px 22px 22px; box-shadow: var(--sombra); border: 2px solid var(--dorado); }
+
+
+
+.stack .row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0px; border-bottom: 1px dashed rgb(229, 215, 191); font-size: 15px; }
+
+
+
+.stack .row s { color: var(--gris); white-space: nowrap; }
+
+
+
+.stack .row.hl { font-weight: 700; color: var(--rojo); }
+
+
+
+.stack .total { display: flex; justify-content: space-between; padding: 14px 0px 4px; font-weight: 700; }
+
+
+
+.stack .total s { color: var(--gris); }
+
+
+
+.stack .today { display: flex; justify-content: space-between; align-items: center; padding: 6px 0px 18px; }
+
+
+
+.stack .today b { font-family: "Playfair Display", serif; font-size: 40px; color: var(--rojo); }
+
+
+
+.guar { background: var(--verde); color: rgb(255, 255, 255); }
+
+
+
+.guar-in { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; }
+
+
+
+.seal { width: 120px; height: 120px; border-radius: 50%; background: var(--dorado); color: var(--rojo-osc); display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 800; border: 4px dashed rgb(255, 255, 255); box-shadow: rgba(0, 0, 0, 0.25) 0px 8px 20px; }
+
+
+
+.seal b { font-family: "Playfair Display", serif; font-size: 44px; line-height: 1; }
+
+
+
+.guar h2 { color: rgb(255, 255, 255); }
+
+
+
+.guar p { max-width: 600px; opacity: 0.92; font-size: 16.5px; }
+
+
+
+.faq details { background: var(--blanco); border-radius: 14px; margin-bottom: 12px; box-shadow: rgba(94, 16, 19, 0.06) 0px 4px 14px; overflow: hidden; }
+
+
+
+.faq summary { cursor: pointer; padding: 18px 20px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; color: var(--rojo-osc); }
+
+
+
+.faq summary::-webkit-details-marker { display: none; }
+
+
+
+.faq summary::after { content: "+"; font-size: 22px; color: var(--dorado); transition: transform 0.2s; }
+
+
+
+.faq details[open] summary::after { transform: rotate(45deg); }
+
+
+
+.faq details p { padding: 0px 20px 18px; color: var(--gris); font-size: 15.5px; }
+
+
+
+.final { position: relative; background: radial-gradient(ellipse at center,var(--rojo) 0%,var(--rojo-osc) 100%); color: rgb(255, 255, 255); overflow: hidden; }
+
+
+
+.final h2 { color: rgb(255, 255, 255); }
+
+
+
+.final h2 em { color: var(--dorado-claro); background: none; }
+
+
+
+.final p { opacity: 0.9; }
+
+
+
+.final ul { list-style: none; max-width: 420px; margin: 22px auto; text-align: left; display: grid; gap: 8px; }
+
+
+
+.final li::before { content: "✦ "; color: var(--dorado); }
+
+
+
+.final .p2 { margin: 14px 0px 20px; }
+
+
+
+.final .p2 s { opacity: 0.7; margin-right: 8px; }
+
+
+
+.final .p2 b { font-family: "Playfair Display", serif; font-size: 46px; color: var(--dorado-claro); }
+
+
+
+.final .btn { background: linear-gradient(180deg,var(--dorado-claro),var(--dorado)); color: var(--rojo-osc); box-shadow: rgb(140, 108, 37) 0px 8px 0px, rgba(0, 0, 0, 0.3) 0px 14px 30px; border-color: rgb(255, 255, 255); }
+
+
+
+.final .micro { color: rgba(255, 255, 255, 0.8); }
+
+
+
+footer { background: var(--rojo-osc); color: rgba(255, 255, 255, 0.7); text-align: center; padding: 28px 16px 100px; font-size: 13px; }
+
+
+
+footer nav { display: flex; justify-content: center; gap: 16px; margin: 10px 0px; flex-wrap: wrap; }
+
+
+
+footer a { text-decoration: none; }
+
+
+
+.sticky { position: fixed; left: 0px; right: 0px; bottom: 0px; background: var(--blanco); box-shadow: rgba(0, 0, 0, 0.12) 0px -6px 20px; padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; z-index: 50; transform: translateY(110%); transition: transform 0.3s; border-top: 3px solid var(--dorado); }
+
+
+
+.sticky.show { transform: translateY(0px); }
+
+
+
+.sticky .pp s { font-size: 12px; color: var(--gris); display: block; }
+
+
+
+.sticky .pp b { font-size: 22px; color: var(--rojo); font-family: "Playfair Display", serif; }
+
+
+
+.sticky .btn { font-size: 15px; padding: 12px 18px; width: auto; box-shadow: 0 4px 0 var(--rojo-osc); }
+
+
+
+@media (min-width: 900px) {
+
+  .sticky { display: none; }
+
+}
+
+
+
+.cta-block { text-align: center; margin-top: 30px; }
+
+
+
+.cat-grid { max-width: 760px; margin-left: auto; margin-right: auto; gap: 12px; grid-template-columns: 1fr !important; }
+
+
+
+details.cat > summary { list-style: none; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+
+
+
+details.cat > summary::-webkit-details-marker { display: none; }
+
+
+
+details.cat > summary::after { content: ""; width: 10px; height: 10px; border-right: 2.5px solid rgb(255, 255, 255); border-bottom: 2.5px solid rgb(255, 255, 255); transform: rotate(45deg); margin: -4px 4px 0px 6px; transition: transform 0.25s; flex-shrink: 0; }
+
+
+
+details.cat[open] > summary::after { transform: rotate(-135deg); margin-top: 6px; }
+
+
+
+details.cat:not([open]) > summary { background: var(--rojo); }
+
+
+
+details.cat[open] ul { animation: 0.3s ease 0s 1 normal none running catIn; }
+
+
+
+@keyframes catIn { 
+
+  0% { opacity: 0; transform: translateY(-6px); }
+
+  100% { opacity: 1; transform: none; }
+
+}
+
+
+
+.cat-hint { font-size: 14px; color: var(--gris,#6E5D55); margin-top: 10px; }</style><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+
+
+@media (min-width: 760px) {
+
+  .testi-grid.cuatro { grid-template-columns: repeat(2, 1fr); }
+
+}
+
+
+
+.testi .who .ini { width: 48px; height: 48px; flex: 0 0 auto; border-radius: 50%; border: 2px solid var(--dorado); background: var(--rojo); color: rgb(255, 255, 255); font-weight: 800; font-size: 19px; display: flex; align-items: center; justify-content: center; }</style><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="https://<tienda>.impultienda.ar/_astro/global.CTLRVNJL.css"><!-- Las tiendas de vendedores son landing pages para tráfico pago (Meta/Google Ads),
+       no deben aparecer en búsqueda orgánica bajo la marca "impultienda". --><meta name="robots" content="noindex, nofollow"><meta name="description" content="Baixe o PDF com 80 projetos de Natal em macramé passo a passo: enfeites, coroas, decoração de mesa, presentes e para crianças. Nós básicos + bônus."><title>Natal em Macramé — 80 Projetos Passo a Passo em PDF</title><meta name="facebook-domain-verification" content="488xt1kd4uoainifd614s8wswisqv3"><link rel="preconnect" href="https://fonts.googleapis.com/"><link rel="preconnect" href="<URL>" crossorigin=""><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Poppins:wght@400;500;600;700;800;900&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Nunito:wght@400;500;600;700;800;900&amp;family=Bungee&amp;family=Chakra+Petch:wght@400;500;600;700&amp;display=swap"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Poppins:wght@400;500;600;700;800;900&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Nunito:wght@400;500;600;700;800;900&amp;family=Bungee&amp;family=Chakra+Petch:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="all"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Nunito:wght@400;500;600;700;800;900&family=Bungee&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript><script async="" src="<URL>"></script><script type="module">(function(){function v(){if(window.crypto&&typeof window.crypto.randomUUID=="function")try{return window.crypto.randomUUID()}catch{}return Date.now().toString(36)+"_"+Math.random().toString(36).slice(2,12)}function m(n){var e=document.cookie.match(new RegExp("(?:^|; )"+n+"=([^;]*)"));return e?decodeURIComponent(e[1]):null}function g(){var n=document.getElementById("store-id")||document.getElementById("meta-store-id");return n?n.value:""}function h(){var n=document.getElementById("supabase-url")||document.getElementById("meta-supabase-url"),e=document.getElementById("supabase-anon-key")||document.getElementById("meta-supabase-anon-key");return{url:n?n.value:"",key:e?e.value:""}}function f(n,e,t){e=e||{},t=t||{};var s=t.eventId||v();if(typeof window.fbq=="function")try{window.fbq("track",n,e,{eventID:s})}catch(o){console.warn("[meta] fbq error:",o)}var w=g(),a=h();if(!(!w||!a.url||!a.key)){var r={storeId:w,event_name:n,event_id:s,event_source_url:window.location.href};e.value!=null&&(r.value=e.value),e.currency&&(r.currency=e.currency),e.contents&&(r.contents=e.contents),e.content_type&&(r.content_type=e.content_type),e.num_items!=null&&(r.num_items=e.num_items),t.email&&(r.email=t.email),t.phone&&(r.phone=t.phone),t.firstName&&(r.firstName=t.firstName),t.lastName&&(r.lastName=t.lastName);var d=m("_fbp"),i=m("_fbc");if(i){var l=i.split(".");if(l.length>=4&&l.slice(3).join(".").length===100){var c=null;try{c=new URLSearchParams(window.location.search).get("fbclid")}catch{}i=c&&c.length!==100?"fb.1."+(l[2]||Date.now())+"."+c:null}}if(!i){var u=null;try{u=new URLSearchParams(window.location.search).get("fbclid")}catch{}u&&u.length!==100&&(i="fb.1."+Date.now()+"."+u)}d&&(r.fbp=d),i&&(r.fbc=i);var y=a.url.replace(/\/+$/,"")+"/functions/v1/meta-track-event";try{if(navigator.sendBeacon){var k=new Blob([JSON.stringify(r)],{type:"text/plain"}),p=y+"?apikey="+encodeURIComponent(a.key),I=navigator.sendBeacon(p,k);if(I)return}fetch(y,{method:"POST",keepalive:!0,headers:{"Content-Type":"application/json",apikey:a.key,Authorization:"Bearer "+a.key},body:JSON.stringify(r)}).catch(function(o){console.warn("[meta] CAPI error:",o)})}catch(o){console.warn("[meta] track error:",o)}}}window.metaTrack=f;function _(n){try{var e=parseFloat(sessionStorage.getItem("__ic_ts")||"0");if(Date.now()-e<15e3)return;sessionStorage.setItem("__ic_ts",String(Date.now()))}catch{if(window.__icRecent)return;window.__icRecent=!0}if(typeof window.metaTrack=="function")try{window.metaTrack("InitiateCheckout",n||{})}catch(t){console.warn("[meta] InitiateCheckout error:",t)}}window.metaTrackInitiateCheckout=_,!window.__metaPageViewFired&&!document.documentElement.hasAttribute("data-no-pageview")&&(window.__metaPageViewFired=!0,f("PageView",{}))})();</script><script>(function(){const pixelIds = ["<ID>"];
+
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        '<URL>');
+        // Disable Meta's automatic event collection BEFORE init. With autoConfig
+        // on, Meta's heuristic detection fires inferred events (incl. Purchase)
+        // that carry NO event_id, so they never dedupe against our CAPI and
+        // inflate the seller's conversion count. We fire every event explicitly
+        // (PageView/ViewContent/AddToCart/InitiateCheckout/Purchase) with a
+        // shared event_id, so automatic collection only adds un-dedupable noise.
+        // One init per pixel (a store may have several, comma-separated in the
+        // dashboard); every fbq('track') afterwards reaches all of them.
+        for (var i = 0; i < pixelIds.length; i++) {
+          fbq('set', 'autoConfig', false, pixelIds[i]);
+          fbq('init', pixelIds[i]);
+        }
+        // PageView is fired by /scripts/meta-events.js so the same event_id is shared
+        // with the Conversions API call (Meta dedupes Pixel + CAPI by event_id).
+      })();</script><noscript><img height="1" width="1" style="display:none; --storePrimary: #1e293b;--storeSecondary: #f8fafc;--storeAccent: #3b82f6;" src="<URL><ID>&ev=PageView&noscript=1" data-astro-cid-jfvjk4zr></noscript></head><body class="" data-template-style="custom_html" data-astro-cid-jfvjk4zr="" style="--storePrimary: #1e293b;--storeSecondary: #f8fafc;--storeAccent: #3b82f6;">
+<link rel="stylesheet" href="https://<tienda>.impultienda.ar/_astro/_slug_.K-5Jo9uw.css">
+   
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Natal em Macramé: faz as tuas próprias decorações de Natal</title>
+<meta name="description" content="Faz as tuas próprias decorações e presentes de Natal em macramé – mesmo sem experiência. E-book com 80 projetos de Natal passo a passo + 8 bónus de oferta.">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="<URL>" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+
+
+
+
+<!-- TOPBAR -->
+<div class="topbar">🎄 <b>Preço de Natal · 54% mais barato</b> · <a href="https://<tienda>.impultienda.ar/#oferta">Garante o teu acesso ➤</a></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="snow" id="snow"><span style="left: 54.1832%; font-size: 8.48129px; animation-duration: 10.7663s; animation-delay: -19.6727s;">✦</span><span style="left: 99.1216%; font-size: 15.8611px; animation-duration: 19.9313s; animation-delay: -0.741748s;">❄</span><span style="left: 30.887%; font-size: 14.6844px; animation-duration: 18.8173s; animation-delay: -3.95887s;">❄</span><span style="left: 45.6897%; font-size: 14.7332px; animation-duration: 10.7924s; animation-delay: -17.1585s;">✦</span><span style="left: 13.6541%; font-size: 13.0322px; animation-duration: 11.9614s; animation-delay: -17.2203s;">✦</span><span style="left: 46.0068%; font-size: 16.3448px; animation-duration: 13.038s; animation-delay: -10.908s;">✦</span><span style="left: 22.2736%; font-size: 19.3283px; animation-duration: 17.6052s; animation-delay: -14.6483s;">✦</span><span style="left: 46.926%; font-size: 17.8056px; animation-duration: 10.2673s; animation-delay: -0.418394s;">✦</span><span style="left: 27.2536%; font-size: 8.51104px; animation-duration: 12.3162s; animation-delay: -11.9992s;">✦</span><span style="left: 20.1058%; font-size: 19.9545px; animation-duration: 10.2593s; animation-delay: -7.20283s;">❄</span><span style="left: 38.7329%; font-size: 19.9746px; animation-duration: 8.51622s; animation-delay: -7.33851s;">❄</span><span style="left: 78.8834%; font-size: 8.40213px; animation-duration: 13.0836s; animation-delay: -6.64723s;">❄</span><span style="left: 0.598043%; font-size: 16.3626px; animation-duration: 10.6056s; animation-delay: -18.8945s;">❄</span><span style="left: 48.4652%; font-size: 14.7364px; animation-duration: 10.1045s; animation-delay: -9.17578s;">❄</span><span style="left: 3.28036%; font-size: 16.6146px; animation-duration: 13.1531s; animation-delay: -19.3719s;">✦</span><span style="left: 81.3868%; font-size: 13.4594px; animation-duration: 16.8363s; animation-delay: -9.67044s;">✦</span><span style="left: 91.8264%; font-size: 19.8692px; animation-duration: 18.2265s; animation-delay: -0.380932s;">❄</span><span style="left: 28.2973%; font-size: 11.4978px; animation-duration: 14.1672s; animation-delay: -18.1377s;">❄</span></div>
+  <div class="narrow hero-one">
+    <span class="pre">🎄 Edição de Natal · Coleção limitada</span>
+    <h1>Em 4 dias fazes as tuas próprias <em>decorações de Natal em macramé</em> e vende-las antes de dezembro – mesmo que nunca tenhas dado um nó</h1>
+    <p class="lead"><b>80 projetos de Natal</b> passo a passo: enfeites para a árvore, coroas, decoração de mesa e presentes. Decora a tua casa, oferece algo feito por ti e <b>ganha um dinheiro extra para o Natal</b>.</p>
+
+    <div class="mock">
+      <img src="<URL>" alt="Natal em Macramé · 80 projetos + 8 bónus de oferta">
+      <div class="badge-off">-54%</div>
+    </div>
+
+    <a href="https://<tienda>.impultienda.ar/#oferta" class="btn pulse js-cta">🎄 Quero o meu Natal em Macramé ➤</a>
+    <p class="micro">Acesso imediato · Para sempre teu · Garantia de 7 dias</p>
+  </div>
+</header>
+
+<!-- DOLOR -->
+<section class="pain">
+  <div class="narrow">
+    <div class="center"><span class="kicker">Isto soa-te familiar?</span></div>
+    <h2>Este ano queres um Natal <em>diferente</em>, mas…</h2>
+    <ul>
+      <li>Vês as decorações de macramé no Instagram e pensas: «Lindas… mas eu não sou capaz.»</li>
+      <li>A decoração das lojas fica mais cara todos os anos e, mesmo assim, acabas sempre por comprar o mesmo.</li>
+      <li>Queres oferecer algo com coração e não mais uma lembrança de centro comercial que toda a gente esquece logo.</li>
+      <li>Já tentaste com tutoriais do YouTube, mas cada um leva-te para um lado diferente.</li>
+      <li>Gostavas de ganhar um dinheiro extra em dezembro, mas não sabes com quê nem por onde começar.</li>
+    </ul>
+    <p class="after">Se te revês em dois ou mais pontos, continua a ler. 👇</p>
+  </div>
+</section>
+
+<!-- TRANSFORMACIÓN -->
+<section>
+  <div class="narrow center">
+    <span class="kicker">O que muda para ti</span>
+    <h2>De admirar as decorações dos outros no Instagram a ter <em>as tuas</em> na árvore</h2>
+    <p class="sub">Tudo organizado, explicado e num só sítio. Pegas no cordão, escolhes um projeto e terminas.</p>
+    <div class="chips">
+      <span class="chip">🎄 Decoras a casa ao teu gosto</span>
+      <span class="chip">🎁 Ofereces presentes feitos por ti</span>
+      <span class="chip">🪢 Acabou a confusão com os nós</span>
+      <span class="chip">✨ Terminas o que começas</span>
+      <span class="chip">💰 Ganhas coragem para vender em dezembro</span>
+    </div>
+  </div>
+</section>
+
+<!-- RESEÑAS CARRUSEL (sale de RESENAS en armar_landing_pt.py; sin capturas no se publica) -->
+<section class="reviews">
+  <div class="wrap center">
+    <span class="kicker">★★★★★ · Mensagens de clientes</span>
+    <h2>Vê o que elas já estão a fazer</h2>
+    <div class="track">
+      <img src="<URL>" alt="Exemplo">
+      <img src="<URL>" alt="Exemplo">
+      <img src="<URL>" alt="Exemplo">
+      <img src="<URL>" alt="Exemplo">
+      <img src="<URL>" alt="Exemplo">
+      <img src="<URL>" alt="Exemplo">
+    </div>
+    <p class="hint">← Desliza para ver mais →</p>
+  </div>
+</section>
+<!-- /RESEÑAS CARRUSEL -->
+
+<!-- PROYECTOS NAVIDEÑOS -->
+<section>
+  <div class="wrap center">
+    <span class="kicker">🎄 Coleção de Natal</span>
+    <div class="big-num">80</div>
+    <h2><em>Projetos de Natal</em> para fazeres tu mesma</h2>
+    <p class="sub">Para a árvore, para a porta, para a mesa, para oferecer e para as crianças. Cada um com lista de materiais, metros de cordão e um passo a passo com fotografias.</p>
+    <p class="cat-hint">👇 Toca numa categoria para veres todos os projetos</p>
+    <div class="cat-grid">
+      <details class="cat" open=""><summary class="cat-h"><span>🎄</span><b>Para a árvore</b><small>24 projetos</small></summary><ul>
+        <li><i>01</i>Mini-árvore de franjas<span class="lvl f">Fácil</span></li>
+        <li><i>02</i>Estrela na argola<span class="lvl f">Fácil</span></li>
+        <li><i>03</i>Floco de neve<span class="lvl f">Fácil</span></li>
+        <li><i>04</i>Bengala doce<span class="lvl f">Fácil</span></li>
+        <li><i>05</i>Anjinho<span class="lvl m">Médio</span></li>
+        <li><i>06</i>Bola de Natal vazada<span class="lvl m">Médio</span></li>
+        <li><i>07</i>Sino com guizo<span class="lvl f">Fácil</span></li>
+        <li><i>08</i>Gnomo de Natal<span class="lvl f">Fácil</span></li>
+        <li><i>09</i>Estrela para o topo da árvore<span class="lvl f">Fácil</span></li>
+        <li><i>10</i>Meia de Natal<span class="lvl m">Médio</span></li>
+        <li><i>11</i>Mini coroa de pendurar<span class="lvl f">Fácil</span></li>
+        <li><i>12</i>Rebuçado<span class="lvl f">Fácil</span></li>
+        <li><i>13</i>Bola às riscas<span class="lvl f">Fácil</span></li>
+        <li><i>14</i>Pinguim de borla<span class="lvl f">Fácil</span></li>
+        <li><i>15</i>Floco de neve com varetas<span class="lvl f">Fácil</span></li>
+        <li><i>16</i>Árvore de varetas<span class="lvl f">Fácil</span></li>
+        <li><i>17</i>Pequeno embrulho<span class="lvl f">Fácil</span></li>
+        <li><i>18</i>Gorro do Pai Natal<span class="lvl f">Fácil</span></li>
+        <li><i>19</i>Casinha nevada<span class="lvl m">Médio</span></li>
+        <li><i>20</i>Pingentes de gelo em espiral (conjunto de 3)<span class="lvl f">Fácil</span></li>
+        <li><i>21</i>Folhas de azevinho<span class="lvl f">Fácil</span></li>
+        <li><i>22</i>Mocho de Natal<span class="lvl m">Médio</span></li>
+        <li><i>23</i>Dom-fafe de pompom<span class="lvl f">Fácil</span></li>
+        <li><i>24</i>Boneco de gengibre<span class="lvl m">Médio</span></li>
+        </ul></details>
+      <details class="cat"><summary class="cat-h"><span>🚪</span><b>Portas e paredes</b><small>17 projetos</small></summary><ul>
+        <li><i>25</i>Coroa de franjas<span class="lvl f">Fácil</span></li>
+        <li><i>26</i>Árvore de parede<span class="lvl m">Médio</span></li>
+        <li><i>27</i>Grinalda de bandeirolas de Natal<span class="lvl m">Médio</span></li>
+        <li><i>28</i>Grinalda de borlas<span class="lvl f">Fácil</span></li>
+        <li><i>29</i>Pendente com guizos<span class="lvl f">Fácil</span></li>
+        <li><i>30</i>Tapeçaria de Natal para a parede<span class="lvl m">Médio</span></li>
+        <li><i>31</i>Coroa de folhas e bagas<span class="lvl m">Médio</span></li>
+        <li><i>32</i>Letreiro JOY<span class="lvl f">Fácil</span></li>
+        <li><i>33</i>Laço grande para a porta<span class="lvl m">Médio</span></li>
+        <li><i>34</i>Árvore de ramos com borlas<span class="lvl f">Fácil</span></li>
+        <li><i>35</i>Árvore-escada de nós<span class="lvl m">Médio</span></li>
+        <li><i>36</i>Árvore verde de losangos<span class="lvl m">Médio</span></li>
+        <li><i>37</i>Árvore em cascata de franjas<span class="lvl f">Fácil</span></li>
+        <li><i>38</i>Árvore vermelha às bolinhas<span class="lvl m">Médio</span></li>
+        <li><i>39</i>Coroa grande para a porta<span class="lvl f">Fácil</span></li>
+        <li><i>40</i>Floco de neve gigante<span class="lvl m">Médio</span></li>
+        <li><i>41</i>Rena boho de parede<span class="lvl f">Fácil</span></li>
+        </ul></details>
+      <details class="cat"><summary class="cat-h"><span>🍽️</span><b>A mesa de Natal</b><small>14 projetos</small></summary><ul>
+        <li><i>42</i>Argola de guardanapo<span class="lvl f">Fácil</span></li>
+        <li><i>43</i>Passadeira de mesa de Natal<span class="lvl m">Médio</span></li>
+        <li><i>44</i>Capa para vela em frasco<span class="lvl f">Fácil</span></li>
+        <li><i>45</i>Bases para canecas (conjunto de 4)<span class="lvl f">Fácil</span></li>
+        <li><i>46</i>Marcadores de copo<span class="lvl f">Fácil</span></li>
+        <li><i>47</i>Bolsa para talheres – árvore<span class="lvl m">Médio</span></li>
+        <li><i>48</i>Argola de guardanapo – Pai Natal<span class="lvl m">Médio</span></li>
+        <li><i>49</i>Base de mesa – estrela de folhas<span class="lvl m">Médio</span></li>
+        <li><i>50</i>Argola de guardanapo com folhas<span class="lvl f">Fácil</span></li>
+        <li><i>51</i>Argola em espiral com guizo<span class="lvl f">Fácil</span></li>
+        <li><i>52</i>Marcador de lugar com nome<span class="lvl f">Fácil</span></li>
+        <li><i>53</i>Bolsa vazada para talheres<span class="lvl m">Médio</span></li>
+        <li><i>54</i>Bolsa para talheres – gorro do Pai Natal<span class="lvl m">Médio</span></li>
+        <li><i>55</i>Tira para talheres com botão<span class="lvl f">Fácil</span></li>
+        </ul></details>
+      <details class="cat"><summary class="cat-h"><span>🏠</span><b>Decoração para casa</b><small>11 projetos</small></summary><ul>
+        <li><i>56</i>Penas de Natal<span class="lvl f">Fácil</span></li>
+        <li><i>57</i>Suporte suspenso para vaso<span class="lvl m">Médio</span></li>
+        <li><i>58</i>Árvore de mesa<span class="lvl m">Médio</span></li>
+        <li><i>59</i>Apanhador de sonhos de Natal<span class="lvl m">Médio</span></li>
+        <li><i>60</i>Coração de franjas<span class="lvl f">Fácil</span></li>
+        <li><i>61</i>Estrela-de-natal (a flor)<span class="lvl m">Médio</span></li>
+        <li><i>62</i>Capa para o pé da árvore<span class="lvl m">Médio</span></li>
+        <li><i>63</i>Gnomos de pernas compridas<span class="lvl m">Médio</span></li>
+        <li><i>64</i>Ramo de visco<span class="lvl f">Fácil</span></li>
+        <li><i>65</i>Árvore em argola com luzes<span class="lvl m">Médio</span></li>
+        <li><i>66</i>Trio de árvores de franjas<span class="lvl f">Fácil</span></li>
+        </ul></details>
+      <details class="cat"><summary class="cat-h"><span>🎁</span><b>Presentes</b><small>9 projetos</small></summary><ul>
+        <li><i>67</i>Porta-chaves de Natal<span class="lvl f">Fácil</span></li>
+        <li><i>68</i>Marcador de livros<span class="lvl f">Fácil</span></li>
+        <li><i>69</i>Pulseira ajustável<span class="lvl m">Médio</span></li>
+        <li><i>70</i>Pendente para o carro<span class="lvl f">Fácil</span></li>
+        <li><i>71</i>Enfeite com nome<span class="lvl f">Fácil</span></li>
+        <li><i>72</i>Painel para fotografias e postais<span class="lvl m">Médio</span></li>
+        <li><i>73</i>Saquinho vazado para presente<span class="lvl m">Médio</span></li>
+        <li><i>74</i>Laços para presentes<span class="lvl f">Fácil</span></li>
+        <li><i>75</i>Capa de Natal para caneca<span class="lvl m">Médio</span></li>
+        </ul></details>
+      <details class="cat"><summary class="cat-h"><span>🧒</span><b>Para crianças</b><small>5 projetos</small></summary><ul>
+        <li><i>76</i>Boneco de neve<span class="lvl f">Fácil</span></li>
+        <li><i>77</i>Calendário do Advento<span class="lvl m">Médio</span></li>
+        <li><i>78</i>Grinalda de pompons<span class="lvl f">Fácil</span></li>
+        <li><i>79</i>Rena de borla<span class="lvl f">Fácil</span></li>
+        <li><i>80</i>Pai Natal de borla<span class="lvl f">Fácil</span></li>
+        </ul></details>
+    </div>
+    <div class="cta-block"><a href="https://<tienda>.impultienda.ar/#oferta" class="btn js-cta">🎄 Quero fazê-los eu mesma ➤</a></div>
+  </div>
+</section>
+
+<!-- PASOS / ANTES DE NOCHEBUENA -->
+<section style="background:var(--crema-2)">
+  <div class="wrap">
+    <div class="center"><span class="kicker">Antes da Consoada</span></div>
+    <h2>O teu Natal fica <em>pronto</em> e feito por ti</h2>
+    <div class="steps">
+      <div class="step"><div class="n">🪢</div><h3>Os nós básicos</h3><p>Sem experiência nenhuma. Com desenhos e explicação passo a passo, praticas até te saírem naturalmente.</p></div>
+      <div class="step"><div class="n">⭐</div><h3>A tua primeira decoração, pronta</h3><p>Uma estrela, guiada do início ao fim, numa tarde. A primeira na tua árvore.</p></div>
+      <div class="step"><div class="n">🏠</div><h3>Uma casa decorada</h3><p>Grinaldas, uma coroa e decoração para a mesa. Decorações que mais ninguém tem.</p></div>
+      <div class="step"><div class="n">🎁</div><h3>Presentes que emocionam</h3><p>Para a família, para as amigas ou para vender por encomenda em dezembro.</p></div>
+    </div>
+    <div class="cta-block"><a href="https://<tienda>.impultienda.ar/#oferta" class="btn js-cta">🎄 Quero começar hoje ➤</a></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer" id="oferta">
+  <div class="wrap">
+    <div class="center"><span class="kicker">Oferta especial de Natal</span></div>
+    <h2>Tudo o que recebes hoje</h2>
+    <div class="offer-card">
+      <div class="head">🎄 54% MAIS BARATO · PREÇO DE NATAL</div>
+      <div class="body">
+        <div class="img" style="aspect-ratio:4/5;background:none;max-width:260px;margin:0 auto 18px"><img src="<URL>" alt="Natal em Macramé · 80 projetos + 8 bónus de oferta"></div>
+        <h3>Natal em Macramé passo a passo + 8 bónus de oferta</h3>
+        <p class="fmt">📖 E-book em PDF · Recebes logo por e-mail</p>
+        <div class="price-old">Antes 42,90 €</div>
+        <div class="price">19,90 €</div>
+        <div class="timer">
+          <small>🕐 O preço de Natal termina em:</small>
+          <div class="clock" id="clock">14:59</div>
+        </div>
+        <a href="https://<tienda>.impultienda.ar/checkout" class="btn pulse js-checkout">🔒 Aceder agora</a>
+        <p class="micro">⚡ Acesso imediato depois do pagamento</p>
+        <div class="trust"><span>🛡️ Pagamento seguro</span><span>⬇️ Acesso imediato</span><span>♾️ Para sempre</span></div>
+        <p class="deadline">🎄 Preço de Natal válido até 24/12</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONOS -->
+<section>
+  <div class="wrap">
+    <div class="center"><span class="kicker">Presentes de Natal</span></div>
+    <h2>E se entrares hoje, recebes <em>8 bónus grátis</em> 🎁</h2>
+    <p class="sub">Juntamo-los à tua compra sem custo extra. Para sempre teus.</p>
+    <div class="bonos-grid">
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Calculadora de cordão de Natal" loading="lazy">
+        <div class="txt"><h3>Bónus 1 · Calculadora de cordão de Natal</h3><p>Escolhes uma decoração e sabes logo quantas peças e quantos metros de cordão tens de comprar. Acabou ficares sem cordão a meio de dezembro ou pagares a mais.</p><div class="was"><s>Antes 9,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Suportes para vasos como presente de Natal" loading="lazy">
+        <div class="txt"><h3>Bónus 2 · Suportes para vasos como presente de Natal</h3><p>Suportes suspensos para vasos e pendentes com detalhes natalícios: o presente que mais se vende no Natal, explicado de A a Z.</p><div class="was"><s>Antes 11,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Vende as tuas decorações no Natal" loading="lazy">
+        <div class="txt"><h3>Bónus 3 · Vende as tuas decorações no Natal</h3><p>Como calcular o preço das tuas decorações, o que vender primeiro, como montar um catálogo de Natal e onde mostrá-lo: mercados de Natal, Instagram e encomendas de amigas e conhecidas.</p><div class="was"><s>Antes 15,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Acabamentos festivos" loading="lazy">
+        <div class="txt"><h3>Bónus 4 · Acabamentos festivos</h3><p>Franjas certinhas, contas de madeira, fios dourados e detalhes brilhantes: o que faz as tuas decorações parecerem de loja.</p><div class="was"><s>Antes 11,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Presentes rápidos de última hora" loading="lazy">
+        <div class="txt"><h3>Bónus 5 · Presentes rápidos de última hora</h3><p>10 peças que fazes em menos de uma hora cada: para quando já falta pouco para a Consoada e ainda te falta um presente (ou chegam encomendas de última hora).</p><div class="was"><s>Antes 10,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Planeador de Natal e Ano Novo" loading="lazy">
+        <div class="txt"><h3>Bónus 6 · Planeador de Natal e Ano Novo</h3><p>O que fazer em cada semana até à Consoada para teres a casa e os presentes prontos a tempo, e ainda projetos para começar o ano novo.</p><div class="was"><s>Antes 9,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Onde comprar materiais em Portugal" loading="lazy">
+        <div class="txt"><h3>Bónus 7 · Onde comprar materiais em Portugal</h3><p>Onde encontrar cordão, argolas de madeira, contas douradas e luzes LED a bom preço: lojas físicas e lojas online em todo o país.</p><div class="was"><s>Antes 10,90 €</s><b>GRÁTIS</b></div></div></div>
+
+      <div class="bono"><span class="tag">Hoje grátis</span>
+        <img src="<URL>" alt="Etiquetas e embrulhos de Natal" loading="lazy">
+        <div class="txt"><h3>Bónus 8 · Etiquetas e embrulhos de Natal</h3><p>Etiquetas de Natal prontas a imprimir: para os teus presentes ou para venderes as tuas decorações numa embalagem elegante e com a tua marca.</p><div class="was"><s>Antes 7,90 €</s><b>GRÁTIS</b></div></div></div>
+    </div>
+    <div class="cta-block"><a href="https://<tienda>.impultienda.ar/#oferta" class="btn js-cta">🎁 Quero os 8 bónus de oferta ➤</a></div>
+  </div>
+</section>
+
+<!-- QUÉ HAY ADENTRO -->
+<section style="background:var(--crema-2)">
+  <div class="narrow">
+    <div class="center"><span class="kicker">Passo a passo</span></div>
+    <h2>O que tem <em>lá dentro</em>?</h2>
+    <p class="sub">Tudo pela ordem certa, do início ao fim. Mesmo que nunca tenhas pegado num cordão.</p>
+    <div class="mods">
+      <div class="mod"><div class="num">1</div><div><h3>Antes de começares</h3><p>Que cordão e que materiais comprar sem pagar a mais, e os nós básicos explicados com desenhos, pela ordem certa.</p></div></div>
+      <div class="mod"><div class="num">2</div><div><h3>A tua primeira decoração de A a Z</h3><p>Uma estrela de Natal, guiada passo a passo, para começares com algo terminado.</p></div></div>
+      <div class="mod star"><div class="num">80</div><div><h3>80 projetos de Natal</h3><p>Em 6 categorias (árvore, portas e paredes, mesa, decoração, presentes e crianças), cada um com materiais, metros de cordão e um passo a passo com fotografias.</p></div></div>
+      <div class="mod"><div class="num">✦</div><div><h3>Os detalhes que fazem a diferença</h3><p>Como pendurar cada decoração, combinar cores e dar um bom acabamento, para que pareça comprada numa loja de decoração.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS (las 4 clientas de Polonia de la landing polaca, traducidas; dicen «Polónia» porque son de allá, no se inventan portuguesas) -->
+<section>
+  <div class="wrap">
+    <div class="center"><span class="kicker">★★★★★ · Opiniões</span></div>
+    <h2>O que dizem as que <em>já começaram</em></h2>
+    <div class="testi-grid cuatro">
+      <div class="testi"><div class="who"><span class="ini">K</span><div><b>Katarzyna M.</b><small>Polónia</small></div></div><div class="stars">★★★★★</div><p>«Um e-book fantástico! As instruções são incrivelmente claras e fáceis de perceber, mesmo para quem está a começar no macramé. Em poucos minutos tinha o PDF descarregado e agora já estou a fazer a minha primeira decoração para a árvore. Recomendo muito!»</p></div>
+      <div class="testi"><div class="who"><span class="ini">A</span><div><b>Agnieszka W.</b><small>Polónia</small></div></div><div class="stars">★★★★★</div><p>«Um guia passo a passo muito bem organizado. As fotografias e as descrições do PDF ajudaram-me imenso a perceber os nós. Sentei-me à noite com um café e fiz logo uma estrela lindíssima. Um projeto ótimo para as noites de inverno!»</p></div>
+      <div class="testi"><div class="who"><span class="ini">K</span><div><b>Karolina P.</b><small>Polónia</small></div></div><div class="stars">★★★★★</div><p>«Comprei o guia em PDF e estou encantada! Está tudo explicado de forma simples, sem complicações desnecessárias. O ficheiro chegou ao meu e-mail um segundo depois da compra. Obrigada por um material tão inspirador!»</p></div>
+      <div class="testi"><div class="who"><span class="ini">M</span><div><b>Magdalena S.</b><small>Polónia</small></div></div><div class="stars">★★★★★</div><p>«Adoro estes guias de Natal! Com eles fiz decorações únicas para a casa toda. Os esquemas são muito fáceis de seguir e o resultado fica igualzinho às fotografias. 5 estrelas pela qualidade!»</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STACK DE VALOR -->
+<section style="background:var(--crema-2)">
+  <div class="wrap">
+    <div class="center"><span class="kicker">Quanto custaria em separado</span></div>
+    <h2>Hoje <em>tudo junto</em></h2>
+    <div class="stack">
+      <div class="row hl"><span>🎄 Coleção Natal em Macramé · 80 projetos</span><s>29,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 1 · Calculadora de cordão de Natal</span><s>9,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 2 · Suportes para vasos como presente de Natal</span><s>11,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 3 · Vende as tuas decorações no Natal</span><s>15,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 4 · Acabamentos festivos</span><s>11,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 5 · Presentes rápidos de última hora</span><s>10,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 6 · Planeador de Natal e Ano Novo</span><s>9,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 7 · Onde comprar materiais em Portugal</span><s>10,90 €</s></div>
+      <div class="row"><span>🎁 Bónus 8 · Etiquetas e embrulhos de Natal</span><s>7,90 €</s></div>
+      <div class="total"><span>Comprado em separado</span><s>119,10 €</s></div>
+      <div class="today"><span><b style="font-size:16px;font-family:Inter">O teu preço hoje</b></span><b>19,90 €</b></div>
+      <a href="https://<tienda>.impultienda.ar/checkout" class="btn js-checkout" style="max-width:none">🎄 Quero por 19,90 € ➤</a>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTÍA -->
+<section class="guar">
+  <div class="narrow guar-in">
+    <div class="seal"><b>7</b><span>DIAS</span></div>
+    <h2>Experimenta sem riscos</h2>
+    <p>Descarrega a coleção, faz a tua primeira decoração, vê os 80 projetos e os bónus. Se em <b>7 dias</b> sentires que não é para ti, escreve-nos e devolvemos-te <b>100 % do teu dinheiro</b>. Sem formulários nem perguntas incómodas.</p>
+    <p><b>Não arriscas nada.</b> O único risco é passares mais um Natal com a mesma decoração de sempre.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="narrow">
+    <div class="center"><span class="kicker">Antes de decidires</span></div>
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Ainda vou a tempo antes do Natal?</summary><p>Sim, à vontade. O acesso é imediato: logo depois da confirmação do pagamento recebes um e-mail. Os projetos fáceis terminas numa tarde.</p></details>
+    <details><summary>Preciso de experiência?</summary><p>Nenhuma. Começas pelos nós mais simples e os projetos estão ordenados do mais fácil ao mais trabalhoso. Se nunca pegaste num cordão, é mesmo para ti.</p></details>
+    <details><summary>Quanto vou gastar em materiais?</summary><p>Pouco. Com um rolo de cordão e umas argolas de madeira já fazes muitas decorações. A calculadora de cordão diz-te exatamente quanto comprar, e o bónus dos materiais diz-te onde.</p></details>
+    <details><summary>Como o recebo depois de pagar?</summary><p>Logo a seguir à confirmação do pagamento recebes o acesso por e-mail. Abres no telemóvel, no tablet ou no computador, sem esperar por nenhuma encomenda.</p></details>
+    <details><summary>Posso vender o que fizer?</summary><p>Sim. Podes vender as tuas decorações feitas à mão sem problema, e dezembro é a melhor altura para isso. Só uma coisa: os guias são só para ti – por favor, não os partilhes nem os revendas.</p></details>
+    <details><summary>Também me serve depois do Natal?</summary><p>Sim. Os nós e as técnicas que aprendes servem para qualquer projeto de macramé, e as decorações guardas e voltas a usar no próximo ano. O acesso é teu para sempre.</p></details>
+    <details><summary>E se não me servir?</summary><p>Tens 7 dias de garantia total. Se não encontrares nada para ti, devolvemos-te 100 % do teu dinheiro, sem discussões.</p></details>
+    <details><summary>Como sei que é seguro?</summary><p>A entrega é automática e imediata: logo após a confirmação do pagamento recebes o acesso por e-mail. O pagamento é totalmente seguro e, além disso, tens a garantia de 7 dias.</p></details>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="snow" id="snow2"><span style="left: 18.6864%; font-size: 19.892px; animation-duration: 17.726s; animation-delay: -2.12069s;">❄</span><span style="left: 30.6114%; font-size: 12.3427px; animation-duration: 13.5086s; animation-delay: -11.5379s;">✦</span><span style="left: 95.6616%; font-size: 12.0804px; animation-duration: 14.671s; animation-delay: -2.76949s;">❄</span><span style="left: 97.3597%; font-size: 9.78119px; animation-duration: 15.632s; animation-delay: -8.16095s;">❄</span><span style="left: 33.6904%; font-size: 11.9079px; animation-duration: 11.5281s; animation-delay: -7.94258s;">❄</span><span style="left: 51.9235%; font-size: 18.3006px; animation-duration: 14.4727s; animation-delay: -6.92017s;">✦</span><span style="left: 11.3376%; font-size: 17.3227px; animation-duration: 18.6233s; animation-delay: -5.31828s;">❄</span><span style="left: 72.9205%; font-size: 9.85746px; animation-duration: 8.68164s; animation-delay: -13.3696s;">✦</span><span style="left: 13.2428%; font-size: 11.6216px; animation-duration: 17.9456s; animation-delay: -16.2687s;">❄</span><span style="left: 14.0206%; font-size: 11.2645px; animation-duration: 12.5381s; animation-delay: -4.37359s;">✦</span><span style="left: 60.569%; font-size: 17.7972px; animation-duration: 17.9901s; animation-delay: -6.80957s;">❄</span><span style="left: 3.86455%; font-size: 12.0165px; animation-duration: 18.2843s; animation-delay: -7.66787s;">✦</span><span style="left: 41.7753%; font-size: 13.1296px; animation-duration: 11.3758s; animation-delay: -5.81701s;">❄</span><span style="left: 67.9851%; font-size: 19.5851px; animation-duration: 17.1239s; animation-delay: -3.99718s;">✦</span></div>
+  <div class="narrow center" style="position:relative">
+    <span class="kicker" style="color:var(--dorado-claro)">Última oportunidade</span>
+    <h2>O teu Natal feito à mão está <em>a poucos nós de distância</em></h2>
+    <p>Imagina a tua família a perguntar-te na Consoada: «Foste tu que fizeste isto?» Começa hoje e surpreende-os. 🎄</p>
+    <ul>
+      <li><b>Coleção de Natal</b> · 80 projetos de Natal</li>
+      <li><b>8 bónus</b> de oferta</li>
+      <li>Acesso imediato e para sempre</li>
+      <li>Garantia total de 7 dias</li>
+    </ul>
+    <div class="p2"><s>42,90 €</s><b>19,90 €</b></div>
+    <a href="https://<tienda>.impultienda.ar/checkout" class="btn pulse js-checkout">🎄 Quero o meu Natal em Macramé ➤</a>
+    <p class="micro">Pagamento seguro · Acesso imediato · Garantia de 7 dias</p>
+  </div>
+</section>
+
+<footer>
+  🎄 Natal em Macramé · Passo a passo + 8 bónus
+  © 2026. Todos os direitos reservados. Produto digital: acesso para sempre em PDF.
+  <!-- Sin el pie de la LLC: ese iba SOLO para Alemania (Franco 26/10) -->
+</footer>
+
+<!-- STICKY MOBILE -->
+<div class="sticky" id="sticky">
+  <div class="pp"><s>42,90 €</s><b>19,90 €</b></div>
+  <a href="https://<tienda>.impultienda.ar/checkout" class="btn js-checkout">Aceder agora 🎄</a>
+</div>
+
+<script>
+const CHECKOUT_URL = "https://<tienda>.impultienda.ar/checkout";
+document.querySelectorAll('.js-checkout').forEach(a => a.href = CHECKOUT_URL);
+
+// Reloj de 15 minutos
+(function(){
+  let t = 15*60;
+  const el = document.getElementById('clock');
+  setInterval(()=>{
+    t = t>0 ? t-1 : 15*60;
+    el.textContent = String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+  },1000);
+})();
+
+// Copos de nieve
+function snow(id,n){
+  const box = document.getElementById(id); if(!box) return;
+  for(let i=0;i<n;i++){
+    const s = document.createElement('span');
+    s.textContent = Math.random()>.5 ? '❄' : '✦';
+    s.style.left = Math.random()*100+'%';
+    s.style.fontSize = (8+Math.random()*12)+'px';
+    s.style.animationDuration = (8+Math.random()*12)+'s';
+    s.style.animationDelay = (-Math.random()*20)+'s';
+    box.appendChild(s);
+  }
+}
+snow('snow',18); snow('snow2',14);
+
+// Barra fija en el celular
+const sticky = document.getElementById('sticky');
+window.addEventListener('scroll',()=>{ sticky.classList.toggle('show', window.scrollY > 700); },{passive:true});
+
+// Acordeón: al abrir una categoría se cierran las demás
+document.querySelectorAll('details.cat').forEach(d=>d.addEventListener('toggle',()=>{
+  if(d.open){document.querySelectorAll('details.cat').forEach(o=>{if(o!==d)o.open=false});}
+}));
+</script>
+<script type="module" src="<URL>" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;0e290c1e99c046bd936e4a650ae457f6&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div id="impu-legal-bar" style="all:initial;display:block;box-sizing:border-box;width:100%;padding:14px 16px 18px;background:#0f172a;color:#cbd5e1;font:12px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;text-align:center;"><div style="max-width:960px;margin:0 auto;"><span style="color:#f8fafc;font-weight:700;">ELEVATE NEXT GROUP LLC</span> <span style="color:#64748b;">·</span> 1057 NW 136th Ave, Miami, FL 33182, US <span style="color:#64748b;">·</span> Support: <a href="mailto:<EMAIL>" style="color:#e2e8f0;text-decoration:underline;"><EMAIL></a></div><div style="max-width:960px;margin:4px auto 0;"><a href="<URL>" target="_blank" rel="noopener" style="color:#94a3b8;text-decoration:underline;margin:0 8px;">Terms and Conditions</a><a href="<URL>" target="_blank" rel="noopener" style="color:#94a3b8;text-decoration:underline;margin:0 8px;">Privacy Policy</a><a href="<URL>" target="_blank" rel="noopener" style="color:#94a3b8;text-decoration:underline;margin:0 8px;">Refund policy</a></div></div>                 <script>// Visit tracking — records page views to Supabase visits table
+// Skips: localhost, 127.0.0.1, preview mode (store_id param), edit mode, bots
+;(function () {
+  try {
+    var hostname = window.location.hostname
+    var isLocal =
+      hostname === 'localhost' ||
+      hostname === '127.0.0.1' ||
+      hostname === '<IP>' ||
+      hostname.startsWith('192.168.') ||
+      hostname.startsWith('10.')
+
+    var params = new URLSearchParams(window.location.search)
+
+    // Dev escape hatch: `?forceTrack=1` enables tracking on a LOCAL host so the
+    // heartbeat can be tested end-to-end with `?store_id=<id>&forceTrack=1`.
+    // Gated to local hosts only — a no-op on any real domain, so it can't be
+    // abused to inflate a live store's stats.
+    var devForce = isLocal && params.get('forceTrack') === '1'
+
+    // Skip localhost and local IPs (unless the dev escape hatch is on)
+    if (isLocal && !devForce) return
+
+    // Skip dashboard preview (has store_id param) — but the dev escape hatch
+    // needs store_id to load a real store locally, so let it through.
+    if (params.get('store_id') && !devForce) return
+
+    // Skip edit mode
+    if (params.get('edit') === 'true') return
+
+    var storeId = (document.getElementById('store-id') || {}).value
+    if (!storeId) return
+
+    var supabaseUrl = (document.getElementById('supabase-url') || {}).value
+    var supabaseKey = (document.getElementById('supabase-anon-key') || {}).value
+    if (!supabaseUrl || !supabaseKey) return
+
+    // Determine page type from pathname
+    var path = window.location.pathname
+    var page = 'landing'
+    if (path.startsWith('/checkout')) page = 'checkout'
+    else if (path.startsWith('/descargar')) page = 'download'
+    else if (path.startsWith('/post-purchase')) page = 'upsell'
+
+    // Página adicional (store_pages, migración 160): solo [slug].astro emite
+    // este hidden input. En la landing no existe → pageSlug null y todo lo de
+    // abajo queda byte a byte igual. `page` sigue siendo 'landing' (pasa el
+    // CHECK de visits); page_slug distingue QUÉ landing fue.
+    var pageSlug = ((document.getElementById('page-slug') || {}).value) || null
+
+    // Acceso a storage a prueba de fallos. En modo privado y en algunos
+    // navegadores in-app, LEER o ESCRIBIR lanza — y antes eso mataba el script
+    // entero acá mismo (línea del session id), incluida la decoración de links
+    // más abajo. `storageOk` queda en false para no cambiar las métricas: el
+    // heartbeat y la fila de `visits` se saltean igual que hoy, pero la
+    // atribución sigue viajando por la URL.
+    var storageOk = true
+    function ssGet(k) { try { return sessionStorage.getItem(k) } catch (e) { storageOk = false; return null } }
+    function ssSet(k, v) { try { sessionStorage.setItem(k, v) } catch (e) { storageOk = false } }
+    function lsGet(k) { try { return localStorage.getItem(k) } catch (e) { return null } }
+    function lsSet(k, v) { try { localStorage.setItem(k, v) } catch (e) { /* sin memoria persistente */ } }
+
+    // Generate or retrieve session ID (shared by visit tracking + heartbeat).
+    var sessionId = ssGet('impultienda_session_id')
+    if (!sessionId) {
+      sessionId = typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
+        ? crypto.randomUUID()
+        : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+            var r = Math.random() * 16 | 0
+            var v = c === 'x' ? r : (r & 0x3 | 0x8)
+            return v.toString(16)
+          })
+      ssSet('impultienda_session_id', sessionId)
+    }
+
+    // ------------------------------------------------------------------
+    // Live sessions heartbeat ("sesiones activas" / X viewing now)
+    // ------------------------------------------------------------------
+    // Independent from the once-per-session visit POST below: it must keep
+    // pinging on every page load + on an interval so the dashboard can count
+    // who is browsing RIGHT NOW. UPSERTs one row per session (PK session_id)
+    // refreshing `last_seen`; the dashboard treats <7min-old rows as active
+    // (ACTIVE_WINDOW_SECS en src/services/analytics.ts, KEEP IN SYNC con
+    // HEARTBEAT_MS: ventana ≈ 2 pings + margen).
+    // HEARTBEAT_MS: 30 s hasta el 23-oct-2026; a 3 min desde entonces porque
+    // live_session_ping era el 12 % de todos los requests que procesaba
+    // Supabase (35k por 10 min = 59/s). El costo es que un visitante que
+    // cierra la pestaña sigue contando como activo hasta 7 min.
+    var HEARTBEAT_MS = 180000
+    var liveCountry = (document.getElementById('live-country') || {}).value || null
+
+    function sendHeartbeat() {
+      // Don't ping while the tab is hidden — a backgrounded tab isn't an
+      // active viewer. After >7min hidden the session naturally drops off the
+      // live count; coming back fires a ping right away (visibilitychange).
+      if (document.hidden) return
+      // Routed through the live_session_ping RPC (SECURITY DEFINER): a direct
+      // PostgREST upsert is rejected by RLS for anon (ON CONFLICT DO UPDATE
+      // needs SELECT visibility on the row, which the owner-only SELECT policy
+      // denies). The RPC validates the store is active server-side.
+      fetch(supabaseUrl + '/rest/v1/rpc/live_session_ping', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          apikey: supabaseKey,
+          Authorization: 'Bearer ' + supabaseKey,
+        },
+        body: JSON.stringify({
+          p_session_id: sessionId,
+          p_store_id: storeId,
+          p_page: page,
+          p_country: liveCountry,
+        }),
+      }).catch(function () {
+        // Silently fail — presence must never break the store
+      })
+    }
+
+    // Sin storage no hay id de sesión estable y el heartbeat crearía una fila
+    // nueva por pageview: se saltea, igual que hoy (hoy el script moría antes
+    // de llegar acá). La atribución de más abajo sí sigue corriendo.
+    if (storageOk) {
+      sendHeartbeat()
+      setInterval(sendHeartbeat, HEARTBEAT_MS)
+      // Refresh immediately when the visitor returns to the tab.
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) sendHeartbeat()
+      })
+    }
+
+    // Páginas que solo quieren presencia en vivo (post-compra emite #live-only):
+    // cortan acá para NO insertar una fila en `visits` ni tocar la atribución
+    // UTM — visit_counts_by_day cuenta todas las páginas y las inflaría.
+    if (document.getElementById('live-only')) return
+
+    // Meta sometimes appends its own click-tracking token (fbclid, format
+    // "...morestuff..._aem_xxxx") straight onto a UTM value with no proper
+    // "&" separator, when a per-ad "Parámetros de URL" field doesn't end in
+    // one — the raw value we then read is e.g. "Ads 4::PAcGRv..._aem_...::".
+    // Cut anything from the first "::" on and cap the length so a malformed
+    // ad-level URL can't leak a huge token into the dashboard.
+    function sanitizeUtm(v) {
+      if (!v) return null
+      var clean = v.split('::')[0].trim()
+      if (clean.length > 100) clean = clean.slice(0, 100)
+      return clean || null
+    }
+
+    // Gather UTM params
+    var utmSource = sanitizeUtm(params.get('utm_source'))
+    var utmMedium = sanitizeUtm(params.get('utm_medium'))
+    var utmCampaign = sanitizeUtm(params.get('utm_campaign'))
+    var utmContent = sanitizeUtm(params.get('utm_content'))
+    var utmTerm = sanitizeUtm(params.get('utm_term'))
+    var utmAdset = sanitizeUtm(params.get('utm_adset'))
+    // Meta ad id (utm_id={{ad.id}} in the ad-level URL params). Used to match
+    // ad SPEND ↔ our SALES for the ROAS dashboard. Falls back to ad NAME match
+    // (utm_content) when absent.
+    var utmId = sanitizeUtm(params.get('utm_id'))
+
+    // Click ids de las plataformas de ads. `create-order` no los usa (el _fbc
+    // lo arma el pixel desde su propia cookie), pero viajan igual al checkout:
+    // si el comprador pierde el sessionStorage, el fbclid en la URL es lo que
+    // le vuelve a armar la cookie del otro lado. Misma lista que strippea el
+    // Worker de edge-cache (workers/landing-cache).
+    var CLICK_KEYS = ['fbclid', 'gclid', 'ttclid', 'msclkid', 'twclid', 'xcod', 'sck']
+    var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_adset', 'utm_id']
+
+    // Un click id es un TOKEN OPACO, no un valor de UTM: va tal cual, sin el
+    // corte por "::" ni el tope de 100 chars de sanitizeUtm. Los fbclid nuevos
+    // de Meta miden ~200 caracteres y truncarlos rompe la atribución: el pixel
+    // del checkout rearma la cookie _fbc con el valor cortado y el Administrador
+    // de eventos tira "El servidor está enviando un valor de fbclid modificado
+    // en el parámetro fbc". Pasó en serio el 23-ago-2026 por reusar sanitizeUtm
+    // acá — 33% de las órdenes salieron con el fbclid cortado a 100.
+    function sanitizeClickId(v) {
+      if (!v) return null
+      var clean = String(v).trim()
+      if (clean.length > 512) clean = clean.slice(0, 512)
+      return clean || null
+    }
+
+    function readStoredUtm() {
+      try {
+        return JSON.parse(ssGet('impultienda_utm') || '{}') || {}
+      } catch (e) {
+        return {}
+      }
+    }
+
+    var clickIds = {}
+    var hasClickId = false
+    for (var ck = 0; ck < CLICK_KEYS.length; ck++) {
+      var cv = sanitizeClickId(params.get(CLICK_KEYS[ck]))
+      if (cv) { clickIds[CLICK_KEYS[ck]] = cv; hasClickId = true }
+    }
+
+    // RESCATE POR REFERRER — el comprador llega al checkout con la URL pelada y
+    // un sessionStorage NUEVO: los navegadores in-app de Facebook/Instagram
+    // abren el link en otro contexto y se lleva puesta la atribución (medido:
+    // le pasa al 10-40% de los compradores según la tienda). El referrer sí
+    // conserva la URL de la landing CON las UTMs, así que se recuperan de ahí.
+    // Última prioridad: solo corre si no hay UTMs ni en la URL ni guardadas, o
+    // sea que nunca pisa un touch real.
+    if (!utmSource && !utmMedium && !utmCampaign && !utmContent && !utmTerm && !utmAdset && !utmId && document.referrer) {
+      var prevUtm = readStoredUtm()
+      var prevHasUtm = false
+      for (var pk = 0; pk < UTM_KEYS.length; pk++) if (prevUtm[UTM_KEYS[pk]]) prevHasUtm = true
+      if (!prevHasUtm) {
+        try {
+          var refParams = new URL(document.referrer).searchParams
+          utmSource = sanitizeUtm(refParams.get('utm_source'))
+          utmMedium = sanitizeUtm(refParams.get('utm_medium'))
+          utmCampaign = sanitizeUtm(refParams.get('utm_campaign'))
+          utmContent = sanitizeUtm(refParams.get('utm_content'))
+          utmTerm = sanitizeUtm(refParams.get('utm_term'))
+          utmAdset = sanitizeUtm(refParams.get('utm_adset'))
+          utmId = sanitizeUtm(refParams.get('utm_id'))
+          for (var rk = 0; rk < CLICK_KEYS.length; rk++) {
+            if (clickIds[CLICK_KEYS[rk]]) continue
+            var rv = sanitizeClickId(refParams.get(CLICK_KEYS[rk]))
+            if (rv) { clickIds[CLICK_KEYS[rk]] = rv; hasClickId = true }
+          }
+        } catch (e) {
+          // Referrer inválido, o recortado al origen por la referrer-policy
+          // cuando viene de otro dominio: no hay nada que rescatar.
+        }
+      }
+    }
+
+    // ------------------------------------------------------------------
+    // MEMORIA ENTRE SESIONES (localStorage, 7 días)
+    // ------------------------------------------------------------------
+    // El sessionStorage se pierde cuando el navegador in-app abre otra webview
+    // o cuando el comprador se va y vuelve más tarde. En esos casos ni la URL
+    // ni el referrer traen las UTMs y la venta queda sin campaña. El script de
+    // Utmify tapaba justo eso guardándolas en localStorage; al gatearlo (F3),
+    // las tiendas sin ese script pasaron de 2,6% a 5,9% de ventas sin atribuir,
+    // mientras que las que lo conservan siguen en ~1%. Medido 23-ago-2026:
+    // DENTRO de la sesión nuestra cobertura ya es 99,9% (la de Utmify era
+    // 97,1%), así que todo el faltante es este caso.
+    //
+    // 7 días = lo que usaba Utmify (leído de su `utm_source_exp` en una tienda
+    // legacy) y la misma ventana de clic con la que atribuye Meta.
+    //
+    // Solo se guardan los utm_*: NUNCA los click ids. Un fbclid viejo
+    // reinyectado en la URL haría que el pixel pise la cookie _fbc con un clic
+    // que ya no corresponde.
+    var LS_KEY = 'impultienda_utm_memoria'
+    var LS_TTL_MS = 7 * 24 * 60 * 60 * 1000
+
+    function recordarUtm(data) {
+      lsSet(LS_KEY, JSON.stringify({ v: data, exp: Date.now() + LS_TTL_MS }))
+    }
+    function utmRecordada() {
+      var raw = lsGet(LS_KEY)
+      if (!raw) return null
+      try {
+        var p = JSON.parse(raw)
+        if (!p || !p.v || !(p.exp > Date.now())) return null
+        return p.v
+      } catch (e) {
+        return null
+      }
+    }
+
+    // ¿Este pageview trae un toque REAL (URL o referrer)? Se calcula antes de
+    // restaurar, para no renovar el vencimiento con lo que ya estaba guardado.
+    var toqueFresco = !!(utmSource || utmMedium || utmCampaign || utmContent || utmTerm || utmAdset || utmId)
+
+    // Prioridad: URL > blob de sesión > referrer > memoria. Lo guardado es el
+    // último recurso y jamás pisa un toque más nuevo.
+    if (!toqueFresco) {
+      var enSesion = readStoredUtm()
+      var sesionTieneUtm = false
+      for (var sk = 0; sk < UTM_KEYS.length; sk++) if (enSesion[UTM_KEYS[sk]]) sesionTieneUtm = true
+      if (!sesionTieneUtm) {
+        var mem = utmRecordada()
+        if (mem) {
+          utmSource = sanitizeUtm(mem.utm_source)
+          utmMedium = sanitizeUtm(mem.utm_medium)
+          utmCampaign = sanitizeUtm(mem.utm_campaign)
+          utmContent = sanitizeUtm(mem.utm_content)
+          utmTerm = sanitizeUtm(mem.utm_term)
+          utmAdset = sanitizeUtm(mem.utm_adset)
+          utmId = sanitizeUtm(mem.utm_id)
+        }
+      }
+    }
+
+    // Persist UTMs in sessionStorage — LAST-touch model: every pageview that
+    // carries a UTM overwrites the stored attribution (matching how Meta's
+    // own ad reporting credits whichever ad was touched most recently before
+    // the purchase, not the very first one of the session). A pageview with
+    // no UTM at all (e.g. browsing on to another page) leaves the last-known
+    // attribution untouched instead of clearing it.
+    if (utmSource || utmMedium || utmCampaign || utmContent || utmTerm || utmAdset || utmId) {
+      var utmData = {
+        utm_source: utmSource,
+        utm_medium: utmMedium,
+        utm_campaign: utmCampaign,
+        utm_content: utmContent,
+        utm_term: utmTerm,
+        utm_adset: utmAdset,
+        utm_id: utmId,
+        referrer: document.referrer || null,
+      }
+      for (var cid in clickIds) utmData[cid] = clickIds[cid]
+      ssSet('impultienda_utm', JSON.stringify(utmData))
+      // La memoria de 7 días se renueva SOLO con un toque real, no al restaurar
+      // (si no, cada pageview correría el vencimiento hacia adelante para
+      // siempre y la atribución no caducaría nunca).
+      if (toqueFresco) {
+        recordarUtm({
+          utm_source: utmSource,
+          utm_medium: utmMedium,
+          utm_campaign: utmCampaign,
+          utm_content: utmContent,
+          utm_term: utmTerm,
+          utm_adset: utmAdset,
+          utm_id: utmId,
+        })
+      }
+    } else if (hasClickId) {
+      // Solo un click id suelto (p.ej. un fbclid sin UTMs): NO pisa la
+      // atribución ya guardada — se suma al blob para poder propagarlo.
+      var merged = readStoredUtm()
+      for (var cid2 in clickIds) merged[cid2] = clickIds[cid2]
+      ssSet('impultienda_utm', JSON.stringify(merged))
+    }
+
+    // ------------------------------------------------------------------
+    // PROPAGACIÓN AL CHECKOUT — el comprador entra a la landing con las UTMs
+    // en la URL, pero el botón de compra apunta a `/checkout` pelado: sin esto
+    // la atribución viaja SOLO en sessionStorage, que los navegadores in-app
+    // pierden. Hasta el 21-ago-2026 esto lo hacía de rebote el script de UTMs
+    // de Utmify (efecto secundario no documentado suyo); al dejar de cargarlo
+    // en las tiendas sin pixel, las ventas classic sin UTM saltaron de 2% a
+    // 15%. Ahora es nuestro y no depende de un tercero.
+    //
+    // Solo toca links AL CHECKOUT de la propia cuenta: mismo host, cualquier
+    // subdominio de impultienda.ar (landing y checkout pueden ser dos tiendas
+    // distintas) o el dominio custom de esta tienda. Nunca un `#ancla` — eso
+    // dispara el modal de downsell por popstate.
+    // ------------------------------------------------------------------
+    var CHECKOUT_PATH = /^\/(checkout|o|c-checkout)(\/|$)/
+
+    function trackingPairs() {
+      var st = readStoredUtm()
+      var out = []
+      for (var i = 0; i < UTM_KEYS.length; i++) {
+        var v = sanitizeUtm(st[UTM_KEYS[i]] || params.get(UTM_KEYS[i]))
+        if (v) out.push([UTM_KEYS[i], v])
+      }
+      // Los click ids van CRUDOS (ver sanitizeClickId) y con la URL primero: el
+      // de esta pagina es el click mas reciente, y ademas es el que no puede
+      // venir recortado por un blob viejo de una sesion anterior al fix.
+      for (var c = 0; c < CLICK_KEYS.length; c++) {
+        var cvv = sanitizeClickId(params.get(CLICK_KEYS[c]) || st[CLICK_KEYS[c]])
+        if (cvv) out.push([CLICK_KEYS[c], cvv])
+      }
+      return out
+    }
+
+    function isOwnCheckout(u) {
+      if (!CHECKOUT_PATH.test(u.pathname)) return false
+      var h = u.hostname
+      if (h === location.hostname) return true
+      if (/(^|\.)impultienda\.ar$/.test(h)) return true
+      var cd = ((document.getElementById('store-custom-domain') || {}).value || '').trim().toLowerCase()
+      return !!cd && (h === cd || h === 'www.' + cd || 'www.' + h === cd)
+    }
+
+    function decorateLink(a) {
+      try {
+        var raw = a.getAttribute('href')
+        if (!raw || raw.charAt(0) === '#' || /^(mailto|tel|javascript|sms|whatsapp):/i.test(raw)) return
+        var u = new URL(a.href, location.href)
+        if (!isOwnCheckout(u)) return
+        var pairs = trackingPairs()
+        // Upsells tildados en la landing de HTML propio (upsellPicker.js): van
+        // aparte de trackingPairs y SOLO si el link no lo trae ya — un
+        // <a href="/checkout?upsells=2"> explícito del vendedor gana.
+        var us = []
+        try { us = JSON.parse(ssGet('impultienda_upsells') || '[]') || [] } catch (e) { us = [] }
+        if (!Array.isArray(us)) us = []
+        if (!pairs.length && !us.length) return
+        // `set` y no `append`: idempotente aunque el link ya venga decorado
+        // (las tiendas legacy que todavía cargan el script de Utmify) y aunque
+        // el mismo link se toque dos veces.
+        for (var i = 0; i < pairs.length; i++) u.searchParams.set(pairs[i][0], pairs[i][1])
+        if (us.length && !u.searchParams.has('upsells')) u.searchParams.set('upsells', us.join(','))
+        a.setAttribute('href', u.toString())
+      } catch (e) { /* href inválido: se deja como está */ }
+    }
+
+    function decorateAll() {
+      var links = document.querySelectorAll('a[href]')
+      for (var i = 0; i < links.length; i++) decorateLink(links[i])
+    }
+
+    decorateAll()
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', decorateAll)
+    // Red de seguridad para CTAs que aparecen después (carrito, widgets, HTML
+    // custom armado por JS): se decora en el click, en fase de CAPTURA, antes
+    // de cualquier handler propio que pudiera navegar.
+    document.addEventListener(
+      'click',
+      function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null
+        if (a) decorateLink(a)
+      },
+      true,
+    )
+
+    // Deduplicate: only track the historical VISIT once per page per session.
+    // (The heartbeat above already ran and is unaffected by this early return;
+    // the UTM capture above also already ran, so a repeat visit with a fresh
+    // UTM still updates the last-touch attribution even though no new `visits`
+    // row gets inserted for it.)
+    var sessionKey = 'impultienda_visit_' + storeId + '_' + page + (pageSlug ? '_' + pageSlug : '')
+    // Sin storage no se puede deduplicar: no insertamos, para no inflar las
+    // visitas con una fila por pageview (mismo resultado que hoy).
+    if (!storageOk) return
+    if (ssGet(sessionKey)) return
+    ssSet(sessionKey, '1')
+
+    // La visita se guarda con la atribución EFECTIVA de la sesión: si ESTA
+    // página no trae UTMs en la URL (el caso normal del checkout, al que se
+    // llega desde la landing), hereda la del blob. Sin esto la visita queda
+    // sin campaña y los reportes por UTM del panel pierden medio embudo.
+    var eff = readStoredUtm()
+    var body = {
+      store_id: storeId,
+      page: page,
+      user_agent: navigator.userAgent || null,
+      referrer: document.referrer || null,
+      utm_source: utmSource || sanitizeUtm(eff.utm_source),
+      utm_medium: utmMedium || sanitizeUtm(eff.utm_medium),
+      utm_campaign: utmCampaign || sanitizeUtm(eff.utm_campaign),
+      utm_content: utmContent || sanitizeUtm(eff.utm_content),
+      utm_term: utmTerm || sanitizeUtm(eff.utm_term),
+      utm_adset: utmAdset || sanitizeUtm(eff.utm_adset),
+      session_id: sessionId,
+    }
+
+    // Checkout funnel ("Embudo") attribution (migration 071): present only on
+    // standalone-checkout funnel pages (c-checkout exposes the hidden input).
+    // Lets the dashboard compute conversion (sales/visits) per funnel. Omitted
+    // everywhere else so regular-store visits are byte-for-byte unchanged.
+    var cfEl = document.getElementById('checkout-funnel-id')
+    if (cfEl && cfEl.value) body.checkout_funnel_id = cfEl.value
+
+    // Atribución por página adicional (migración 160): presente solo cuando
+    // [slug].astro emitió #page-slug. Omitido en todo lo demás para que las
+    // visitas existentes queden byte a byte iguales.
+    if (pageSlug) body.page_slug = pageSlug
+
+    // Fire-and-forget POST to Supabase REST API
+    fetch(supabaseUrl + '/rest/v1/visits', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        apikey: supabaseKey,
+        Authorization: 'Bearer ' + supabaseKey,
+        Prefer: 'return=minimal',
+      },
+      body: JSON.stringify(body),
+    }).catch(function () {
+      // Silently fail — tracking should never break the store
+    })
+  } catch (e) {
+    // Silently fail
+  }
+})()
+</script><script>(function() {
+  var STORAGE_KEY = 'impultienda_countdown_end'
+
+  // Get or set countdown end time (sessionStorage = resets on new session)
+  var endTime = sessionStorage.getItem(STORAGE_KEY)
+
+  if (!endTime || parseInt(endTime) <= Date.now()) {
+    // Random between 9 and 13 minutes + random seconds
+    var randomMinutes = 9 + Math.floor(Math.random() * 5) // 9, 10, 11, 12, 13
+    var randomSeconds = Math.floor(Math.random() * 60)
+    var totalMs = (randomMinutes * 60 + randomSeconds) * 1000
+    endTime = String(Date.now() + totalMs)
+    sessionStorage.setItem(STORAGE_KEY, endTime)
+  }
+
+  var minutesEl = document.getElementById('countdown-minutes')
+  var secondsEl = document.getElementById('countdown-seconds')
+
+  if (!minutesEl || !secondsEl) return
+
+  function updateCountdown() {
+    var now = Date.now()
+    var end = parseInt(endTime)
+    var remaining = Math.max(0, end - now)
+
+    if (remaining <= 0) {
+      // Reset with new random time
+      var newMinutes = 9 + Math.floor(Math.random() * 5)
+      var newSeconds = Math.floor(Math.random() * 60)
+      endTime = String(Date.now() + (newMinutes * 60 + newSeconds) * 1000)
+      sessionStorage.setItem(STORAGE_KEY, endTime)
+      remaining = (newMinutes * 60 + newSeconds) * 1000
+    }
+
+    var totalSeconds = Math.floor(remaining / 1000)
+    var minutes = Math.floor(totalSeconds / 60)
+    var seconds = totalSeconds % 60
+
+    minutesEl.textContent = String(minutes).padStart(2, '0')
+    secondsEl.textContent = String(seconds).padStart(2, '0')
+  }
+
+  updateCountdown()
+  setInterval(updateCountdown, 1000)
+})()
+</script> <script>// Picker de upsells para landings de HTML propio (custom_html). Sin JS del
+// vendedor: cualquier elemento con `data-upsell-toggle="N"` (N = índice 1..N
+// del upsell o su uuid, ver {{upsell_N_id}}) tildea/destildea ese upsell; un
+// `<input type="checkbox" data-upsell="N">` hace lo mismo con su change.
+// Estado en sessionStorage 'impultienda_upsells' (array de tokens tal cual
+// vienen en el atributo). Llega al checkout por tres vías, cualquiera alcanza:
+//   (1) tracking.js decora los <a href="/checkout"> con ?upsells=…
+//   (2) el handler inline de [data-checkout] (index.astro / [...slug].astro)
+//   (3) checkout.js lee sessionStorage como fallback (y lo CONSUME).
+// Reflejo visual: `data-upsell-selected="1|0"` + clase `is-selected` en todo
+// `[data-upsell-toggle]`, `[data-upsell-state]` e `input[data-upsell]`;
+// `[data-upsell-count]` = cantidad; `[data-cart-total]` = main + tildados y
+// `[data-cart-savings]` = ahorro, formateados igual que el token de precio (SSR emite
+// #upsells-data, #store-main-price-num y #price-format). Emitido inline
+// (`?raw`) solo en custom HTML. KEEP IN SYNC con checkout.js (preselección)
+// y DisenoPage.tsx (docs). Inerte si no hay markup.
+;(function () {
+  try {
+    var KEY = 'impultienda_upsells'
+    function el(id) { return document.getElementById(id) }
+    function ssGet(k) { try { return sessionStorage.getItem(k) } catch (e) { return null } }
+    function ssSet(k, v) { try { sessionStorage.setItem(k, v) } catch (e) { /* storage bloqueado */ } }
+    function ssDel(k) { try { sessionStorage.removeItem(k) } catch (e) {} }
+
+    var catalog = []
+    try { catalog = JSON.parse((el('upsells-data') || {}).value || '[]') || [] } catch (e) {}
+    // Sin #store-main-price-num (render que no lo emite) NO se tocan los
+    // totales: el {{price}} ya viene resuelto por el SSR y pintar 0 encima
+    // lo rompe (caso modo-nosotros: tienda sin upsells, sticky en "$0").
+    var hasMainPrice = !!el('store-main-price-num')
+    var mainPrice = parseFloat((el('store-main-price-num') || {}).value) || 0
+    var currency = ((el('store-currency') || {}).value || '').trim()
+    var fmt = null
+    try { fmt = JSON.parse((el('price-format') || {}).value || 'null') } catch (e) {}
+
+    // Espejo de formatPrice() (storefront/src/lib/formatPrice.ts) — mismas 3
+    // ramas: prefijo explícito + número / Intl style currency / fallback ISO.
+    // KEEP IN SYNC.
+    function fmtPrice(n) {
+      var spec = fmt || { currency: currency || 'USD', prefix: '', locale: 'en-US', zeroDecimal: false }
+      var dec = spec.zeroDecimal ? 0 : (n === Math.floor(n) ? 0 : 2)
+      var opts = { minimumFractionDigits: dec, maximumFractionDigits: dec }
+      if (spec.prefix) return spec.prefix + ' ' + new Intl.NumberFormat(spec.locale, opts).format(n)
+      try {
+        opts.style = 'currency'; opts.currency = spec.currency
+        return new Intl.NumberFormat(spec.locale, opts).format(n)
+      } catch (e) {
+        return spec.currency + ' ' + new Intl.NumberFormat('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }).format(n)
+      }
+    }
+
+    function norm(t) { return String(t == null ? '' : t).trim() }
+    function findItem(t) {
+      t = norm(t)
+      if (!t) return null
+      for (var i = 0; i < catalog.length; i++) {
+        var c = catalog[i]
+        if (String(c.i) === t || (c.id && c.id === t)) return c
+      }
+      return null
+    }
+    // Dos tokens son el mismo upsell si resuelven al mismo ítem del catálogo
+    // (índice y uuid intercambiables); sin catálogo, comparación literal.
+    function same(a, b) {
+      if (norm(a) === norm(b)) return true
+      var ia = findItem(a), ib = findItem(b)
+      return !!(ia && ib && ia === ib)
+    }
+
+    function read() {
+      try {
+        var v = JSON.parse(ssGet(KEY) || '[]')
+        return Array.isArray(v) ? v.map(norm).filter(Boolean) : []
+      } catch (e) { return [] }
+    }
+    function write(list) {
+      if (list.length) ssSet(KEY, JSON.stringify(list)); else ssDel(KEY)
+    }
+    function has(list, t) {
+      for (var i = 0; i < list.length; i++) if (same(list[i], t)) return true
+      return false
+    }
+
+    var atcFired = {}
+    function fireAddToCart(t) {
+      var item = findItem(t)
+      var k = item ? String(item.i) : norm(t)
+      if (atcFired[k]) return
+      atcFired[k] = true
+      if (typeof window.metaTrack !== 'function' || !item) return
+      try {
+        window.metaTrack('AddToCart', {
+          value: item.price,
+          currency: currency,
+          contents: [{ id: item.name, quantity: 1, item_price: item.price }],
+          content_type: 'product',
+          num_items: 1,
+        })
+      } catch (e) { /* pixel ausente */ }
+    }
+
+    function set(t, on) {
+      t = norm(t)
+      if (!t) return
+      var list = read().filter(function (x) { return !same(x, t) })
+      if (on) { list.push(t); fireAddToCart(t) }
+      write(list)
+      paint()
+    }
+    function toggle(t) { set(t, !has(read(), t)) }
+    function clear() { write([]); paint() }
+
+    function paint() {
+      var list = read()
+      var nodes = document.querySelectorAll('[data-upsell-toggle],[data-upsell-state],[data-upsell]')
+      for (var i = 0; i < nodes.length; i++) {
+        var n = nodes[i]
+        var t = n.getAttribute('data-upsell-toggle') || n.getAttribute('data-upsell-state') || n.getAttribute('data-upsell')
+        var on = has(list, t)
+        n.setAttribute('data-upsell-selected', on ? '1' : '0')
+        if (n.classList) n.classList.toggle('is-selected', on)
+        if (n.tagName === 'INPUT' && n.type === 'checkbox') n.checked = on
+      }
+      var counts = document.querySelectorAll('[data-upsell-count]')
+      for (var c = 0; c < counts.length; c++) counts[c].textContent = String(list.length)
+      var total = mainPrice, savings = 0
+      for (var j = 0; j < list.length; j++) {
+        var it = findItem(list[j])
+        if (it) total += Number(it.price) || 0
+      }
+      var totals = hasMainPrice ? document.querySelectorAll('[data-cart-total]') : []
+      for (var k = 0; k < totals.length; k++) totals[k].textContent = fmtPrice(total)
+      // Ahorro: (precio original − precio) del main + de los tildados. El SSR
+      // sólo emite precios; el ahorro por upsell viene en data-upsell-savings
+      // opcional del catálogo — si no está, queda solo el del main.
+      var sv = hasMainPrice ? document.querySelectorAll('[data-cart-savings]') : []
+      if (sv.length) {
+        savings = parseFloat((el('store-main-savings-num') || {}).value) || 0
+        for (var s = 0; s < list.length; s++) {
+          var it2 = findItem(list[s])
+          if (it2 && it2.savings) savings += Number(it2.savings) || 0
+        }
+        for (var m = 0; m < sv.length; m++) sv[m].textContent = fmtPrice(savings)
+      }
+    }
+
+    document.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest && e.target.closest('[data-upsell-toggle]')
+      if (!btn) return
+      // Un checkbox con data-upsell adentro de un toggle: lo maneja `change`.
+      if (e.target.tagName === 'INPUT' && e.target.hasAttribute('data-upsell')) return
+      e.preventDefault()
+      toggle(btn.getAttribute('data-upsell-toggle'))
+    })
+    document.addEventListener('change', function (e) {
+      var inp = e.target
+      if (!inp || inp.tagName !== 'INPUT' || inp.type !== 'checkbox' || !inp.hasAttribute('data-upsell')) return
+      set(inp.getAttribute('data-upsell'), !!inp.checked)
+    })
+
+    window.ImpultiendaUpsells = {
+      get: read,
+      set: set,
+      toggle: toggle,
+      clear: clear,
+      csv: function () { return read().join(',') },
+      total: function () { var l = read(), t = mainPrice; for (var i = 0; i < l.length; i++) { var it = findItem(l[i]); if (it) t += Number(it.price) || 0 } return t },
+      format: fmtPrice,
+    }
+
+    paint()
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint)
+    window.addEventListener('pageshow', paint)
+  } catch (e) { /* nunca romper la landing */ }
+})()
+</script> <script>
+    // Wire any element marked with data-checkout to navigate to the platform checkout.
+    // Works alongside <a href="/checkout"> which already navigates natively.
+    // Preserves store_id + country query params so dev override (?country=BR)
+    // and non-subdomain testing keep working across navigation.
+    document.addEventListener('click', function (e) {
+      var el = e.target && e.target.closest && e.target.closest('[data-checkout]')
+      if (!el) return
+      e.preventDefault()
+      // This click leads straight to /checkout — fire InitiateCheckout now
+      // (deduped against the /checkout page-load fire). Pull price/currency
+      // from the hidden inputs the cart uses, when available.
+      if (typeof window.metaTrackInitiateCheckout === 'function') {
+        // Landing de HTML propio: no hay CartModal (#main-price); el precio del main está en #store-main-price-num, en la
+        // misma moneda que #store-currency. Sin esto el InitiateCheckout del click salía sin valor y el anti-duplicado de
+        // 15 s descartaba el del checkout, que sí lo trae (auditoría WA 14-oct, chat 03).
+        var mpEl = document.getElementById('main-price') || document.getElementById('store-main-price-num')
+        var curEl = document.getElementById('store-currency')
+        var snEl = document.getElementById('store-name-data')
+        var price = mpEl ? parseFloat(mpEl.value) || 0 : 0
+        var data = { content_type: 'product', num_items: 1 }
+        if (curEl && curEl.value) data.currency = curEl.value
+        if (price > 0) {
+          data.value = price
+          data.contents = [{ id: snEl && snEl.value ? snEl.value : 'Producto principal', quantity: 1, item_price: price }]
+        }
+        window.metaTrackInitiateCheckout(data)
+      }
+      var url = new URL(window.location.href)
+      var qs = []
+      var sid = url.searchParams.get('store_id')
+      var country = url.searchParams.get('country')
+      if (sid) qs.push('store_id=' + encodeURIComponent(sid))
+      if (country) qs.push('country=' + encodeURIComponent(country))
+      // UTMs + click ids: tracking.js ya los pega en los <a href>, pero acá la
+      // URL se arma a mano, así que hay que arrastrarlos igual — si no, navegar
+      // por JS pierde la atribución de la campaña. Copia del mismo helper que
+      // usan cart.js y pre-downsell.js (tracking.js va inline y no exporta).
+      try {
+        var st = JSON.parse(sessionStorage.getItem('impultienda_utm') || '{}') || {}
+        var tk = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_adset', 'utm_id']
+        for (var ti = 0; ti < tk.length; ti++) {
+          var tv = st[tk[ti]] || url.searchParams.get(tk[ti])
+          if (!tv) continue
+          tv = String(tv).split('::')[0].trim().slice(0, 100)
+          if (tv) qs.push(tk[ti] + '=' + encodeURIComponent(tv))
+        }
+        // Los click ids van CRUDOS y con la URL primero: son tokens opacos de
+        // ~200 chars y truncarlos rompe la cookie _fbc que rearma el pixel en
+        // el checkout (Meta: 'valor de fbclid modificado', 23-ago-2026).
+        var ckk = ['fbclid', 'gclid', 'ttclid', 'msclkid', 'twclid', 'xcod', 'sck']
+        for (var ci = 0; ci < ckk.length; ci++) {
+          var cvv = url.searchParams.get(ckk[ci]) || st[ckk[ci]]
+          if (!cvv) continue
+          cvv = String(cvv).trim().slice(0, 512)
+          if (cvv) qs.push(ckk[ci] + '=' + encodeURIComponent(cvv))
+        }
+        // Upsells tildados en la landing de HTML propio (upsellPicker.js) →
+        // el checkout los preselecciona (checkout.js lee ?upsells=).
+        var us = JSON.parse(sessionStorage.getItem('impultienda_upsells') || '[]')
+        if (Array.isArray(us) && us.length) qs.push('upsells=' + encodeURIComponent(us.join(',')))
+      } catch (e) { /* storage bloqueado: seguimos sin UTMs */ }
+      window.location.href = '/checkout' + (qs.length ? '?' + qs.join('&') : '')
+    })
+  </script>  <script>
+    // Resizes <CustomSection /> iframes to match their content height.
+    // Each iframe posts {type:'__cs_h__', id, h} from its own srcdoc script.
+    window.addEventListener('message', function (e) {
+      var d = e && e.data
+      if (!d || d.type !== '__cs_h__' || typeof d.h !== 'number') return
+      var sel = '[data-custom-section-id="' + String(d.id).replace(/"/g, '\\"') + '"]'
+      var f = document.querySelector(sel)
+      if (f) f.style.height = Math.max(0, d.h) + 'px'
+    })
+  </script>  </body></html>

@@ -1,0 +1,107 @@
+- generic [ref=f62e2]:
+  - generic [ref=f62e3]:
+    - generic [ref=f62e4]: Checkout Seguro
+    - generic [ref=f62e14]:
+      - strong [ref=f62e15]: 3 personas
+      - text: están comprando ahora mismo
+  - generic [ref=f62e21]:
+    - generic [ref=f62e22]:
+      - heading "Datos personales" [level=3] [ref=f62e23]
+      - generic [ref=f62e26]:
+        - generic [ref=f62e27]:
+          - generic [ref=f62e28]: Correo electrónico *
+          - textbox "Correo electrónico *" [ref=f62e29]
+          - paragraph [ref=f62e30]: Aquí recibirás tu producto inmediatamente después de la compra
+        - generic [ref=f62e31]:
+          - generic [ref=f62e32]:
+            - generic [ref=f62e33]: Nombre *
+            - textbox "Tu nombre *" [ref=f62e34]
+          - generic [ref=f62e35]:
+            - generic [ref=f62e36]: Apellido *
+            - textbox "Tu apellido *" [ref=f62e37]
+    - generic [ref=f62e39]:
+      - paragraph [ref=f62e40]: ⚡ Sumá a tu compra
+      - generic [ref=f62e41]: La oferta expira en 11:33
+      - generic [ref=f62e45]:
+        - generic [ref=f62e46]:
+          - generic [ref=f62e47]: "-75%"
+          - generic [ref=f62e48]:
+            - paragraph [ref=f62e49]: Livro dos Jubileus + Evangelhos apócrifos — 2 em 1
+            - generic [ref=f62e50]:
+              - generic [ref=f62e51]: US$ 15.60
+              - generic [ref=f62e52]: +US$ 3.90
+            - generic [ref=f62e53]: A história de Gênesis ao Sinai, ano a ano, mais os evangelhos antigos sobre a infância de Jesus e de Maria. ✓ 2 livros pelo preço de 1 ✓ Ilustrados e com letras grandes ✓ Chega na hora no seu e-mail
+            - button "+ Agregar a tu compra" [ref=f62e54] [cursor=pointer]
+        - generic [ref=f62e55]:
+          - generic [ref=f62e56]: "-75%"
+          - generic [ref=f62e57]:
+            - paragraph [ref=f62e58]: Guia de leitura em 40 dias
+            - generic [ref=f62e59]:
+              - generic [ref=f62e60]: US$ 19.60
+              - generic [ref=f62e61]: +US$ 4.90
+            - generic [ref=f62e62]: "88 livros assustam: com este guia você sabe o que ler cada dia e termina sem se perder. ✓ Plano dia a dia por 40 dias ✓ 15 minutos por dia bastam ✓ No que prestar atenção em cada livro"
+            - button "+ Agregar a tu compra" [ref=f62e63] [cursor=pointer]
+        - generic [ref=f62e64]:
+          - generic [ref=f62e65]: "-75%"
+          - generic [ref=f62e66]:
+            - paragraph [ref=f62e67]: Mapas e genealogias ilustrados
+            - generic [ref=f62e68]:
+              - generic [ref=f62e69]: US$ 21.60
+              - generic [ref=f62e70]: +US$ 5.40
+            - generic [ref=f62e71]: "Tantos nomes confundem: veja num relance quem se liga a quem, de Adão aos 12 filhos de Jacó. ✓ Árvores genealógicas claras ✓ Mapas dos lugares de cada história ✓ Para consultar enquanto lê"
+            - button "+ Agregar a tu compra" [ref=f62e72] [cursor=pointer]
+        - generic [ref=f62e73]:
+          - generic [ref=f62e74]: "-75%"
+          - generic [ref=f62e75]:
+            - paragraph [ref=f62e76]: Bíblia Etíope para a família
+            - generic [ref=f62e77]:
+              - generic [ref=f62e78]: US$ 23.60
+              - generic [ref=f62e79]: +US$ 5.90
+            - generic [ref=f62e80]: "Compartilhe a fé com os pequenos: as histórias principais contadas de forma simples para filhos e netos. ✓ Linguagem fácil para crianças ✓ Ilustrações em cada história ✓ Para ler juntos à noite"
+            - button "+ Agregar a tu compra" [ref=f62e81] [cursor=pointer]
+        - generic [ref=f62e82]:
+          - generic [ref=f62e83]: "-75%"
+          - generic [ref=f62e84]:
+            - paragraph [ref=f62e85]: Diário de leitura e oração
+            - generic [ref=f62e86]:
+              - generic [ref=f62e87]: US$ 27.60
+              - generic [ref=f62e88]: +US$ 6.90
+            - generic [ref=f62e89]: "Ler sem anotar é esquecer: guarde o que cada livro tocou no seu coração. ✓ Uma página para cada livro ✓ Versículos que me tocaram ✓ Espaço para a sua oração"
+            - button "+ Agregar a tu compra" [ref=f62e90] [cursor=pointer]
+      - checkbox "Agregar todas las ofertas a mi compra" [ref=f62e91] [cursor=pointer]
+    - heading "Método de pago" [level=3] [ref=f62e95]
+    - button "Pagar US$ 19.99" [ref=f62e110]
+    - generic [ref=f62e111]:
+      - button "Resumen del pedido US$ 19.99" [ref=f62e112]:
+        - generic [ref=f62e113]: Resumen del pedido
+        - generic [ref=f62e116]: US$ 19.99
+      - generic [ref=f62e117]:
+        - generic [ref=f62e118]:
+          - generic [ref=f62e119]:
+            - img "Bíblia Etíope de 88 livros" [ref=f62e120]
+            - generic [ref=f62e121]:
+              - paragraph [ref=f62e122]: Bíblia Etíope de 88 livros
+              - generic [ref=f62e123]: 🎁 +3 bonos gratis
+            - generic [ref=f62e124]: US$ 19.99
+          - generic [ref=f62e125]:
+            - generic [ref=f62e126]:
+              - generic [ref=f62e127]: "Bono #1: Mapa dos 88 livros"
+              - generic [ref=f62e128]: US$ 10
+              - generic [ref=f62e129]: GRATIS
+            - generic [ref=f62e130]:
+              - generic [ref=f62e131]: "Bono #2: O Livro dos Gigantes explicado"
+              - generic [ref=f62e132]: US$ 7
+              - generic [ref=f62e133]: GRATIS
+            - generic [ref=f62e134]:
+              - generic [ref=f62e135]: "Bono #3: Primeiros passos: por qual livro começar"
+              - generic [ref=f62e136]: US$ 5
+              - generic [ref=f62e137]: GRATIS
+        - generic [ref=f62e138]:
+          - generic [ref=f62e139]: Precio total
+          - generic [ref=f62e140]:
+            - generic [ref=f62e141]: US$ 101.96
+            - text: US$ 19.99
+        - paragraph [ref=f62e142]: Ahorrás US$ 81.97
+    - generic [ref=f62e144]:
+      - generic [ref=f62e145]: Pago seguro
+      - generic [ref=f62e148]: Garantía 7 días

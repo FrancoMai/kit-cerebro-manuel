@@ -1,0 +1,36 @@
+PLANTILLA · FOTO BASE (método 6C)
+Uso: se cambian la persona, el lugar y el oficio (lo que está [entre corchetes]). Va en inglés porque lo lee el
+generador. Se pega en chatgpt.com (plan Plus) y se pide la imagen vertical 9:16. Ejemplo lleno: ejemplo/prompt-base.txt
+Antes de pegarla: referencia de una persona REAL de la edad del comprador, y en el mismo prompt se le cambian
+ojos, nariz, tono de piel, pelo, ropa y lugar. Si NO hay referencia, se agrega al principio:
+"There is NO reference image for this one: create the person from this description."
+
+--- FOTO PARA PUBLICAR O PARA UN CLIP CORTO (selfie) ---
+iPhone photo, front-camera selfie-video still, vertical 9:16, candid, real UGC vibe, relatable person, not a model, slight grain, natural colors, no beauty filter.
+[NAME], a [nationality] [trade] in her/his [30s/40s/50s], [features: face shape, nose, exact eye colour, eyebrows, skin tone and undertone, hair with exact colour and what it is NOT]. Visible skin detail with pores, faint redness on the cheeks, fine lines at the eyes, small natural asymmetry, a few loose hairs; no smoothing.
+Mouth slightly open mid-sentence, looking straight into the lens, head level, no head tilt, no closed-lip smirk.
+Phone at eye level, medium close-up from the chest up, slight front-camera wide-angle look, off-center framing; she/he is sharp, the room is soft.
+Wearing [everyday clothes with real creases], [ONE detail AI would not add: a slightly worn leather-strap watch / one earbud in one ear / glasses with one worn temple].
+[Real, lived-in place of the trade], with [2-3 objects of the trade] and one plant.
+Soft natural window light from one side, a single light source, gentle shadows, no blown highlights on the forehead or nose.
+Natural anatomy with five fingers. No studio lighting, no perfect symmetry, no shiny skin, no golden hour, no sunset, no strong backlight.
+No mugs with words, no notebooks, no sticky notes, no handwritten text, no posters, no logos or brand names.
+No text, no watermark, no distortion.
+
+--- FOTO BASE DE UN VSL O ANUNCIO QUE HABLA (toma larga, se anima: ESTA es la del método) ---
+Igual que arriba, pero cambian estas líneas:
+- Cámara: "Vertical 9:16 front-camera medium close-up from a fixed camera at eye level (not a selfie), the camera far
+  enough that her head is about 23% of the picture height, shallow depth of field."
+  NUNCA nombres el trípode ni el celular como algo que sostiene la cámara («on a tripod», «the phone is fixed»):
+  Omni los dibuja en el borde del video. Al final va: "No camera, no phone, no tripod anywhere in the picture."
+- Pose: "Sitting at her table, both hands resting relaxed on the table in front of her, mid-sentence, looking into the lens, head level."
+- Dientes: "TEETH: real natural teeth, slightly ivory/off-white with soft shadows between them; NOT bright white, NOT veneers."
+- Producto: "[the real product / deliverable] on the table in front of her."
+- Luz: "soft overcast daylight from the window on one side."
+Esta foto va tal como sale del generador: sin filtros ni retoques. Que se vea fondo arriba y a los costados de la cabeza.
+
+--- DESPUÉS DE GENERAR ---
+1. Mirarla al 100 %. Si se ve de catálogo, se regenera; no se anima.
+2. Pasarla a 1080x1920 (6c.py foto_base.py <foto> <carpeta>) y medirla: cabeza < 5° (6c.py aceptar_caras.py
+   --caras base.jpg); si hubo referencia real adjunta, parecido con ella < 0,50 (--profesional foto-real.jpg).
+3. Si hiciste varias, compararlas lado a lado y elegir la más «filmada con el celular».

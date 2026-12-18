@@ -1,0 +1,9 @@
+v=3
+chat=4bc77e12-e3f6-4612-8cfe-d02d3dff61cd
+sesion=4bc77e12-e3f6-4612-8cfe-d02d3dff61cd
+link=prueba hibrido
+id=
+tiendas=
+ayudantes=0053f738-d54c-4a00-afc4-cefc911fdbb8,05c0c476-c0a5-4c9f-93ef-4f3718e236d3,6c09c7ba-fb12-48d2-9af0-d6778da7b429,a43ee5e1-9576-4586-85b5-729763e0b4b3,adb0880e-5b2b-426c-8f56-9b91d9c7326d,d98f89df-0ec6-4c18-90e5-1a2b7e170bc1,db358740-dfee-498f-a019-ab115dde7c3c,e352fb45-5c95-4e19-b7ac-3e47a1942db4,ea4060c5-a86b-4556-8fea-68569bc86fe0,f1cd3c01-55c7-4bc0-bcec-0c8f372db820
+desde=2026-12-02 08:29
+liberada=2026-12-02 09:50

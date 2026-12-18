@@ -1,0 +1,87 @@
+- generic [active] [ref=f25e1]:
+  - generic [ref=f25e3]:
+    - heading "Vánoční cukroví jako z cukrárny za jedno odpoledne" [level=1] [ref=f25e4]
+    - paragraph [ref=f25e5]: "50 receptů na vánoční cukroví krok za krokem s fotkou: české klasiky i zdobené perníčky, které vypadají jako z cukrárny, i když jste nikdy nezdobila - za jedno odpoledne"
+    - img "Vánoční cukroví jako z cukrárny" [ref=f25e7]
+  - generic [ref=f25e11]:
+    - heading "Znáte to?" [level=2] [ref=f25e12]
+    - generic [ref=f25e13]:
+      - generic [ref=f25e14]: Celé odpoledne vykrajujete hvězdičky a z trouby vytáhnete rozteklé placky bez tvaru.
+      - generic [ref=f25e15]: Poleva steče z okrajů, popraská nebo zůstane matná a hodiny práce jsou pryč.
+      - generic [ref=f25e16]: Barvy se do sebe rozpijí a místo vzoru máte na perníčku šmouhu.
+      - generic [ref=f25e17]: Váš talíř vypadá „domácky", zatímco u sousedky to vypadá jako z cukrárny.
+      - generic [ref=f25e18]: Do Štědrého dne zbývá pár dní, rohlíčky se lámou a vy pečete po nocích.
+  - generic [ref=f25e20]:
+    - img "Kniha a 3 dárky zdarma se slevou 75 %" [ref=f25e21]
+    - paragraph [ref=f25e22]: Kniha + 3 dárky zdarma, dnes se slevou 75 %
+  - generic [ref=f25e24]:
+    - heading "Talíř cukroví jako z cukrárny už po prvním odpoledni" [level=2] [ref=f25e25]
+    - generic [ref=f25e26]:
+      - img "Perníčky s ostrými okraji" [ref=f25e27]
+      - generic [ref=f25e28]:
+        - heading "Hvězdy a srdíčka s ostrými okraji" [level=3] [ref=f25e29]
+        - paragraph [ref=f25e30]: Perníčky si v troubě drží tvar a vypadají přesně jako na fotce.
+    - generic [ref=f25e31]:
+      - img "Krajka z polevy" [ref=f25e32]
+      - generic [ref=f25e33]:
+        - heading "Krajka z polevy, na kterou se všichni ptají" [level=3] [ref=f25e34]
+        - paragraph [ref=f25e35]: Rodina i sousedky budou chtít vědět, kde jste cukroví koupila.
+    - generic [ref=f25e36]:
+      - img "Vanilkové rohlíčky a linecké" [ref=f25e37]
+      - generic [ref=f25e38]:
+        - heading "Rohlíčky, které se nelámou" [level=3] [ref=f25e39]
+        - paragraph [ref=f25e40]: Křehké klasiky, které vydrží krásné a voňavé až do Silvestra.
+    - generic [ref=f25e41]:
+      - img "Plný talíř cukroví" [ref=f25e42]
+      - generic [ref=f25e43]:
+        - heading "Všechno hotové v klidu do Štědrého dne" [level=3] [ref=f25e44]
+        - paragraph [ref=f25e45]: "Žádné pečení po nocích: víte, co péct kdy, a Vánoce si užijete s rodinou."
+  - generic [ref=f25e47]:
+    - heading "Vánoční cukroví jako z cukrárny" [level=2] [ref=f25e48]
+    - img "Vánoční cukroví jako z cukrárny" [ref=f25e50]
+    - list [ref=f25e51]:
+      - listitem [ref=f25e52]: ★ 50 receptů krok za krokem s fotkou každého kroku
+      - listitem [ref=f25e53]: "★ 15 českých klasik: vanilkové rohlíčky, linecké, pracny, vosí hnízda"
+      - listitem [ref=f25e54]: ★ 35 zdobených perníčků a sušenek s krajkou z polevy
+      - listitem [ref=f25e55]: "★ Metoda 3 kroků cukrárny: těsto, poleva ve 3 konzistencích, sušení"
+      - listitem [ref=f25e56]: ★ Plán pečení den po dni až do Štědrého dne
+      - listitem [ref=f25e57]: ★ 3 dárky zdarma (níže)
+    - generic [ref=f25e58]:
+      - generic [ref=f25e59]: US$ 78.09
+      - generic [ref=f25e60]: US$ 19.52
+      - generic [ref=f25e61]: "-75 %"
+    - paragraph [ref=f25e62]:
+      - generic [ref=f25e63]: Sleva končí za
+      - generic [ref=f25e64]: 14:59
+    - link "CHCI KNIHU SE SLEVOU" [ref=f25e65] [cursor=pointer]:
+      - /url: checkout
+    - paragraph [ref=f25e66]: Bezpečná platba · Kniha vám přijde ihned e-mailem
+  - generic [ref=f25e69]:
+    - img [ref=f25e70]:
+      - generic [ref=f25e74]: 7 DNÍ
+    - heading "Záruka 7 dní" [level=2] [ref=f25e75]
+    - paragraph [ref=f25e76]: Pokud nebudete spokojená, napište nám do 7 dní a vrátíme vám peníze. Bez otázek a bez rizika.
+  - generic [ref=f25e78]:
+    - heading "3 dárky zdarma ke knize" [level=2] [ref=f25e79]
+    - paragraph [ref=f25e80]: Dostanete je ihned spolu s knihou.
+    - generic [ref=f25e81]:
+      - img "Šablony k tisku a 60 vzorů na zdobení" [ref=f25e82]
+      - generic [ref=f25e83]: DÁREK 1
+      - heading "Šablony k tisku a 60 vzorů na zdobení" [level=3] [ref=f25e84]
+      - paragraph [ref=f25e85]: Vytiskněte, položte pod pečicí papír a obtáhněte - žádné kreslení od ruky. 60 vánočních vzorů od jednoduchých po krajkové.
+      - generic [ref=f25e86]: 390 KčZDARMA
+    - generic [ref=f25e87]:
+      - img "Barevná poleva bez chemie + SOS tabulka 20 chyb" [ref=f25e88]
+      - generic [ref=f25e89]: DÁREK 2
+      - heading "Barevná poleva bez chemie + SOS tabulka 20 chyb" [level=3] [ref=f25e90]
+      - paragraph [ref=f25e91]: Přírodní barvy z červené řepy, špenátu, kurkumy a kakaa, které se nerozpíjejí. Tabulka okamžitě řekne, proč poleva teče, praská nebo se málo leskne.
+      - generic [ref=f25e92]: 290 KčZDARMA
+    - generic [ref=f25e93]:
+      - img "Dárkové krabičky a štítky k tisku" [ref=f25e94]
+      - generic [ref=f25e95]: DÁREK 3
+      - heading "Dárkové krabičky a štítky k tisku" [level=3] [ref=f25e96]
+      - paragraph [ref=f25e97]: Krabičky, sáčky a jmenovky pro paní učitelku, kolegy i sousedy, které stačí vytisknout a složit. Cukroví pak vypadá jako z cukrárny i v balení.
+      - generic [ref=f25e98]: 250 KčZDARMA
+    - link "CHCI KNIHU + 3 DÁRKY" [ref=f25e99] [cursor=pointer]:
+      - /url: checkout
+  - contentinfo [ref=f25e100]: © 2026 Vánoční cukroví jako z cukrárny

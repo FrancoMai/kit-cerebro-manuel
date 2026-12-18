@@ -1,0 +1,54 @@
+- generic [active] [ref=f13e1]:
+  - navigation [ref=f13e2]:
+    - button "Inicio 2" [ref=f13e3] [cursor=pointer]:
+      - text: Inicio
+      - generic [ref=f13e6]: "2"
+    - button "Ventas" [ref=f13e7] [cursor=pointer]
+    - button "Paises" [ref=f13e10] [cursor=pointer]
+    - button "Ideas" [ref=f13e13] [cursor=pointer]
+    - button "Campanas" [ref=f13e16] [cursor=pointer]
+    - button "Globo" [ref=f13e19] [cursor=pointer]
+    - button "Chats" [ref=f13e22] [cursor=pointer]
+  - main [ref=f13e25]:
+    - generic [ref=f13e26]:
+      - heading "Inicio" [level=1] [ref=f13e27]
+      - generic [ref=f13e28]: al dia 17:56
+    - generic [ref=f13e29]:
+      - generic [ref=f13e30]:
+        - generic [ref=f13e31]:
+          - generic [ref=f13e32]: Ganancia del mes
+          - generic [ref=f13e33]: 4.092 USD
+          - generic [ref=f13e34]: 631 ventas · ROAS real 1,32
+          - group [ref=f13e35]:
+            - generic "Como se calcula" [ref=f13e36] [cursor=pointer]
+        - generic [ref=f13e37]:
+          - generic [ref=f13e38]: Ofertas ganadoras
+          - generic [ref=f13e39]: "3"
+          - generic [ref=f13e40]: Sabiduria Oculta · Biblia Etiope de 88 libros · Pesebre de Navidad a Crochet
+        - generic [ref=f13e41]:
+          - generic [ref=f13e42]: Campanas gastando
+          - generic [ref=f13e43]: "92"
+          - generic [ref=f13e44]: Hoy 899 USD de 1.921 USD
+      - heading "Solo vos podes hacer esto 2" [level=2] [ref=f13e45]:
+        - text: Solo vos podes hacer esto
+        - generic [ref=f13e46]: "2"
+      - generic [ref=f13e47]:
+        - generic [ref=f13e48]:
+          - 'heading "Impultienda no deja clonar: faltan tokens, espacio del plan o aceptar la declaracion de derechos" [level=3] [ref=f13e49]'
+          - generic [ref=f13e50]: "Que tenes que hacer: Pagar el plan / cargar tokens de clonado y aceptar la declaracion de derechos en el panel de Impultienda"
+          - group [ref=f13e51]:
+            - generic "Frena 8 ofertas y 11 chats" [ref=f13e52] [cursor=pointer]
+          - textbox "Nota para Claude (opcional)" [ref=f13e53]
+          - 'button "Ya lo solucione: retomar todo" [ref=f13e54] [cursor=pointer]'
+        - generic [ref=f13e55]:
+          - 'heading "Meta: hay que compartir el pixel <ID> con CP CEREBRO 2" [level=3] [ref=f13e56]'
+          - generic [ref=f13e57]: "Que tenes que hacer: En Business Manager: Origenes de datos > Pixeles > <ID> > Asignar cuentas publicitarias > CP CEREBRO 2"
+          - group [ref=f13e58]:
+            - generic "Frena 1 ofertas y 4 chats" [ref=f13e59] [cursor=pointer]
+          - textbox "Nota para Claude (opcional)" [ref=f13e60]
+          - 'button "Ya lo solucione: retomar todo" [ref=f13e61] [cursor=pointer]'
+      - generic [ref=f13e62]: "Aca solo aparece lo que necesita 100% de vos: plata fuera del presupuesto, marca, algo irreversible o un login tuyo. Si el mismo problema frena varios chats u ofertas, va en una sola tarjeta."
+      - heading "Pedile algo a Claude" [level=2] [ref=f13e63]
+      - generic [ref=f13e64]:
+        - textbox "Una orden, una idea o una pregunta. Claude la hace con las reglas del cerebro." [ref=f13e65]
+        - button "Mandar a Claude" [ref=f13e67] [cursor=pointer]

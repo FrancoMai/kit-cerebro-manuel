@@ -1,0 +1,113 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "에티오피아 성경 88권" [level=1] [ref=e6]
+    - paragraph [ref=e7]: 에녹서와 거인들의 책이 함께 담긴 에티오피아 성경 88권, 오늘 바로 읽을 수 있는 삽화판
+    - img "에티오피아 성경 88권" [ref=e8]
+    - generic [ref=e9]:
+      - generic [ref=e10]: ₩24,900
+      - generic [ref=e11]: ₩99,600
+      - generic [ref=e12]: "-75%"
+    - paragraph [ref=e13]:
+      - generic [ref=e14]: 할인 종료까지
+      - generic [ref=e15]: 15:00
+  - generic [ref=e20]:
+    - heading "혹시 이런 경험 있으신가요?" [level=2] [ref=e21]
+    - generic [ref=e27]:
+      - heading "유다서 1:14를 읽고 궁금증이 남습니다" [level=3] [ref=e28]
+      - paragraph [ref=e29]: 성경은 에녹을 언급하는데, 정작 에녹의 책은 내 성경에 없습니다. 왜 그런지 아무도 설명해 주지 않습니다.
+    - generic [ref=e35]:
+      - heading "읽으면 죄가 되지 않을까 걱정됩니다" [level=3] [ref=e36]
+      - paragraph [ref=e37]: 더 알고 싶지만, 믿음에서 벗어나거나 인터넷의 의심스러운 글을 읽고 싶지는 않습니다.
+    - generic [ref=e43]:
+      - heading "작은 글씨가 눈을 피곤하게 합니다" [level=3] [ref=e44]
+      - paragraph [ref=e45]: 몇 번 시작해 봤지만, 설명 하나 없는 깨알 같은 글씨 때문에 결국 책을 덮게 됩니다.
+    - generic [ref=e51]:
+      - heading "이야기의 조각이 빠진 것 같습니다" [level=3] [ref=e52]
+      - paragraph [ref=e53]: 창세기 6:4는 거인들을 말하고, 이어서 노아, 그리고 족장들... 나머지는 어디서 찾아야 할지 모릅니다.
+  - img "에티오피아 성경 88권과 보너스 3권" [ref=e56]
+  - generic [ref=e58]:
+    - heading "신앙생활이 이렇게 달라집니다" [level=2] [ref=e59]
+    - generic [ref=e60]:
+      - img "평안한 마음으로 성경을 읽습니다" [ref=e61]
+      - generic [ref=e65]:
+        - heading "평안한 마음으로 성경 전체를 읽습니다" [level=3] [ref=e66]
+        - paragraph [ref=e67]: 세계에서 가장 오래된 기독교 교회 중 하나인 에티오피아 교회가 지켜 온 책들입니다.
+    - generic [ref=e68]:
+      - img "각 책을 이해합니다" [ref=e69]
+      - generic [ref=e74]:
+        - heading "신학자가 아니어도 이해합니다" [level=3] [ref=e75]
+        - paragraph [ref=e76]: 각 책을 누가, 언제, 무엇에 관해 썼는지 알고, 성경이 그 책을 어디서 언급하는지 직접 눈으로 확인합니다.
+    - generic [ref=e77]:
+      - img "밤에도 눈이 피곤하지 않게 읽습니다" [ref=e78]
+      - generic [ref=e82]:
+        - heading "밤에도 눈이 피곤하지 않게 읽습니다" [level=3] [ref=e83]
+        - paragraph [ref=e84]: 휴대폰이나 태블릿에서 큰 글씨로, 한 줄 한 줄 힘들이지 않고.
+    - generic [ref=e85]:
+      - img "답을 찾습니다" [ref=e86]
+      - generic [ref=e90]:
+        - heading "마음을 괴롭히던 질문에 답을 찾습니다" [level=3] [ref=e91]
+        - paragraph [ref=e92]: 창세기 6장의 거인들은 누구였을까요? 에녹은 무엇을 기록했을까요? 내 성경과 이어지는 이야기 전체를 만납니다.
+    - generic [ref=e93]:
+      - img "손주에게 이야기해 줍니다" [ref=e94]
+      - generic [ref=e98]:
+        - heading "손주에게 자신 있게 들려줄 수 있습니다" [level=3] [ref=e99]
+        - paragraph [ref=e100]: 노아나 에녹, 거인들에 대해 물어볼 때 무엇을 말해야 할지 압니다.
+  - generic [ref=e102]:
+    - heading "안을 들여다보세요" [level=2] [ref=e103]
+    - paragraph [ref=e104]: 88권 한 권 한 권마다 큰 글씨와 삽화 페이지가 있습니다.
+    - generic [ref=e107]:
+      - img "본문 1" [ref=e108]
+      - img "본문 2" [ref=e109]
+      - img "본문 3" [ref=e110]
+      - img "본문 4" [ref=e111]
+      - img "본문 5" [ref=e112]
+      - img "본문 6" [ref=e113]
+  - generic [ref=e123]:
+    - heading "에티오피아 성경 88권" [level=2] [ref=e126]
+    - img "에티오피아 성경 88권" [ref=e127]
+    - list [ref=e128]:
+      - listitem [ref=e129]: 7부로 나눈 88권 전체, 삽화판
+      - listitem [ref=e130]: 에녹서와 거인들의 책
+      - listitem [ref=e131]: 각 책의 첫머리에 삽화 페이지
+      - listitem [ref=e132]: 휴대폰, 태블릿, 컴퓨터에서 큰 글씨로
+      - listitem [ref=e133]: 보너스 3권 포함
+    - generic [ref=e134]:
+      - generic [ref=e135]: ₩24,900
+      - generic [ref=e136]: ₩99,600
+      - generic [ref=e137]: "-75%"
+    - paragraph [ref=e138]:
+      - generic [ref=e139]: 할인 종료까지
+      - generic [ref=e140]: 15:00
+    - link "지금 바로 받기" [ref=e141] [cursor=pointer]:
+      - /url: https://<tienda>.impultienda.ar/checkout?country=KR
+  - generic [ref=e144]:
+    - generic [ref=e145]:
+      - generic [ref=e146]: "7"
+      - generic [ref=e147]: 일
+    - heading "7일 보증" [level=2] [ref=e148]
+    - paragraph [ref=e149]: "7일 보증: 만족하지 않으시면 돈을 돌려 드립니다. 구매 후 7일 안에 연락 주시면 묻지 않고 전액 환불해 드립니다."
+  - generic [ref=e154]:
+    - heading "보너스 3권도 함께 드립니다" [level=2] [ref=e155]
+    - generic [ref=e156]:
+      - img "보너스 1" [ref=e157]
+      - generic [ref=e158]: 보너스 1
+      - heading "88권 지도" [level=3] [ref=e159]
+      - paragraph [ref=e160]: 가톨릭, 개신교, 정교회, 에티오피아 성경에 어떤 책이 들어 있는지 한눈에 봅니다.
+      - generic [ref=e161]: ₩21,900무료
+    - generic [ref=e162]:
+      - img "보너스 2" [ref=e163]
+      - generic [ref=e164]: 보너스 2
+      - heading "거인들의 책 해설" [level=3] [ref=e165]
+      - paragraph [ref=e166]: 쿰란 단편을 쉬운 말과 삽화로 풀어냈습니다.
+      - generic [ref=e167]: ₩18,900무료
+    - generic [ref=e168]:
+      - img "보너스 3" [ref=e169]
+      - generic [ref=e170]: 보너스 3
+      - 'heading "첫걸음: 어떤 책부터 읽을까" [level=3] [ref=e171]'
+      - paragraph [ref=e172]: "7일 계획: 매일 무엇을 읽을지 정확히 압니다."
+      - generic [ref=e173]: ₩13,900무료
+  - contentinfo [ref=e174]: 에티오피아 성경 88권 · 디지털 삽화판
+  - generic [ref=e175]:
+    - generic [ref=e176]: ₩24,900₩99,600
+    - link "지금 받기" [ref=e177] [cursor=pointer]:
+      - /url: https://<tienda>.impultienda.ar/checkout?country=KR

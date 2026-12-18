@@ -1,0 +1,45 @@
+- generic [ref=f2e2]:
+  - navigation [ref=f2e3]:
+    - button "Hoy" [ref=f2e4] [cursor=pointer]
+    - button "Claude" [ref=f2e7] [cursor=pointer]
+    - button "Ofertas" [ref=f2e10] [cursor=pointer]
+    - button "Pendientes 16" [ref=f2e13] [cursor=pointer]:
+      - text: Pendientes
+      - generic [ref=f2e16]: "16"
+    - button "Mejoras 26" [ref=f2e17] [cursor=pointer]:
+      - text: Mejoras
+      - generic [ref=f2e21]: "26"
+    - button "Sistema" [ref=f2e22] [cursor=pointer]
+  - main [ref=f2e26]:
+    - generic [ref=f2e27]:
+      - heading "Conversaciones con Claude" [level=1] [ref=f2e28]
+      - generic [ref=f2e29]:
+        - generic [ref=f2e30]: Claude tiene 41 en fila
+        - button "Pausar" [ref=f2e31] [cursor=pointer]
+        - generic [ref=f2e32]: ✓ Sin alarmas
+      - generic "Con qué modelo y cuánta potencia de razonamiento hace Claude lo que le mandás desde la torre" [ref=f2e34]:
+        - text: Claude usa
+        - combobox [ref=f2e35] [cursor=pointer]:
+          - option "Fable (el más capaz y el más caro)"
+          - option "Opus (fuerte)" [selected]
+          - option "Sonnet (rápido y económico)"
+          - option "Haiku (el más barato)"
+        - combobox [ref=f2e36] [cursor=pointer]:
+          - option "Potencia baja" [selected]
+          - option "Potencia media"
+          - option "Potencia alta"
+          - option "Potencia muy alta"
+          - option "Potencia máxima"
+    - generic [ref=f2e37]:
+      - generic [ref=f2e38]: Enlazada a tu cerebro. Todo lo que escribís acá se guarda al instante en el diario de Obsidian (01-diario/2026-12-10.md) y Claude trabaja dentro de la carpeta cerebro, con todas tus reglas.
+      - generic [ref=f2e42]:
+        - button "+ Mensaje nuevo" [ref=f2e43] [cursor=pointer]
+        - button "PRUEBA TECNICA de la seccion Conversaciones (la escribio Claude en el Hecho · 10/12 09:14" [ref=f2e44] [cursor=pointer]:
+          - generic [ref=f2e45]: PRUEBA TECNICA de la seccion Conversaciones (la escribio Claude en el
+          - generic [ref=f2e48]: Hecho · 10/12 09:14
+        - 'button "en nuestro chat de creación de esta misma torre me dijiste esto: Excep En fila · 10/12 09:08" [ref=f2e49] [cursor=pointer]':
+          - generic [ref=f2e50]: "en nuestro chat de creación de esta misma torre me dijiste esto: Excep"
+          - generic [ref=f2e53]: En fila · 10/12 09:08
+        - button "PRUEBA TECNICA DEL SISTEMA (la escribio Claude para probar la torre, N Hecho · 10/12 08:02" [ref=f2e54] [cursor=pointer]:
+          - generic [ref=f2e55]: PRUEBA TECNICA DEL SISTEMA (la escribio Claude para probar la torre, N
+          - generic [ref=f2e58]: Hecho · 10/12 08:02
