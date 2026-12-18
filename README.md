@@ -7,7 +7,7 @@ Se quito lo sensible: tokens y claves, mails, telefonos, IDs de cuentas, pixeles
 ## Instalar (para el Claude que lo reciba)
 
 ```bash
-git clone https://github.com/<usuario-github>/kit-cerebro-manuel.git ~/kit-cerebro
+git clone https://github.com/FrancoMai/kit-cerebro-manuel.git ~/kit-cerebro
 ```
 
 Despues decile a tu Claude Code: **"Lee ~/kit-cerebro/README.md y ~/kit-cerebro/cerebro/CLAUDE.md e instala este cerebro para mi."** Ese Claude tiene que hacer esto:
